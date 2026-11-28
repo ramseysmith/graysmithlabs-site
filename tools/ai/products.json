@@ -345,7 +345,7 @@
         "A sample plan to try without test strips",
         "Units in gallons or liters, Fahrenheit or Celsius and ounces or grams",
         "Premium: filter, cover and water care reminders",
-     "Premium: more than one tub or swim spa, each with its own tests, plans and reminders"
+        "Premium: more than one tub or swim spa, each with its own tests, plans and reminders"
       ],
       "faq": [
         [
@@ -477,6 +477,10 @@
       [
         "Fixed price app audit",
         "$499. A review of an app, its codebase, its paywall and its App Store listing, with a written report of what to fix first in 5 business days and a 30 minute walkthrough call. Sample report: https://graysmithlabs.com/services/app-audit.html"
+      ],
+      [
+        "App Store rejection help",
+        "Part of the $499 app audit, App Review risk comes first. Guide to three real rejections of Graysmith Labs apps and their fixes: https://graysmithlabs.com/services/app-store-rejection.html"
       ]
     ],
     "faq": [
@@ -503,6 +507,10 @@
       [
         "How do I start?",
         "Email ramsey@graysmithlabs.com with what you are building, who it is for and when you need it. The reply sets up the free scoping call."
+      ],
+      [
+        "Can Graysmith Labs help with an App Store rejection?",
+        "Yes. App Review risk is the first area of the $499 fixed price app audit. Its guide to three real rejections of its own apps (Guidelines 2.3.7, 2.1(b) and 2.3.6), with the fix for each and a checklist before resubmitting, is at https://graysmithlabs.com/services/app-store-rejection.html"
       ]
     ]
   }

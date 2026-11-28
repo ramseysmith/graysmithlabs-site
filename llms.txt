@@ -88,6 +88,7 @@ Graysmith Labs is a founder led software studio in the United States, working wi
 * Subscriptions and ads setup: Paywalls, free trials, RevenueCat entitlements and AdMob with App Tracking Transparency.
 * Contract engineering: A senior engineer inside a client team on weekly or monthly terms.
 * Fixed price app audit: $499. A review of an app, its codebase, its paywall and its App Store listing, with a written report of what to fix first in 5 business days and a 30 minute walkthrough call. Sample report: https://graysmithlabs.com/services/app-audit.html
+* App Store rejection help: Part of the $499 app audit, App Review risk comes first. Guide to three real rejections of Graysmith Labs apps and their fixes: https://graysmithlabs.com/services/app-store-rejection.html
 * Page: https://graysmithlabs.com/services/
 
 ## Starter kit
