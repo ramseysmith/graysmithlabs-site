@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drift App Store rejection case study | Graysmith Labs</title>
+<meta name="description" content="How our Drift 1.18.0 update was rejected under Guideline 2.3.7 for one screenshot caption, what we changed, and the rule that now stops it in all seven apps.">
+<link rel="canonical" href="https://graysmithlabs.com/services/drift-app-store-rejection-case-study.html">
+<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Graysmith Labs">
+<meta property="og:title" content="Drift App Store rejection case study | Graysmith Labs">
+<meta property="og:description" content="How our Drift 1.18.0 update was rejected under Guideline 2.3.7 for one screenshot caption, what we changed, and the rule that now stops it in all seven apps.">
+<meta property="og:url" content="https://graysmithlabs.com/services/drift-app-store-rejection-case-study.html">
+<meta property="og:image" content="https://graysmithlabs.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Graysmith Labs, an independent software studio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GraysmithLabs">
+<meta name="twitter:image" content="https://graysmithlabs.com/assets/og.jpg">
+<meta name="twitter:image:alt" content="Graysmith Labs, an independent software studio">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<script src="../main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://graysmithlabs.com/services/drift-app-store-rejection-case-study.html#article",
+      "headline": "Drift App Store rejection case study: Guideline 2.3.7 and the fix",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "author": {
+        "@id": "https://graysmithlabs.com/#studio"
+      },
+      "publisher": {
+        "@id": "https://graysmithlabs.com/#studio"
+      },
+      "mainEntityOfPage": "https://graysmithlabs.com/services/drift-app-store-rejection-case-study.html"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://graysmithlabs.com/services/drift-app-store-rejection-case-study.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why was Drift 1.18.0 rejected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple rejected it on October 18, 2026 under Guideline 2.3.7 because a paywall frame in the App Store screenshots carried the caption Your first week is free. Store screenshots may not show prices, free offers or trials."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What did you change to get approved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We removed the paywall frame and every price, free and trial word from the screenshots and captions, and moved the trial line to the description and promotional text. Drift 1.18.0 was live by October 21, 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Did the app itself need to change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The rejection was about store metadata, so the app build stayed the same. Only the screenshots and listing text changed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you stop it happening again?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our screenshot script fails on price, free, trial or discount wording in a caption or anywhere on screen, and refuses to capture a paywall for a listing. A repo hook blocks the same captions from being committed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you check my screenshots for 2.3.7 problems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Listing screenshots and captions are part of the App Review risk area of our $499 app audit, a written report within 5 business days of access plus a 30 minute call."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Services",
+          "item": "https://graysmithlabs.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "App Store rejection help",
+          "item": "https://graysmithlabs.com/services/app-store-rejection.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Drift case study",
+          "item": "https://graysmithlabs.com/services/drift-app-store-rejection-case-study.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="../"><span class="glyph">G</span> Graysmith Labs</a>
+    <nav class="nav" aria-label="Main">
+      <div class="nav-links" id="nav-links">
+        <a href="../#apps">Apps</a>
+        <a href="../#tools">Free tools</a>
+        <a href="../holidays/">Holidays</a>
+        <a href="../guides/">Guides</a>
+        <a href="../services/">Services</a>
+        <a href="../about.html">About</a>
+        <a class="menu-cta" href="../#contact">Start a project &rarr;</a>
+      </div>
+      <a class="btn sm" href="./#contact">Start a project</a>
+      <button class="menu-btn" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <article class="wrap guide">
+    <p class="crumbs"><a href="./">Services</a> &nbsp;/&nbsp; <a href="app-store-rejection.html">App Store rejection help</a> &nbsp;/&nbsp; Drift case study</p>
+    <h1>Case study: how Drift 1.18.0 was rejected under Guideline 2.3.7 and fixed</h1>
+    <p class="guide-answer">Apple rejected our sleep sounds app Drift on October 18, 2026 because one store screenshot, a paywall frame captioned Your first week is free, broke Guideline 2.3.7. We removed that frame and every price, free and trial word from the screenshots and captions, moved the trial line to the description, and version 1.18.0 was live by October 21. The app itself did not change.</p>
+    <p class="guide-meta">Updated November 28, 2026 by <a href="../about.html">Graysmith Labs</a></p>
+    <div class="btn-row" style="margin-top:28px">
+      <a class="btn" href="./#audit-request">Get an app audit, $499</a>
+      <a class="btn ghost" href="https://apps.apple.com/us/app/drift-white-noise-sleep/id6758258891?pt=128481288&amp;ct=services&amp;mt=8" rel="noopener">See Drift on the App Store</a>
+    </div>
+    <section class="guide-sec">
+      <h2>The timeline</h2>
+      <div class="guide-table"><table>
+        <thead><tr><th scope="col">Date</th><th scope="col">What happened</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">October 13, 2026</th><td>Drift 1.18.0, a full redesign with a new onboarding and a free week paywall, is prepared with new store screenshots.</td></tr>
+          <tr><th scope="row">October 18</th><td>App Review rejects it under Guideline 2.3.7. The reason is only in the Resolution Center.</td></tr>
+          <tr><th scope="row">October 19</th><td>We trace it to one paywall frame, fix the screenshot kit and add the rule to our hook.</td></tr>
+          <tr><th scope="row">By October 21</th><td>1.18.0 is live. Time from rejection to approval: about three days.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+    <section class="guide-sec">
+      <h2>What Apple flagged</h2>
+      <p>Guideline 2.3.7 asks that an app's name, subtitle and screenshots describe the app and keep prices, free offers and similar promotional claims out of them. Drift's store frames included a paywall screen with the caption Your first week is free. That is an offer, and offers belong in the description and promotional text.</p>
+    </section>
+    <section class="guide-sec">
+      <h2>Why it happened</h2>
+      <p>It was our own process. The example scenes in our screenshot kit and our UI refresh playbook both asked for a free week frame, so the mistake was copied into the kit and not just made once. SayBright had the same frame in its set. Nobody had written the rule down as something a script could check.</p>
+    </section>
+    <section class="guide-sec">
+      <h2>The fix</h2>
+      <ul class="guide-list">
+        <li><strong>The listing.</strong> We remade the frames from the app with no paywall frame and no price, free, trial or discount wording, and put the free week in the description and promotional text.</li>
+        <li><strong>The screenshot script.</strong> Our make script now fails on price, free, trial or discount wording in a caption or anywhere on screen, and refuses to capture a paywall for a listing.</li>
+        <li><strong>The hook.</strong> A guard hook in every app repo blocks such captions from being committed and blocks paywall named files in the store config.</li>
+        <li><strong>The playbooks.</strong> The example scenes, UI refresh playbook, release auditor and listing checklist all carry the rule now, so it applies to all seven of our apps.</li>
+      </ul>
+    </section>
+    <section class="guide-sec">
+      <h2>What happened after</h2>
+      <p>Drift is on the App Store and on Google Play, and its current version is 1.20.1. In the seven days to November 1, after the redesign and the new listing went live, its store page had 538 impressions, up from 169 a week before, with 9 page views and 1 install. Those are small numbers, so we read them as a direction and not a result. The bigger change is the check: the same rule now guards the listing of every one of our apps.</p>
+    </section>
+    <section class="guide-sec">
+      <h2>What to take from it</h2>
+      <ul class="guide-list">
+        <li>Read every store frame and caption for prices, free and trial wording, and paywall screens before you submit.</li>
+        <li>Put the trial line in the description or promotional text.</li>
+        <li>Turn the rule into a check that fails, so it does not depend on remembering.</li>
+      </ul>
+      <p>More rejections and their fixes are in our <a href="app-store-rejection.html">App Store rejection help guide</a>. Our $499 app audit checks listing screenshots first among its App Review risks, and you can read a <a href="app-audit.html">sample report</a>.</p>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn" href="./#audit-request">Request an audit</a>
+        <a class="btn ghost" href="https://calendly.com/graysmithlabs/30min" target="_blank" rel="noopener">Book a free call</a>
+      </div>
+    </section>
+    <section class="guide-sec" id="faq">
+      <h2>Questions</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Why was Drift 1.18.0 rejected?</summary>
+          <p>Apple rejected it on October 18, 2026 under Guideline 2.3.7 because a paywall frame in the App Store screenshots carried the caption Your first week is free. Store screenshots may not show prices, free offers or trials.</p>
+        </details>
+        <details>
+          <summary>What did you change to get approved?</summary>
+          <p>We removed the paywall frame and every price, free and trial word from the screenshots and captions, and moved the trial line to the description and promotional text. Drift 1.18.0 was live by October 21, 2026.</p>
+        </details>
+        <details>
+          <summary>Did the app itself need to change?</summary>
+          <p>No. The rejection was about store metadata, so the app build stayed the same. Only the screenshots and listing text changed.</p>
+        </details>
+        <details>
+          <summary>How do you stop it happening again?</summary>
+          <p>Our screenshot script fails on price, free, trial or discount wording in a caption or anywhere on screen, and refuses to capture a paywall for a listing. A repo hook blocks the same captions from being committed.</p>
+        </details>
+        <details>
+          <summary>Can you check my screenshots for 2.3.7 problems?</summary>
+          <p>Yes. Listing screenshots and captions are part of the App Review risk area of our $499 app audit, a written report within 5 business days of access plus a 30 minute call.</p>
+        </details>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="mark" href="../"><span class="glyph">G</span> Graysmith Labs</a>
+        <p class="blurb">A small independent studio in Colorado. Seven apps, free tools, and software for clients.</p>
+      </div>
+      <div>
+        <span class="label">Apps</span>
+        <ul>
+          <li><a href="../apps/drift.html">Drift</a></li>
+          <li><a href="../apps/signsnap.html">SignSnap</a></li>
+          <li><a href="../apps/blitztap.html">BlitzTap</a></li>
+          <li><a href="../apps/celebriday.html">CelebriDay</a></li>
+          <li><a href="../apps/saybright.html">SayBright</a></li>
+          <li><a href="../apps/tubtender.html">TubTender</a></li>
+          <li><a href="../apps/tallyhand.html">Tallyhand</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Studio</span>
+        <ul>
+          <li><a href="../services/">Services</a></li>
+          <li><a href="../kit/">Starter kit</a></li>
+          <li><a href="../work/valentine-tide.html">Valentine Tide</a></li>
+          <li><a href="../#studio">Ways to work</a></li>
+          <li><a href="../#faq">FAQ</a></li>
+          <li><a href="../#about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Free tools</span>
+        <ul>
+          <li><a href="../holidays/">Today's holiday</a></li>
+          <li><a href="../holidays/calendar.html">Holiday calendar feed</a></li>
+          <li><a href="../invoice-generator/">Invoice generator</a></li>
+          <li><a href="../estimate-generator/">Estimate generator</a></li>
+          <li><a href="../receipt-generator/">Receipt generator</a></li>
+          <li><a href="../signature-maker/">Signature maker</a></li>
+          <li><a href="../white-noise/">White noise generator</a></li>
+          <li><a href="../sleep-calculator/">Sleep calculator</a></li>
+          <li><a href="../hot-tub-calculator/">Hot tub calculator</a></li>
+          <li><a href="../reaction-time-test/">Reaction time test</a></li>
+          <li><a href="../days-until-christmas/">Christmas countdown</a></li>
+          <li><a href="../affirmations/">Affirmation of the day</a></li>
+          <li><a href="../guides/">Guides</a></li><li><a href="../best/">App comparisons</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Contact</span>
+        <ul>
+          <li><a href="mailto:ramsey@graysmithlabs.com?subject=Project%20inquiry">ramsey@graysmithlabs.com</a></li>
+          <li><a href="https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911">Our App Store page</a></li>
+          <li><a href="https://play.google.com/store/apps/developer?id=Graysmith+Labs+LLC">Our Google Play page</a></li>
+          <li><a href="../about.html">About and contact</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; <span data-year>2026</span> Graysmith Labs LLC &middot; A Colorado limited liability company</span>
+      <span>United States &middot; clients worldwide</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
