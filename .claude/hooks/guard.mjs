@@ -43,6 +43,28 @@ function sh(cmd, cwd) {
 }
 
 // Prose dash check that ignores URLs and email addresses.
+// Only app code can ship a test ID. Docs, tests and this hook mention it on purpose,
+// and so do the two synced checks that name it to detect it (Ramsey, Nov 26 2026:
+// "Hook skips synced scripts"; a merge carrying them into Drift 1.21.0 was blocked).
+// Exact paths only: every other file under scripts/ stays guarded.
+const TEST_ID_CODE = /\.(m?[jt]sx?|json)$/;
+const TEST_ID_SKIP = /(^|\/)(\.claude|__tests__|node_modules)\/|\.(test|spec)\./;
+const TEST_ID_CHECKERS = new Set(['scripts/store/release-check.mjs', 'scripts/android/doctor.mjs']);
+export function testIdGuarded(path) {
+  return TEST_ID_CODE.test(path) && !TEST_ID_SKIP.test(path) && !TEST_ID_CHECKERS.has(path);
+}
+
+/** Added lines of `git diff -U0` in files the test ad id check guards. */
+export function addedCodeLines(diff) {
+  const added = [];
+  let current = '';
+  for (const l of diff.split('\n')) {
+    if (l.startsWith('+++ ')) current = l.slice(6);
+    else if (l.startsWith('+') && testIdGuarded(current)) added.push(l);
+  }
+  return added;
+}
+
 export function proseDashes(text) {
   const stripped = String(text)
     .replace(/https?:\/\/\S+/g, ' ')
@@ -319,19 +341,11 @@ export function checkCommand(cmd, cwd) {
     const name = inRepo ? sh('git config user.name', dir) : '';
     if (email && (email !== OWNER_EMAIL || name !== OWNER_NAME))
       return `Git identity is ${name} <${email}>. Run: git config user.name "${OWNER_NAME}" && git config user.email "${OWNER_EMAIL}"`;
-    // Only app code can ship a test ID. Docs, tests and this hook mention it on purpose.
-    const CODE = /\.(m?[jt]sx?|json)$/;
-    const SKIP = /(^|\/)(\.claude|__tests__|node_modules)\/|\.(test|spec)\./;
     const diff = inRepo ? sh('git diff HEAD -U0 --no-color', dir) : '';
-    const added = [];
-    let current = '';
-    for (const l of diff.split('\n')) {
-      if (l.startsWith('+++ ')) current = l.slice(6);
-      else if (l.startsWith('+') && CODE.test(current) && !SKIP.test(current)) added.push(l);
-    }
+    const added = addedCodeLines(diff);
     // New files are not in the diff yet when the command is `git add -A && git commit`.
     for (const f of sh('git ls-files --others --exclude-standard', cwd).split('\n').filter(Boolean)) {
-      if (!CODE.test(f) || SKIP.test(f)) continue;
+      if (!testIdGuarded(f)) continue;
       try {
         added.push(...readFileSync(`${cwd}/${f}`, 'utf8').split('\n').map((l) => '+' + l));
       } catch {}
