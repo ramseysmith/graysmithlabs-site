@@ -91,6 +91,7 @@ Graysmith Labs is a founder led software studio in the United States, working wi
 * Fixed price app audit: $499. A review of an app, its codebase, its paywall and its App Store listing, with a written report of what to fix first in 5 business days and a 30 minute walkthrough call. Sample report: https://graysmithlabs.com/services/app-audit.html
 * App Store rejection help: Part of the $499 app audit, App Review risk comes first. Guide to three real rejections of Graysmith Labs apps and their fixes: https://graysmithlabs.com/services/app-store-rejection.html
 * Free App Review checklist: Free and ungated: 23 checks on listing, subscriptions, ads, privacy, review notes and the build, each with its Apple guideline, drawn from three real rejections of Graysmith Labs apps. Copy or print it: https://graysmithlabs.com/services/app-review-checklist.html
+* Monthly app audit of our own apps: Each month the $499 audit format is run in public on one Graysmith Labs app, real findings only: the TubTender audit has 7 findings, 6 fixed and 1 open. SignSnap sample report: https://graysmithlabs.com/services/app-audit.html and TubTender audit: https://graysmithlabs.com/guides/tubtender-app-audit.html
 * Page: https://graysmithlabs.com/services/
 
 ## Starter kit

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TubTender app audit: 7 findings, on our own app | Graysmith Labs</title>
+<meta name="description" content="A real app audit of TubTender, our hot tub care app: listing words, ratings, onboarding, the paywall on small phones and drop test kits, with what we fixed and what is still open.">
+<link rel="canonical" href="https://graysmithlabs.com/guides/tubtender-app-audit.html">
+<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Graysmith Labs">
+<meta property="og:title" content="TubTender app audit: 7 findings, on our own app | Graysmith Labs">
+<meta property="og:description" content="A real app audit of TubTender, our hot tub care app: listing words, ratings, onboarding, the paywall on small phones and drop test kits, with what we fixed and what is still open.">
+<meta property="og:url" content="https://graysmithlabs.com/guides/tubtender-app-audit.html">
+<meta property="og:image" content="https://graysmithlabs.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Graysmith Labs, an independent software studio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GraysmithLabs">
+<meta name="twitter:image" content="https://graysmithlabs.com/assets/og.jpg">
+<meta name="twitter:image:alt" content="Graysmith Labs, an independent software studio">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<script src="../main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://graysmithlabs.com/guides/tubtender-app-audit.html#article",
+      "headline": "TubTender app audit: 7 findings, on our own app",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "author": {
+        "@id": "https://graysmithlabs.com/#studio"
+      },
+      "publisher": {
+        "@id": "https://graysmithlabs.com/#studio"
+      },
+      "mainEntityOfPage": "https://graysmithlabs.com/guides/tubtender-app-audit.html"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://graysmithlabs.com/guides/tubtender-app-audit.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is in a monthly app audit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each month we run our $499 app audit format on one of our own apps and publish what we find: App Review risk, subscriptions and the paywall, ads and privacy, the store listing and search, and the code and builds. SignSnap was first, TubTender is this one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these findings real?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every finding comes from our own analytics, App Store data, review history and code, and the ones not fixed yet are marked open. Numbers are small because the app is young, and we say when a result is too small to read."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get this audit for my app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The $499 audit gives you a written report within 5 business days of access and a 30 minute call. Book the free call if you want to talk first."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://graysmithlabs.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TubTender app audit",
+          "item": "https://graysmithlabs.com/guides/tubtender-app-audit.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="../"><span class="glyph">G</span> Graysmith Labs</a>
+    <nav class="nav" aria-label="Main">
+      <div class="nav-links" id="nav-links">
+        <a href="../#apps">Apps</a>
+        <a href="../#tools">Free tools</a>
+        <a href="../holidays/">Holidays</a>
+        <a href="../guides/">Guides</a>
+        <a href="../services/">Services</a>
+        <a href="../about.html">About</a>
+        <a class="menu-cta" href="../#contact">Start a project &rarr;</a>
+      </div>
+      <a class="btn sm" href="../services/#contact">Start a project</a>
+      <button class="menu-btn" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <article class="wrap guide">
+    <p class="crumbs"><a href="./">Guides</a> &nbsp;/&nbsp; TubTender app audit</p>
+    <h1>A real app audit of TubTender, our hot tub care app</h1>
+    <p class="guide-answer">This is our $499 app audit format run on our own hot tub care app, TubTender, in November 2026. It found 7 things, 6 of them fixed and 1 still open, and every number comes from our own analytics and App Store data.</p>
+    <p class="guide-meta">Updated November 28, 2026 by <a href="../about.html">Graysmith Labs</a>. The monthly audit series started with the <a href="../services/app-audit.html">SignSnap sample report</a>.</p>
+    <div class="btn-row" style="margin-top:28px">
+      <a class="btn" href="../services/#audit-request">Request an audit, $499</a>
+      <a class="btn ghost" href="https://calendly.com/graysmithlabs/30min" target="_blank" rel="noopener">Talk first</a>
+    </div>
+    <section class="guide-sec">
+      <h2>Summary: what to fix first</h2>
+      <div class="guide-table"><table>
+        <thead><tr><th scope="col">Finding</th><th scope="col">Impact</th><th scope="col">Status</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1. The listing used words other kinds of app own</th><td>High</td><td>Fixed in 1.3.0, live November 23</td></tr>
+          <tr><th scope="row">2. The listing showed no star rating</th><td>High</td><td>Fixed in 1.3.0, live November 23</td></tr>
+          <tr><th scope="row">3. Onboarding ended before the app did its job</th><td>High</td><td>Fixed in 1.1.1</td></tr>
+          <tr><th scope="row">4. The paywall hid the free week on a small phone</th><td>Medium</td><td>Fixed November 20, over the air</td></tr>
+          <tr><th scope="row">5. Drop test kit owners had no way in</th><td>Medium</td><td>Fixed November 26, over the air</td></tr>
+          <tr><th scope="row">6. The reviewer could not find the purchases</th><td>High</td><td>Fixed, then approved</td></tr>
+          <tr><th scope="row">7. Most search words are still out of reach</th><td>Medium</td><td>Open</td></tr>
+        </tbody>
+      </table></div>
+      <p class="guide-note">Condensed from our own working audits. Impact is our judgment of how many people a problem touches and how close it sits to a purchase. TubTender is a young app with few installs, so we do not claim a revenue result from any fix. We audit only our own apps in public.</p>
+    </section>
+    <section class="guide-sec">
+      <h2>The findings</h2>
+      <h3 class="audit-h">1. The listing used words other kinds of app own</h3>
+      <p class="audit-tag">High &middot; Listing and search</p>
+      <p><strong>What we found.</strong> The subtitle read Spa Water Test and Dosing and the keyword field held shock, sanitizer, filter, maintenance and jacuzzi. Several of those words belong to prank apps, sanitation services and photo editors. In the week to November 19, 1 of 407 search impressions became a page view, a search tap through of 0.2%.</p>
+      <p><strong>What to do.</strong> Name the thing people type for a hot tub: a subtitle with the phrase, and a keyword field of hot tub words with nothing repeated from the name.</p>
+      <p><strong>Status.</strong> Fixed in 1.3.0, live November 23: subtitle Spa Chemicals and Test Strips and a new keyword field. Too few page views to read the result yet.</p>
+      <h3 class="audit-h">2. The listing showed no star rating</h3>
+      <p class="audit-tag">High &middot; Listing and search</p>
+      <p><strong>What we found.</strong> Every hot tub app above us showed stars from thousands of ratings. TubTender had 1 rating and the prompt waited for the third logged test, which almost nobody reached.</p>
+      <p><strong>What to do.</strong> Ask at the first finished dose plan, the moment the app has given its answer, and never together with a paywall.</p>
+      <p><strong>Status.</strong> Fixed in 1.3.0, live November 23. Not measured yet; we read the ratings count 30 days after release.</p>
+      <h3 class="audit-h">3. Onboarding ended before the app did its job</h3>
+      <p class="audit-tag">High &middot; Code and builds</p>
+      <p><strong>What we found.</strong> In the 30 days to November 16, 6 people finished onboarding and none logged a test. The slides explained the app and stopped.</p>
+      <p><strong>What to do.</strong> End onboarding on a real first test: save the tub, open a blank first test, show the dose result as the first win, then the skippable paywall.</p>
+      <p><strong>Status.</strong> Fixed in 1.1.1. Too few installs to read the result yet.</p>
+      <h3 class="audit-h">4. The paywall hid the free week on a small phone</h3>
+      <p class="audit-tag">Medium &middot; Subscriptions and paywall</p>
+      <p><strong>What we found.</strong> At 375 by 667 points a wrapped row of links covered the free week timeline on the onboarding paywall. Our paywall auditor scored it 50 out of 100 with a hard rule failure.</p>
+      <p><strong>What to do.</strong> Move Not now next to the main button on small phones so the plans, the trial line and the button all show without a scroll.</p>
+      <p><strong>Status.</strong> Fixed November 20, over the air.</p>
+      <h3 class="audit-h">5. Drop test kit owners had no way in</h3>
+      <p class="audit-tag">Medium &middot; Listing and search</p>
+      <p><strong>What we found.</strong> The Log a test screen asked for strip colors only. Two rival apps are built around drop test kits, which give exact numbers, and the more serious testers use kits.</p>
+      <p><strong>What to do.</strong> Add a switch on the test screen for typed readings, remembered for each tub.</p>
+      <p><strong>Status.</strong> Fixed November 26, over the air. Effect on first tests is open until December 26.</p>
+      <h3 class="audit-h">6. The reviewer could not find the purchases</h3>
+      <p class="audit-tag">High &middot; App Review risk</p>
+      <p><strong>What we found.</strong> At launch Apple rejected TubTender 1.0.0 under Guideline 2.1(b). Premium sat out of sight, and when plans were slow to load the paywall showed a spinner that never stopped.</p>
+      <p><strong>What to do.</strong> A Premium button on the first screen, a retry message when plans fail to load, and review notes with the exact taps.</p>
+      <p><strong>Status.</strong> Fixed, then approved. The full story is in <a href="../services/app-store-rejection.html">App Store rejection help</a>.</p>
+      <h3 class="audit-h">7. Most search words are still out of reach</h3>
+      <p class="audit-tag">Medium &middot; Listing and search</p>
+      <p><strong>What we found.</strong> On November 28 only 3 of 13 tracked words ranked in the top 25. The best were hot tub care at 8, hot tub chemicals at 16 and hot tub test at 20. Rivals with thousands of ratings hold the places above us.</p>
+      <p><strong>What to do.</strong> Test narrower phrases one listing at a time, such as a custom product page for bromine, and let ratings and the free guides on this site build the rest.</p>
+      <p><strong>Status.</strong> Open. Custom product page Bromine hot tub is approved and its first reading is pending.</p>
+    </section>
+    <section class="guide-sec">
+      <h2>Run the same checks on your app</h2>
+      <p>The audit checks App Review risk, subscriptions and the paywall, ads and privacy, the listing and search, and the code and builds, and arrives as a written report within 5 business days of access, with a 30 minute call. Start with our <a href="../services/app-review-checklist.html">free App Review checklist</a>, or read the <a href="../services/app-audit.html">SignSnap sample report</a>. TubTender is at <a href="../apps/tubtender.html">its own page</a>.</p>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn" href="../services/#audit-request">Request an audit</a>
+        <a class="btn ghost" href="https://calendly.com/graysmithlabs/30min" target="_blank" rel="noopener">Book a free call</a>
+      </div>
+    </section>
+    <section class="guide-sec" id="faq">
+      <h2>Questions</h2>
+      <div class="faq-list">
+        <details><summary>What is in a monthly app audit?</summary><p>Each month we run our $499 app audit format on one of our own apps and publish what we find: App Review risk, subscriptions and the paywall, ads and privacy, the store listing and search, and the code and builds. SignSnap was first, TubTender is this one.</p></details>
+        <details><summary>Are these findings real?</summary><p>Yes. Every finding comes from our own analytics, App Store data, review history and code, and the ones not fixed yet are marked open. Numbers are small because the app is young, and we say when a result is too small to read.</p></details>
+        <details><summary>Can I get this audit for my app?</summary><p>Yes. The $499 audit gives you a written report within 5 business days of access and a 30 minute call. Book the free call if you want to talk first.</p></details>
+      </div>
+    </section>
+  </article>
+</main>
+<script>
+(function(){var txt="Listing and screenshots\n[ ] No price, free, trial or discount wording in any screenshot, caption, name or subtitle, and no paywall in a store frame. (Guideline 2.3.7)\n[ ] Screenshots show the app as it is in the version you submit, at the sizes App Store Connect asks for. (Guideline 2.3.3)\n[ ] The age rating questions are answered again whenever you add ads, chat, web links or user content, and the Advertising answer is Yes if the app shows ads. (Guideline 2.3.6)\n[ ] Name and subtitle fit 30 characters, keywords fit 100, and no keyword repeats a word already in the name or subtitle. (Guideline 2.3)\n[ ] The privacy policy and support links open a real page, and the policy names every SDK that collects data. (Guideline 5.1.1)\n\nSubscriptions and paywall\n[ ] The paywall shows the price, the period, the trial length and the renewal terms near the buy button. (Guideline 3.1.2)\n[ ] Restore purchases, the Terms of Use and the Privacy Policy are one tap from the paywall. (Guideline 3.1.1)\n[ ] Trial wording appears only when the store says the person is eligible for the trial. (Guideline 3.1.2)\n[ ] When plans fail to load, the paywall shows a message and a retry button, never a spinner that does not stop. (Guideline 2.1)\n[ ] Premium is reachable from the first screen, and the products are attached to the version in App Store Connect. (Guideline 2.1)\n[ ] A cancelled purchase is silent and a real failure shows a message. Premium state comes from the entitlement, not a saved flag. (Guideline 3.1.1)\n\nAds and privacy\n[ ] No Google test ad unit IDs in the production build. (Guideline 2.1)\n[ ] The tracking permission prompt appears, a moment after launch, before the ad SDK starts, with a clear purpose string. If there are no ads, the privacy answers say no tracking. (Guideline 5.1.2)\n[ ] No full screen ad on launch or before the person has done the core action once.\n[ ] The App Privacy answers match what the app and its SDKs really collect. (Guideline 5.1.1)\n\nReview notes and access\n[ ] Review notes say whether a login is needed and list the exact taps to reach the paywall and every gated feature. (Guideline 2.1)\n[ ] If a login is needed, a working demo account is in the notes, and the account deletion option is in the app. (Guideline 5.1.1)\n[ ] Contact details in App Store Connect are current, so a reviewer who has a question can reach you. (Guideline 2.1)\n\nThe build itself\n[ ] The app does not crash on a clean install on a current iPhone, and every screen has an empty, a loading and an error state. (Guideline 2.1)\n[ ] No placeholder text a person can see: no lorem ipsum, no TODO, no empty ad slot labels. (Guideline 2.1)\n[ ] Set the iPad flag only when the iPad layout is real, because Apple reviews on an iPad when the app supports one. (Guideline 2.4.1)\n[ ] The export compliance answer is set in the app config so the build does not wait on a question. (Guideline 2.1)\n[ ] The git tree is clean, the build passes its tests, and you ran the exact build you are submitting on a simulator or phone. (Guideline 2.1)\n";
+var c=document.getElementById('copy-chk'),p=document.getElementById('print-chk'),n=document.getElementById('copy-note');
+c.addEventListener('click',function(){var t="App Review checklist, graysmithlabs.com/services/app-review-checklist.html\n\n"+txt;
+function done(){n.hidden=false;setTimeout(function(){n.hidden=true},2500)}
+if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){})}});
+p.addEventListener('click',function(){window.print()});})();
+</script>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="mark" href="../"><span class="glyph">G</span> Graysmith Labs</a>
+        <p class="blurb">A small independent studio in Colorado. Seven apps, free tools, and software for clients.</p>
+      </div>
+      <div>
+        <span class="label">Apps</span>
+        <ul>
+          <li><a href="../apps/drift.html">Drift</a></li>
+          <li><a href="../apps/signsnap.html">SignSnap</a></li>
+          <li><a href="../apps/blitztap.html">BlitzTap</a></li>
+          <li><a href="../apps/celebriday.html">CelebriDay</a></li>
+          <li><a href="../apps/saybright.html">SayBright</a></li>
+          <li><a href="../apps/tubtender.html">TubTender</a></li>
+          <li><a href="../apps/tallyhand.html">Tallyhand</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Studio</span>
+        <ul>
+          <li><a href="../services/">Services</a></li>
+          <li><a href="../kit/">Starter kit</a></li>
+          <li><a href="../work/valentine-tide.html">Valentine Tide</a></li>
+          <li><a href="../#studio">Ways to work</a></li>
+          <li><a href="../#faq">FAQ</a></li>
+          <li><a href="../#about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Free tools</span>
+        <ul>
+          <li><a href="../holidays/">Today's holiday</a></li>
+          <li><a href="../holidays/calendar.html">Holiday calendar feed</a></li>
+          <li><a href="../invoice-generator/">Invoice generator</a></li>
+          <li><a href="../estimate-generator/">Estimate generator</a></li>
+          <li><a href="../receipt-generator/">Receipt generator</a></li>
+          <li><a href="../signature-maker/">Signature maker</a></li>
+          <li><a href="../white-noise/">White noise generator</a></li>
+          <li><a href="../sleep-calculator/">Sleep calculator</a></li>
+          <li><a href="../hot-tub-calculator/">Hot tub calculator</a></li>
+          <li><a href="../reaction-time-test/">Reaction time test</a></li>
+          <li><a href="../days-until-christmas/">Christmas countdown</a></li>
+          <li><a href="../affirmations/">Affirmation of the day</a></li>
+          <li><a href="../guides/">Guides</a></li><li><a href="../best/">App comparisons</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Contact</span>
+        <ul>
+          <li><a href="mailto:ramsey@graysmithlabs.com?subject=Project%20inquiry">ramsey@graysmithlabs.com</a></li>
+          <li><a href="https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911">Our App Store page</a></li>
+          <li><a href="https://play.google.com/store/apps/developer?id=Graysmith+Labs+LLC">Our Google Play page</a></li>
+          <li><a href="../about.html">About and contact</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; <span data-year>2026</span> Graysmith Labs LLC &middot; A Colorado limited liability company</span>
+      <span>United States &middot; clients worldwide</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
