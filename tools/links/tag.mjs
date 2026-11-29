@@ -44,7 +44,9 @@ export function tagHtml(html, rel, count = { links: 0 }) {
     .replace(LINK, (all, base, query = "") => {
       if (query.includes("action=")) return all;
       count.links++;
-      return `href="${base}?${providerToken ? `pt=${providerToken}&amp;` : ""}ct=${campaign(rel)}&amp;mt=8"`;
+      // A custom product page id (ppid) is kept so the link opens that page.
+      const ppid = /[?&;]ppid=([\w-]+)/.exec(query)?.[1];
+      return `href="${base}?${providerToken ? `pt=${providerToken}&amp;` : ""}ct=${campaign(rel)}${ppid ? `&amp;ppid=${ppid}` : ""}&amp;mt=8"`;
     })
     .replace(PLAY, (all, base, query = "") => {
       if (query.includes("showAllReviews")) return all;

@@ -1648,6 +1648,112 @@
       ]
     },
     {
+      "slug": "rain-sounds-for-sleep",
+      "app": "drift",
+      "art": "sleep",
+      "ppid": "b2c0a3d0-16fe-45e1-ad2b-406d2cfc275b",
+      "title": "Rain Sounds for Sleep: Why They Work and How to Play Them",
+      "description": "Why rain sounds help you fall asleep, rain versus white and brown noise, and how to play gentle rain free all night on iPhone with the screen locked.",
+      "h1": "Rain sounds for sleep: why they work and how to play them all night",
+      "answer": "Rain sounds help many people fall asleep because steady rainfall covers the sudden noises that wake you, like traffic, a door or a snore, and its soft, uneven patter feels calmer than the flat hiss of white noise. To use it, play a gentle rain track that loops without a gap, at the lowest volume that covers the room, from a free sleep sounds app such as Drift that keeps playing with the screen locked and works offline.",
+      "updated": "2026-11-28",
+      "sections": [
+        {
+          "h2": "Why rain helps you fall asleep",
+          "paras": [
+            "Most people wake at night because a sound changes, not because a room is loud. Steady rain fills the gaps between those changes, so a car going past or a neighbor closing a door stands out less and the brain has less reason to wake up.",
+            "Rain also has a texture that pure noise lacks. Its drops vary a little in pitch and timing, which many people find soothing instead of tiring, and for a lot of us it carries a feeling of being safe and dry indoors. Research on sleep sounds is still small and no sound treats insomnia, so the honest test is a few nights with rain and a few without."
+          ]
+        },
+        {
+          "h2": "Rain, white noise and brown noise compared",
+          "intro": "All three are steady sounds you can leave on all night. They differ in how bright they are and what they cover best.",
+          "table": {
+            "head": [
+              "",
+              "Sounds like",
+              "Good for"
+            ],
+            "rows": [
+              [
+                "Rain",
+                "A soft, uneven patter on a roof or window",
+                "People who find pure noise harsh, and a calm, natural background"
+              ],
+              [
+                "White noise",
+                "A bright, even hiss, like an untuned radio",
+                "Covering voices and sharp sounds in a noisy room"
+              ],
+              [
+                "Brown noise",
+                "A deep rumble, like a waterfall far away",
+                "Light sleepers, low hums, traffic and loud neighbors"
+              ],
+              [
+                "Thunder and rain",
+                "Rainfall with distant rolls of thunder",
+                "People who like a storm and are not startled by it"
+              ]
+            ]
+          },
+          "after": "Hear white, pink and brown noise side by side in the free <a href=\"../white-noise/\">white noise generator</a>, or read more about the deepest one in the guide to <a href=\"brown-noise-for-sleep.html\">brown noise for sleep</a>."
+        },
+        {
+          "h2": "How to play rain sounds all night on an iPhone",
+          "steps": [
+            "Pick an app whose rain loops without a gap, keeps playing with the screen locked and works offline, so a weak signal or a tap on the screen never stops it at 3 AM.",
+            "Start the rain and set the volume just loud enough to cover the noise around you, then turn it down a step.",
+            "Put the phone on a nightstand or the floor a little away from your head, not under the pillow.",
+            "Leave the timer off if you wake when the sound stops, or choose an hour or two with a fade out if you only need help falling asleep.",
+            "Lock the phone and turn on a Sleep focus so notifications do not light up the room."
+          ]
+        },
+        {
+          "h2": "Tips for sleeping with rain sounds",
+          "list": [
+            "Keep it at about the level of a quiet shower or softer. If you have to raise your voice over it, it is too loud.",
+            "If light rain is not enough to cover traffic or a snoring partner, try brown noise instead; its low tones cover low sounds better.",
+            "Choose steady rain over a storm if sudden thunder could wake you.",
+            "Use the same sound every night. After a week or two it becomes a cue that it is time to sleep.",
+            "For a baby, keep the speaker across the room, well away from the crib, and keep it quiet. Ask your pediatrician if you are unsure."
+          ]
+        },
+        {
+          "h2": "Drift: free rain sounds that play until morning",
+          "intro": "Drift is a white noise and sleep sounds app for iPhone, iPad and Android from Graysmith Labs. Rain is free for everyone, with no time limit, and every sound loops without a gap, keeps playing with the screen locked and works offline.",
+          "steps": [
+            "Open Drift and tap Rain. White Noise, Brown Noise, Ocean, Stream, Fan and the 432 Hz tone are free too.",
+            "Leave the timer off to play all night, or pick 15 minutes, 30 minutes, 1 hour or 2 hours and turn on wind down to fade it out.",
+            "Lock your phone, or leave Sleep mode open to keep the screen dark."
+          ],
+          "note": "Thunder, Forest, Night, Wind and nine more sounds come with Premium at $1.99 a month or $14.99 a year, with no ads, and eligible new subscribers get a free week. You can preview each one first."
+        }
+      ],
+      "faq": [
+        [
+          "Are rain sounds good for sleep?",
+          "For many people, yes. Steady rain covers the sudden noises that wake you and feels calmer than pure noise. It is not a treatment for insomnia, so try it for a few nights and keep it if you fall asleep faster."
+        ],
+        [
+          "Is it OK to sleep with rain sounds on all night?",
+          "For most adults, yes, at a low volume from a speaker a little away from your head. Keep it at the level of a quiet shower or softer, or use a timer with a fade out if you only need help falling asleep."
+        ],
+        [
+          "Are rain sounds better than white noise?",
+          "Neither is better for everyone. White noise covers voices and sharp sounds more evenly; rain feels softer and more natural, which many people prefer. Brown noise is best for low sounds like traffic."
+        ],
+        [
+          "How do I play rain sounds on my iPhone for free?",
+          "Drift plays Rain free with no time limit, keeps playing with the screen locked and works offline. iPhone also has Background Sounds under Settings, Accessibility, Audio and Visual, with a rain option but fewer choices and no sleep timer."
+        ],
+        [
+          "Why does rain make me sleepy?",
+          "Rain is steady and slow, it hides the small sounds the brain keeps listening for, and for many people it brings a feeling of being safe and warm indoors. Together that makes it easier to relax and drift off."
+        ]
+      ]
+    },
+    {
       "slug": "improve-reaction-time",
       "app": "blitztap",
       "title": "How to Improve Reaction Time: What Works, 10 Minutes a Day",
