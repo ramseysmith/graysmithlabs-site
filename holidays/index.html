@@ -33,7 +33,7 @@
 (function () {
   var M = ["January","February","March","April","May","June","July","August","September","October","November","December"], W = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   var now = new Date(), y = now.getFullYear(), m = now.getMonth() + 1, d = now.getDate();
-  var built = "2026-11-28";
+  var built = "2026-11-29";
   var local = y + "-" + String(m).padStart(2, "0") + "-" + String(d).padStart(2, "0");
   if (local === built) return;
   function go() {
@@ -92,27 +92,39 @@
   <div class="wrap hd">
     <p class="eyebrow">Daily holidays</p>
     <h1>What holiday is it today?</h1>
-    <p class="lede">Today is <b id="today-date">Saturday, November 28</b>. Here is what people are celebrating.</p>
+    <p class="lede">Today is <b id="today-date">Sunday, November 29</b>. Here is what people are celebrating.</p>
     <p class="hd-by">Written and illustrated by <a href="../about.html">Graysmith Labs</a>, the makers of CelebriDay.</p>
     <div class="hd-grid" id="today-grid">
         <article class="hd-card has-story">
-          <span class="hd-stage cat-nature"><img src="../assets/holidays/mars.svg" alt="Drawing for Red Planet Day" width="400" height="200" loading="lazy" decoding="async"></span>
+          <span class="hd-stage cat-food"><img src="../assets/holidays/chocolate.svg" alt="Drawing for National Chocolates Day" width="400" height="200" loading="lazy" decoding="async"></span>
           <div class="hd-body">
-            <span class="tag">Nature</span>
-            <h2>Red Planet Day</h2>
-            <p class="hd-intro">Commemorating the 1964 launch of the Mariner 4 spacecraft on its journey to Mars.</p>
-            <p>Red Planet Day marks November 28, 1964, when NASA launched Mariner 4 toward Mars. The spacecraft flew past the planet in July 1965 and sent back the first close up pictures of another planet ever taken from space. The grainy images showed a cratered surface and changed how people imagined Mars.</p>
-            <p>Since then many orbiters, landers and rovers have studied Mars. It has the tallest known volcano in the solar system, Olympus Mons, and a huge canyon system called Valles Marineris. Mars also has two small moons, Phobos and Deimos.</p>
+            <span class="tag">Food</span>
+            <h2>National Chocolates Day</h2>
+            <p class="hd-intro">A decadent day celebrating chocolate in all its glorious forms.</p>
+            <p>Nobody is sure who created National Chocolates Day, but chocolate has a long history. The cacao tree's scientific name is Theobroma cacao, and Theobroma means food of the gods in Greek. For most of its history chocolate was a drink. In 1847 the Fry company in Bristol, England, made one of the first solid chocolate bars for eating.</p>
+            <p>Chocolate starts as bitter seeds inside a cacao pod. The seeds are fermented, dried, roasted and ground before they taste like chocolate at all. Dark, milk and white chocolate differ in how much cocoa solids, milk and cocoa butter they contain.</p>
             <h3>Ways to celebrate</h3>
-            <ul class="hd-ways"><li>Find Mars in the night sky tonight.</li><li>Look at real rover photos from Mars.</li><li>Watch a documentary about Mars exploration.</li></ul>
-            <p class="hd-when">Same date every year. Date checked against <a href="https://www.trvst.world/awareness-dates/november/28" rel="noopener" target="_blank">trvst.world</a>. <a href="../about.html#dates">How we check</a>.</p>
+            <ul class="hd-ways"><li>Hold a chocolate tasting with three kinds.</li><li>Make chocolate bark with nuts and fruit.</li><li>Gift a few chocolates to someone you love.</li></ul>
+            <p class="hd-when">Same date every year. Date checked against <a href="https://www.daysoftheyear.com/days/nov/29/" rel="noopener" target="_blank">daysoftheyear.com</a>. <a href="../about.html#dates">How we check</a>.</p>
+          </div>
+        </article>
+        <article class="hd-card has-story">
+          <span class="hd-stage cat-cultural"><img src="../assets/holidays/bowtie.svg" alt="Drawing for Square Dance Day" width="400" height="200" loading="lazy" decoding="async"></span>
+          <div class="hd-body">
+            <span class="tag">Culture</span>
+            <h2>Square Dance Day</h2>
+            <p class="hd-intro">A lively celebration of the traditional American folk dance with its do si do calls.</p>
+            <p>Nobody is sure who first named Square Dance Day. Square dancing grew out of European dances such as the quadrille and English country dances, which settlers brought to America. Over time a caller became the star of the show, calling out moves so dancers did not need to memorize a routine.</p>
+            <p>A square is made of four couples facing the center. Dancers follow calls such as allemande left and promenade, and a good caller can mix moves on the fly. Modern square dancing uses standard lists of calls, so dancers who learn them can join a dance almost anywhere.</p>
+            <h3>Ways to celebrate</h3>
+            <ul class="hd-ways"><li>Find a beginner square dance night.</li><li>Learn three basic calls with a partner.</li><li>Play fiddle music and dance in the kitchen.</li></ul>
+            <p class="hd-when">Same date every year. Date checked against <a href="https://www.daysoftheyear.com/days/nov/29/" rel="noopener" target="_blank">daysoftheyear.com</a>. <a href="../about.html#dates">How we check</a>.</p>
           </div>
         </article>
     </div>
-    <p class="hd-more"><a class="link" id="today-link" href="november-28.html">The page for today &rarr;</a></p>
+    <p class="hd-more"><a class="link" id="today-link" href="november-29.html">The page for today &rarr;</a></p>
     <h2 class="hd-h2">Coming up this week</h2>
     <ul class="hd-tiles">
-      <li><a class="hd-tile" href="november-29.html"><span class="hd-stage cat-food"><img src="../assets/holidays/chocolate.svg" alt="Drawing for National Chocolates Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Sunday, November 29</b><span>National Chocolates Day, Square Dance Day</span></a></li>
       <li><a class="hd-tile" href="november-30.html"><span class="hd-stage cat-food"><img src="../assets/holidays/mousse.svg" alt="Drawing for National Mousse Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Monday, November 30</b><span>National Mousse Day, Computer Security Day</span></a></li>
       <li><a class="hd-tile" href="december-1.html"><span class="hd-stage cat-awareness"><img src="../assets/holidays/scene-awareness.svg" alt="Drawing for Giving Tuesday" width="400" height="200" loading="lazy" decoding="async"></span><b>Tuesday, December 1</b><span>Giving Tuesday, World AIDS Day, National Pie Day</span></a></li>
       <li><a class="hd-tile" href="december-2.html"><span class="hd-stage cat-food"><img src="../assets/holidays/fritter.svg" alt="Drawing for National Fritters Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Wednesday, December 2</b><span>National Fritters Day, International Day for the Abolition of Slavery</span></a></li>
@@ -120,17 +132,18 @@
       <li><a class="hd-tile" href="december-4.html"><span class="hd-stage cat-food"><img src="../assets/holidays/cookie.svg" alt="Drawing for National Cookie Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Friday, December 4</b><span>National Cookie Day, Wildlife Conservation Day</span></a></li>
       <li><a class="hd-tile" href="december-5.html"><span class="hd-stage cat-food"><img src="../assets/holidays/sachertorte.svg" alt="Drawing for National Sacher Torte Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Saturday, December 5</b><span>National Sacher Torte Day, International Volunteer Day</span></a></li>
       <li><a class="hd-tile" href="december-6.html"><span class="hd-stage cat-food"><img src="../assets/holidays/gazpacho.svg" alt="Drawing for National Gazpacho Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Sunday, December 6</b><span>National Gazpacho Day, St. Nicholas Day</span></a></li>
+      <li><a class="hd-tile" href="december-7.html"><span class="hd-stage cat-food"><img src="../assets/holidays/cottoncandy.svg" alt="Drawing for National Cotton Candy Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Monday, December 7</b><span>National Cotton Candy Day, National Pearl Harbor Remembrance Day</span></a></li>
     </ul>
     <h2 class="hd-h2">How long until the next big holiday?</h2>
     <ul class="hd-tiles">
-      <li><a class="hd-tile" href="december-25.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-christmas.svg" alt="Drawing for Christmas Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Christmas Day</b><span>Friday, December 25, 2026</span><span class="hd-off" data-at="2026-12-25">In 27 days</span></a></li>
-      <li><a class="hd-tile" href="january-1.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-newyear.svg" alt="Drawing for New Year's Day" width="400" height="200" loading="lazy" decoding="async"></span><b>New Year's Day</b><span>Friday, January 1, 2027</span><span class="hd-off" data-at="2027-01-01">In 34 days</span></a></li>
-      <li><a class="hd-tile" href="january-18.html"><span class="hd-stage cat-awareness"><img src="../assets/holidays/scene-awareness.svg" alt="Drawing for Martin Luther King Jr. Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Martin Luther King Jr. Day</b><span>Monday, January 18, 2027</span><span class="hd-off" data-at="2027-01-18">In 51 days</span></a></li>
-      <li><a class="hd-tile" href="february-14.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-valentines.svg" alt="Drawing for Valentine's Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Valentine's Day</b><span>Sunday, February 14, 2027</span><span class="hd-off" data-at="2027-02-14">In 78 days</span></a></li>
-      <li><a class="hd-tile" href="march-17.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-stpatricks.svg" alt="Drawing for St. Patrick's Day" width="400" height="200" loading="lazy" decoding="async"></span><b>St. Patrick's Day</b><span>Wednesday, March 17, 2027</span><span class="hd-off" data-at="2027-03-17">In 109 days</span></a></li>
-      <li><a class="hd-tile" href="march-28.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-easter.svg" alt="Drawing for Easter Sunday" width="400" height="200" loading="lazy" decoding="async"></span><b>Easter Sunday</b><span>Sunday, March 28, 2027</span><span class="hd-off" data-at="2027-03-28">In 120 days</span></a></li>
-      <li><a class="hd-tile" href="may-9.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-mothersday.svg" alt="Drawing for Mother's Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Mother's Day</b><span>Sunday, May 9, 2027</span><span class="hd-off" data-at="2027-05-09">In 162 days</span></a></li>
-      <li><a class="hd-tile" href="may-31.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-cultural.svg" alt="Drawing for Memorial Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Memorial Day</b><span>Monday, May 31, 2027</span><span class="hd-off" data-at="2027-05-31">In 184 days</span></a></li>
+      <li><a class="hd-tile" href="december-25.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-christmas.svg" alt="Drawing for Christmas Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Christmas Day</b><span>Friday, December 25, 2026</span><span class="hd-off" data-at="2026-12-25">In 26 days</span></a></li>
+      <li><a class="hd-tile" href="january-1.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-newyear.svg" alt="Drawing for New Year's Day" width="400" height="200" loading="lazy" decoding="async"></span><b>New Year's Day</b><span>Friday, January 1, 2027</span><span class="hd-off" data-at="2027-01-01">In 33 days</span></a></li>
+      <li><a class="hd-tile" href="january-18.html"><span class="hd-stage cat-awareness"><img src="../assets/holidays/scene-awareness.svg" alt="Drawing for Martin Luther King Jr. Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Martin Luther King Jr. Day</b><span>Monday, January 18, 2027</span><span class="hd-off" data-at="2027-01-18">In 50 days</span></a></li>
+      <li><a class="hd-tile" href="february-14.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-valentines.svg" alt="Drawing for Valentine's Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Valentine's Day</b><span>Sunday, February 14, 2027</span><span class="hd-off" data-at="2027-02-14">In 77 days</span></a></li>
+      <li><a class="hd-tile" href="march-17.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-stpatricks.svg" alt="Drawing for St. Patrick's Day" width="400" height="200" loading="lazy" decoding="async"></span><b>St. Patrick's Day</b><span>Wednesday, March 17, 2027</span><span class="hd-off" data-at="2027-03-17">In 108 days</span></a></li>
+      <li><a class="hd-tile" href="march-28.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-easter.svg" alt="Drawing for Easter Sunday" width="400" height="200" loading="lazy" decoding="async"></span><b>Easter Sunday</b><span>Sunday, March 28, 2027</span><span class="hd-off" data-at="2027-03-28">In 119 days</span></a></li>
+      <li><a class="hd-tile" href="may-9.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-mothersday.svg" alt="Drawing for Mother's Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Mother's Day</b><span>Sunday, May 9, 2027</span><span class="hd-off" data-at="2027-05-09">In 161 days</span></a></li>
+      <li><a class="hd-tile" href="may-31.html"><span class="hd-stage cat-cultural"><img src="../assets/holidays/scene-cultural.svg" alt="Drawing for Memorial Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Memorial Day</b><span>Monday, May 31, 2027</span><span class="hd-off" data-at="2027-05-31">In 183 days</span></a></li>
     </ul>
       <aside class="hd-app">
         <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
