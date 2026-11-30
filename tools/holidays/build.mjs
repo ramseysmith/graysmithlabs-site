@@ -655,7 +655,7 @@ function indexPage(data, today, years, daysWithContent) {
         <li><b>Week <span id="td-week">${f.week}</span></b><span>of the year</span></li>
         <li><b><span id="td-left">${f.len - f.doy}</span> days</b><span>left in <span id="td-year">${y}</span></span></li>
 ${nb ? `        <li><a href="${nb.href}"><b><span class="hd-off" data-at="${nb.at}">${nb.off === 0 ? "Today" : nb.off === 1 ? "Tomorrow" : `In ${nb.off} days`}</span></b><span>${esc(nb.name)} &rarr;</span></a></li>\n` : ""}      </ul>
-      <p class="td-note">Shown for your own time zone. Written in at ${esc(longDate)} in the United States and corrected on your device when your date differs.</p>
+      <p class="td-note">The date in the United States, updated every night. If your device shows a different date, the page switches to yours.</p>
     </section>
 ${todayAppCard(nb)}
     <h2 class="hd-h2" id="holidays">What holiday is it today?</h2>
