@@ -172,5 +172,39 @@
       ["Can I charge for late cancellations as a tutor?", "Yes, if you told the family the rule before the first session. Common rules charge the full session when a cancel comes less than 24 hours ahead."]
     ],
     "quickAdd": "Johnsons: algebra 4 sessions at $50, SAT review 1.5 hrs at 50, workbook 18"
+  },
+  {
+    "slug": "painting",
+    "blank": [
+      "Wall painting (square feet)",
+      "Trim, doors and baseboards",
+      "Prep: patching, sanding, caulking",
+      "Paint and supplies (gallons)"
+    ],
+    "trade": "painting",
+    "title": "Free Painting Invoice and Estimate Template: Make a PDF",
+    "h1": "Free painting invoice and estimate template",
+    "description": "Free painting invoice template with wall area, trim and paint lines already added, plus a printable painting estimate. Change the prices and download a PDF. No sign up.",
+    "answer": "This painting invoice template opens with wall area, trim and paint lines already in place. Change the square feet and prices to yours, add your business and your client, and download a clean PDF. Need to quote first? The same page has a printable blank painting estimate with a client signature line. There is no sign up and nothing leaves your device.",
+    "biz": "Brightline Painting",
+    "client": "The Garcias",
+    "items": [
+      { "d": "Paint living room and hall walls, two coats (sq ft)", "q": "450", "r": "2" },
+      { "d": "Trim, doors and baseboards", "q": "1", "r": "180" },
+      { "d": "Paint and supplies (gallons)", "q": "3", "r": "55" }
+    ],
+    "howTitle": "How to estimate and bill a painting job",
+    "how": [
+      ["Measure the walls, not the floor.", "Multiply each wall's width by its height, add them up and take off big windows and doors. That wall area, priced per square foot, is the number clients can compare between quotes."],
+      ["Price prep on its own line.", "Patching, sanding, caulking and moving furniture can take as long as the painting. A separate prep line shows the client why two quotes for the same room differ."],
+      ["Count the paint.", "A gallon covers roughly 350 to 400 square feet per coat on smooth walls, less on rough or new drywall. Two coats on 450 square feet is about 3 gallons, billed at your price."],
+      ["Send the estimate first, then invoice against it.", "Get the estimate signed before you start, take any deposit you agreed, and send the invoice the day the job is done with the deposit shown as paid."]
+    ],
+    "faq": [
+      ["What should a painting estimate include?", "Your business and contact details, the client and the address, the rooms or surfaces, the wall area, the number of coats, prep work, paint and materials, the total, how long the price holds, any deposit and a line for the client to sign."],
+      ["Should painters charge per square foot, per room or per hour?", "Per square foot for walls and ceilings, because it scales with the job and clients can compare it. Per room works for repeat jobs you know well. Hourly suits small touch ups and repairs you cannot measure ahead."],
+      ["Should I take a deposit before a painting job?", "Many painters take one to cover paint and to hold the date, then show it as paid on the final invoice. Some states limit deposits on home improvement work, so check your state's rule before you set one."]
+    ],
+    "quickAdd": "Garcias: living room walls 450 sq ft at 2, trim and doors 180, 3 gallons of paint at 55"
   }
 ]
