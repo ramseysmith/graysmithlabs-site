@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>What Holiday Is It Today? Today's National Days</title>
-<meta name="description" content="What holiday is it today? Today's national days with a drawing and the story behind each, the week ahead, and how many days until the next big holiday.">
+<title>What Day Is It Today? Monday, November 30, 2026 | Today's Holidays</title>
+<meta name="description" content="Today is Monday, November 30, 2026, day 334 of 2026 and week 49. Today's holidays: National Mousse Day and Computer Security Day. Christmas Day is in 25 days.">
 <link rel="canonical" href="https://graysmithlabs.com/holidays/">
 <meta name="apple-itunes-app" content="app-id=6760971240">
 <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Graysmith Labs">
-<meta property="og:title" content="What Holiday Is It Today? Today's National Days">
-<meta property="og:description" content="What holiday is it today? Today's national days with a drawing and the story behind each, the week ahead, and how many days until the next big holiday.">
+<meta property="og:title" content="What Day Is It Today? Monday, November 30, 2026 | Today's Holidays">
+<meta property="og:description" content="Today is Monday, November 30, 2026, day 334 of 2026 and week 49. Today's holidays: National Mousse Day and Computer Security Day. Christmas Day is in 25 days.">
 <meta property="og:url" content="https://graysmithlabs.com/holidays/">
 <meta property="og:image" content="https://graysmithlabs.com/assets/apps/celebriday/og.jpg?v=1.8.1">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,8 @@
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="holidays.css">
 <script src="../main.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://graysmithlabs.com/holidays/","url":"https://graysmithlabs.com/holidays/","name":"What Holiday Is It Today? Today's National Days","description":"What holiday is it today? Today's national days with a drawing and the story behind each, the week ahead, and how many days until the next big holiday.","isPartOf":{"@type":"WebSite","name":"Graysmith Labs","url":"https://graysmithlabs.com/"},"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Graysmith Labs","item":"https://graysmithlabs.com/"},{"@type":"ListItem","position":2,"name":"Holidays","item":"https://graysmithlabs.com/holidays/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://graysmithlabs.com/holidays/","url":"https://graysmithlabs.com/holidays/","name":"What Day Is It Today? Monday, November 30, 2026 | Today's Holidays","description":"Today is Monday, November 30, 2026, day 334 of 2026 and week 49. Today's holidays: National Mousse Day and Computer Security Day. Christmas Day is in 25 days.","isPartOf":{"@type":"WebSite","name":"Graysmith Labs","url":"https://graysmithlabs.com/"},"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Graysmith Labs","item":"https://graysmithlabs.com/"},{"@type":"ListItem","position":2,"name":"Holidays","item":"https://graysmithlabs.com/holidays/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What day is it today?","acceptedAnswer":{"@type":"Answer","text":"Today is Monday, November 30, 2026 in the United States. It is day 334 of 365 in 2026, in week 49 of the year, with 31 days left. This page is rebuilt every night and corrects itself to the date on your device."}},{"@type":"Question","name":"What week of the year is it?","acceptedAnswer":{"@type":"Answer","text":"It is week 49, counted the ISO way: weeks start on Monday, and week 1 is the week that holds the year's first Thursday. Some calendars that start weeks on Sunday can show a number one higher or lower."}},{"@type":"Question","name":"Are national days official?","acceptedAnswer":{"@type":"Answer","text":"Most are not. In the United States only Congress and the president create federal holidays, and there are eleven of them. The rest are proclaimed by presidents, governors or mayors, adopted by the United Nations, or started by a club, a company or one stubborn person who kept at it."}},{"@type":"Question","name":"What is the difference between a holiday and an observance?","acceptedAnswer":{"@type":"Answer","text":"A holiday usually means time off: federal offices and many businesses close. An observance is a date people mark without closing anything, such as World Oceans Day or National Pickle Day."}},{"@type":"Question","name":"Who decides when a national day falls?","acceptedAnswer":{"@type":"Answer","text":"Whoever starts it. Some pick a birthday, as World Diabetes Day did with Frederick Banting's. Some pick a joke: Mad Hatter Day is October 6 because the Hatter's price tag reads 10/6. Others float, such as Thanksgiving on the fourth Thursday in November."}},{"@type":"Question","name":"How do you check these dates?","acceptedAnswer":{"@type":"Answer","text":"We publish a day only after finding its date at a source we can name, and each page links to it. Days that failed the check are left off, even when other lists carry them. If you spot a mistake, write to us and we will fix it."}}]}</script>
 <script>
 (function () {
   var M = ["January","February","March","April","May","June","July","August","September","October","November","December"], W = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
@@ -36,7 +37,18 @@
   var built = "2026-11-30";
   var local = y + "-" + String(m).padStart(2, "0") + "-" + String(d).padStart(2, "0");
   if (local === built) return;
+  function facts() {
+    var t = Date.UTC(y, m - 1, d), start = Date.UTC(y, 0, 1), doy = Math.round((t - start) / 864e5) + 1;
+    var len = (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0 ? 366 : 365;
+    var wd = (new Date(t).getUTCDay() + 6) % 7, th = new Date(t + (3 - wd) * 864e5), wy = th.getUTCFullYear();
+    var week = 1 + Math.round(((th - Date.UTC(wy, 0, 4)) / 864e5 - 3 + (new Date(Date.UTC(wy, 0, 4)).getUTCDay() + 6) % 7) / 7);
+    var set = function (id, v) { var el = document.getElementById(id); if (el) el.textContent = v; };
+    set("td-weekday", W[now.getDay()]);
+    set("td-date", M[m - 1] + " " + d + ", " + y);
+    set("td-doy", doy); set("td-len", len); set("td-week", week); set("td-left", len - doy); set("td-year", y);
+  }
   function go() {
+    facts();
     document.querySelectorAll("[data-at]").forEach(function (el) {
       var n = Math.round((Date.parse(el.dataset.at) - Date.UTC(y, m - 1, d)) / 864e5);
       if (n >= 0) el.textContent = n === 0 ? "Today" : n === 1 ? "Tomorrow" : "In " + n + " days";
@@ -90,8 +102,27 @@
 </header>
 <main id="main">
   <div class="wrap hd">
-    <p class="eyebrow">Daily holidays</p>
-    <h1>What holiday is it today?</h1>
+    <p class="eyebrow">Today's date and holidays</p>
+    <h1 class="td-h1">What day is it today?</h1>
+    <section class="td-now" aria-label="Today's date">
+      <p class="td-big"><span class="td-small">Today is</span> <b id="td-weekday">Monday</b><span id="td-date">November 30, 2026</span></p>
+      <ul class="td-facts">
+        <li><b>Day <span id="td-doy">334</span></b><span>of <span id="td-len">365</span></span></li>
+        <li><b>Week <span id="td-week">49</span></b><span>of the year</span></li>
+        <li><b><span id="td-left">31</span> days</b><span>left in <span id="td-year">2026</span></span></li>
+        <li><a href="../days-until-christmas/"><b><span class="hd-off" data-at="2026-12-25">In 25 days</span></b><span>Christmas Day &rarr;</span></a></li>
+      </ul>
+      <p class="td-note">Shown for your own time zone. Written in at Monday, November 30, 2026 in the United States and corrected on your device when your date differs.</p>
+    </section>
+    <aside class="hd-app td-app">
+      <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
+      <div>
+        <h2>Get today's holiday every morning</h2>
+        <p>CelebriDay counts down to Christmas in its Coming up tab and names a holiday for every day on the way, with a fun fact and a card to share. Free to download for iPhone; today and tomorrow are free.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/celebriday/id6760971240?pt=128481288&amp;ct=holiday-home&amp;mt=8" rel="noopener">Get CelebriDay on the App Store</a>
+      </div>
+    </aside>
+    <h2 class="hd-h2" id="holidays">What holiday is it today?</h2>
     <p class="lede">Today is <b id="today-date">Monday, November 30</b>. Here is what people are celebrating.</p>
     <p class="hd-by">Written and illustrated by <a href="../about.html">Graysmith Labs</a>, the makers of CelebriDay.</p>
     <div class="hd-grid" id="today-grid">
@@ -148,7 +179,7 @@
       <aside class="hd-app">
         <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
         <div>
-          <h2>Get today's holiday every morning</h2>
+          <h2>Get a new holiday every morning</h2>
           <p>The drawings on this page come from CelebriDay, our iPhone app. It names the day's holiday each morning, with a fun fact and a card made for sharing. Today and tomorrow are free; Premium opens the whole year.</p>
           <a class="btn" href="https://apps.apple.com/us/app/celebriday/id6760971240?pt=128481288&amp;ct=holiday-home&amp;mt=8" rel="noopener">Download CelebriDay on the App Store</a>
         </div>
@@ -171,6 +202,8 @@
     </ul>
     <h2 class="hd-h2">About national days</h2>
     <div class="hd-faq">
+      <div><h3>What day is it today?</h3><p>Today is Monday, November 30, 2026 in the United States. It is day 334 of 365 in 2026, in week 49 of the year, with 31 days left. This page is rebuilt every night and corrects itself to the date on your device.</p></div>
+      <div><h3>What week of the year is it?</h3><p>It is week 49, counted the ISO way: weeks start on Monday, and week 1 is the week that holds the year's first Thursday. Some calendars that start weeks on Sunday can show a number one higher or lower.</p></div>
       <div><h3>Are national days official?</h3><p>Most are not. In the United States only Congress and the president create federal holidays, and there are eleven of them. The rest are proclaimed by presidents, governors or mayors, adopted by the United Nations, or started by a club, a company or one stubborn person who kept at it.</p></div>
       <div><h3>What is the difference between a holiday and an observance?</h3><p>A holiday usually means time off: federal offices and many businesses close. An observance is a date people mark without closing anything, such as World Oceans Day or National Pickle Day.</p></div>
       <div><h3>Who decides when a national day falls?</h3><p>Whoever starts it. Some pick a birthday, as World Diabetes Day did with Frederick Banting's. Some pick a joke: Mad Hatter Day is October 6 because the Hatter's price tag reads 10/6. Others float, such as Thanksgiving on the fourth Thursday in November.</p></div>

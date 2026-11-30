@@ -520,6 +520,37 @@ const FAQ = [
   ["How do you check these dates?", "We publish a day only after finding its date at a source we can name, and each page links to it. Days that failed the check are left off, even when other lists carry them. If you spot a mistake, write to us and we will fix it."],
 ];
 
+// Day of the year, ISO week and the length of the year, for the today page.
+function dayFacts(y, m, d) {
+  const t = Date.UTC(y, m - 1, d);
+  const doy = Math.round((t - Date.UTC(y, 0, 1)) / 864e5) + 1;
+  const wd = (new Date(t).getUTCDay() + 6) % 7;
+  const th = new Date(t + (3 - wd) * 864e5), wy = th.getUTCFullYear();
+  const jan4 = Date.UTC(wy, 0, 4);
+  const week = 1 + Math.round(((th - jan4) / 864e5 - 3 + (new Date(jan4).getUTCDay() + 6) % 7) / 7);
+  return { doy, week, len: isLeap(y) ? 366 : 365 };
+}
+
+// Big holidays that have their own countdown page on the site.
+const COUNTDOWN = { "Christmas Day": "../days-until-christmas/", "New Year's Day": "../days-until-new-year/", Thanksgiving: "../days-until-thanksgiving/" };
+
+// The App Store card near the top of the today page. Before Christmas it leads with the
+// app's Christmas countdown, the season's reason to install.
+function todayAppCard(nb) {
+  const xmas = nb && nb.name === "Christmas Day";
+  const lead = xmas
+    ? `CelebriDay counts down to Christmas in its Coming up tab and names a holiday for every day on the way, with a fun fact and a card to share.`
+    : `CelebriDay names the day's holiday each morning, with a fun fact and a card made for sharing.`;
+  return `    <aside class="hd-app td-app">
+      <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
+      <div>
+        <h2>Get today's holiday every morning</h2>
+        <p>${lead} Free to download for iPhone; today and tomorrow are free.</p>
+        <a class="btn" href="${APP_URL}" rel="noopener">Get CelebriDay on the App Store</a>
+      </div>
+    </aside>`;
+}
+
 function indexPage(data, today, years, daysWithContent) {
   const [y, m, d] = today.split("-").map(Number);
   const date = new Date(Date.UTC(y, m - 1, d));
@@ -550,8 +581,20 @@ function indexPage(data, today, years, daysWithContent) {
   const todayBlock = all.length
     ? all.map((h) => card(h, m, d)).join("\n")
     : `        <article class="hd-card"><h2>A quiet day</h2><p>No verified observance on our list today. See the days ahead below.</p></article>`;
-  const title = "What Holiday Is It Today? Today's National Days";
-  const description = "What holiday is it today? Today's national days with a drawing and the story behind each, the week ahead, and how many days until the next big holiday.";
+  // The page ranks for "what day is it" (Search Console, Nov 2026), so the title and the
+  // top of the page answer that first, with today's date written in at build time.
+  const f = dayFacts(y, m, d);
+  const longDate = `${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}, ${y}`;
+  const nextBig = big.find(([at]) => at >= date.getTime());
+  const nb = nextBig ? { name: show(nextBig[1].name), off: Math.round((nextBig[0] - date.getTime()) / 864e5), href: COUNTDOWN[nextBig[1].name] ?? `${slug(nextBig[2], nextBig[3])}.html`, at: new Date(nextBig[0]).toISOString().slice(0, 10) } : null;
+  const title = `What Day Is It Today? ${longDate} | Today's Holidays`;
+  const names = all.map((h) => show(h.name));
+  const faq = [
+    ["What day is it today?", `Today is ${longDate} in the United States. It is day ${f.doy} of ${f.len} in ${y}, in week ${f.week} of the year, with ${f.len - f.doy} days left. This page is rebuilt every night and corrects itself to the date on your device.`],
+    ["What week of the year is it?", `It is week ${f.week}, counted the ISO way: weeks start on Monday, and week 1 is the week that holds the year's first Thursday. Some calendars that start weeks on Sunday can show a number one higher or lower.`],
+    ...FAQ,
+  ];
+  const description = clip(`Today is ${longDate}, day ${f.doy} of ${y} and week ${f.week}.${names.length ? ` Today's holidays: ${listNames(names)}.` : ""}${nb ? ` ${nb.name} is ${nb.off === 0 ? "today" : nb.off === 1 ? "tomorrow" : `in ${nb.off} days`}.` : ""}`, 158);
   const script = `<script>
 (function () {
   var M = ${JSON.stringify(MONTHS)}, W = ${JSON.stringify(WEEKDAYS)};
@@ -559,7 +602,18 @@ function indexPage(data, today, years, daysWithContent) {
   var built = ${JSON.stringify(today)};
   var local = y + "-" + String(m).padStart(2, "0") + "-" + String(d).padStart(2, "0");
   if (local === built) return;
+  function facts() {
+    var t = Date.UTC(y, m - 1, d), start = Date.UTC(y, 0, 1), doy = Math.round((t - start) / 864e5) + 1;
+    var len = (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0 ? 366 : 365;
+    var wd = (new Date(t).getUTCDay() + 6) % 7, th = new Date(t + (3 - wd) * 864e5), wy = th.getUTCFullYear();
+    var week = 1 + Math.round(((th - Date.UTC(wy, 0, 4)) / 864e5 - 3 + (new Date(Date.UTC(wy, 0, 4)).getUTCDay() + 6) % 7) / 7);
+    var set = function (id, v) { var el = document.getElementById(id); if (el) el.textContent = v; };
+    set("td-weekday", W[now.getDay()]);
+    set("td-date", M[m - 1] + " " + d + ", " + y);
+    set("td-doy", doy); set("td-len", len); set("td-week", week); set("td-left", len - doy); set("td-year", y);
+  }
   function go() {
+    facts();
     document.querySelectorAll("[data-at]").forEach(function (el) {
       var n = Math.round((Date.parse(el.dataset.at) - Date.UTC(y, m - 1, d)) / 864e5);
       if (n >= 0) el.textContent = n === 0 ? "Today" : n === 1 ? "Tomorrow" : "In " + n + " days";
@@ -592,8 +646,19 @@ function indexPage(data, today, years, daysWithContent) {
 </script>
 `;
   const body = `  <div class="wrap hd">
-    <p class="eyebrow">Daily holidays</p>
-    <h1>What holiday is it today?</h1>
+    <p class="eyebrow">Today's date and holidays</p>
+    <h1 class="td-h1">What day is it today?</h1>
+    <section class="td-now" aria-label="Today's date">
+      <p class="td-big"><span class="td-small">Today is</span> <b id="td-weekday">${WEEKDAYS[date.getUTCDay()]}</b><span id="td-date">${label(m, d)}, ${y}</span></p>
+      <ul class="td-facts">
+        <li><b>Day <span id="td-doy">${f.doy}</span></b><span>of <span id="td-len">${f.len}</span></span></li>
+        <li><b>Week <span id="td-week">${f.week}</span></b><span>of the year</span></li>
+        <li><b><span id="td-left">${f.len - f.doy}</span> days</b><span>left in <span id="td-year">${y}</span></span></li>
+${nb ? `        <li><a href="${nb.href}"><b><span class="hd-off" data-at="${nb.at}">${nb.off === 0 ? "Today" : nb.off === 1 ? "Tomorrow" : `In ${nb.off} days`}</span></b><span>${esc(nb.name)} &rarr;</span></a></li>\n` : ""}      </ul>
+      <p class="td-note">Shown for your own time zone. Written in at ${esc(longDate)} in the United States and corrected on your device when your date differs.</p>
+    </section>
+${todayAppCard(nb)}
+    <h2 class="hd-h2" id="holidays">What holiday is it today?</h2>
     <p class="lede">Today is <b id="today-date">${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}</b>${all.length ? `. Here is what people are celebrating` : ""}.</p>
     ${BYLINE}
     <div class="hd-grid" id="today-grid">
@@ -607,7 +672,7 @@ ${week.join("\n")}
     <ul class="hd-tiles">
 ${bigTiles.join("\n")}
     </ul>
-${adSlot("today")}${appPitch("today's holiday")}
+${adSlot("today")}${appPitch("a new holiday")}
     <p class="hd-more"><a class="link" href="calendar.html">Add every national day to your iPhone or Google Calendar &rarr;</a></p>
     <h2 class="hd-h2">Browse by month</h2>
     <ul class="hd-months">
@@ -615,10 +680,11 @@ ${MONTHS.map((n, i) => `      <li><a href="${monthSlug(i + 1)}.html">${n}</a></l
     </ul>
     <h2 class="hd-h2">About national days</h2>
     <div class="hd-faq">
-${FAQ.map(([q, a]) => `      <div><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join("\n")}
+${faq.map(([q, a]) => `      <div><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join("\n")}
     </div>
   </div>`;
-  return shell({ title, description, canonical: `${ORIGIN}/holidays/`, body, extraHead: script });
+  const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) })}</script>\n`;
+  return shell({ title, description, canonical: `${ORIGIN}/holidays/`, body, extraHead: ld + script });
 }
 
 

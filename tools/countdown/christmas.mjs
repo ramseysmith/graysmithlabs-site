@@ -73,8 +73,11 @@ const faq = [
 const faqLd = faq.map(([q, a]) => `        {\n          "@type": "Question",\n          "name": ${JSON.stringify(q)},\n          "acceptedAnswer": {\n            "@type": "Answer",\n            "text": ${JSON.stringify(a)}\n          }\n        }`).join(",\n");
 const faqHtml = faq.map(([q, a]) => `        <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n");
 
-const title = `How Many Days Until Christmas ${YEAR}? Countdown`;
-const desc = `Live countdown to Christmas ${YEAR} (${wdOf(YEAR)}, December 25) in days, hours and minutes, plus the next five years and a national day for every day of December until then.`;
+// Days left as of the nightly build in Denver, written into the title and the
+// countdown so search results show today's number; the script corrects it live.
+const LEFT = Math.round((Date.UTC(YEAR, 11, 25) - Date.UTC(dy, dm - 1, dd)) / 864e5);
+const title = LEFT > 1 ? `How Many Days Until Christmas ${YEAR}? ${LEFT} Days Left` : `How Many Days Until Christmas ${YEAR}? Countdown`;
+const desc = `${LEFT > 1 ? `${LEFT} days until Christmas. ` : ""}Live countdown to Christmas ${YEAR} (${wdOf(YEAR)}, December 25) in days, hours and minutes, plus the next five years and a national day for every day of December until then.`;
 const URL = "https://graysmithlabs.com/days-until-christmas/";
 
 const template = fs.readFileSync(path.join(SITE, "reaction-time-test/index.html"), "utf8");
@@ -169,7 +172,7 @@ ${header}<main id="main">
 
     <section class="cd-tool" aria-label="Christmas countdown">
       <div class="cd-grid" aria-live="polite">
-        <div><b id="cd-d">&nbsp;</b><span>days</span></div>
+        <div><b id="cd-d">${LEFT > 0 ? LEFT : "&nbsp;"}</b><span>days</span></div>
         <div><b id="cd-h">&nbsp;</b><span>hours</span></div>
         <div><b id="cd-m">&nbsp;</b><span>minutes</span></div>
         <div><b id="cd-s">&nbsp;</b><span>seconds</span></div>
