@@ -73,8 +73,11 @@ const faq = [
 const faqLd = faq.map(([q, a]) => `        {\n          "@type": "Question",\n          "name": ${JSON.stringify(q)},\n          "acceptedAnswer": {\n            "@type": "Answer",\n            "text": ${JSON.stringify(a)}\n          }\n        }`).join(",\n");
 const faqHtml = faq.map(([q, a]) => `        <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n");
 
-const title = `How Many Days Until New Year's ${YEAR}? Countdown`;
-const desc = `Live countdown to New Year's Day ${YEAR} (${wdOf(YEAR)}, January 1) in days, hours, minutes and seconds in your time zone, plus the next five years and a national day for every day until then.`;
+// Days left as of the nightly build in Denver, written into the title and the
+// countdown so search results show today's number; the script corrects it live.
+const LEFT = Math.round((Date.UTC(YEAR, 0, 1) - Date.UTC(dy, dm - 1, dd)) / 864e5);
+const title = LEFT > 1 ? `How Many Days Until New Year's ${YEAR}? ${LEFT} Days Left` : `How Many Days Until New Year's ${YEAR}? Countdown`;
+const desc = `${LEFT > 1 ? `${LEFT} days until New Year's Day. ` : ""}Live countdown to New Year's Day ${YEAR} (${wdOf(YEAR)}, January 1) in days, hours, minutes and seconds in your time zone, plus the next five years and a national day for every day until then.`;
 const URL = "https://graysmithlabs.com/days-until-new-year/";
 
 const template = fs.readFileSync(path.join(SITE, "reaction-time-test/index.html"), "utf8");
@@ -169,7 +172,7 @@ ${header}<main id="main">
 
     <section class="cd-tool" aria-label="New Year countdown">
       <div class="cd-grid" aria-live="polite">
-        <div><b id="cd-d">&nbsp;</b><span>days</span></div>
+        <div><b id="cd-d">${LEFT > 0 ? LEFT : "&nbsp;"}</b><span>days</span></div>
         <div><b id="cd-h">&nbsp;</b><span>hours</span></div>
         <div><b id="cd-m">&nbsp;</b><span>minutes</span></div>
         <div><b id="cd-s">&nbsp;</b><span>seconds</span></div>
