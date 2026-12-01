@@ -549,6 +549,9 @@ const COUNTDOWN = { "Christmas Day": "../days-until-christmas/", "New Year's Day
 // app's Christmas countdown, the season's reason to install.
 // The motive to install is tomorrow: the visitor searched for today, the app tells them
 // what tomorrow is before they have to search again.
+// Desktop visitors who will not scan still get a daily touch: one click subscribes Google
+// Calendar to holidays/calendar.ics, and every event there links back to its day page.
+const GCAL = `https://calendar.google.com/calendar/render?cid=${encodeURIComponent("webcal://graysmithlabs.com/holidays/calendar.ics")}`;
 function todayAppCard(nb, tomorrow) {
   const xmas = nb && nb.name === "Christmas Day";
   const heading = tomorrow
@@ -560,7 +563,10 @@ function todayAppCard(nb, tomorrow) {
       <div>
         <h2>${heading}</h2>
         <p>${lead} Free to download for iPhone; today and tomorrow are free.</p>
-        <a class="btn" href="${APP_URL}" rel="noopener">Get CelebriDay on the App Store</a>
+        <p class="btn-row">
+          <a class="btn" href="${APP_URL}" rel="noopener">Get CelebriDay on the App Store</a>
+          <a class="btn ghost" href="${esc(GCAL)}" rel="noopener">Add to Google Calendar</a>
+        </p>
       </div>
 ${QR}
     </aside>`;

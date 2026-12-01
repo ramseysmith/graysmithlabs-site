@@ -772,6 +772,13 @@ section.first { border-top: 0; }
 .guide-app h2 { font-size: 28px; margin-bottom: 10px; }
 .guide-app p { color: var(--muted); line-height: 1.6; }
 .guide-app .btn-row { margin-top: 18px; }
+.app-qr { display: none; }
+/* Countdown and holiday search traffic is mostly desktop: a QR code puts CelebriDay on the phone (campaign holiday-qr). */
+@media (min-width: 900px) and (hover: hover) and (pointer: fine) {
+  .app-qr { display: flex; flex-direction: column; align-items: center; gap: 8px; flex: none; margin-left: auto; }
+  .app-qr img { width: 132px; height: 132px; padding: 6px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+  .app-qr span { font-size: 12.5px; color: var(--muted); max-width: 16ch; text-align: center; }
+}
 .guide-index { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 14px; }
 .guide-index a { display: block; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; text-decoration: none; color: var(--ink); }
 .guide-index a:hover { border-color: var(--ink); }
