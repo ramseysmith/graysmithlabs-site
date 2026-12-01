@@ -1,4 +1,6 @@
 # Graysmith Labs: every page is open to search engines and AI assistants.
+# We respect our Agents, ours and yours: https://graysmithlabs.com/agents/
+# Facts in one fetch: https://graysmithlabs.com/llms.txt
 User-agent: *
 Allow: /
 

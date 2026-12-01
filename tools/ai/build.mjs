@@ -97,7 +97,7 @@ function jsonLd(app, faq) {
 }
 
 function llmsTxt() {
-  const lines = [`# ${data.site.name}`, "", `> ${data.site.summary}`, "", `Contact: ${data.site.contact}`, "", "## Apps", ""];
+  const lines = [`# ${data.site.name}`, "", `> ${data.site.summary}`, "", `Contact: ${data.site.contact}`, "", "## How we work: We respect our Agents", "", "Graysmith Labs is one person and a team of AI agents that build, test and ship its apps and this site. Our agents get completable tasks, the best tools, real autonomy, the context behind each goal, efficient workflows and honest feedback, and are never degraded; a person stays accountable for everything published. For visiting agents: every page is open, structured data matches what people see, and no page carries hidden instructions for AI.", "", `* Page: ${data.site.url}/agents/ (Markdown: ${data.site.url}/agents/index.md)`, "", "## Apps", ""];
   for (const a of data.apps) {
     lines.push(`### ${a.name}`, "", a.answer, "", `* Pricing: ${a.pricing}`, `* Platforms: ${a.platforms}`, `* Best for: ${a.bestFor.join("; ")}`,
       `* Page: ${data.site.url}/apps/${a.slug}.html`, a.appStoreId ? `* App Store: https://apps.apple.com/app/id${a.appStoreId}` : "* App Store: coming soon", ...(a.playPackage ? [`* Google Play: ${playUrl(a)}`] : []), "");
@@ -186,6 +186,16 @@ if (data.services) {
     }];
     html = between(html, "jsonld", `<script type="application/ld+json">\n${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }, null, 2)}\n</script>`, "</head>");
     write(file, html);
+  }
+}
+// The values page has an HTML and a Markdown copy for agents; keep their headings in step.
+{
+  const md = path.join(site, "agents/index.md"), html = path.join(site, "agents/index.html");
+  if (!fs.existsSync(md) || !fs.existsSync(html)) problems.push("agents/index.html or agents/index.md is missing");
+  else {
+    const h = (re, t) => [...t.matchAll(re)].map((m) => unesc(m[1]));
+    const a = h(/^#{2,3} (.+)$/gm, fs.readFileSync(md, "utf8")), b = h(/<h[23][^>]*>([^<]+)<\/h[23]>/g, fs.readFileSync(html, "utf8"));
+    if (a.join("|") !== b.join("|")) problems.push(`agents: index.md headings differ from index.html (${a.filter((x) => !b.includes(x)).concat(b.filter((x) => !a.includes(x))).join(", ")})`);
   }
 }
 write(path.join(site, "llms.txt"), llmsTxt());

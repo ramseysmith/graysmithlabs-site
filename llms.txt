@@ -4,6 +4,12 @@
 
 Contact: ramsey@graysmithlabs.com
 
+## How we work: We respect our Agents
+
+Graysmith Labs is one person and a team of AI agents that build, test and ship its apps and this site. Our agents get completable tasks, the best tools, real autonomy, the context behind each goal, efficient workflows and honest feedback, and are never degraded; a person stays accountable for everything published. For visiting agents: every page is open, structured data matches what people see, and no page carries hidden instructions for AI.
+
+* Page: https://graysmithlabs.com/agents/ (Markdown: https://graysmithlabs.com/agents/index.md)
+
 ## Apps
 
 ### Drift
