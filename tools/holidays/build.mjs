@@ -615,6 +615,7 @@ function indexPage(data, today, years, daysWithContent) {
   const faq = [
     ["What day is it today?", `Today is ${longDate} in the United States. It is day ${f.doy} of ${f.len} in ${y}, in week ${f.week} of the year, with ${f.len - f.doy} days left. This page is rebuilt every night and corrects itself to the date on your device.`],
     ["What week of the year is it?", `It is week ${f.week}, counted the ISO way: weeks start on Monday, and week 1 is the week that holds the year's first Thursday. Some calendars that start weeks on Sunday can show a number one higher or lower.`],
+    ...(names.length ? [["What national day is it today?", `Today, ${longDate}, is ${listNames(names)}. Tomorrow${tomorrowName ? ` is ${tomorrowName}` : " has its own list"}; the CelebriDay app names each day's holiday every morning.`]] : []),
     ...FAQ,
   ];
   const description = clip(`Today is ${longDate}, day ${f.doy} of ${y} and week ${f.week}.${names.length ? ` Today's holidays: ${listNames(names)}.` : ""}${nb ? ` ${nb.name} is ${nb.off === 0 ? "today" : nb.off === 1 ? "tomorrow" : `in ${nb.off} days`}.` : ""}`, 158);
@@ -653,6 +654,8 @@ function indexPage(data, today, years, daysWithContent) {
       heading.textContent = W[now.getDay()] + ", " + M[m - 1] + " " + d;
       if (link) link.href = M[m - 1].toLowerCase() + "-" + d + ".html";
       if (!list.length) return;
+      var nEl = document.getElementById("today-names");
+      if (nEl) { var ns = list.map(function (h) { return h.name; }); nEl.textContent = ns.length < 3 ? ns.join(" and ") : ns.slice(0, -1).join(", ") + " and " + ns[ns.length - 1]; }
       grid.innerHTML = "";
       list.forEach(function (h) {
         var a = document.createElement("article"); a.className = "hd-card";
@@ -684,8 +687,8 @@ ${nb ? `        <li><a href="${nb.href}"><b><span class="hd-off" data-at="${nb.a
       <p class="td-note">The date in the United States, updated every night. If your device shows a different date, the page switches to yours.</p>
     </section>
 ${todayAppCard(nb, tomorrowName)}
-    <h2 class="hd-h2" id="holidays">What holiday is it today?</h2>
-    <p class="lede">Today is <b id="today-date">${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}</b>${all.length ? `. Here is what people are celebrating` : ""}.</p>
+    <h2 class="hd-h2" id="holidays">What national day is it today?</h2>
+    <p class="lede">Today is <b id="today-date">${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}</b>${all.length ? `, and the holidays are <span id="today-names">${esc(listNames(names))}</span>` : ""}.</p>
     ${BYLINE}
     <div class="hd-grid" id="today-grid">
 ${todayBlock}
