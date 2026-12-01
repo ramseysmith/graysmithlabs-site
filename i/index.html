@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Invoice</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  * { box-sizing: border-box; }
+  html { background: #E6E2D8; }
+  body { margin: 0; font-family: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1C2321; }
+  main { max-width: 700px; margin: 0 auto; padding: 16px 12px 40px; }
+  .bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 0 4px 12px; }
+  .bar p { margin: 0; font-size: 13px; color: #5B6660; line-height: 1.4; }
+  .bar button { flex: none; font: inherit; font-size: 14px; font-weight: 700; color: #fff; background: #1F4D3A; border: 0; border-radius: 10px; padding: 10px 16px; cursor: pointer; }
+  .sheet { background: #fff; border-radius: 6px; box-shadow: 0 2px 14px rgba(0,0,0,0.12); padding: 28px 24px 40px; }
+  iframe { display: block; width: 100%; border: 0; min-height: 480px; }
+  .empty { text-align: center; padding: 48px 16px; }
+  .empty h1 { font-size: 20px; margin: 0 0 8px; }
+  .empty p { color: #5B6660; margin: 0; }
+  footer { text-align: center; font-size: 12px; color: #5B6660; margin-top: 18px; line-height: 1.5; }
+  footer a { color: #1F4D3A; }
+  @media (max-width: 480px) { .sheet { padding: 16px 12px 32px; } }
+  @media print { html { background: #fff; } .bar, footer { display: none; } .sheet { box-shadow: none; padding: 0; } main { padding: 0; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="bar" id="bar" hidden>
+    <p id="from"></p>
+    <button type="button" id="save">Save PDF</button>
+  </div>
+  <div class="sheet"><div id="doc" class="empty"><h1>Opening your invoice</h1><p>One moment.</p></div></div>
+  <footer id="foot">
+    The invoice lives only in this link. It is not stored on any server.<br>
+    Pay only businesses you know. Questions about the work go to the business that sent it.
+  </footer>
+</main>
+<script src="/i/viewer.js"></script>
+<script>
+(function () {
+  var hash = location.hash.slice(1);
+  var holder = document.getElementById('doc');
+  var r = null;
+  try { r = hash && window.TallyhandLink && TallyhandLink.renderInvoiceLink(hash); } catch (e) { r = null; }
+  if (!r) {
+    holder.innerHTML = '<h1>This link is incomplete</h1><p>Ask the business that sent it for the PDF, or for the link again.</p>';
+    return;
+  }
+  document.title = r.title;
+  document.getElementById('from').textContent = r.title + '. Written by the business, not by Graysmith Labs.';
+  document.getElementById('bar').hidden = false;
+  // The page is the app's own PDF layout. Scripts never run inside it; links open in a new tab.
+  var frame = document.createElement('iframe');
+  frame.setAttribute('sandbox', 'allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-modals');
+  frame.setAttribute('title', r.title);
+  frame.srcdoc = r.html.replace('<head>', '<head><base target="_blank">');
+  holder.className = '';
+  holder.textContent = '';
+  holder.appendChild(frame);
+  function fit() {
+    try { frame.style.height = frame.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  frame.addEventListener('load', fit);
+  addEventListener('resize', fit);
+  document.getElementById('save').addEventListener('click', function () {
+    try { frame.contentWindow.focus(); frame.contentWindow.print(); } catch (e) { window.print(); }
+  });
+  if (r.premium) return;
+  var foot = document.getElementById('foot');
+  var a = document.createElement('a');
+  a.href = 'https://apps.apple.com/app/apple-store/id6827360818?pt=128481288&ct=invoice-link&mt=8';
+  a.rel = 'noopener';
+  a.textContent = 'Tallyhand';
+  foot.appendChild(document.createElement('br'));
+  foot.appendChild(document.createTextNode('Sent with '));
+  foot.appendChild(a);
+  foot.appendChild(document.createTextNode(', invoices for people who work with their hands.'));
+})();
+</script>
+</body>
+</html>
