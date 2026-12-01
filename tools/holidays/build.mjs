@@ -407,6 +407,15 @@ function tile(data, m, d, line) {
   return `      <li><a class="hd-tile" href="${slug(m, d)}.html">${drawing(all[0], m, d)}<b>${line ?? label(m, d)}</b><span>${esc(all.map((h) => show(h.name)).join(", "))}</span></a></li>`;
 }
 
+// Search Console, Nov 2026: 98% of the today page's impressions and most clicks are on
+// desktop, where an App Store button cannot install anything. Desktop visitors get a QR
+// code to open CelebriDay on their iPhone (campaign holiday-qr, pooled across holiday
+// pages). Made once from that URL (assets/qr/celebriday-holiday.svg); phones never see it.
+const QR = `        <div class="hd-qr">
+          <img src="../assets/qr/celebriday-holiday.svg" alt="QR code that opens CelebriDay on the App Store" width="132" height="132" loading="lazy">
+          <span>Point your iPhone camera here</span>
+        </div>`;
+
 function appPitch(context) {
   return `      <aside class="hd-app">
         <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
@@ -415,6 +424,7 @@ function appPitch(context) {
           <p>The drawings on this page come from CelebriDay, our iPhone app. It names the day's holiday each morning, with a fun fact and a card made for sharing. Today and tomorrow are free; Premium opens the whole year.</p>
           <a class="btn" href="${APP_URL}" rel="noopener">Download CelebriDay on the App Store</a>
         </div>
+${QR}
       </aside>`;
 }
 
@@ -537,18 +547,22 @@ const COUNTDOWN = { "Christmas Day": "../days-until-christmas/", "New Year's Day
 
 // The App Store card near the top of the today page. Before Christmas it leads with the
 // app's Christmas countdown, the season's reason to install.
-function todayAppCard(nb) {
+// The motive to install is tomorrow: the visitor searched for today, the app tells them
+// what tomorrow is before they have to search again.
+function todayAppCard(nb, tomorrow) {
   const xmas = nb && nb.name === "Christmas Day";
-  const lead = xmas
-    ? `CelebriDay counts down to Christmas in its Coming up tab and names a holiday for every day on the way, with a fun fact and a card to share.`
-    : `CelebriDay names the day's holiday each morning, with a fun fact and a card made for sharing.`;
+  const heading = tomorrow
+    ? `Tomorrow is <span id="td-tomorrow">${esc(tomorrow)}</span>. Your iPhone can tell you first.`
+    : `Get today's holiday on your iPhone every morning`;
+  const lead = `You looked up the date. CelebriDay brings the day to you: each morning a note names the holiday, with a fun fact and a card made for sharing${xmas ? `, and its Coming up tab counts down to Christmas` : ""}.`;
   return `    <aside class="hd-app td-app">
       <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
       <div>
-        <h2>Get today's holiday every morning</h2>
+        <h2>${heading}</h2>
         <p>${lead} Free to download for iPhone; today and tomorrow are free.</p>
         <a class="btn" href="${APP_URL}" rel="noopener">Get CelebriDay on the App Store</a>
       </div>
+${QR}
     </aside>`;
 }
 
@@ -587,6 +601,8 @@ function indexPage(data, today, years, daysWithContent) {
   const f = dayFacts(y, m, d);
   const longDate = `${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}, ${y}`;
   const nextBig = big.find(([at]) => at >= date.getTime());
+  const tmr = new Date(date.getTime() + 864e5);
+  const tomorrowName = (() => { const h = dayEntries(data, tmr.getUTCMonth() + 1, tmr.getUTCDate()).all[0]; return h ? show(h.name) : ""; })();
   const nb = nextBig ? { name: show(nextBig[1].name), off: Math.round((nextBig[0] - date.getTime()) / 864e5), href: COUNTDOWN[nextBig[1].name] ?? `${slug(nextBig[2], nextBig[3])}.html`, at: new Date(nextBig[0]).toISOString().slice(0, 10) } : null;
   const title = `What Day Is It Today? ${longDate} | Today's Holidays`;
   const names = all.map((h) => show(h.name));
@@ -624,6 +640,9 @@ function indexPage(data, today, years, daysWithContent) {
       var heading = document.getElementById("today-date");
       var grid = document.getElementById("today-grid");
       var link = document.getElementById("today-link");
+      var tm = new Date(y, m - 1, d + 1), tEl = document.getElementById("td-tomorrow");
+      var tList = ((data.fixed.find(function (e) { return e.month === tm.getMonth() + 1 && e.day === tm.getDate(); }) || {}).holidays || []);
+      if (tEl && tList.length) tEl.textContent = tList[0].name;
       if (!heading || !grid) return;
       heading.textContent = W[now.getDay()] + ", " + M[m - 1] + " " + d;
       if (link) link.href = M[m - 1].toLowerCase() + "-" + d + ".html";
@@ -658,7 +677,7 @@ function indexPage(data, today, years, daysWithContent) {
 ${nb ? `        <li><a href="${nb.href}"><b><span class="hd-off" data-at="${nb.at}">${nb.off === 0 ? "Today" : nb.off === 1 ? "Tomorrow" : `In ${nb.off} days`}</span></b><span>${esc(nb.name)} &rarr;</span></a></li>\n` : ""}      </ul>
       <p class="td-note">The date in the United States, updated every night. If your device shows a different date, the page switches to yours.</p>
     </section>
-${todayAppCard(nb)}
+${todayAppCard(nb, tomorrowName)}
     <h2 class="hd-h2" id="holidays">What holiday is it today?</h2>
     <p class="lede">Today is <b id="today-date">${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}</b>${all.length ? `. Here is what people are celebrating` : ""}.</p>
     ${BYLINE}

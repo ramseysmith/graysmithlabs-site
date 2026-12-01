@@ -58,6 +58,9 @@
       var heading = document.getElementById("today-date");
       var grid = document.getElementById("today-grid");
       var link = document.getElementById("today-link");
+      var tm = new Date(y, m - 1, d + 1), tEl = document.getElementById("td-tomorrow");
+      var tList = ((data.fixed.find(function (e) { return e.month === tm.getMonth() + 1 && e.day === tm.getDate(); }) || {}).holidays || []);
+      if (tEl && tList.length) tEl.textContent = tList[0].name;
       if (!heading || !grid) return;
       heading.textContent = W[now.getDay()] + ", " + M[m - 1] + " " + d;
       if (link) link.href = M[m - 1].toLowerCase() + "-" + d + ".html";
@@ -117,10 +120,14 @@
     <aside class="hd-app td-app">
       <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
       <div>
-        <h2>Get today's holiday every morning</h2>
-        <p>CelebriDay counts down to Christmas in its Coming up tab and names a holiday for every day on the way, with a fun fact and a card to share. Free to download for iPhone; today and tomorrow are free.</p>
+        <h2>Tomorrow is <span id="td-tomorrow">Giving Tuesday</span>. Your iPhone can tell you first.</h2>
+        <p>You looked up the date. CelebriDay brings the day to you: each morning a note names the holiday, with a fun fact and a card made for sharing, and its Coming up tab counts down to Christmas. Free to download for iPhone; today and tomorrow are free.</p>
         <a class="btn" href="https://apps.apple.com/us/app/celebriday/id6760971240?pt=128481288&amp;ct=holiday-home&amp;mt=8" rel="noopener">Get CelebriDay on the App Store</a>
       </div>
+        <div class="hd-qr">
+          <img src="../assets/qr/celebriday-holiday.svg" alt="QR code that opens CelebriDay on the App Store" width="132" height="132" loading="lazy">
+          <span>Point your iPhone camera here</span>
+        </div>
     </aside>
     <h2 class="hd-h2" id="holidays">What holiday is it today?</h2>
     <p class="lede">Today is <b id="today-date">Monday, November 30</b>. Here is what people are celebrating.</p>
@@ -182,6 +189,10 @@
           <h2>Get a new holiday every morning</h2>
           <p>The drawings on this page come from CelebriDay, our iPhone app. It names the day's holiday each morning, with a fun fact and a card made for sharing. Today and tomorrow are free; Premium opens the whole year.</p>
           <a class="btn" href="https://apps.apple.com/us/app/celebriday/id6760971240?pt=128481288&amp;ct=holiday-home&amp;mt=8" rel="noopener">Download CelebriDay on the App Store</a>
+        </div>
+        <div class="hd-qr">
+          <img src="../assets/qr/celebriday-holiday.svg" alt="QR code that opens CelebriDay on the App Store" width="132" height="132" loading="lazy">
+          <span>Point your iPhone camera here</span>
         </div>
       </aside>
     <p class="hd-more"><a class="link" href="calendar.html">Add every national day to your iPhone or Google Calendar &rarr;</a></p>
