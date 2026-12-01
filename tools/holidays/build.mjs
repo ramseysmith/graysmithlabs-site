@@ -324,6 +324,7 @@ ${MONTHS.map((n, i) => `          <li><a href="${monthSlug(i + 1)}.html">${n}</a
           <li><a href="../days-until-thanksgiving/">Thanksgiving countdown</a></li>
           <li><a href="../days-until-christmas/">Christmas countdown</a></li>
           <li><a href="../days-until-new-year/">New Year countdown</a></li>
+          <li><a href="../days-until-valentines-day/">Valentine's Day countdown</a></li>
           <li><a href="../affirmations/">Affirmation of the day</a></li>
           <li><a href="../guides/">Guides</a></li><li><a href="../best/">App comparisons</a></li>
         </ul>
@@ -532,7 +533,7 @@ function dayFacts(y, m, d) {
 }
 
 // Big holidays that have their own countdown page on the site.
-const COUNTDOWN = { "Christmas Day": "../days-until-christmas/", "New Year's Day": "../days-until-new-year/", Thanksgiving: "../days-until-thanksgiving/" };
+const COUNTDOWN = { "Christmas Day": "../days-until-christmas/", "New Year's Day": "../days-until-new-year/", Thanksgiving: "../days-until-thanksgiving/", "Valentines Day": "../days-until-valentines-day/" };
 
 // The App Store card near the top of the today page. Before Christmas it leads with the
 // app's Christmas countdown, the season's reason to install.

@@ -25,6 +25,7 @@ jobs:
       - run: node tools/countdown/build.mjs
       - run: node tools/countdown/christmas.mjs
       - run: node tools/countdown/newyear.mjs
+      - run: node tools/countdown/valentines.mjs
       - run: node tools/links/seasonal.mjs
       - run: node tools/links/tag.mjs
       - name: Commit if anything changed
