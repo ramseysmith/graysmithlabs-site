@@ -48,7 +48,22 @@
     $('htc-san-label').textContent = s === 'chlorine' ? 'Free chlorine (ppm)' : 'Total bromine (ppm)';
     fill($('htc-sanitizer'), STRIP[s]);
     $('htc-cya-wrap').hidden = s !== 'chlorine';
+    syncStoreLink(s);
     renderProducts();
+  }
+
+  // Bromine tubs open TubTender's approved Bromine hot tub custom product page
+  // (HQ data/cpp/tubtender-bromine.json); chlorine opens the default page.
+  const BROMINE_PPID = 'cb3986ef-9032-495e-b6e0-a058b67c6f99';
+  function syncStoreLink(s) {
+    const a = $('htc-store');
+    if (!a) return;
+    const url = new URL(a.href);
+    if (s === 'bromine') url.searchParams.set('ppid', BROMINE_PPID);
+    else url.searchParams.delete('ppid');
+    url.searchParams.delete('mt');
+    url.searchParams.set('mt', '8');
+    a.href = url.toString();
   }
 
   function renderProducts() {
