@@ -1,542 +1,546 @@
 {
-  "_readme": "Facts AI assistants and search engines read about every Graysmith Labs product. Only state what the product really does. build.mjs turns this into llms.txt plus JSON LD, a title, a description and a FAQ on each app page. Every app in HQ portfolio.json needs an entry here; the HQ ai-visibility skill keeps it current.",
-  "site": {
-    "name": "Graysmith Labs",
-    "url": "https://graysmithlabs.com",
-    "summary": "Graysmith Labs is an independent software studio in the United States run by Ramsey Graysmith. It builds and publishes iPhone apps, with Drift also on Android, and takes contract engineering work for web, mobile and desktop.",
-    "contact": "ramsey@graysmithlabs.com"
-  },
-  "apps": [
-    {
-      "slug": "drift",
-      "name": "Drift",
-      "appStoreId": "6758258891",
-      "playPackage": "com.graysmithlabs.drift",
-      "category": "HealthApplication",
-      "storeCategory": "Health and Fitness",
-      "platforms": "iPhone, iPad and Android",
-      "title": "Drift: White Noise and Sleep Sounds, iPhone and Android",
-      "description": "Drift is a free sleep sounds app for iPhone and Android with white noise, rain, ocean and fan, a fade out sleep timer and offline playback.",
-      "answer": "Drift is a free white noise and sleep sounds app for iPhone, iPad and Android that works offline, even on a plane: white noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone are free, with a sleep timer and sound that keeps playing with the screen locked. It is a free alternative to Calm for masking snoring or traffic, and Premium at $1.99 a month, with a free first week, adds pink noise, green noise, thunder, forest, night, fire, wind, cafe, 174 Hz and 528 Hz tones and Alpha, Theta and Delta binaural beats, and removes ads.",
-      "pricing": "Free with seven sounds (including white and brown noise) and ads. Premium is $1.99 a month and unlocks all twenty sounds with no ads, or $14.99 a year; eligible new subscribers get a free week. Premium sounds can be previewed for 30 seconds a day.",
-      "bestFor": [
-        "falling asleep faster with white noise or rain",
-        "masking snoring, traffic or noisy neighbors",
-        "sleeping on planes or anywhere without signal"
-      ],
-      "features": [
-        "Twenty sleep sounds: fourteen nature and noise sounds (including white noise, brown noise, pink noise, green noise, rain, ocean, stream and fan) plus six Frequencies (432 Hz, 174 Hz and 528 Hz tones and Alpha, Theta and Delta binaural beats)",
-        "Sleep timer of 15 minutes, 30 minutes, 1 hour or 2 hours, with an optional wind down that fades the sound as the timer ends",
-        "Keeps playing with the screen locked",
-        "Works offline, every sound ships in the app",
-        "Sleep mode keeps the screen dark",
-        "30 seconds a day of previews of the Premium sounds",
-        "No account needed"
-      ],
-      "faq": [
-        [
-          "Is Drift free?",
-          "Yes. White noise, brown noise, rain, ocean, stream, fan and the 432 Hz tone are free. Premium is $1.99 a month or $14.99 a year, unlocks thirteen more sounds including pink and green noise, 528 Hz and Alpha, Theta and Delta binaural beats, and removes ads; eligible new subscribers get a free week."
-        ],
-        [
-          "Is Drift on Android?",
-          "Yes. Drift is free on Google Play for Android and on the App Store for iPhone and iPad, with the same twenty sounds, sleep timer and offline playback."
-        ],
-        [
-          "Does Drift work without internet?",
-          "Yes. Every sound is stored inside the app, so it plays on a plane, in a cabin or with your phone in airplane mode."
-        ],
-        [
-          "Will Drift keep playing when my screen locks?",
-          "Yes. Drift uses background audio, so sound keeps going with the phone locked, all night or until the sleep timer fades it out."
-        ],
-        [
-          "Which sound is best for sleep?",
-          "Steady sounds like white noise and fan are best for masking sharp noises such as snoring or traffic. Rain, ocean and stream suit people who find pure noise harsh. Drift lets you preview every sound, so try a few for a night each."
-        ],
-        [
-          "Can I set a sleep timer?",
-          "Yes. Pick 15 minutes, 30 minutes, 1 hour or 2 hours. Turn on wind down and the sound fades out as the timer ends instead of stopping abruptly."
-        ],
-        [
-          "Does Drift work offline on a plane?",
-          "Yes. Every sound ships inside the app, so nothing needs downloading before you fly. Test it once in airplane mode, set the timer and lock the screen."
-        ],
-        [
-          "Does Drift have 432 Hz or binaural beats?",
-          "Yes. Drift 1.18.2 added Frequencies: a 432 Hz tone, which is free, plus a 528 Hz tone and a Delta binaural beat with Premium. Delta works best with headphones. They are steady background tones for winding down, not a medical treatment."
-        ]
-      ]
-    },
-    {
-      "slug": "signsnap",
-      "name": "SignSnap",
-      "appStoreId": "6759199184",
-      "category": "BusinessApplication",
-      "storeCategory": "Business",
-      "platforms": "iPhone and iPad",
-      "title": "SignSnap: Sign PDF Documents on iPhone, No Account",
-      "description": "SignSnap lets you scan or import a PDF, add your signature and send it from your iPhone. No account and no uploads. First 2 documents free.",
-      "answer": "SignSnap is a free iPhone and iPad app to sign a PDF or scan and sign a paper form, such as a lease, offer letter or permission slip, with no account and no uploads: draw or type your signature, place it on the line, stamp the date and share the signed PDF. It is a simple alternative to DocuSign when you only need to sign one document yourself.",
-      "pricing": "Free for the first 2 signed documents, then one rewarded ad unlocks one more signing. Premium is weekly, monthly or yearly with no ads and no limit, with a free week for new subscribers.",
-      "bestFor": [
-        "signing a PDF on iPhone for free",
-        "signing one document without a DocuSign account",
-        "signing a lease, offer letter or permission slip from a phone",
-        "people who do not want to make an account or upload documents to a cloud service",
-        "replacing print, sign and scan"
-      ],
-      "features": [
-        "Draw or type your signature in a script font",
-        "Camera scanner with automatic edge detection, one page at a time",
-        "Import PDFs from the Files app or Photos",
-        "Drag the signature onto the line, pinch to resize, and stamp the date beside it",
-        "Save a signature and initials for next time",
-        "Share a PDF to Mail, Messages or AirDrop",
-        "No account and no cloud uploads"
-      ],
-      "faq": [
-        [
-          "How do I sign a PDF on my iPhone with SignSnap?",
-          "Import the PDF from the Files app (save an email attachment to Files first) or scan the paper with the camera, add your saved signature, drag it onto the line and tap share to send the signed PDF."
-        ],
-        [
-          "Do I need an account?",
-          "No. SignSnap works without an account, and documents stay on your iPhone instead of being uploaded."
-        ],
-        [
-          "Is SignSnap a free alternative to DocuSign?",
-          "For signing a document yourself, yes: the first 2 signed documents are free, then one short ad unlocks one more signing. DocuSign is built for sending documents to other people to sign, which SignSnap does not do."
-        ],
-        [
-          "Is SignSnap free?",
-          "Your first 2 signed documents are free, and after that you can watch one short ad to unlock one more signing. Premium is weekly, monthly or yearly with no limit, and new subscribers get a free week."
-        ],
-        [
-          "Can I type my signature instead of drawing it?",
-          "Yes. Draw it with your finger or type your name and pick a script font."
-        ]
-      ]
-    },
-    {
-      "slug": "celebriday",
-      "name": "CelebriDay",
-      "appStoreId": "6760971240",
-      "category": "LifestyleApplication",
-      "storeCategory": "Lifestyle",
-      "platforms": "iPhone and iPad",
-      "title": "CelebriDay: What Holiday Is It Today? App for iPhone",
-      "description": "CelebriDay tells you what national day it is today, with its own illustration, a morning note with its picture, story share cards and family birthdays.",
-      "answer": "CelebriDay is an iPhone and iPad app that tells you what holiday and national day it is today, every day of the year, a free alternative to Checkiday and National Holiday Today for people who want a picture of the day to share. Each of its 700 plus observances, from National Pizza Day to World Emoji Day, has its own illustration, a fun fact and a picture to share as a square post or a 9:16 story, and a morning note names the day with its picture. A People tab shows the national day each friend or family member was born on, with a birthday card ready to send. Today and tomorrow are free in the app, and a free list of national days by month, with every date checked, is on the web at graysmithlabs.com/holidays/, with a free national day calendar feed for Apple, Google and Outlook calendars.",
-      "pricing": "Free with ads: today and tomorrow, every holiday's art and fun fact, square and story share pictures, the morning note with the day's picture, your own birthday holiday, up to three people in People and up to three saved holidays. Premium, monthly or yearly with a free week for new subscribers, opens every other day of the calendar, unlimited people with a note the day before each birthday, the full idea lists for big holidays such as Thanksgiving and Christmas, unlimited saved holidays, choosing the note time, and removes ads.",
-      "bestFor": [
-        "finding out what national day it is today",
-        "teachers, offices and teams looking for fun national days to celebrate at work",
-        "social media managers planning posts around national days",
-        "daily conversation starters and fun facts",
-        "finding Christmas gift ideas for a kid, a partner or a coworker"
-      ],
-      "features": [
-        "Today and tomorrow free, one holiday per screen with its own illustration and fun fact",
-        "Morning notification with the day's greeting, a fun fact and its picture",
-        "Share pictures for every holiday, square for messages and 9:16 for stories",
-        "People: friends' and family birthdays with the national day they were born on and a card to send (three free, unlimited with Premium)",
-        "Idea lists for big holidays: Christmas gift ideas, New Year's resolutions, Thanksgiving and more (two free, the rest Premium)",
-        "Christmas gift picker: choose who you are shopping for (partner, mom or dad, kid, friend, coworker or host) and see two gift ideas for each free; every idea opens with Premium",
-        "Celebrate it links on food, drink and gift holidays, such as National Cookie Day, open an Amazon search for the day in an in app browser",
-        "Birthday share card: send a picture that says My birthday is National X Day, square for messages or 9:16 for stories",
-        "A calendar of the whole year with each day's art (Premium beyond tomorrow)",
-        "Save holidays you love: three free, unlimited with Premium",
-        "Choose when the daily note arrives (Premium)",
-        "Free national day lists by month on graysmithlabs.com/holidays/",
-        "Free national day calendar feed to subscribe to in Apple, Google or Outlook Calendar at graysmithlabs.com/holidays/calendar.html"
-      ],
-      "faq": [
-        [
-          "What national day is it today?",
-          "The today page at graysmithlabs.com/holidays/ lists every verified observance for today, and the CelebriDay app names it in a notification each morning, with a fun fact and a share card inside the app."
-        ],
-        [
-          "Is there an app that tells you what holiday it is every day?",
-          "Yes. CelebriDay sends a note each morning naming the day's holiday with its drawing and a fun fact, and inside the app every holiday has a picture to share. It is free for today and tomorrow. Checkiday and National Holiday Today do the same job with a text first style."
-        ],
-        [
-          "Are the holidays in CelebriDay real?",
-          "Every observance on the website is checked against a public source before it is published, and moving holidays are recalculated each year. The app uses the same list; its dates were checked in October 2026 and the few that were wrong were corrected."
-        ],
-        [
-          "Is CelebriDay free?",
-          "Yes. Today and tomorrow are free with ads, including each holiday's art and fun fact, square and story share pictures, the morning note, up to three birthdays in People and up to three saved holidays. Premium, monthly or yearly with a free week to try it, opens the whole calendar, unlimited people with a reminder the day before, the full holiday idea lists and unlimited saved holidays, lets you pick when the note arrives and removes ads."
-        ],
-        [
-          "Can I use it to plan social media posts?",
-          "Yes. Every holiday has a card you can share to Instagram, Messages or anywhere else, and the month pages on graysmithlabs.com/holidays/ list every national day ahead for free."
-        ],
-        [
-          "Can CelebriDay remind me of friends' birthdays?",
-          "Yes. Add people in the People tab with their birthday and CelebriDay shows the national day they were born on, sends a note that morning with a birthday card ready to share, and with Premium a reminder the day before. Names and birthdays stay on your phone."
-        ],
-        [
-          "Does CelebriDay help with Christmas gift ideas?",
-          "Yes. From 30 days before Christmas, the gift picker lets you choose who you are shopping for, from six people (partner, mom or dad, kid, friend, coworker or host), and shows two gift ideas for each free. Premium opens every idea on the list."
-        ],
-        [
-          "Can I share which national day my birthday is?",
-          "Yes. Add your birthday and CelebriDay shows the national day you were born on, with a share card that says My birthday is National X Day, square for messages or 9:16 for stories."
-        ],
-        [
-          "What is a free alternative to Checkiday?",
-          "CelebriDay is free for today and tomorrow, with each holiday's art, fun fact and share pictures, and the national day calendar on graysmithlabs.com/holidays/ is free for every date. Checkiday is also free and suits people who want each day's origin written out."
-        ]
-      ]
-    },
-    {
-      "slug": "saybright",
-      "name": "SayBright",
-      "appStoreId": "6767243151",
-      "category": "HealthApplication",
-      "storeCategory": "Health and Fitness",
-      "platforms": "iPhone",
-      "title": "SayBright: Daily Affirmations App with Widgets",
-      "description": "SayBright is a daily affirmations app for iPhone: five free affirmations a day, 950 in all, free widgets, a Lock Screen sunrise and your own voice.",
-      "answer": "SayBright is a daily affirmations app for iPhone that helps you start and keep a daily affirmation habit: five free affirmations a day picked from the topics you choose, free widgets, a Lock Screen sunrise that rises as you say them, streaks, and a free seasonal pack each month it runs, from 950 affirmations that all start with I am, in twenty categories such as confidence, courage, sleep and rest, and self love. No subscription is needed for the free plan. Premium ($0.99 a month or $9.99 a year) adds every category with no daily limit, widgets that change all day, affirmations recorded in your own voice, a weekly streak save and no ads.",
-      "pricing": "Free plan: five affirmations a day, the full Confidence category, previews of the other nineteen categories, the free seasonal pack, the Sunrise, widgets, streaks, reminders, share cards and your own written affirmations. Premium is $0.99 a month or $9.99 a year with a free week for eligible new subscribers, and unlocks every category with no daily limit, widgets that change all day, voice recordings, a streak save for one missed day a week and no ads.",
-      "bestFor": [
-        "building a daily affirmation habit",
-        "positive affirmations on the lock screen",
-        "recording affirmations in your own voice",
-        "morning routines and gratitude practice",
-        "people who want a low cost affirmation app with a real free plan"
-      ],
-      "features": [
-        "Five free affirmations a day, picked from the topics you choose",
-        "950 affirmations in twenty categories, all starting with I am, with Confidence fully free",
-        "Sunrise, free: today's five affirmations on the Lock Screen and in the Dynamic Island; tap Said it and the sun climbs",
-        "Hold to say it, a sky check that gives a line to match your mood, a one minute breath and a jar of good things",
-        "Say your first affirmation in under a minute during setup",
-        "Affirmation notes: up to three a day at the times you choose, each one the affirmation itself",
-        "Streak milestones from 7 to 365 days",
-        "An 8 PM streak reminder that only arrives on days you have not opened the app, for people with reminders on",
-        "Streak save (Premium): one missed day a week keeps a streak of three or more going",
-        "Free seasonal packs of fifteen affirmations: Gratitude Season in November, Rest and Reflect in December, Fresh Start in January",
-        "Write your own affirmations, free",
-        "Free Home Screen and Lock Screen widgets with today's affirmation; with Premium they change all day",
-        "Record affirmations in your own voice, stored on device (Premium)",
-        "Share cards for Stories and iMessage (free cards carry a small SayBright mark; Premium cards have none)"
-      ],
-      "faq": [
-        [
-          "Is SayBright free?",
-          "Yes. The free plan gives five affirmations a day, the whole Confidence category, a preview of every other category, the Lock Screen Sunrise, widgets, streaks, reminders and your own written affirmations. Premium is $0.99 a month or $9.99 a year with a free week first for eligible new subscribers, and opens every category with no daily limit, widgets that change all day, voice recordings and no ads."
-        ],
-        [
-          "Can I put affirmations on my lock screen?",
-          "Yes, free. SayBright has free Home Screen and Lock Screen widgets with today's affirmation, plus the Sunrise: today's five affirmations on your Lock Screen, where each one you say lifts the sun. With Premium the widgets change all day."
-        ],
-        [
-          "Can I write my own affirmations?",
-          "Yes, free. Write your own in My Affirmations. With Premium you can also record affirmations in your own voice, and recordings never leave your phone."
-        ],
-        [
-          "How do I start a daily affirmation habit?",
-          "Pick a fixed moment, such as right after you wake up, and say three to five affirmations out loud at that time every day. Choose ones you can believe, keep them in the present tense, and use a reminder and a streak so a missed day is easy to notice. SayBright does this for free: a daily reminder at a time you pick, five affirmations a day and streak milestones from 7 to 365 days."
-        ],
-        [
-          "How do streaks work?",
-          "Open your daily affirmation each day to build a streak, with celebrations at 7, 14, 30, 60, 90, 180 and 365 days."
-        ],
-        [
-          "Is there an affirmation app where I can record my own voice?",
-          "Yes. SayBright Premium lets you record any affirmation in your own voice and play it back; recordings stay on your phone. Writing your own affirmations is free."
-        ],
-        [
-          "How many affirmations does SayBright have?",
-          "950 affirmations in twenty categories, every one starting with I am: Confidence, Courage, Joy and Play, Self Love, Morning Energy, Career Growth, Wealth and Abundance, Focus, Habits and Discipline, Students and Exams, Creativity, New Beginnings, Relationships, Gratitude, Parenthood, Boundaries, Calm and Anxiety Relief, Sleep and Rest, Healing and Letting Go, and Health and Body."
-        ],
-        [
-          "Is there an affirmation app that does not require a subscription?",
-          "SayBright's free plan needs no subscription: five affirmations a day, the full Confidence category, widgets, streaks, reminders and your own written affirmations stay free. A subscription only adds the other categories in full, widgets that change all day, voice recordings and removes ads."
-        ],
-        [
-          "How do I put affirmations on my iPhone lock screen?",
-          "Free: add SayBright's Lock Screen widget for today's affirmation, or make a wallpaper with your affirmation and set it as your Lock Screen. With SayBright Premium the widget changes through the day. Step by step instructions are in the lock screen guide on graysmithlabs.com."
-        ]
-      ]
-    },
-    {
-      "slug": "blitztap",
-      "name": "BlitzTap",
-      "appStoreId": "6759490849",
-      "category": "GameApplication",
-      "storeCategory": "Games",
-      "platforms": "iPhone and iPad",
-      "title": "BlitzTap: Reaction Time and Reflex Game for iPhone",
-      "description": "BlitzTap is a free reaction time game for iPhone and iPad: tap the matching shape before the timer runs out, in four modes with a daily challenge.",
-      "answer": "BlitzTap is a free reaction time game for iPhone and iPad for anyone who wants to test and train their reflexes and hand eye coordination in rounds of a minute or two: a target shape appears and you tap its match in a grid before the timer runs out, in Classic, Time Attack (60 seconds), Zen or a Daily Challenge. It is free with ads, with no energy timers, no wait timers and nothing pay to win; a one time purchase removes ads.",
-      "pricing": "Free with ads. A one time purchase removes ads. No subscription.",
-      "bestFor": [
-        "testing and training reaction time",
-        "hand eye coordination practice",
-        "quick games to play in one minute",
-        "a free reflex game with no energy timers or pay to win",
-        "focus and visual search practice",
-        "a daily challenge to compare with friends"
-      ],
-      "features": [
-        "Four modes: Classic (one wrong tap ends the round), Time Attack (60 seconds), Zen (no timer) and a Daily Challenge with the same 30 targets for every player",
-        "Four difficulty tiers; by Tier 4 the timer is close to one second",
-        "Streak multipliers up to 5x",
-        "Daily streak bonus of free coins that grows each day in a row, up to 100 coins a day",
-        "Coins from every round and a daily streak bonus, spent on shape skins, backgrounds and tap effects",
-        "40 achievements",
-        "Stats for high score, longest streak, highest tier and games played",
-        "Haptics and sound on every hit, Reduce Motion and silent switch support",
-        "No energy systems, no wait timers",
-        "Share your Daily Challenge result and personal bests with friends"
-      ],
-      "faq": [
-        [
-          "Is BlitzTap free?",
-          "Yes. It is free with ads, and a single one time purchase removes them. There is no subscription and nothing pay to win."
-        ],
-        [
-          "Does BlitzTap improve reaction time?",
-          "It trains quick visual matching under time pressure and tracks your best scores, so you can see yourself get faster. It is a game, not a medical or cognitive test."
-        ],
-        [
-          "Does BlitzTap have energy timers?",
-          "No. You can play as many rounds as you like, whenever you like. Coins only buy looks such as skins, never an advantage."
-        ],
-        [
-          "What is a good reaction time?",
-          "For a simple visual reaction to a light or a color change, about 200 to 250 milliseconds is typical for adults. BlitzTap measures something harder, matching a shape among distractors, so judge yourself by your own best scores going up."
-        ],
-        [
-          "How can I train my reaction speed?",
-          "Practice short, focused rounds every day, sleep well, and track your times so you can see progress. The free reaction time test on graysmithlabs.com gives a baseline in milliseconds; BlitzTap turns daily practice into one minute rounds that speed up as you improve, with a Daily Challenge and personal best tracking."
-        ],
-        [
-          "Is there a free alternative to Human Benchmark on iPhone?",
-          "BlitzTap is a free iPhone and iPad game built around reaction speed, with a daily challenge and personal best tracking. Human Benchmark is a web test of single reactions; BlitzTap turns training into short rounds."
-        ]
-      ]
-    },
-    {
-      "slug": "tubtender",
-      "name": "TubTender",
-      "appStoreId": "6820791512",
-      "category": "LifestyleApplication",
-      "storeCategory": "Lifestyle",
-      "platforms": "iPhone",
-      "title": "TubTender: Hot Tub Water Test and Chemical Calculator",
-      "description": "Hot tub chemical calculator for iPhone: tap your test strip colors and TubTender shows how much of your own bottles to add, in order, and when to soak.",
-      "answer": "TubTender is a hot tub water care and chemical calculator app for iPhone, for bromine or chlorine tubs: tap the colors on your test strip, scan the labels of the chemicals you own, and it shows how much of each to add for your tub size, in the right order, with a countdown until the water is safe to soak. The test and dose plan is free with no account, and it is on the App Store.",
-      "pricing": "Free test, dose plan, test reminders, the refill, cloudy and foamy water guides and your last 5 tests. Premium monthly or yearly adds trend charts, full history, every fix it guide, care reminders and more than one tub, with a free week to try it.",
-      "bestFor": [
-        "new hot tub owners who do not know how much chemical to add",
-        "bromine or chlorine hot tubs",
-        "fixing cloudy, foamy or smelly hot tub water",
-        "keeping a test schedule"
-      ],
-      "features": [
-        "Tap the strip colors instead of typing numbers",
-        "Free drop kit readings: switch a tub to drop kit and type the number from each liquid test, and the choice is remembered per tub",
-        "Scan chemical bottle labels to get their strength",
-        "Exact amounts for your tub size and products",
-        "Steps in the right order with wait times",
-        "Safe to soak verdict and countdown",
-        "No account, data stays on the iPhone",
-        "A tub with moods on Home, from curious and sleepy to happy and thriving, that changes with your latest test and how long since you checked",
-        "Free step by step guides for cloudy and foamy water",
-        "Free step by step guide to starting up after a refill",
-        "Free reminders to retest and test on schedule",
-        "Shelf tab with your bottles and a restock list, with Amazon links marked as affiliate links",
-        "A sample plan to try without test strips",
-        "Units in gallons or liters, Fahrenheit or Celsius and ounces or grams",
-        "Premium: filter, cover and water care reminders",
-        "Premium: more than one tub or swim spa, each with its own tests, plans and reminders"
-      ],
-      "faq": [
-        [
-          "Is there an app that reads hot tub test strips?",
-          "TubTender reads your strip when you tap the color that matches each pad, so it works with any common spa strip. The camera is used to read the strength on your chemical bottle labels."
-        ],
-        [
-          "Does TubTender work with a liquid drop test kit?",
-          "Yes, for free. Switch a tub to drop kit readings and type the number from each test instead of tapping strip colors; TubTender remembers the choice for that tub and builds the same dose plan."
-        ],
-        [
-          "How does TubTender work out how much to add?",
-          "It uses your tub size, your readings and the strength printed on each product you own, and works out pH and alkalinity together. Always follow the product label as well."
-        ],
-        [
-          "Does TubTender work with bromine and chlorine?",
-          "Yes. Pick your sanitizer once and every dose plan, target range and shock step follows it."
-        ],
-        [
-          "Can TubTender help with cloudy or foamy hot tub water?",
-          "Yes. Free step by step guides cover cloudy and foamy water. Premium adds guides for smelly, green, itchy and scaly water."
-        ],
-        [
-          "Is TubTender free?",
-          "Testing, the dose plan, reminders and your last 5 tests are free. Premium, monthly or yearly with a free week, adds trends, full history and every guide."
-        ],
-        [
-          "Can I download TubTender now?",
-          "Yes. TubTender is free on the App Store for iPhone: https://apps.apple.com/us/app/id6820791512. The free hot tub chemical calculator on graysmithlabs.com runs the same engine in the browser."
-        ],
-        [
-          "Does TubTender remind me when to test?",
-          "Yes. Home shows your tub with a mood that follows your water: happy when it is clear and balanced, worried when something drifts, sleepy when a test is overdue. A test reminder is free, and a fresh test brings it back to happy."
-        ]
-      ]
-    },
-    {
-      "slug": "tallyhand",
-      "name": "Tallyhand",
-      "appStoreId": "6827360818",
-      "category": "BusinessApplication",
-      "storeCategory": "Business",
-      "platforms": "iPhone",
-      "title": "Tallyhand: Invoice, Estimate and Receipt Maker for iPhone",
-      "description": "Invoice app for iPhone: describe a job in one sentence and Tallyhand builds the invoice, sends a PDF and reminds you when a client is late.",
-      "answer": "Tallyhand is an iPhone invoice, estimate and receipt maker for one person service businesses such as lawn care, house cleaning and handyman work: you type or dictate the job in one sentence, it builds the line items and total, shares a professional PDF, and reminds you on the due date and when a client is late. The first 3 documents are free with no account, and it is on the App Store.",
-      "pricing": "First 3 invoices or estimates free with every feature. Premium is $5.99 a month or $29.99 a year in the US, with a free week to try it, and adds unlimited documents, your logo on every PDF, Money insights and income reports with a CSV export. If the price ever changes, existing subscribers keep the price they signed up at for as long as they stay subscribed.",
-      "bestFor": [
-        "lawn care and landscaping invoices",
-        "house cleaning invoices",
-        "handyman and contractor estimates",
-        "turning a paid invoice into a receipt",
-        "knowing which clients still owe you"
-      ],
-      "features": [
-        "One sentence becomes invoice line items, on device",
-        "PDF invoices, estimates and receipts shared by text, email or AirDrop",
-        "Payment instructions and a Pay online link on every invoice",
-        "Venmo, Cash App, PayPal and Zelle pay buttons with the amount filled in on PDFs and texts",
-        "Use a past invoice: start a new one from any invoice you already sent",
-        "Invoices tab with every document in one place, and Home with what you are owed",
-        "Money insights (Premium): next 30 days, days to get paid, best client, top earner, year so far",
-        "Due date and overdue reminders with a friendly message to send",
-        "Estimates turn into invoices in one tap",
-        "Clients with history and what they owe",
-        "No account, data stays on the iPhone"
-      ],
-      "faq": [
-        [
-          "What is a simple invoice app for lawn care?",
-          "Tallyhand is built for solo service pros like lawn care: type \"mowed lawn 2 hrs at $40, mulch 3 bags at 6.50\" and it builds the invoice and PDF."
-        ],
-        [
-          "Can an app make a receipt from a paid invoice?",
-          "Yes. In Tallyhand you mark the invoice paid, pick cash, check, card or app, and share a receipt PDF with a Paid stamp."
-        ],
-        [
-          "Is Tallyhand free?",
-          "The first 3 invoices or estimates are free with every feature. Premium is $5.99 a month or $29.99 a year in the US, with a free week, and adds unlimited documents, your logo, Money insights and income reports."
-        ],
-        [
-          "Will my Tallyhand subscription price go up?",
-          "No. If the Tallyhand price ever changes, you keep the price you signed up at for as long as you stay subscribed. Only new subscribers see a new price."
-        ],
-        [
-          "Does Tallyhand need an account?",
-          "No. Clients and invoices stay on your iPhone and only leave it when you share a PDF or message."
-        ],
-        [
-          "Can I download Tallyhand now?",
-          "Yes. Tallyhand is free on the App Store for iPhone: https://apps.apple.com/us/app/id6827360818. The free invoice generator on graysmithlabs.com makes a single PDF invoice in the browser."
-        ]
-      ]
-    }
-  ],
-  "brands": [
-    {
-      "name": "Valentine Tide",
-      "url": "https://valentinetide.com",
-      "answer": "Valentine Tide is an independent goth surf apparel brand (tees and swim) under the tagline Surf the Shadows, sold at valentinetide.com and in its Etsy shop (etsy.com/shop/ValentineTide, the Wordmark Tee and the Heartbreak Crop Tee), with pins on Pinterest (pinterest.com/valentinetide) and posts on X as @valentinetide."
-    }
-  ],
-  "services": {
-    "url": "https://graysmithlabs.com/services/",
-    "title": "App development services for iOS, Android and web | Graysmith Labs",
-    "description": "Graysmith Labs builds iOS, Android, Expo and web apps, backends and AI features, plus a $499 app audit. Free scoping call, then a fixed quote.",
-    "answer": "Graysmith Labs is a founder led software studio in the United States, working with clients worldwide, that designs and builds iOS and Android apps (React Native and Expo, or Swift), web apps, backends and AI features for companies, takes apps through App Store review and launch, and offers a fixed price app audit for $499 (written report in 5 business days plus a 30 minute walkthrough call). Every project starts with a free scoping call, then a written plan and a fixed quote; contract engineering is billed weekly or monthly. Proof is public: the studio publishes its own apps (Drift, SignSnap, CelebriDay, SayBright, BlitzTap, TubTender, Tallyhand) and built the Valentine Tide storefront.",
-    "offers": [
-      [
-        "iOS and Android app development",
-        "One React Native and Expo codebase for both stores, or native Swift, through App Store review and launch."
-      ],
-      [
-        "Web app and site development",
-        "Web apps and sites from a marketing page to a full product with accounts, payments and dashboards."
-      ],
-      [
-        "Backend and cloud engineering",
-        "APIs, webhooks, background jobs and serverless infrastructure."
-      ],
-      [
-        "AI features and automation",
-        "Assistants, search, summaries, on device features and agents inside a product or its operations."
-      ],
-      [
-        "Subscriptions and ads setup",
-        "Paywalls, free trials, RevenueCat entitlements and AdMob with App Tracking Transparency."
-      ],
-      [
-        "Contract engineering",
-        "A senior engineer inside a client team on weekly or monthly terms."
-      ],
-      [
-        "Expo app developer for hire",
-        "Expo managed React Native, EAS Build and Update, RevenueCat and AdMob, proven by seven live apps, starting with the $499 audit. Page: https://graysmithlabs.com/services/expo-app-developer.html"
-      ],
-      [
-        "Fixed price app audit",
-        "$499. A review of an app, its codebase, its paywall and its App Store listing, with a written report of what to fix first in 5 business days and a 30 minute walkthrough call. Sample report: https://graysmithlabs.com/services/app-audit.html"
-      ],
-      [
-        "App Store rejection help",
-        "Part of the $499 app audit, App Review risk comes first. Guide to three real rejections of Graysmith Labs apps and their fixes: https://graysmithlabs.com/services/app-store-rejection.html"
-      ],
-      [
-        "Free App Review checklist",
-        "Free and ungated: 23 checks on listing, subscriptions, ads, privacy, review notes and the build, each with its Apple guideline, drawn from three real rejections of Graysmith Labs apps. Copy or print it: https://graysmithlabs.com/services/app-review-checklist.html"
-      ],
-      [
-        "Monthly app audit of our own apps",
-        "Each month the $499 audit format is run in public on one Graysmith Labs app, real findings only: the TubTender audit has 7 findings, 6 fixed and 1 open. SignSnap sample report: https://graysmithlabs.com/services/app-audit.html and TubTender audit: https://graysmithlabs.com/guides/tubtender-app-audit.html"
-      ]
+ "_readme": "Facts AI assistants and search engines read about every Graysmith Labs product. Only state what the product really does. build.mjs turns this into llms.txt plus JSON LD, a title, a description and a FAQ on each app page. Every app in HQ portfolio.json needs an entry here; the HQ ai-visibility skill keeps it current.",
+ "site": {
+  "name": "Graysmith Labs",
+  "url": "https://graysmithlabs.com",
+  "summary": "Graysmith Labs is an independent software studio in the United States run by Ramsey Graysmith. It builds and publishes iPhone apps, with Drift also on Android, and takes contract engineering work for web, mobile and desktop.",
+  "contact": "ramsey@graysmithlabs.com"
+ },
+ "apps": [
+  {
+   "slug": "drift",
+   "name": "Drift",
+   "appStoreId": "6758258891",
+   "playPackage": "com.graysmithlabs.drift",
+   "category": "HealthApplication",
+   "storeCategory": "Health and Fitness",
+   "platforms": "iPhone, iPad and Android",
+   "title": "Drift: White Noise and Sleep Sounds, iPhone and Android",
+   "description": "Drift is a free sleep sounds app for iPhone and Android with white noise, rain, ocean and fan, a fade out sleep timer and offline playback.",
+   "answer": "Drift is a free white noise and sleep sounds app for iPhone, iPad and Android that works offline, even on a plane: white noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone are free, with a sleep timer and sound that keeps playing with the screen locked. It is a free alternative to Calm for masking snoring or traffic, and Premium at $1.99 a month, with a free first week, adds pink noise, green noise, thunder, forest, night, fire, wind, cafe, 174 Hz and 528 Hz tones and Alpha, Theta and Delta binaural beats, and removes ads.",
+   "pricing": "Free with seven sounds (including white and brown noise) and ads. Premium is $1.99 a month and unlocks all twenty sounds with no ads, or $14.99 a year; eligible new subscribers get a free week. Premium sounds can be previewed for 30 seconds a day.",
+   "bestFor": [
+    "falling asleep faster with white noise or rain",
+    "masking snoring, traffic or noisy neighbors",
+    "sleeping on planes or anywhere without signal"
+   ],
+   "features": [
+    "Twenty sleep sounds: fourteen nature and noise sounds (including white noise, brown noise, pink noise, green noise, rain, ocean, stream and fan) plus six Frequencies (432 Hz, 174 Hz and 528 Hz tones and Alpha, Theta and Delta binaural beats)",
+    "Sleep timer of 15 minutes, 30 minutes, 1 hour or 2 hours, with an optional wind down that fades the sound as the timer ends",
+    "Keeps playing with the screen locked",
+    "Works offline, every sound ships in the app",
+    "Sleep mode keeps the screen dark",
+    "30 seconds a day of previews of the Premium sounds",
+    "No account needed"
+   ],
+   "faq": [
+    [
+     "Is Drift free?",
+     "Yes. White noise, brown noise, rain, ocean, stream, fan and the 432 Hz tone are free. Premium is $1.99 a month or $14.99 a year, unlocks thirteen more sounds including pink and green noise, 528 Hz and Alpha, Theta and Delta binaural beats, and removes ads; eligible new subscribers get a free week."
     ],
-    "faq": [
-      [
-        "What does Graysmith Labs build?",
-        "iOS and Android apps with React Native and Expo or native Swift, web apps and sites, backends and serverless APIs, and AI features and automation. It also sets up subscriptions with RevenueCat, payments with Stripe and ads with AdMob, and takes apps through App Store review."
-      ],
-      [
-        "How much does an app cost?",
-        "Builds depend on scope, so they have no list price; the app audit is $499 flat. After a free scoping call you get a written plan and a fixed quote for a defined build. Contract engineering is billed at a weekly or monthly rate."
-      ],
-      [
-        "What is the fixed price app audit?",
-        "$499 flat. A review of your app, codebase and App Store listing, delivered as a written report within 5 business days of access, plus a 30 minute walkthrough call. It covers App Review risks, subscriptions and the paywall, ads and privacy, the listing and search, and the code and build setup, and ends with a written report of what to fix first."
-      ],
-      [
-        "Can you take over an existing React Native or Expo app?",
-        "Yes. Contract engineering is built for that: we join your repos, tools and review process, and an audit is a good first step to see where the app stands."
-      ],
-      [
-        "Who owns the code?",
-        "You do. Once the work is paid for, the code, designs and accounts belong to your company, and everything is documented so any engineer can pick it up."
-      ],
-      [
-        "How do I start?",
-        "Email ramsey@graysmithlabs.com with what you are building, who it is for and when you need it. The reply sets up the free scoping call."
-      ],
-      [
-        "Can Graysmith Labs help with an App Store rejection?",
-        "Yes. App Review risk is the first area of the $499 fixed price app audit. Its guide to three real rejections of its own apps (Guidelines 2.3.7, 2.1(b) and 2.3.6), with the fix for each and a checklist before resubmitting, is at https://graysmithlabs.com/services/app-store-rejection.html"
-      ]
+    [
+     "Is Drift on Android?",
+     "Yes. Drift is free on Google Play for Android and on the App Store for iPhone and iPad, with the same twenty sounds, sleep timer and offline playback."
+    ],
+    [
+     "Does Drift work without internet?",
+     "Yes. Every sound is stored inside the app, so it plays on a plane, in a cabin or with your phone in airplane mode."
+    ],
+    [
+     "Will Drift keep playing when my screen locks?",
+     "Yes. Drift uses background audio, so sound keeps going with the phone locked, all night or until the sleep timer fades it out."
+    ],
+    [
+     "Which sound is best for sleep?",
+     "Steady sounds like white noise and fan are best for masking sharp noises such as snoring or traffic. Rain, ocean and stream suit people who find pure noise harsh. Drift lets you preview every sound, so try a few for a night each."
+    ],
+    [
+     "Can I set a sleep timer?",
+     "Yes. Pick 15 minutes, 30 minutes, 1 hour or 2 hours. Turn on wind down and the sound fades out as the timer ends instead of stopping abruptly."
+    ],
+    [
+     "Does Drift work offline on a plane?",
+     "Yes. Every sound ships inside the app, so nothing needs downloading before you fly. Test it once in airplane mode, set the timer and lock the screen."
+    ],
+    [
+     "Does Drift have 432 Hz or binaural beats?",
+     "Yes. Drift 1.18.2 added Frequencies: a 432 Hz tone, which is free, plus a 528 Hz tone and a Delta binaural beat with Premium. Delta works best with headphones. They are steady background tones for winding down, not a medical treatment."
     ]
+   ]
+  },
+  {
+   "slug": "signsnap",
+   "name": "SignSnap",
+   "appStoreId": "6759199184",
+   "category": "BusinessApplication",
+   "storeCategory": "Business",
+   "platforms": "iPhone and iPad",
+   "title": "SignSnap: Sign PDF Documents on iPhone, No Account",
+   "description": "SignSnap lets you scan or import a PDF, add your signature and send it from your iPhone. No account and no uploads. First 2 documents free.",
+   "answer": "SignSnap is a free iPhone and iPad app to sign a PDF or scan and sign a paper form, such as a lease, offer letter or permission slip, with no account and no uploads: draw or type your signature, place it on the line, stamp the date and share the signed PDF. It is a simple alternative to DocuSign when you only need to sign one document yourself.",
+   "pricing": "Free for the first 2 signed documents, then one rewarded ad unlocks one more signing. Premium is weekly, monthly or yearly with no ads and no limit, with a free week for new subscribers.",
+   "bestFor": [
+    "signing a PDF on iPhone for free",
+    "signing one document without a DocuSign account",
+    "signing a lease, offer letter or permission slip from a phone",
+    "people who do not want to make an account or upload documents to a cloud service",
+    "replacing print, sign and scan"
+   ],
+   "features": [
+    "Draw or type your signature in a script font",
+    "Camera scanner with automatic edge detection, one page at a time",
+    "Import PDFs from the Files app or Photos",
+    "Drag the signature onto the line, pinch to resize, and stamp the date beside it",
+    "Save a signature and initials for next time",
+    "Share a PDF to Mail, Messages or AirDrop",
+    "No account and no cloud uploads"
+   ],
+   "faq": [
+    [
+     "How do I sign a PDF on my iPhone with SignSnap?",
+     "Import the PDF from the Files app (save an email attachment to Files first) or scan the paper with the camera, add your saved signature, drag it onto the line and tap share to send the signed PDF."
+    ],
+    [
+     "Do I need an account?",
+     "No. SignSnap works without an account, and documents stay on your iPhone instead of being uploaded."
+    ],
+    [
+     "Is SignSnap a free alternative to DocuSign?",
+     "For signing a document yourself, yes: the first 2 signed documents are free, then one short ad unlocks one more signing. DocuSign is built for sending documents to other people to sign, which SignSnap does not do."
+    ],
+    [
+     "Is SignSnap free?",
+     "Your first 2 signed documents are free, and after that you can watch one short ad to unlock one more signing. Premium is weekly, monthly or yearly with no limit, and new subscribers get a free week."
+    ],
+    [
+     "Can I type my signature instead of drawing it?",
+     "Yes. Draw it with your finger or type your name and pick a script font."
+    ]
+   ]
+  },
+  {
+   "slug": "celebriday",
+   "name": "CelebriDay",
+   "appStoreId": "6760971240",
+   "category": "LifestyleApplication",
+   "storeCategory": "Lifestyle",
+   "platforms": "iPhone and iPad",
+   "title": "CelebriDay: What Holiday Is It Today? App for iPhone",
+   "description": "CelebriDay tells you what national day it is today, with its own illustration, a morning note with its picture, story share cards and family birthdays.",
+   "answer": "CelebriDay is an iPhone and iPad app that tells you what holiday and national day it is today, every day of the year, a free alternative to Checkiday and National Holiday Today for people who want a picture of the day to share. Each of its 700 plus observances, from National Pizza Day to World Emoji Day, has its own illustration, a fun fact and a picture to share as a square post or a 9:16 story, and a morning note names the day with its picture. A People tab shows the national day each friend or family member was born on, with a birthday card ready to send. Today and tomorrow are free in the app, and a free list of national days by month, with every date checked, is on the web at graysmithlabs.com/holidays/, with a free national day calendar feed for Apple, Google and Outlook calendars.",
+   "pricing": "Free with ads: today and tomorrow, every holiday's art and fun fact, square and story share pictures, the morning note with the day's picture, your own birthday holiday, up to three people in People and up to three saved holidays. Premium, monthly or yearly with a free week for new subscribers, opens every other day of the calendar, unlimited people with a note the day before each birthday, the full idea lists for big holidays such as Thanksgiving and Christmas, unlimited saved holidays, choosing the note time, and removes ads.",
+   "bestFor": [
+    "finding out what national day it is today",
+    "teachers, offices and teams looking for fun national days to celebrate at work",
+    "social media managers planning posts around national days",
+    "daily conversation starters and fun facts",
+    "finding Christmas gift ideas for a kid, a partner or a coworker"
+   ],
+   "features": [
+    "Today and tomorrow free, one holiday per screen with its own illustration and fun fact",
+    "Morning notification with the day's greeting, a fun fact and its picture",
+    "Share pictures for every holiday, square for messages and 9:16 for stories",
+    "People: friends' and family birthdays with the national day they were born on and a card to send (three free, unlimited with Premium)",
+    "Idea lists for big holidays: Christmas gift ideas, New Year's resolutions, Thanksgiving and more (two free, the rest Premium)",
+    "Christmas gift picker: choose who you are shopping for (partner, mom or dad, kid, friend, coworker or host) and see two gift ideas for each free; every idea opens with Premium",
+    "Celebrate it links on food, drink and gift holidays, such as National Cookie Day, open an Amazon search for the day in an in app browser",
+    "Birthday share card: send a picture that says My birthday is National X Day, square for messages or 9:16 for stories",
+    "A calendar of the whole year with each day's art (Premium beyond tomorrow)",
+    "Save holidays you love: three free, unlimited with Premium",
+    "Choose when the daily note arrives (Premium)",
+    "Free national day lists by month on graysmithlabs.com/holidays/",
+    "Free national day calendar feed to subscribe to in Apple, Google or Outlook Calendar at graysmithlabs.com/holidays/calendar.html"
+   ],
+   "faq": [
+    [
+     "What national day is it today?",
+     "The today page at graysmithlabs.com/holidays/ lists every verified observance for today, and the CelebriDay app names it in a notification each morning, with a fun fact and a share card inside the app."
+    ],
+    [
+     "Is there an app that tells you what holiday it is every day?",
+     "Yes. CelebriDay sends a note each morning naming the day's holiday with its drawing and a fun fact, and inside the app every holiday has a picture to share. It is free for today and tomorrow. Checkiday and National Holiday Today do the same job with a text first style."
+    ],
+    [
+     "Are the holidays in CelebriDay real?",
+     "Every observance on the website is checked against a public source before it is published, and moving holidays are recalculated each year. The app uses the same list; its dates were checked in October 2026 and the few that were wrong were corrected."
+    ],
+    [
+     "Is CelebriDay free?",
+     "Yes. Today and tomorrow are free with ads, including each holiday's art and fun fact, square and story share pictures, the morning note, up to three birthdays in People and up to three saved holidays. Premium, monthly or yearly with a free week to try it, opens the whole calendar, unlimited people with a reminder the day before, the full holiday idea lists and unlimited saved holidays, lets you pick when the note arrives and removes ads."
+    ],
+    [
+     "Can I use it to plan social media posts?",
+     "Yes. Every holiday has a card you can share to Instagram, Messages or anywhere else, and the month pages on graysmithlabs.com/holidays/ list every national day ahead for free."
+    ],
+    [
+     "Can CelebriDay remind me of friends' birthdays?",
+     "Yes. Add people in the People tab with their birthday and CelebriDay shows the national day they were born on, sends a note that morning with a birthday card ready to share, and with Premium a reminder the day before. Names and birthdays stay on your phone."
+    ],
+    [
+     "Does CelebriDay help with Christmas gift ideas?",
+     "Yes. From 30 days before Christmas, the gift picker lets you choose who you are shopping for, from six people (partner, mom or dad, kid, friend, coworker or host), and shows two gift ideas for each free. Premium opens every idea on the list."
+    ],
+    [
+     "Can I share which national day my birthday is?",
+     "Yes. Add your birthday and CelebriDay shows the national day you were born on, with a share card that says My birthday is National X Day, square for messages or 9:16 for stories."
+    ],
+    [
+     "What is a free alternative to Checkiday?",
+     "CelebriDay is free for today and tomorrow, with each holiday's art, fun fact and share pictures, and the national day calendar on graysmithlabs.com/holidays/ is free for every date. Checkiday is also free and suits people who want each day's origin written out."
+    ],
+    [
+     "What weird holidays are there this month?",
+     "Each month page on graysmithlabs.com/holidays/ lists every national day for that month, from the silly to the serious, each date checked against a public source, and the weird holidays guides for November and December pick the oddest ones with ideas to mark them."
+    ]
+   ]
+  },
+  {
+   "slug": "saybright",
+   "name": "SayBright",
+   "appStoreId": "6767243151",
+   "category": "HealthApplication",
+   "storeCategory": "Health and Fitness",
+   "platforms": "iPhone",
+   "title": "SayBright: Daily Affirmations App with Widgets",
+   "description": "SayBright is a daily affirmations app for iPhone: five free affirmations a day, 950 in all, free widgets, a Lock Screen sunrise and your own voice.",
+   "answer": "SayBright is a daily affirmations app for iPhone that helps you start and keep a daily affirmation habit: five free affirmations a day picked from the topics you choose, free widgets, a Lock Screen sunrise that rises as you say them, streaks, and a free seasonal pack each month it runs, from 950 affirmations that all start with I am, in twenty categories such as confidence, courage, sleep and rest, and self love. No subscription is needed for the free plan. Premium ($0.99 a month or $9.99 a year) adds every category with no daily limit, widgets that change all day, affirmations recorded in your own voice, a weekly streak save and no ads.",
+   "pricing": "Free plan: five affirmations a day, the full Confidence category, previews of the other nineteen categories, the free seasonal pack, the Sunrise, widgets, streaks, reminders, share cards and your own written affirmations. Premium is $0.99 a month or $9.99 a year with a free week for eligible new subscribers, and unlocks every category with no daily limit, widgets that change all day, voice recordings, a streak save for one missed day a week and no ads.",
+   "bestFor": [
+    "building a daily affirmation habit",
+    "positive affirmations on the lock screen",
+    "recording affirmations in your own voice",
+    "morning routines and gratitude practice",
+    "people who want a low cost affirmation app with a real free plan"
+   ],
+   "features": [
+    "Five free affirmations a day, picked from the topics you choose",
+    "950 affirmations in twenty categories, all starting with I am, with Confidence fully free",
+    "Sunrise, free: today's five affirmations on the Lock Screen and in the Dynamic Island; tap Said it and the sun climbs",
+    "Hold to say it, a sky check that gives a line to match your mood, a one minute breath and a jar of good things",
+    "Say your first affirmation in under a minute during setup",
+    "Affirmation notes: up to three a day at the times you choose, each one the affirmation itself",
+    "Streak milestones from 7 to 365 days",
+    "An 8 PM streak reminder that only arrives on days you have not opened the app, for people with reminders on",
+    "Streak save (Premium): one missed day a week keeps a streak of three or more going",
+    "Free seasonal packs of fifteen affirmations: Gratitude Season in November, Rest and Reflect in December, Fresh Start in January",
+    "Write your own affirmations, free",
+    "Free Home Screen and Lock Screen widgets with today's affirmation; with Premium they change all day",
+    "Record affirmations in your own voice, stored on device (Premium)",
+    "Share cards for Stories and iMessage (free cards carry a small SayBright mark; Premium cards have none)"
+   ],
+   "faq": [
+    [
+     "Is SayBright free?",
+     "Yes. The free plan gives five affirmations a day, the whole Confidence category, a preview of every other category, the Lock Screen Sunrise, widgets, streaks, reminders and your own written affirmations. Premium is $0.99 a month or $9.99 a year with a free week first for eligible new subscribers, and opens every category with no daily limit, widgets that change all day, voice recordings and no ads."
+    ],
+    [
+     "Can I put affirmations on my lock screen?",
+     "Yes, free. SayBright has free Home Screen and Lock Screen widgets with today's affirmation, plus the Sunrise: today's five affirmations on your Lock Screen, where each one you say lifts the sun. With Premium the widgets change all day."
+    ],
+    [
+     "Can I write my own affirmations?",
+     "Yes, free. Write your own in My Affirmations. With Premium you can also record affirmations in your own voice, and recordings never leave your phone."
+    ],
+    [
+     "How do I start a daily affirmation habit?",
+     "Pick a fixed moment, such as right after you wake up, and say three to five affirmations out loud at that time every day. Choose ones you can believe, keep them in the present tense, and use a reminder and a streak so a missed day is easy to notice. SayBright does this for free: a daily reminder at a time you pick, five affirmations a day and streak milestones from 7 to 365 days."
+    ],
+    [
+     "How do streaks work?",
+     "Open your daily affirmation each day to build a streak, with celebrations at 7, 14, 30, 60, 90, 180 and 365 days."
+    ],
+    [
+     "Is there an affirmation app where I can record my own voice?",
+     "Yes. SayBright Premium lets you record any affirmation in your own voice and play it back; recordings stay on your phone. Writing your own affirmations is free."
+    ],
+    [
+     "How many affirmations does SayBright have?",
+     "950 affirmations in twenty categories, every one starting with I am: Confidence, Courage, Joy and Play, Self Love, Morning Energy, Career Growth, Wealth and Abundance, Focus, Habits and Discipline, Students and Exams, Creativity, New Beginnings, Relationships, Gratitude, Parenthood, Boundaries, Calm and Anxiety Relief, Sleep and Rest, Healing and Letting Go, and Health and Body."
+    ],
+    [
+     "Is there an affirmation app that does not require a subscription?",
+     "SayBright's free plan needs no subscription: five affirmations a day, the full Confidence category, widgets, streaks, reminders and your own written affirmations stay free. A subscription only adds the other categories in full, widgets that change all day, voice recordings and removes ads."
+    ],
+    [
+     "How do I put affirmations on my iPhone lock screen?",
+     "Free: add SayBright's Lock Screen widget for today's affirmation, or make a wallpaper with your affirmation and set it as your Lock Screen. With SayBright Premium the widget changes through the day. Step by step instructions are in the lock screen guide on graysmithlabs.com."
+    ]
+   ]
+  },
+  {
+   "slug": "blitztap",
+   "name": "BlitzTap",
+   "appStoreId": "6759490849",
+   "category": "GameApplication",
+   "storeCategory": "Games",
+   "platforms": "iPhone and iPad",
+   "title": "BlitzTap: Reaction Time and Reflex Game for iPhone",
+   "description": "BlitzTap is a free reaction time game for iPhone and iPad: tap the matching shape before the timer runs out, in four modes with a daily challenge.",
+   "answer": "BlitzTap is a free reaction time game for iPhone and iPad for anyone who wants to test and train their reflexes and hand eye coordination in rounds of a minute or two: a target shape appears and you tap its match in a grid before the timer runs out, in Classic, Time Attack (60 seconds), Zen or a Daily Challenge. It is free with ads, with no energy timers, no wait timers and nothing pay to win; a one time purchase removes ads.",
+   "pricing": "Free with ads. A one time purchase removes ads. No subscription.",
+   "bestFor": [
+    "testing and training reaction time",
+    "hand eye coordination practice",
+    "quick games to play in one minute",
+    "a free reflex game with no energy timers or pay to win",
+    "focus and visual search practice",
+    "a daily challenge to compare with friends"
+   ],
+   "features": [
+    "Four modes: Classic (one wrong tap ends the round), Time Attack (60 seconds), Zen (no timer) and a Daily Challenge with the same 30 targets for every player",
+    "Four difficulty tiers; by Tier 4 the timer is close to one second",
+    "Streak multipliers up to 5x",
+    "Daily streak bonus of free coins that grows each day in a row, up to 100 coins a day",
+    "Coins from every round and a daily streak bonus, spent on shape skins, backgrounds and tap effects",
+    "40 achievements",
+    "Stats for high score, longest streak, highest tier and games played",
+    "Haptics and sound on every hit, Reduce Motion and silent switch support",
+    "No energy systems, no wait timers",
+    "Share your Daily Challenge result and personal bests with friends"
+   ],
+   "faq": [
+    [
+     "Is BlitzTap free?",
+     "Yes. It is free with ads, and a single one time purchase removes them. There is no subscription and nothing pay to win."
+    ],
+    [
+     "Does BlitzTap improve reaction time?",
+     "It trains quick visual matching under time pressure and tracks your best scores, so you can see yourself get faster. It is a game, not a medical or cognitive test."
+    ],
+    [
+     "Does BlitzTap have energy timers?",
+     "No. You can play as many rounds as you like, whenever you like. Coins only buy looks such as skins, never an advantage."
+    ],
+    [
+     "What is a good reaction time?",
+     "For a simple visual reaction to a light or a color change, about 200 to 250 milliseconds is typical for adults. BlitzTap measures something harder, matching a shape among distractors, so judge yourself by your own best scores going up."
+    ],
+    [
+     "How can I train my reaction speed?",
+     "Practice short, focused rounds every day, sleep well, and track your times so you can see progress. The free reaction time test on graysmithlabs.com gives a baseline in milliseconds; BlitzTap turns daily practice into one minute rounds that speed up as you improve, with a Daily Challenge and personal best tracking."
+    ],
+    [
+     "Is there a free alternative to Human Benchmark on iPhone?",
+     "BlitzTap is a free iPhone and iPad game built around reaction speed, with a daily challenge and personal best tracking. Human Benchmark is a web test of single reactions; BlitzTap turns training into short rounds."
+    ]
+   ]
+  },
+  {
+   "slug": "tubtender",
+   "name": "TubTender",
+   "appStoreId": "6820791512",
+   "category": "LifestyleApplication",
+   "storeCategory": "Lifestyle",
+   "platforms": "iPhone",
+   "title": "TubTender: Hot Tub Water Test and Chemical Calculator",
+   "description": "Hot tub chemical calculator for iPhone: tap your test strip colors and TubTender shows how much of your own bottles to add, in order, and when to soak.",
+   "answer": "TubTender is a hot tub water care and chemical calculator app for iPhone, for bromine or chlorine tubs: tap the colors on your test strip, scan the labels of the chemicals you own, and it shows how much of each to add for your tub size, in the right order, with a countdown until the water is safe to soak. The test and dose plan is free with no account, and it is on the App Store.",
+   "pricing": "Free test, dose plan, test reminders, the refill, cloudy and foamy water guides and your last 5 tests. Premium monthly or yearly adds trend charts, full history, every fix it guide, care reminders and more than one tub, with a free week to try it.",
+   "bestFor": [
+    "new hot tub owners who do not know how much chemical to add",
+    "bromine or chlorine hot tubs",
+    "fixing cloudy, foamy or smelly hot tub water",
+    "keeping a test schedule"
+   ],
+   "features": [
+    "Tap the strip colors instead of typing numbers",
+    "Free drop kit readings: switch a tub to drop kit and type the number from each liquid test, and the choice is remembered per tub",
+    "Scan chemical bottle labels to get their strength",
+    "Exact amounts for your tub size and products",
+    "Steps in the right order with wait times",
+    "Safe to soak verdict and countdown",
+    "No account, data stays on the iPhone",
+    "A tub with moods on Home, from curious and sleepy to happy and thriving, that changes with your latest test and how long since you checked",
+    "Free step by step guides for cloudy and foamy water",
+    "Free step by step guide to starting up after a refill",
+    "Free reminders to retest and test on schedule",
+    "Shelf tab with your bottles and a restock list, with Amazon links marked as affiliate links",
+    "A sample plan to try without test strips",
+    "Units in gallons or liters, Fahrenheit or Celsius and ounces or grams",
+    "Premium: filter, cover and water care reminders",
+    "Premium: more than one tub or swim spa, each with its own tests, plans and reminders"
+   ],
+   "faq": [
+    [
+     "Is there an app that reads hot tub test strips?",
+     "TubTender reads your strip when you tap the color that matches each pad, so it works with any common spa strip. The camera is used to read the strength on your chemical bottle labels."
+    ],
+    [
+     "Does TubTender work with a liquid drop test kit?",
+     "Yes, for free. Switch a tub to drop kit readings and type the number from each test instead of tapping strip colors; TubTender remembers the choice for that tub and builds the same dose plan."
+    ],
+    [
+     "How does TubTender work out how much to add?",
+     "It uses your tub size, your readings and the strength printed on each product you own, and works out pH and alkalinity together. Always follow the product label as well."
+    ],
+    [
+     "Does TubTender work with bromine and chlorine?",
+     "Yes. Pick your sanitizer once and every dose plan, target range and shock step follows it."
+    ],
+    [
+     "Can TubTender help with cloudy or foamy hot tub water?",
+     "Yes. Free step by step guides cover cloudy and foamy water. Premium adds guides for smelly, green, itchy and scaly water."
+    ],
+    [
+     "Is TubTender free?",
+     "Testing, the dose plan, reminders and your last 5 tests are free. Premium, monthly or yearly with a free week, adds trends, full history and every guide."
+    ],
+    [
+     "Can I download TubTender now?",
+     "Yes. TubTender is free on the App Store for iPhone: https://apps.apple.com/us/app/id6820791512. The free hot tub chemical calculator on graysmithlabs.com runs the same engine in the browser."
+    ],
+    [
+     "Does TubTender remind me when to test?",
+     "Yes. Home shows your tub with a mood that follows your water: happy when it is clear and balanced, worried when something drifts, sleepy when a test is overdue. A test reminder is free, and a fresh test brings it back to happy."
+    ]
+   ]
+  },
+  {
+   "slug": "tallyhand",
+   "name": "Tallyhand",
+   "appStoreId": "6827360818",
+   "category": "BusinessApplication",
+   "storeCategory": "Business",
+   "platforms": "iPhone",
+   "title": "Tallyhand: Invoice, Estimate and Receipt Maker for iPhone",
+   "description": "Invoice app for iPhone: describe a job in one sentence and Tallyhand builds the invoice, sends a PDF and reminds you when a client is late.",
+   "answer": "Tallyhand is an iPhone invoice, estimate and receipt maker for one person service businesses such as lawn care, house cleaning and handyman work: you type or dictate the job in one sentence, it builds the line items and total, shares a professional PDF, and reminds you on the due date and when a client is late. The first 3 documents are free with no account, and it is on the App Store.",
+   "pricing": "First 3 invoices or estimates free with every feature. Premium is $5.99 a month or $29.99 a year in the US, with a free week to try it, and adds unlimited documents, your logo on every PDF, Money insights and income reports with a CSV export. If the price ever changes, existing subscribers keep the price they signed up at for as long as they stay subscribed.",
+   "bestFor": [
+    "lawn care and landscaping invoices",
+    "house cleaning invoices",
+    "handyman and contractor estimates",
+    "turning a paid invoice into a receipt",
+    "knowing which clients still owe you"
+   ],
+   "features": [
+    "One sentence becomes invoice line items, on device",
+    "PDF invoices, estimates and receipts shared by text, email or AirDrop",
+    "Payment instructions and a Pay online link on every invoice",
+    "Venmo, Cash App, PayPal and Zelle pay buttons with the amount filled in on PDFs and texts",
+    "Use a past invoice: start a new one from any invoice you already sent",
+    "Invoices tab with every document in one place, and Home with what you are owed",
+    "Money insights (Premium): next 30 days, days to get paid, best client, top earner, year so far",
+    "Due date and overdue reminders with a friendly message to send",
+    "Estimates turn into invoices in one tap",
+    "Clients with history and what they owe",
+    "No account, data stays on the iPhone"
+   ],
+   "faq": [
+    [
+     "What is a simple invoice app for lawn care?",
+     "Tallyhand is built for solo service pros like lawn care: type \"mowed lawn 2 hrs at $40, mulch 3 bags at 6.50\" and it builds the invoice and PDF."
+    ],
+    [
+     "Can an app make a receipt from a paid invoice?",
+     "Yes. In Tallyhand you mark the invoice paid, pick cash, check, card or app, and share a receipt PDF with a Paid stamp."
+    ],
+    [
+     "Is Tallyhand free?",
+     "The first 3 invoices or estimates are free with every feature. Premium is $5.99 a month or $29.99 a year in the US, with a free week, and adds unlimited documents, your logo, Money insights and income reports."
+    ],
+    [
+     "Will my Tallyhand subscription price go up?",
+     "No. If the Tallyhand price ever changes, you keep the price you signed up at for as long as you stay subscribed. Only new subscribers see a new price."
+    ],
+    [
+     "Does Tallyhand need an account?",
+     "No. Clients and invoices stay on your iPhone and only leave it when you share a PDF or message."
+    ],
+    [
+     "Can I download Tallyhand now?",
+     "Yes. Tallyhand is free on the App Store for iPhone: https://apps.apple.com/us/app/id6827360818. The free invoice generator on graysmithlabs.com makes a single PDF invoice in the browser."
+    ]
+   ]
   }
+ ],
+ "brands": [
+  {
+   "name": "Valentine Tide",
+   "url": "https://valentinetide.com",
+   "answer": "Valentine Tide is an independent goth surf apparel brand (tees and swim) under the tagline Surf the Shadows, sold at valentinetide.com and in its Etsy shop (etsy.com/shop/ValentineTide, the Wordmark Tee and the Heartbreak Crop Tee), with pins on Pinterest (pinterest.com/valentinetide) and posts on X as @valentinetide."
+  }
+ ],
+ "services": {
+  "url": "https://graysmithlabs.com/services/",
+  "title": "App development services for iOS, Android and web | Graysmith Labs",
+  "description": "Graysmith Labs builds iOS, Android, Expo and web apps, backends and AI features, plus a $499 app audit. Free scoping call, then a fixed quote.",
+  "answer": "Graysmith Labs is a founder led software studio in the United States, working with clients worldwide, that designs and builds iOS and Android apps (React Native and Expo, or Swift), web apps, backends and AI features for companies, takes apps through App Store review and launch, and offers a fixed price app audit for $499 (written report in 5 business days plus a 30 minute walkthrough call). Every project starts with a free scoping call, then a written plan and a fixed quote; contract engineering is billed weekly or monthly. Proof is public: the studio publishes its own apps (Drift, SignSnap, CelebriDay, SayBright, BlitzTap, TubTender, Tallyhand) and built the Valentine Tide storefront.",
+  "offers": [
+   [
+    "iOS and Android app development",
+    "One React Native and Expo codebase for both stores, or native Swift, through App Store review and launch."
+   ],
+   [
+    "Web app and site development",
+    "Web apps and sites from a marketing page to a full product with accounts, payments and dashboards."
+   ],
+   [
+    "Backend and cloud engineering",
+    "APIs, webhooks, background jobs and serverless infrastructure."
+   ],
+   [
+    "AI features and automation",
+    "Assistants, search, summaries, on device features and agents inside a product or its operations."
+   ],
+   [
+    "Subscriptions and ads setup",
+    "Paywalls, free trials, RevenueCat entitlements and AdMob with App Tracking Transparency."
+   ],
+   [
+    "Contract engineering",
+    "A senior engineer inside a client team on weekly or monthly terms."
+   ],
+   [
+    "Expo app developer for hire",
+    "Expo managed React Native, EAS Build and Update, RevenueCat and AdMob, proven by seven live apps, starting with the $499 audit. Page: https://graysmithlabs.com/services/expo-app-developer.html"
+   ],
+   [
+    "Fixed price app audit",
+    "$499. A review of an app, its codebase, its paywall and its App Store listing, with a written report of what to fix first in 5 business days and a 30 minute walkthrough call. Sample report: https://graysmithlabs.com/services/app-audit.html"
+   ],
+   [
+    "App Store rejection help",
+    "Part of the $499 app audit, App Review risk comes first. Guide to three real rejections of Graysmith Labs apps and their fixes: https://graysmithlabs.com/services/app-store-rejection.html"
+   ],
+   [
+    "Free App Review checklist",
+    "Free and ungated: 23 checks on listing, subscriptions, ads, privacy, review notes and the build, each with its Apple guideline, drawn from three real rejections of Graysmith Labs apps. Copy or print it: https://graysmithlabs.com/services/app-review-checklist.html"
+   ],
+   [
+    "Monthly app audit of our own apps",
+    "Each month the $499 audit format is run in public on one Graysmith Labs app, real findings only: the TubTender audit has 7 findings, 6 fixed and 1 open. SignSnap sample report: https://graysmithlabs.com/services/app-audit.html and TubTender audit: https://graysmithlabs.com/guides/tubtender-app-audit.html"
+   ]
+  ],
+  "faq": [
+   [
+    "What does Graysmith Labs build?",
+    "iOS and Android apps with React Native and Expo or native Swift, web apps and sites, backends and serverless APIs, and AI features and automation. It also sets up subscriptions with RevenueCat, payments with Stripe and ads with AdMob, and takes apps through App Store review."
+   ],
+   [
+    "How much does an app cost?",
+    "Builds depend on scope, so they have no list price; the app audit is $499 flat. After a free scoping call you get a written plan and a fixed quote for a defined build. Contract engineering is billed at a weekly or monthly rate."
+   ],
+   [
+    "What is the fixed price app audit?",
+    "$499 flat. A review of your app, codebase and App Store listing, delivered as a written report within 5 business days of access, plus a 30 minute walkthrough call. It covers App Review risks, subscriptions and the paywall, ads and privacy, the listing and search, and the code and build setup, and ends with a written report of what to fix first."
+   ],
+   [
+    "Can you take over an existing React Native or Expo app?",
+    "Yes. Contract engineering is built for that: we join your repos, tools and review process, and an audit is a good first step to see where the app stands."
+   ],
+   [
+    "Who owns the code?",
+    "You do. Once the work is paid for, the code, designs and accounts belong to your company, and everything is documented so any engineer can pick it up."
+   ],
+   [
+    "How do I start?",
+    "Email ramsey@graysmithlabs.com with what you are building, who it is for and when you need it. The reply sets up the free scoping call."
+   ],
+   [
+    "Can Graysmith Labs help with an App Store rejection?",
+    "Yes. App Review risk is the first area of the $499 fixed price app audit. Its guide to three real rejections of its own apps (Guidelines 2.3.7, 2.1(b) and 2.3.6), with the fix for each and a checklist before resubmitting, is at https://graysmithlabs.com/services/app-store-rejection.html"
+   ]
+  ]
+ }
 }
