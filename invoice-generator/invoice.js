@@ -9,11 +9,17 @@
 // The receipt generator (/receipt-generator/) sets window.IG_DOC = { kind: 'receipt' }:
 // Paid on in place of Date, no due date, Received from, the payment method in the
 // header, Amount paid with a zero balance line and a PAID stamp on the sheet.
+// The work order generator (/work-order-generator/) sets window.IG_DOC = { kind: 'workorder' }:
+// Scheduled in place of Due, Customer in place of Bill to, Job site and instructions in
+// place of How to pay, and a sign off block for the customer and the technician.
 (function () {
   var KIND = (window.IG_DOC && window.IG_DOC.kind) || 'invoice';
   var EST = KIND === 'estimate';
   var RCPT = KIND === 'receipt';
-  var L = RCPT
+  var WO = KIND === 'workorder';
+  var L = WO
+    ? { key: 'gl-workorder-v1', title: 'Work Order', num: 'Work order number', first: 'WO-0001', due: 'Scheduled', dueNone: 'To be scheduled', to: 'Customer', total: 'Total', pay: 'Job site and instructions', fresh: 'New work order started. Your business details were kept.', credit: 'Made with the free work order generator at graysmithlabs.com', days: 1 }
+    : RCPT
     ? { key: 'gl-receipt-v1', title: 'Receipt', num: 'Receipt number', first: 'RCPT-0001', date: 'Paid on', due: '', dueNone: '', to: 'Received from', total: 'Amount paid', pay: 'Paid by', fresh: 'New receipt started. Your business details were kept.', credit: 'Made with the free receipt generator at graysmithlabs.com', days: 0 }
     : EST
     ? { key: 'gl-estimate-v1', title: 'Estimate', num: 'Estimate number', first: 'EST-0001', due: 'Valid until', dueNone: 'On request', to: 'Prepared for', total: 'Estimated total', pay: 'Terms', fresh: 'New estimate started. Your business details were kept.', credit: 'Made with the free estimate generator at graysmithlabs.com', days: 30 }
@@ -148,6 +154,7 @@
       (RCPT ? '<p class="inv-stamp" aria-hidden="true">Paid</p>' : '') +
       (state.pay && !RCPT ? '<div class="inv-block"><p class="inv-h">' + L.pay + '</p>' + esc(state.pay) + '</div>' : '') +
       (state.notes ? '<div class="inv-block"><p class="inv-h">Notes</p>' + esc(state.notes) + '</div>' : '') +
+      (WO ? '<div class="inv-sign"><div><span></span><p class="inv-h">Work approved by customer, date</p></div><div><span></span><p class="inv-h">Work completed by, date</p></div></div>' : '') +
       '<p class="inv-credit">' + esc(L.credit) + '</p>';
   }
 
