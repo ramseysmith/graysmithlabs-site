@@ -144,12 +144,12 @@
     {
       "slug": "holiday-apps",
       "app": "celebriday",
-      "title": "National Day and Holiday Apps Compared (2026)",
-      "description": "Apps to see what national day it is today: CelebriDay, Checkiday, National Holiday Today, National Day Calendar and Apple Calendar.",
-      "h1": "National day and holiday apps, compared",
+      "title": "Apps That Tell You What Holiday It Is Today (2026)",
+      "description": "Is there an app that tells you what holiday it is every day? Yes: CelebriDay, Checkiday, National Holiday Today and more, compared.",
+      "h1": "Is there an app that tells you what holiday it is every day?",
       "topic": "Holidays",
-      "answer": "Pick CelebriDay for drawings and cards to share, Checkiday for sourced write ups, National Holiday Today for a widget and the largest following, and Apple Calendar if you only need public holidays.",
-      "updated": "2026-11-25",
+      "answer": "Yes. CelebriDay, Checkiday, National Holiday Today and National Day: Calendar 2026 each tell you what holiday it is every day on iPhone, and a free calendar feed can put every national day in the calendar you already use. Pick CelebriDay for drawings and cards to share, Checkiday for sourced write ups, National Holiday Today for a widget and the largest following, and Apple Calendar if you only need public holidays.",
+      "updated": "2026-12-02",
       "how": [
         "<strong>Every day covered.</strong> Hundreds of real observances, from National Pizza Day to World Emoji Day, with dates you can trust.",
         "<strong>Something to share.</strong> Most people look up the day to post it, tell a coworker or plan a theme.",
@@ -254,6 +254,14 @@
         [
           "What national day is my birthday?",
           "CelebriDay's People tab shows the national day you were born on, and the one for each friend or family member you add."
+        ],
+        [
+          "Is there an app that tells you what holiday it is every day?",
+          "Yes. CelebriDay names the day's holiday in a note each morning, with a drawing and a fun fact, and Checkiday and National Holiday Today also show each day's observances. Without an app, the free <a href=\"../holidays/\">what day is it today page</a> lists every verified observance for today."
+        ],
+        [
+          "What is a free alternative to Checkiday?",
+          "Checkiday is free itself. If you want a picture of the day to share rather than a write up, CelebriDay is free for today and tomorrow, art, fun facts and share pictures included, and our <a href=\"../holidays/\">national day calendar</a> lists every day by month at no cost."
         ],
         [
           "Does the iPhone Calendar show national days?",
