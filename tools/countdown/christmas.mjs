@@ -208,7 +208,7 @@ ${datesHtml}
         <h2>Get the countdown on your iPhone</h2>
         <p>CelebriDay counts down to Christmas in its Coming up tab, opens Christmas Eve and Christmas Day on their own snowy scene, and names the national day each morning, with a fun fact and a card to share for every one of its 700 plus holidays. Today and tomorrow are free.</p>
         <div class="btn-row">
-          <a class="btn" href="https://apps.apple.com/us/app/id6760971240" rel="noopener">Download on the App Store</a>
+          <a class="btn" href="https://apps.apple.com/us/app/id6760971240?ppid=980650de-fcd5-41f8-92f9-bac0769ed86e" rel="noopener">Download on the App Store</a>
           <a class="btn ghost" href="../apps/celebriday.html">About CelebriDay</a>
         </div>
       </div>
