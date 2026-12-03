@@ -2609,7 +2609,7 @@
         {
           "h2": "Never miss one",
           "paras": [
-            "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/december.html\">December</a> and <a href=\"../holidays/january.html\">January</a>. Last month's guide is <a href=\"weird-holidays-november.html\">weird holidays in November</a>.",
+            "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/december.html\">December</a> and <a href=\"../holidays/january.html\">January</a>. Last month's guide is <a href=\"weird-holidays-november.html\">weird holidays in November</a>, and next month's is <a href=\"weird-holidays-january.html\">weird holidays in January</a>.",
             "On iPhone, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free."
           ]
         }
@@ -2626,6 +2626,164 @@
         [
           "When is Hanukkah in 2026?",
           "Hanukkah 2026 begins at sundown on Friday, December 4, and ends at sundown on Saturday, December 12."
+        ],
+        [
+          "Is there an app that tells you what holiday it is every day?",
+          "Yes. CelebriDay for iPhone and iPad names today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
+        ]
+      ]
+    },
+    {
+      "slug": "weird-holidays-january",
+      "art": "january",
+      "app": "celebriday",
+      "title": "Weird Holidays in January 2027, With Dates",
+      "description": "Weird and fun holidays in January 2027, from Festival of Sleep Day to Answer Your Cat's Questions Day, with each date checked and ideas for the office.",
+      "h1": "Weird holidays in January 2027",
+      "answer": "The weirdest holidays in January 2027 include Festival of Sleep Day (Sunday, January 3), Step in a Puddle and Splash Your Friends Day (January 11), National Rubber Ducky Day (January 13), National Nothing Day (January 16), Answer Your Cat's Questions Day (January 22), Opposite Day (January 25) and Backwards Day (January 31). Every date on this page was checked against a public source; the full day by day list is on the <a href=\"../holidays/january.html\">January holidays page</a>.",
+      "updated": "2026-12-02",
+      "sections": [
+        {
+          "h2": "The weirdest days, in order",
+          "table": {
+            "head": [
+              "Day",
+              "Date",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "First Foot Day",
+                "Friday, January 1",
+                "The first visitor through the door after midnight sets the luck for the year."
+              ],
+              [
+                "Festival of Sleep Day",
+                "Sunday, January 3",
+                "A lie in, officially approved."
+              ],
+              [
+                "Bean Day",
+                "Wednesday, January 6",
+                "Chili for lunch, or a jar of jelly beans to guess."
+              ],
+              [
+                "Old Rock Day",
+                "Thursday, January 7",
+                "Bring the oldest thing on your desk."
+              ],
+              [
+                "Earth Rotation Day",
+                "Friday, January 8",
+                "The day in 1851 Foucault showed the planet spins."
+              ],
+              [
+                "Static Electricity Day",
+                "Saturday, January 9",
+                "Balloons and sweaters; peak season for shocks."
+              ],
+              [
+                "Step in a Puddle and Splash Your Friends Day",
+                "Monday, January 11",
+                "Rain boots required. Friends may disagree."
+              ],
+              [
+                "Work Harder Day",
+                "Tuesday, January 12",
+                "Pairs badly with the day before."
+              ],
+              [
+                "National Rubber Ducky Day",
+                "Wednesday, January 13",
+                "A duck on every desk, or a rubber duck debugging session."
+              ],
+              [
+                "National Nothing Day",
+                "Saturday, January 16",
+                "Celebrate by doing nothing at all."
+              ],
+              [
+                "Thesaurus Day",
+                "Monday, January 18",
+                "Say it differently. Express it otherwise. Phrase it anew."
+              ],
+              [
+                "Tin Can Day",
+                "Tuesday, January 19",
+                "Marks the 1825 patent for food in tin cans."
+              ],
+              [
+                "Penguin Awareness Day",
+                "Wednesday, January 20",
+                "Penguin documentaries at lunch."
+              ],
+              [
+                "Squirrel Appreciation Day",
+                "Thursday, January 21",
+                "Leave out a few nuts."
+              ],
+              [
+                "Answer Your Cat's Questions Day",
+                "Friday, January 22",
+                "Spend a minute listening to what your cat has been asking."
+              ],
+              [
+                "National Inane Answering Message Day",
+                "Saturday, January 30",
+                "Time to rerecord that voicemail greeting."
+              ],
+              [
+                "Backwards Day",
+                "Sunday, January 31",
+                "Shirt on backwards, dessert first."
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Fun January national days to celebrate at work",
+          "intro": "January is a quiet month after the holidays, so a small treat or a five minute game goes a long way.",
+          "list": [
+            "<b>Trivia Day</b>, Monday, January 4. A ten question quiz to open the first full week back.",
+            "<b>National Hugging Day</b>, Thursday, January 21. Ask first; a high five counts.",
+            "<b>National Compliment Day</b>, Sunday, January 24. On a Sunday this year, so pass the compliments around on Friday the 22nd.",
+            "<b>Opposite Day</b>, Monday, January 25. Meeting starts with the last agenda item.",
+            "<b>Chocolate Cake Day</b>, Wednesday, January 27. Cake for everyone with a January birthday.",
+            "<b>National Puzzle Day</b>, Friday, January 29. A jigsaw on a spare table, open to everyone all day."
+          ]
+        },
+        {
+          "h2": "The big January dates",
+          "list": [
+            "New Year's Day, Friday, January 1.",
+            "Twelfth Night, Tuesday, January 5, and Epiphany, Wednesday, January 6.",
+            "Orthodox Christmas, Thursday, January 7.",
+            "Martin Luther King Jr. Day, Monday, January 18 (the third Monday of January).",
+            "Burns Night, Monday, January 25.",
+            "Australia Day, Tuesday, January 26.",
+            "Holocaust Remembrance Day, Wednesday, January 27."
+          ]
+        },
+        {
+          "h2": "Never miss one",
+          "paras": [
+            "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/january.html\">January</a>. Last month's guide is <a href=\"weird-holidays-december.html\">weird holidays in December</a>.",
+            "On iPhone, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "What weird holidays are in January?",
+          "Weird January holidays include Festival of Sleep Day (January 3), Step in a Puddle and Splash Your Friends Day (January 11), National Rubber Ducky Day (January 13), National Nothing Day (January 16), Answer Your Cat's Questions Day (January 22), Opposite Day (January 25) and Backwards Day (January 31)."
+        ],
+        [
+          "What national days in January can we celebrate at work?",
+          "Easy ones are Trivia Day (Monday, January 4), National Hugging Day (January 21), Chocolate Cake Day (January 27) and National Puzzle Day (Friday, January 29)."
+        ],
+        [
+          "When is Martin Luther King Jr. Day in 2027?",
+          "Martin Luther King Jr. Day 2027 is Monday, January 18, the third Monday of January."
         ],
         [
           "Is there an app that tells you what holiday it is every day?",
