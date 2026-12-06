@@ -404,13 +404,14 @@
       "platforms": "iPhone",
       "title": "Tallyhand: Invoice, Estimate and Receipt Maker for iPhone",
       "description": "Invoice app for iPhone: describe a job in one sentence and Tallyhand builds the invoice, sends a PDF and reminds you when a client is late.",
-      "answer": "Tallyhand is an iPhone invoice, estimate and receipt maker for one person service businesses such as lawn care, house cleaning and handyman work: you type or dictate the job in one sentence, it builds the line items and total, shares a professional PDF, and reminds you on the due date and when a client is late. The first 3 documents are free with no account, and it is on the App Store.",
-      "pricing": "First 3 invoices or estimates free with every feature. Premium is $5.99 a month or $29.99 a year in the US, with a free week to try it, and adds unlimited documents, your logo on every PDF, Money insights and income reports with a CSV export. If the price ever changes, existing subscribers keep the price they signed up at for as long as they stay subscribed.",
+      "answer": "Tallyhand is an iPhone invoice, estimate and receipt maker for one person service businesses such as lawn care, house cleaning and handyman work: you type or dictate the job in one sentence, it builds the line items and total, shares a professional PDF, and reminds you on the due date and when a client is late. It also makes work orders with a scheduled day, a checklist and photos, which the customer signs on the iPhone and which turn into an invoice in one tap. The first 3 documents are free with no account, and it is on the App Store.",
+      "pricing": "First 3 invoices, estimates or work orders free with every feature. Premium is $5.99 a month or $29.99 a year in the US, with a free week to try it, and adds unlimited documents, your logo on every PDF, Money insights and income reports with a CSV export. If the price ever changes, existing subscribers keep the price they signed up at for as long as they stay subscribed.",
       "bestFor": [
         "lawn care and landscaping invoices",
         "house cleaning invoices",
         "handyman and contractor estimates",
         "turning a paid invoice into a receipt",
+        "work orders the customer signs on the phone",
         "knowing which clients still owe you"
       ],
       "features": [
@@ -423,6 +424,7 @@
         "Money insights (Premium): next 30 days, days to get paid, best client, top earner, year so far",
         "Due date and overdue reminders with a friendly message to send",
         "Estimates turn into invoices in one tap",
+        "Work orders: a scheduled day, a checklist, photos from the library and the customer's signature on the iPhone, with an optional completion signature, shared as a PDF and turned into an invoice in one tap",
         "Clients with history and what they owe",
         "No account, data stays on the iPhone"
       ],
@@ -437,7 +439,11 @@
         ],
         [
           "Is Tallyhand free?",
-          "The first 3 invoices or estimates are free with every feature. Premium is $5.99 a month or $29.99 a year in the US, with a free week, and adds unlimited documents, your logo, Money insights and income reports."
+          "The first 3 invoices, estimates or work orders are free with every feature. Premium is $5.99 a month or $29.99 a year in the US, with a free week, and adds unlimited documents, your logo, Money insights and income reports."
+        ],
+        [
+          "Can Tallyhand make a work order?",
+          "Yes. Tallyhand 1.4 makes work orders: set the job and the day, add a checklist and photos, and have the customer sign on your iPhone before you start, and again when the job is done if you like. Share it as a PDF, then turn it into an invoice in one tap. A work order counts as one of the 3 free documents."
         ],
         [
           "Will my Tallyhand subscription price go up?",
