@@ -5,9 +5,9 @@
       "slug": "sign-pdf-on-iphone",
       "app": "signsnap",
       "title": "How to Sign a PDF on iPhone (Free, Two Ways)",
-      "description": "How to sign a PDF on iPhone for free: use Markup in the Files app, or scan and sign with SignSnap. Step by step, no printer and no account.",
+      "description": "How to sign a PDF on iPhone for free: use Markup in the Files app, or scan and sign with Penvelo. Step by step, no printer and no account.",
       "h1": "How to sign a PDF on iPhone",
-      "answer": "You can sign a PDF on iPhone for free with Markup, which is built into the Files app: open the PDF, tap the Markup button, tap the plus button, choose Add Signature and drag it onto the line. If the document is on paper, or you sign things often, a signing app such as SignSnap scans the page with the camera, keeps your signature ready and adds the date in one tap.",
+      "answer": "You can sign a PDF on iPhone for free with Markup, which is built into the Files app: open the PDF, tap the Markup button, tap the plus button, choose Add Signature and drag it onto the line. If the document is on paper, or you sign things often, a signing app such as Penvelo scans the page with the camera, keeps your signature ready and adds the date in one tap.",
       "updated": "2026-10-28",
       "sections": [
         {
@@ -23,10 +23,10 @@
           ]
         },
         {
-          "h2": "Method 2: SignSnap (paper documents and frequent signing)",
-          "intro": "SignSnap is a free iPhone and iPad app from Graysmith Labs made only for signing. It helps most when you were handed paper, when you sign often, or when you want the date next to your signature.",
+          "h2": "Method 2: Penvelo (paper documents and frequent signing)",
+          "intro": "Penvelo is a free iPhone and iPad app from Graysmith Labs made only for signing. It helps most when you were handed paper, when you sign often, or when you want the date next to your signature.",
           "steps": [
-            "Open SignSnap and import the PDF from the Files app (save an email attachment to Files first) or Photos, or scan a paper page with the camera. The scanner finds the edges and straightens the page.",
+            "Open Penvelo and import the PDF from the Files app (save an email attachment to Files first) or Photos, or scan a paper page with the camera. The scanner finds the edges and straightens the page.",
             "Create your signature once: draw it with your finger, or type your name in a script font. You can save your initials the same way; each signing places one mark plus the date.",
             "Place it on the line and pinch to resize it. Tap Date to stamp today's date beside it.",
             "Share the signed PDF to Mail, Messages, AirDrop or Files."
@@ -39,7 +39,7 @@
             "head": [
               "",
               "Markup in Files",
-              "SignSnap"
+              "Penvelo"
             ],
             "rows": [
               [
@@ -96,19 +96,19 @@
         ],
         [
           "How do I sign a PDF that someone emailed me?",
-          "Tap the attachment in Mail, tap the share button and choose Save to Files. Then sign it with Markup in Files, or import it into a signing app such as SignSnap, and share the signed PDF back as a reply."
+          "Tap the attachment in Mail, tap the share button and choose Save to Files. Then sign it with Markup in Files, or import it into a signing app such as Penvelo, and share the signed PDF back as a reply."
         ],
         [
           "How do I sign a paper document with my iPhone?",
-          "Scan it first. SignSnap has a scanner built in that finds the page edges, so you can scan, sign and send a one page form in one app. For several pages, the Notes app can scan them into one PDF."
+          "Scan it first. Penvelo has a scanner built in that finds the page edges, so you can scan, sign and send a one page form in one app. For several pages, the Notes app can scan them into one PDF."
         ],
         [
           "Can I add the date next to my signature?",
-          "In Markup, tap the plus button, choose Add Text and type the date. In SignSnap, tap Date while placing your signature to stamp today's date."
+          "In Markup, tap the plus button, choose Add Text and type the date. In Penvelo, tap Date while placing your signature to stamp today's date."
         ],
         [
-          "Does SignSnap upload my documents?",
-          "No. SignSnap needs no account and keeps documents on your iPhone. A file leaves the phone only when you share it."
+          "Does Penvelo upload my documents?",
+          "No. Penvelo needs no account and keeps documents on your iPhone. A file leaves the phone only when you share it."
         ]
       ]
     },
@@ -127,7 +127,7 @@
           "h2": "Step 1: Get the lease as a PDF",
           "paras": [
             "If the lease came by email, tap the attachment, tap the share button and choose Save to Files. If your landlord uses a signing service such as DocuSign, follow its link instead; it walks you through every field and you do not need anything else.",
-            "If the lease is on paper, scan every page into one PDF with the Notes app (open a note, tap the camera button, choose Scan Documents). SignSnap's scanner also finds the page edges and straightens them, one page at a time, which suits a single signature page. Scan in good light on a dark table so the edges are clear."
+            "If the lease is on paper, scan every page into one PDF with the Notes app (open a note, tap the camera button, choose Scan Documents). Penvelo's scanner also finds the page edges and straightens them, one page at a time, which suits a single signature page. Scan in good light on a dark table so the edges are clear."
           ]
         },
         {
@@ -157,7 +157,7 @@
           "paras": [
             "Many leases ask for initials on every page or beside certain clauses, and a full signature with the date at the end. Count them before you start so none get missed.",
             "In Markup, save a second signature that is just your initials (plus button, Add Signature), then add it on each page that asks for it, and add your full signature last. Add the date with a text box.",
-            "If you scanned a paper lease or only need the final signature, SignSnap does that part in a few taps: draw or type your signature, place it on the line, pinch to resize, and tap Date to stamp today's date. SignSnap places one signature per signing, so for initials on many pages Markup is quicker."
+            "If you scanned a paper lease or only need the final signature, Penvelo does that part in a few taps: draw or type your signature, place it on the line, pinch to resize, and tap Date to stamp today's date. Penvelo places one signature per signing, so for initials on many pages Markup is quicker."
           ]
         },
         {
@@ -183,11 +183,11 @@
         ],
         [
           "What if my landlord gave me a paper lease?",
-          "Scan every page into one PDF with the Notes app, then fill and sign the PDF and email it back. If only one page needs your signature, SignSnap can scan and sign that page. Ask whether a signed PDF is acceptable first."
+          "Scan every page into one PDF with the Notes app, then fill and sign the PDF and email it back. If only one page needs your signature, Penvelo can scan and sign that page. Ask whether a signed PDF is acceptable first."
         ],
         [
           "How do I add the date to my signature?",
-          "In Markup, add a text box with the date beside your signature. In SignSnap, tap Date while placing your signature."
+          "In Markup, add a text box with the date beside your signature. In Penvelo, tap Date while placing your signature."
         ]
       ]
     },
@@ -1858,7 +1858,7 @@
       "title": "Sign One Document Free Without a DocuSign Account",
       "description": "Need to sign just one document? Three free ways to sign a PDF on iPhone with no DocuSign account or subscription, and when DocuSign still fits.",
       "h1": "How to sign one document for free without DocuSign",
-      "answer": "If someone sent you a DocuSign link, you can sign it for free without creating an account: open the email, tap Review Document and follow the prompts. If you only have a PDF or a paper form to sign yourself, you do not need DocuSign at all: sign it with Markup in the iPhone Files app, or with a signing app such as SignSnap, which needs no account and keeps the document on your phone.",
+      "answer": "If someone sent you a DocuSign link, you can sign it for free without creating an account: open the email, tap Review Document and follow the prompts. If you only have a PDF or a paper form to sign yourself, you do not need DocuSign at all: sign it with Markup in the iPhone Files app, or with a signing app such as Penvelo, which needs no account and keeps the document on your phone.",
       "updated": "2026-10-28",
       "sections": [
         {
@@ -1884,8 +1884,8 @@
           "after": "The full step by step version is in <a href=\"sign-pdf-on-iphone.html\">how to sign a PDF on iPhone</a>."
         },
         {
-          "h2": "Paper forms and frequent signing: SignSnap",
-          "intro": "SignSnap is an iPhone and iPad app from Graysmith Labs made only for signing your own documents. It suits paper forms, and people who sign often and want the date stamped beside the signature.",
+          "h2": "Paper forms and frequent signing: Penvelo",
+          "intro": "Penvelo is an iPhone and iPad app from Graysmith Labs made only for signing your own documents. It suits paper forms, and people who sign often and want the date stamped beside the signature.",
           "steps": [
             "Scan the page with the camera (the scanner finds the edges and straightens it) or import the PDF from Files or Photos.",
             "Draw your signature with your finger, or type your name and pick a script font. It is saved for next time.",
@@ -1901,7 +1901,7 @@
               "",
               "DocuSign (as signer)",
               "Markup in Files",
-              "SignSnap"
+              "Penvelo"
             ],
             "rows": [
               [
@@ -1959,15 +1959,15 @@
         ],
         [
           "What is a free alternative to DocuSign for one document?",
-          "To sign a PDF yourself, use Markup in the iPhone Files app, which is built in, or a signing app such as SignSnap, whose first 2 signed documents are free with no account."
+          "To sign a PDF yourself, use Markup in the iPhone Files app, which is built in, or a signing app such as Penvelo, whose first 2 signed documents are free with no account."
         ],
         [
           "Do I need DocuSign to sign a PDF on my phone?",
           "No. Any PDF can be signed with Markup in the Files app or with a signing app, then emailed back."
         ],
         [
-          "Can SignSnap send a document to someone else to sign?",
-          "No. SignSnap is for signing your own documents. To collect signatures from other people, use a service built for that, such as DocuSign."
+          "Can Penvelo send a document to someone else to sign?",
+          "No. Penvelo is for signing your own documents. To collect signatures from other people, use a service built for that, such as DocuSign."
         ]
       ]
     },
@@ -2047,7 +2047,7 @@
           "h2": "Signing a bill of sale on your phone",
           "paras": [
             "You do not need a printer. Save the PDF to the Files app, tap Markup, add text boxes on the lines and add your signature. It works, but placing every text box by hand is slow.",
-            "SignSnap for iPhone signs a PDF in a few taps with no account: import the bill of sale from Files, or scan a filled in paper copy with the camera, drag your saved signature onto the line, stamp the date beside it and share the signed PDF by Mail, Messages or AirDrop. The other person then signs their line on their own phone the same way, or you both sign one printed copy."
+            "Penvelo for iPhone signs a PDF in a few taps with no account: import the bill of sale from Files, or scan a filled in paper copy with the camera, drag your saved signature onto the line, stamp the date beside it and share the signed PDF by Mail, Messages or AirDrop. The other person then signs their line on their own phone the same way, or you both sign one printed copy."
           ]
         },
         {
@@ -2079,7 +2079,7 @@
         ],
         [
           "Can I sign a bill of sale on my phone?",
-          "Yes, where an electronic signature is accepted. Open the PDF in SignSnap or in the Files app Markup tool, add your signature and date, and send it to the other person to sign. Some DMV offices still want ink signatures on the title itself."
+          "Yes, where an electronic signature is accepted. Open the PDF in Penvelo or in the Files app Markup tool, add your signature and date, and send it to the other person to sign. Some DMV offices still want ink signatures on the title itself."
         ],
         [
           "What does sold as is mean?",

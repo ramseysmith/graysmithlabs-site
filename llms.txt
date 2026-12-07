@@ -23,9 +23,9 @@ Drift is a free white noise and sleep sounds app for iPhone, iPad and Android th
 * App Store: https://apps.apple.com/app/id6758258891
 * Google Play: https://play.google.com/store/apps/details?id=com.graysmithlabs.drift
 
-### SignSnap
+### Penvelo
 
-SignSnap is a free iPhone and iPad app to sign a PDF or scan and sign a paper form, such as a lease, offer letter or permission slip, with no account and no uploads: draw or type your signature, place it on the line, stamp the date and share the signed PDF. It is a simple alternative to DocuSign when you only need to sign one document yourself.
+Penvelo is a free iPhone and iPad app to sign a PDF or scan and sign a paper form, such as a lease, offer letter or permission slip, with no account and no uploads: draw or type your signature, place it on the line, stamp the date and share the signed PDF. It is a simple alternative to DocuSign when you only need to sign one document yourself. Penvelo was called SignSnap until December 2026.
 
 * Pricing: Free for the first 2 signed documents, then one rewarded ad unlocks one more signing. Premium is weekly, monthly or yearly with no ads and no limit, with a free week for new subscribers.
 * Platforms: iPhone and iPad
@@ -85,7 +85,7 @@ Tallyhand is an iPhone invoice, estimate and receipt maker for one person servic
 
 ## Studio services
 
-Graysmith Labs is a founder led software studio in the United States, working with clients worldwide, that designs and builds iOS and Android apps (React Native and Expo, or Swift), web apps, backends and AI features for companies, takes apps through App Store review and launch, and offers a fixed price app audit for $499 (written report in 5 business days plus a 30 minute walkthrough call). Every project starts with a free scoping call, then a written plan and a fixed quote; contract engineering is billed weekly or monthly. Proof is public: the studio publishes its own apps (Drift, SignSnap, CelebriDay, SayBright, BlitzTap, TubTender, Tallyhand) and built the Valentine Tide storefront.
+Graysmith Labs is a founder led software studio in the United States, working with clients worldwide, that designs and builds iOS and Android apps (React Native and Expo, or Swift), web apps, backends and AI features for companies, takes apps through App Store review and launch, and offers a fixed price app audit for $499 (written report in 5 business days plus a 30 minute walkthrough call). Every project starts with a free scoping call, then a written plan and a fixed quote; contract engineering is billed weekly or monthly. Proof is public: the studio publishes its own apps (Drift, Penvelo, CelebriDay, SayBright, BlitzTap, TubTender, Tallyhand) and built the Valentine Tide storefront.
 
 * iOS and Android app development: One React Native and Expo codebase for both stores, or native Swift, through App Store review and launch.
 * Web app and site development: Web apps and sites from a marketing page to a full product with accounts, payments and dashboards.
@@ -97,7 +97,7 @@ Graysmith Labs is a founder led software studio in the United States, working wi
 * Fixed price app audit: $499. A review of an app, its codebase, its paywall and its App Store listing, with a written report of what to fix first in 5 business days and a 30 minute walkthrough call. Sample report: https://graysmithlabs.com/services/app-audit.html
 * App Store rejection help: Part of the $499 app audit, App Review risk comes first. Guide to three real rejections of Graysmith Labs apps and their fixes: https://graysmithlabs.com/services/app-store-rejection.html
 * Free App Review checklist: Free and ungated: 23 checks on listing, subscriptions, ads, privacy, review notes and the build, each with its Apple guideline, drawn from three real rejections of Graysmith Labs apps. Copy or print it: https://graysmithlabs.com/services/app-review-checklist.html
-* Monthly app audit of our own apps: Each month the $499 audit format is run in public on one Graysmith Labs app, real findings only: the TubTender audit has 7 findings, 6 fixed and 1 open. SignSnap sample report: https://graysmithlabs.com/services/app-audit.html and TubTender audit: https://graysmithlabs.com/guides/tubtender-app-audit.html
+* Monthly app audit of our own apps: Each month the $499 audit format is run in public on one Graysmith Labs app, real findings only: the TubTender audit has 7 findings, 6 fixed and 1 open. Penvelo sample report: https://graysmithlabs.com/services/app-audit.html and TubTender audit: https://graysmithlabs.com/guides/tubtender-app-audit.html
 * Page: https://graysmithlabs.com/services/
 
 ## Starter kit
@@ -112,7 +112,7 @@ Graysmith Labs is preparing an Expo starter kit for subscription and ad supporte
 * Hot tub chemical calculator: https://graysmithlabs.com/hot-tub-calculator/ (exact doses in order for bromine or chlorine tubs, using the TubTender app's engine)
 * White noise generator: https://graysmithlabs.com/white-noise/ (white, pink or brown noise in the browser, from the team behind Drift)
 * Sleep calculator: https://graysmithlabs.com/sleep-calculator/ (bedtimes or wake up times in whole 90 minute sleep cycles, from the team behind Drift)
-* Signature maker: https://graysmithlabs.com/signature-maker/ (draw or type a signature and download a transparent PNG, nothing uploaded, from the team behind SignSnap)
+* Signature maker: https://graysmithlabs.com/signature-maker/ (draw or type a signature and download a transparent PNG, nothing uploaded, from the team behind Penvelo)
 * Affirmation of the day: https://graysmithlabs.com/affirmations/ (a new confidence affirmation daily with a share card, from the team behind SayBright)
 * Invoice generator: https://graysmithlabs.com/invoice-generator/ (fill in your business, client and items and download a PDF invoice, no sign up, nothing uploaded, from the team behind Tallyhand)
 * Invoice templates by trade: https://graysmithlabs.com/invoice-generator/<trade>/ for lawn-care, cleaning, handyman, pet-sitting, detailing and tutoring (the same free generator prefilled with typical lines for lawn care, house cleaning, handyman, pet sitting, auto detailing, tutoring, plus how to bill each trade)
@@ -127,7 +127,7 @@ Graysmith Labs is preparing an Expo starter kit for subscription and ad supporte
 
 ## Guides
 
-* [How to sign a PDF on iPhone](https://graysmithlabs.com/guides/sign-pdf-on-iphone.html): How to sign a PDF on iPhone for free: use Markup in the Files app, or scan and sign with SignSnap. Step by step, no printer and no account.
+* [How to sign a PDF on iPhone](https://graysmithlabs.com/guides/sign-pdf-on-iphone.html): How to sign a PDF on iPhone for free: use Markup in the Files app, or scan and sign with Penvelo. Step by step, no printer and no account.
 * [How to fill and sign a lease on your phone](https://graysmithlabs.com/guides/fill-and-sign-lease-on-phone.html): Fill in and sign a rental lease on iPhone: get it as a PDF, type into the blanks, initial and sign each page, and send it back. No printer needed.
 * [Cloudy hot tub water: why it happens and how to fix it](https://graysmithlabs.com/guides/cloudy-hot-tub-water.html): Why is my hot tub water cloudy? Usually low sanitizer, high pH or alkalinity, or a dirty filter. Test, balance, shock and rinse the filter, in that order.
 * [How to lower hot tub alkalinity](https://graysmithlabs.com/guides/lower-hot-tub-alkalinity.html): Lower hot tub alkalinity: add pH decreaser until pH is about 7.2, then run the jets with the cover off so pH rises. Repeat daily until 80 to 120 ppm.

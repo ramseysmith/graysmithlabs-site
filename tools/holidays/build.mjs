@@ -301,7 +301,7 @@ ${MONTHS.map((n, i) => `          <li><a href="${monthSlug(i + 1)}.html">${n}</a
         <ul>
           <li><a href="../apps/celebriday.html">CelebriDay</a></li>
           <li><a href="../apps/drift.html">Drift</a></li>
-          <li><a href="../apps/signsnap.html">SignSnap</a></li>
+          <li><a href="../apps/signsnap.html">Penvelo</a></li>
           <li><a href="../apps/blitztap.html">BlitzTap</a></li>
           <li><a href="../apps/saybright.html">SayBright</a></li>
           <li><a href="../apps/tubtender.html">TubTender</a></li>

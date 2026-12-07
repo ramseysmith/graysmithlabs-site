@@ -167,7 +167,7 @@ const spot = (g) => `<span class="tc-art" style="--tint:${TINT[g.app]}"><img src
 function indexPage() {
   const url = `${BASE}/guides/`;
   const title = 'Guides: Phone How Tos from Graysmith Labs';
-  const description = 'Short how to guides for everyday tasks on iPhone, from signing a PDF to filling in a lease, by the maker of SignSnap and Drift.';
+  const description = 'Short how to guides for everyday tasks on iPhone, from signing a PDF to filling in a lease, by the maker of Penvelo and Drift.';
   return (
     head({ title, description, url, image: `${BASE}/assets/og.jpg` }) +
     `  <div class="wrap guide">

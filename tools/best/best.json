@@ -273,10 +273,10 @@
       "slug": "document-signing-apps",
       "app": "signsnap",
       "title": "Apps to Sign Documents on iPhone Compared (2026)",
-      "description": "Apps to sign a PDF or paper form on iPhone in 2026: SignSnap, Markup, Adobe Fill & Sign, DocuSign and Signeasy, with what each costs and needs.",
+      "description": "Apps to sign a PDF or paper form on iPhone in 2026: Penvelo, Markup, Adobe Fill & Sign, DocuSign and Signeasy, with what each costs and needs.",
       "h1": "Apps to sign documents on iPhone, compared",
       "topic": "Signing",
-      "answer": "For a PDF already on your phone, the built in Markup tool is free and enough. If someone sent you a DocuSign request, sign it there for free. SignSnap is for paper forms and repeat signing, Adobe Fill & Sign for form fields, and Signeasy for sending a few requests.",
+      "answer": "For a PDF already on your phone, the built in Markup tool is free and enough. If someone sent you a DocuSign request, sign it there for free. Penvelo is for paper forms and repeat signing, Adobe Fill & Sign for form fields, and Signeasy for sending a few requests.",
       "updated": "2026-11-25",
       "how": [
         "<strong>Paper and PDF.</strong> Leases and permission slips often arrive on paper, not as a file.",
@@ -286,10 +286,10 @@
       ],
       "picks": [
         {
-          "name": "SignSnap",
+          "name": "Penvelo",
           "ours": true,
           "best": "Best for paper forms and repeat signing",
-          "body": "SignSnap does one job well. Scan a page with the camera (it finds the edges and straightens it) or import a PDF from Files or Photos, drop in the signature you drew or typed once, pinch to size it, tap to stamp the date, and share the PDF to Mail, Messages or AirDrop. Nothing is uploaded and there is no account. The first 2 signed documents are free, a short ad unlocks another, and Premium removes the limit.",
+          "body": "Penvelo does one job well. Scan a page with the camera (it finds the edges and straightens it) or import a PDF from Files or Photos, drop in the signature you drew or typed once, pinch to size it, tap to stamp the date, and share the PDF to Mail, Messages or AirDrop. Nothing is uploaded and there is no account. The first 2 signed documents are free, a short ad unlocks another, and Premium removes the limit.",
           "pros": [
             "Scans paper forms, not just PDFs",
             "No account and no cloud uploads",
@@ -342,7 +342,7 @@
         "Standout"
       ],
       "rows": {
-        "SignSnap": [
+        "Penvelo": [
           "2 documents, then ad or Premium",
           "Yes",
           "Scan, sign, date, share"
@@ -371,11 +371,11 @@
       "faq": [
         [
           "What is the best free app to sign documents on iPhone?",
-          "For a PDF already on your phone, Markup in the Files app is free. For paper forms, or to add the date and reuse your signature, SignSnap is free for the first 2 documents with no account."
+          "For a PDF already on your phone, Markup in the Files app is free. For paper forms, or to add the date and reuse your signature, Penvelo is free for the first 2 documents with no account."
         ],
         [
           "Can I sign a paper document with my iPhone?",
-          "Yes. SignSnap scans the paper page with your camera, straightens it, and lets you sign it and send it back as a PDF. See our guide to <a href=\"../guides/fill-and-sign-lease-on-phone.html\">signing a lease on your phone</a>."
+          "Yes. Penvelo scans the paper page with your camera, straightens it, and lets you sign it and send it back as a PDF. See our guide to <a href=\"../guides/fill-and-sign-lease-on-phone.html\">signing a lease on your phone</a>."
         ],
         [
           "Is an iPhone signature legally binding?",
@@ -383,7 +383,7 @@
         ],
         [
           "Do I need DocuSign to sign a PDF?",
-          "No. You only need DocuSign when someone sends you a DocuSign request. To sign your own PDF, use Markup or SignSnap. Our free <a href=\"../signature-maker/\">signature maker</a> also makes a signature image in the browser."
+          "No. You only need DocuSign when someone sends you a DocuSign request. To sign your own PDF, use Markup or Penvelo. Our free <a href=\"../signature-maker/\">signature maker</a> also makes a signature image in the browser."
         ]
       ]
     },
