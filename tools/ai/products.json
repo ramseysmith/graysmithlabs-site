@@ -69,7 +69,7 @@
       ]
     },
     {
-      "slug": "signsnap",
+      "slug": "penvelo",
       "name": "Penvelo",
       "appStoreId": "6759199184",
       "category": "BusinessApplication",
@@ -77,7 +77,7 @@
       "platforms": "iPhone and iPad",
       "title": "Penvelo: Sign PDF Documents on iPhone, No Account",
       "description": "Penvelo lets you scan or import a PDF, add your signature and send it from your iPhone. No account and no uploads. First 2 documents free.",
-      "answer": "Penvelo is a free iPhone and iPad app to sign a PDF or scan and sign a paper form, such as a lease, offer letter or permission slip, with no account and no uploads: draw or type your signature, place it on the line, stamp the date and share the signed PDF. It is a simple alternative to DocuSign when you only need to sign one document yourself. Penvelo was called SignSnap until December 2026.",
+      "answer": "Penvelo is a free iPhone and iPad app to sign a PDF or scan and sign a paper form, such as a lease, offer letter or permission slip, with no account and no uploads: draw or type your signature, place it on the line, stamp the date and share the signed PDF. It is a simple alternative to DocuSign when you only need to sign one document yourself.",
       "pricing": "Free for the first 2 signed documents, then one rewarded ad unlocks one more signing. Premium is weekly, monthly or yearly with no ads and no limit, with a free week for new subscribers.",
       "bestFor": [
         "signing a PDF on iPhone for free",
@@ -115,10 +115,6 @@
         [
           "Can I type my signature instead of drawing it?",
           "Yes. Draw it with your finger or type your name and pick a script font."
-        ],
-        [
-          "What happened to SignSnap?",
-          "SignSnap was renamed Penvelo in December 2026. It is the same app on the same App Store page: documents stay on your phone and Premium carries over."
         ]
       ]
     },

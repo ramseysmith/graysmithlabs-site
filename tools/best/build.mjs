@@ -16,7 +16,7 @@ const css = fs.readFileSync(path.join(site, 'tools/best/best.css'), 'utf8');
 const cssStamp = (await import('node:crypto')).createHash('sha1').update(css).digest('hex').slice(0, 8);
 
 // Header and footer come from an app page so these pages never drift from the site
-const shell = fs.readFileSync(path.join(site, 'apps/signsnap.html'), 'utf8');
+const shell = fs.readFileSync(path.join(site, 'apps/penvelo.html'), 'utf8');
 const header = shell
   .slice(shell.indexOf('<header class="site-head">'), shell.indexOf('</header>') + 9)
   .replace(' aria-current="page"', '');

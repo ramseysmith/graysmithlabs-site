@@ -25,12 +25,12 @@ Drift is a free white noise and sleep sounds app for iPhone, iPad and Android th
 
 ### Penvelo
 
-Penvelo is a free iPhone and iPad app to sign a PDF or scan and sign a paper form, such as a lease, offer letter or permission slip, with no account and no uploads: draw or type your signature, place it on the line, stamp the date and share the signed PDF. It is a simple alternative to DocuSign when you only need to sign one document yourself. Penvelo was called SignSnap until December 2026.
+Penvelo is a free iPhone and iPad app to sign a PDF or scan and sign a paper form, such as a lease, offer letter or permission slip, with no account and no uploads: draw or type your signature, place it on the line, stamp the date and share the signed PDF. It is a simple alternative to DocuSign when you only need to sign one document yourself.
 
 * Pricing: Free for the first 2 signed documents, then one rewarded ad unlocks one more signing. Premium is weekly, monthly or yearly with no ads and no limit, with a free week for new subscribers.
 * Platforms: iPhone and iPad
 * Best for: signing a PDF on iPhone for free; signing one document without a DocuSign account; signing a lease, offer letter or permission slip from a phone; people who do not want to make an account or upload documents to a cloud service; replacing print, sign and scan
-* Page: https://graysmithlabs.com/apps/signsnap.html
+* Page: https://graysmithlabs.com/apps/penvelo.html
 * App Store: https://apps.apple.com/app/id6759199184
 
 ### CelebriDay

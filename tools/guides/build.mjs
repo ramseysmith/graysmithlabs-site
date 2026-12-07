@@ -13,7 +13,7 @@ const facts = JSON.parse(fs.readFileSync(path.join(site, 'tools/ai/products.json
 const check = process.argv.includes('--check');
 
 // Header and footer come from an app page so the guides never drift from the site
-const shell = fs.readFileSync(path.join(site, 'apps/signsnap.html'), 'utf8');
+const shell = fs.readFileSync(path.join(site, 'apps/penvelo.html'), 'utf8');
 const header = shell
   .slice(shell.indexOf('<header class="site-head">'), shell.indexOf('</header>') + 9)
   .replace(' aria-current="page"', '');
@@ -160,8 +160,8 @@ ${footer}
   );
 }
 
-const SPOT = {"drift": "noise", "celebriday": "calendar", "signsnap": "signature", "blitztap": "reaction", "saybright": "affirmation", "tubtender": "hottub", "tallyhand": "invoice"};
-const TINT = {"drift": "#dbe6f8", "celebriday": "#fde1d6", "signsnap": "#e5e5fb", "blitztap": "#fdf0c4", "saybright": "#ffe6cf", "tubtender": "#d5eeec", "tallyhand": "#dff0e4"};
+const SPOT = {"drift": "noise", "celebriday": "calendar", "penvelo": "signature", "blitztap": "reaction", "saybright": "affirmation", "tubtender": "hottub", "tallyhand": "invoice"};
+const TINT = {"drift": "#dbe6f8", "celebriday": "#fde1d6", "penvelo": "#e5e5fb", "blitztap": "#fdf0c4", "saybright": "#ffe6cf", "tubtender": "#d5eeec", "tallyhand": "#dff0e4"};
 const spot = (g) => `<span class="tc-art" style="--tint:${TINT[g.app]}"><img src="../assets/art/spots/${g.art ?? SPOT[g.app]}.svg" alt="" width="320" height="200"></span>`;
 
 function indexPage() {

@@ -1,9 +1,9 @@
 {
-  "_readme": "How to guides on graysmithlabs.com/guides/. node tools/guides/build.mjs writes guides/<slug>.html and guides/index.html from this file, using the header and footer of apps/signsnap.html. Answer the question in the first two sentences. Only describe what the live app version does; app facts come from tools/ai/products.json. No dashes in prose.",
+  "_readme": "How to guides on graysmithlabs.com/guides/. node tools/guides/build.mjs writes guides/<slug>.html and guides/index.html from this file, using the header and footer of apps/penvelo.html. Answer the question in the first two sentences. Only describe what the live app version does; app facts come from tools/ai/products.json. No dashes in prose.",
   "guides": [
     {
       "slug": "sign-pdf-on-iphone",
-      "app": "signsnap",
+      "app": "penvelo",
       "title": "How to Sign a PDF on iPhone (Free, Two Ways)",
       "description": "How to sign a PDF on iPhone for free: use Markup in the Files app, or scan and sign with Penvelo. Step by step, no printer and no account.",
       "h1": "How to sign a PDF on iPhone",
@@ -115,7 +115,7 @@
     {
       "slug": "fill-and-sign-lease-on-phone",
       "art": "lease",
-      "app": "signsnap",
+      "app": "penvelo",
       "ppid": "9fb5be43-dc0b-4fdd-8827-30bda109c402",
       "title": "How to Fill and Sign a Lease on Your Phone",
       "description": "Fill in and sign a rental lease on iPhone: get it as a PDF, type into the blanks, initial and sign each page, and send it back. No printer needed.",
@@ -1854,7 +1854,7 @@
     {
       "slug": "sign-one-document-without-docusign",
       "art": "audit",
-      "app": "signsnap",
+      "app": "penvelo",
       "title": "Sign One Document Free Without a DocuSign Account",
       "description": "Need to sign just one document? Three free ways to sign a PDF on iPhone with no DocuSign account or subscription, and when DocuSign still fits.",
       "h1": "How to sign one document for free without DocuSign",
@@ -1974,7 +1974,7 @@
     {
       "slug": "bill-of-sale-template",
       "art": "lease",
-      "app": "signsnap",
+      "app": "penvelo",
       "title": "Bill of Sale Template, Free Printable PDF",
       "description": "Free printable bill of sale template for a car, trailer, boat or other item, with an as is clause, odometer line and signature lines. No email.",
       "h1": "Bill of sale template (free printable PDF)",
