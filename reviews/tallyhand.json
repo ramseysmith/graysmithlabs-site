@@ -1,0 +1,23 @@
+{
+  "app": "Tallyhand",
+  "slug": "tallyhand",
+  "sheet": {
+    "ios": true,
+    "android": true
+  },
+  "mode": "first",
+  "label": "A few favorites",
+  "rating": {
+    "store": "app_store",
+    "country": "us",
+    "average": 5,
+    "count": 1
+  },
+  "links": {
+    "ios": {
+      "write": "https://apps.apple.com/app/id6827360818?action=write-review",
+      "all": "https://apps.apple.com/us/app/id6827360818?see-all=reviews"
+    }
+  },
+  "reviews": []
+}

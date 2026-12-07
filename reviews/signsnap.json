@@ -1,0 +1,34 @@
+{
+  "app": "SignSnap",
+  "slug": "signsnap",
+  "sheet": {
+    "ios": true,
+    "android": true
+  },
+  "mode": "single",
+  "label": "A few favorites",
+  "rating": {
+    "store": "app_store",
+    "country": "us",
+    "average": 5,
+    "count": 4
+  },
+  "links": {
+    "ios": {
+      "write": "https://apps.apple.com/app/id6759199184?action=write-review",
+      "all": "https://apps.apple.com/us/app/id6759199184?see-all=reviews"
+    }
+  },
+  "reviews": [
+    {
+      "store": "app_store",
+      "country": "us",
+      "date": "2026-07-29",
+      "rating": 5,
+      "title": "Signing on the go",
+      "body": "Straightforward, which is what you want from an app like this. Easy to use. I haven't messed up a signing since.",
+      "nickname": "DirkBurke",
+      "id": "14364476311"
+    }
+  ]
+}

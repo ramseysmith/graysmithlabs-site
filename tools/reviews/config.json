@@ -1,0 +1,58 @@
+{
+  "_readme": "Review feed settings (tools/reviews/build.mjs). sheet: the remote switch per app and store; set a store to false and commit to hide the in app review sheet there with no app update (docs/review-sheet.md rule 6 in HQ). exclude: review ids or nicknames never to quote (for example a reviewer who is family, staff or paid, FTC 16 CFR 465.5). competitors: names a quote must not mention. Competitor names match case sensitive on word boundaries, so keep them distinctive.",
+  "countries": [
+    "us",
+    "gb",
+    "ca",
+    "au",
+    "nz",
+    "ie",
+    "mx",
+    "es",
+    "de",
+    "fr",
+    "br",
+    "in"
+  ],
+  "maxQuotes": 12,
+  "label": "A few favorites",
+  "sheet": {
+    "default": {
+      "ios": true,
+      "android": true
+    }
+  },
+  "exclude": [],
+  "competitors": [
+    "Calm",
+    "Headspace",
+    "BetterSleep",
+    "Hatch",
+    "Loona",
+    "Sleep Cycle",
+    "Rain Rain",
+    "Noisli",
+    "myNoise",
+    "DocuSign",
+    "Adobe",
+    "HelloSign",
+    "Dropbox Sign",
+    "SignNow",
+    "SignEasy",
+    "National Day",
+    "Checkiday",
+    "Days of the Year",
+    "Aaptiv",
+    "Lumosity",
+    "Human Benchmark",
+    "ThinkUp",
+    "Five Minute Journal",
+    "Pool Math",
+    "Orenda",
+    "Joist",
+    "Invoice Simple",
+    "Jobber",
+    "Housecall",
+    "QuickBooks"
+  ]
+}

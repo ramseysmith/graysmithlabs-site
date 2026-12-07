@@ -1,0 +1,19 @@
+{
+  "feed": {
+    "entry": [
+      { "author": { "name": { "label": "SleepyOwl" } }, "updated": { "label": "2026-11-02T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Best sleep in years" }, "content": { "label": "I fall asleep in minutes now and wake up rested every single morning." }, "id": { "label": "1001" } },
+      { "author": { "name": { "label": "NightReader" } }, "updated": { "label": "2026-11-05T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Love it" }, "content": { "label": "I can’t say enough good things about how calm this makes my evenings." }, "id": { "label": "1002" } },
+      { "author": { "name": { "label": "Meh42" } }, "updated": { "label": "2026-11-06T10:00:00-07:00" }, "im:rating": { "label": "4" }, "title": { "label": "Pretty good" }, "content": { "label": "Pretty good sounds, I use it most nights before bed." }, "id": { "label": "1003" } },
+      { "author": { "name": { "label": "Essayist" } }, "updated": { "label": "2026-11-07T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Wonderful" }, "content": { "label": "This is wonderful. This is wonderful. This is wonderful. This is wonderful. This is wonderful. This is wonderful. This is wonderful. This is wonderful. This is wonderful. This is wonderful. This is wonderful. This is wonderful. This is wonderful. This is wonderful." }, "id": { "label": "1004" } },
+      { "author": { "name": { "label": "Loud1" } }, "updated": { "label": "2026-11-08T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Damn good" }, "content": { "label": "This app is damn good, the rain sound is perfect." }, "id": { "label": "1005" } },
+      { "author": { "name": { "label": "Saver" } }, "updated": { "label": "2026-11-09T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Worth it" }, "content": { "label": "Totally worth the $4.99 a month, the sounds are lovely." }, "id": { "label": "1006" } },
+      { "author": { "name": { "label": "Freebie" } }, "updated": { "label": "2026-11-10T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Great" }, "content": { "label": "Great app and the free version does everything I need." }, "id": { "label": "1007" } },
+      { "author": { "name": { "label": "Tester" } }, "updated": { "label": "2026-11-11T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Good but" }, "content": { "label": "Love it but it crashes when I lock my phone at night." }, "id": { "label": "1008" } },
+      { "author": { "name": { "label": "Switcher" } }, "updated": { "label": "2026-11-12T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Better" }, "content": { "label": "So much better than Calm for falling asleep quickly." }, "id": { "label": "1009" } },
+      { "author": { "name": { "label": "Mailer" } }, "updated": { "label": "2026-11-13T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Thanks" }, "content": { "label": "Wonderful app, write me at sleepy@example.com anytime." }, "id": { "label": "1010" } },
+      { "author": { "name": { "label": "Brief" } }, "updated": { "label": "2026-11-14T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Nice" }, "content": { "label": "Nice app." }, "id": { "label": "1011" } },
+      { "author": { "name": { "label": "Cousin" } }, "updated": { "label": "2026-11-15T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "Lovely" }, "content": { "label": "Lovely sounds and a beautiful moon on the home screen." }, "id": { "label": "1012" } },
+      { "author": { "name": { "label": "ThirdFan" } }, "updated": { "label": "2026-11-03T10:00:00-07:00" }, "im:rating": { "label": "5" }, "title": { "label": "My go to" }, "content": { "label": "My go to every night, the ocean waves put me right out." }, "id": { "label": "1013" } }
+    ]
+  }
+}

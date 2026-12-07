@@ -1,0 +1,44 @@
+{
+  "app": "Drift",
+  "slug": "drift",
+  "sheet": {
+    "ios": true,
+    "android": true
+  },
+  "mode": "single",
+  "label": "A few favorites",
+  "rating": {
+    "store": "app_store",
+    "country": "us",
+    "average": 5,
+    "count": 7
+  },
+  "links": {
+    "ios": {
+      "write": "https://apps.apple.com/app/id6758258891?action=write-review",
+      "all": "https://apps.apple.com/us/app/id6758258891?see-all=reviews"
+    }
+  },
+  "reviews": [
+    {
+      "store": "app_store",
+      "country": "us",
+      "date": "2026-06-02",
+      "rating": 5,
+      "title": "Surprisingly great!",
+      "body": "I was a bit skeptical about using this, but my wife and I are really enjoying this! It helps us relax before bed, no need for noisy fans or annoying TVs! Love this app!",
+      "nickname": "BSmithers603",
+      "id": "14136852804"
+    },
+    {
+      "store": "app_store",
+      "country": "us",
+      "date": "2026-05-09",
+      "rating": 5,
+      "title": "Loving it!",
+      "body": "I was skeptical at first but WOW. I am really enjoying this app.",
+      "nickname": "De4326",
+      "id": "14046988534"
+    }
+  ]
+}

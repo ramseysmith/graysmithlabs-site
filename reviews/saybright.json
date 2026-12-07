@@ -1,0 +1,34 @@
+{
+  "app": "SayBright",
+  "slug": "saybright",
+  "sheet": {
+    "ios": true,
+    "android": true
+  },
+  "mode": "single",
+  "label": "A few favorites",
+  "rating": {
+    "store": "app_store",
+    "country": "us",
+    "average": 5,
+    "count": 4
+  },
+  "links": {
+    "ios": {
+      "write": "https://apps.apple.com/app/id6767243151?action=write-review",
+      "all": "https://apps.apple.com/us/app/id6767243151?see-all=reviews"
+    }
+  },
+  "reviews": [
+    {
+      "store": "app_store",
+      "country": "us",
+      "date": "2026-11-13",
+      "rating": 5,
+      "title": "Trying to be more positive",
+      "body": "This has been real helpful with giving me positive affirmations. I find myself being less depressed after using this app for a few days, I think it’s working!",
+      "nickname": "BSmithers603",
+      "id": "14786708996"
+    }
+  ]
+}
