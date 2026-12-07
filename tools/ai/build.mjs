@@ -148,7 +148,6 @@ for (const app of data.apps) {
 const known = new Set(data.apps.map((a) => a.slug));
 for (const f of fs.readdirSync(path.join(site, "apps"))) {
   const m = f.match(/^([a-z0-9]+)\.html$/);
-  if (m && /http-equiv="refresh"/.test(fs.readFileSync(path.join(site, "apps", f), "utf8"))) continue; // moved page stub (old app page address kept while a shipped build links to it)
   if (m && !known.has(m[1])) problems.push(`apps/${f} has no entry in tools/ai/products.json`);
 }
 // The studio services page: title, description, FAQ and JSON LD from products.json "services".
