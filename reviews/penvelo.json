@@ -1,0 +1,18 @@
+{
+  "app": "Penvelo",
+  "slug": "penvelo",
+  "sheet": {
+    "ios": true,
+    "android": true
+  },
+  "mode": "first",
+  "label": "A few favorites",
+  "rating": null,
+  "links": {
+    "ios": {
+      "write": "https://apps.apple.com/app/id6759199184?action=write-review",
+      "all": "https://apps.apple.com/us/app/id6759199184?see-all=reviews"
+    }
+  },
+  "reviews": []
+}
