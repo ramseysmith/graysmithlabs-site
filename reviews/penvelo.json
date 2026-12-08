@@ -7,12 +7,7 @@
   },
   "mode": "first",
   "label": "A few favorites",
-  "rating": {
-    "store": "app_store",
-    "country": "us",
-    "average": 5,
-    "count": 4
-  },
+  "rating": null,
   "links": {
     "ios": {
       "write": "https://apps.apple.com/app/id6759199184?action=write-review",
