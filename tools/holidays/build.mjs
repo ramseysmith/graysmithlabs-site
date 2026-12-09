@@ -17,6 +17,7 @@ import path from "node:path";
 import os from "node:os";
 import { pathToFileURL } from "node:url";
 import { tagSite } from "../links/tag.mjs";
+import { ADS, ADS_HEAD } from "./ads.mjs";
 
 const args = Object.fromEntries(
   process.argv.slice(2).reduce((acc, a, i, all) => {
@@ -39,18 +40,7 @@ const APP_URL = `https://apps.apple.com/us/app/celebriday/id${APP_ID}`;
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const DAYS_IN = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-// AdSense: tags only when ads.json enabled is true; ads.txt follows the publisher id. Off until tools/holidays/ads.json has a publisher id (see its _readme).
-const ADS = (() => {
-  try {
-    const cfg = JSON.parse(fs.readFileSync(path.join(HERE, "ads.json"), "utf8"));
-    return /^ca-pub-\d{10,20}$/.test(cfg.publisherId ?? "") ? cfg : null;
-  } catch {
-    return null;
-  }
-})();
-const ADS_HEAD = ADS?.enabled
-  ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.publisherId}" crossorigin="anonymous"></script>\n`
-  : "";
+// AdSense: tags only when ads.json enabled is true; ads.txt follows the publisher id (tools/holidays/ads.mjs).
 function adSlot(kind) {
   const id = ADS?.slots?.[kind];
   if (!ADS?.enabled || !/^\d{6,20}$/.test(id ?? "")) return "";

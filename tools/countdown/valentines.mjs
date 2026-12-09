@@ -14,6 +14,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { tagHtml } from "../links/tag.mjs";
+import { ADS_HEAD } from "../holidays/ads.mjs";
 
 const SITE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const denver = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Denver" }).format(new Date());
@@ -154,7 +155,7 @@ ${faqLd}
 .cd-days span { color: var(--muted); }
 @media (max-width: 560px) { .cd-days a { grid-template-columns: 1fr; gap: 2px; } .cd-tool { padding: 20px 14px; } .cd-grid { gap: 6px; } }
 </style>
-</head>
+${ADS_HEAD}</head>
 ${header}<main id="main">
   <div class="wrap guide">
     <p class="crumbs"><a href="../holidays/">Holidays</a> &nbsp;/&nbsp; Days until Valentine's Day</p>
