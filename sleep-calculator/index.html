@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sleep Calculator: What Time Should I Go to Bed?</title>
-<meta name="description" content="Free sleep calculator: enter the time you need to wake up and get bedtimes that line up with 90 minute sleep cycles, or find when to wake if you sleep now.">
+<title>Sleep Calculator and Sleep Cycle Calculator: When to Go to Bed</title>
+<meta name="description" content="Free sleep cycle calculator: bedtimes for your alarm in 90 minute cycles, when to wake if you sleep now, and how many hours of sleep you get between two times.">
 <link rel="canonical" href="https://graysmithlabs.com/sleep-calculator/">
 <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Graysmith Labs">
-<meta property="og:title" content="Sleep Calculator: What Time Should I Go to Bed?">
-<meta property="og:description" content="Free sleep calculator: enter the time you need to wake up and get bedtimes that line up with 90 minute sleep cycles, or find when to wake if you sleep now.">
+<meta property="og:title" content="Sleep Calculator and Sleep Cycle Calculator: When to Go to Bed">
+<meta property="og:description" content="Free sleep cycle calculator: bedtimes for your alarm in 90 minute cycles, when to wake if you sleep now, and how many hours of sleep you get between two times.">
 <meta property="og:url" content="https://graysmithlabs.com/sleep-calculator/">
 <meta property="og:image" content="https://graysmithlabs.com/assets/apps/drift/og.jpg?v=1.20.1">
 <meta property="og:image:width" content="1200">
@@ -63,6 +63,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Aim to be in bed around 8:45 PM for six sleep cycles (9 hours) or 10:15 PM for five cycles (7.5 hours). That counts back 90 minute cycles from 6 AM and allows 15 minutes to fall asleep."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many hours of sleep is 10 PM to 6 AM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "10 PM to 6 AM is 8 hours in bed. Allowing 15 minutes to fall asleep, that is about 7 hours 45 minutes of sleep: five full 90 minute cycles plus 15 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What time should I wake up if I go to bed at 11 PM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set the alarm for 6:45 AM (five cycles, 7.5 hours of sleep) or 8:15 AM (six cycles, 9 hours). That allows 15 minutes to fall asleep, so sleep starts around 11:15 PM."
           }
         },
         {
@@ -160,6 +176,23 @@
       <noscript><p class="guide-note">The calculator needs JavaScript turned on. Without it: count back 90 minutes at a time from your alarm, five or six times, then subtract 15 minutes.</p></noscript>
     </section>
 
+    <section class="sc-tool" aria-labelledby="sc-hours-h">
+      <h2 id="sc-hours-h">How many hours of sleep will I get?</h2>
+      <div class="sc-form">
+        <label class="sc-field">I go to bed at
+          <input type="time" id="sc-from" value="22:00" required>
+        </label>
+        <label class="sc-field">I wake up at
+          <input type="time" id="sc-to" value="06:00" required>
+        </label>
+      </div>
+      <div class="btn-row sc-actions">
+        <button class="btn" type="button" id="sc-hours">Count my sleep</button>
+      </div>
+      <div class="sc-result" id="sc-hours-result" aria-live="polite"></div>
+      <p class="guide-note">Uses the fall asleep time and cycle length chosen above.</p>
+    </section>
+
     <section class="guide-sec">
       <h2>How the sleep calculator works</h2>
       <p>Through the night you move through light sleep, deep sleep and dream (REM) sleep in a repeating cycle that lasts about 90 minutes. Most adults go through four to six cycles a night. Waking at the end of a cycle, when sleep is lighter, tends to feel easier than an alarm that cuts into deep sleep.</p>
@@ -179,6 +212,44 @@
         </table>
       </div>
       <p>Bedtimes include 15 minutes to fall asleep. The CDC recommends at least 7 hours a night for adults, so five or six cycles is the target; four cycles is a short night.</p>
+    </section>
+
+    <section class="guide-sec">
+      <h2>When to wake up for the time you go to bed</h2>
+      <p>Going to bed now or at a set time? Count forward instead: 15 minutes to fall asleep, then whole 90 minute cycles.</p>
+      <div class="guide-table">
+        <table>
+          <thead><tr><th scope="col">Bed at</th><th scope="col">4 cycles (6 h)</th><th scope="col">5 cycles (7.5 h)</th><th scope="col">6 cycles (9 h)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">9:00 PM</th><td>3:15 AM</td><td>4:45 AM</td><td>6:15 AM</td></tr>
+            <tr><th scope="row">9:30 PM</th><td>3:45 AM</td><td>5:15 AM</td><td>6:45 AM</td></tr>
+            <tr><th scope="row">10:00 PM</th><td>4:15 AM</td><td>5:45 AM</td><td>7:15 AM</td></tr>
+            <tr><th scope="row">10:30 PM</th><td>4:45 AM</td><td>6:15 AM</td><td>7:45 AM</td></tr>
+            <tr><th scope="row">11:00 PM</th><td>5:15 AM</td><td>6:45 AM</td><td>8:15 AM</td></tr>
+            <tr><th scope="row">11:30 PM</th><td>5:45 AM</td><td>7:15 AM</td><td>8:45 AM</td></tr>
+            <tr><th scope="row">12:00 AM</th><td>6:15 AM</td><td>7:45 AM</td><td>9:15 AM</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="guide-sec">
+      <h2>Hours of sleep between common times</h2>
+      <div class="guide-table">
+        <table>
+          <thead><tr><th scope="col">Bed to alarm</th><th scope="col">In bed</th><th scope="col">Asleep (15 min to fall asleep)</th><th scope="col">Full cycles</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">9 PM to 5 AM</th><td>8 h</td><td>7 h 45 min</td><td>5</td></tr>
+            <tr><th scope="row">10 PM to 5 AM</th><td>7 h</td><td>6 h 45 min</td><td>4</td></tr>
+            <tr><th scope="row">10 PM to 6 AM</th><td>8 h</td><td>7 h 45 min</td><td>5</td></tr>
+            <tr><th scope="row">11 PM to 6 AM</th><td>7 h</td><td>6 h 45 min</td><td>4</td></tr>
+            <tr><th scope="row">11 PM to 7 AM</th><td>8 h</td><td>7 h 45 min</td><td>5</td></tr>
+            <tr><th scope="row">12 AM to 6 AM</th><td>6 h</td><td>5 h 45 min</td><td>3</td></tr>
+            <tr><th scope="row">12 AM to 8 AM</th><td>8 h</td><td>7 h 45 min</td><td>5</td></tr>
+            <tr><th scope="row">1 AM to 7 AM</th><td>6 h</td><td>5 h 45 min</td><td>3</td></tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section class="guide-sec">
@@ -209,6 +280,8 @@
       <h2>Questions</h2>
       <div class="faq-list">
         <details><summary>What time should I go to bed if I wake up at 6 AM?</summary><p>Aim to be in bed around 8:45 PM for six sleep cycles (9 hours) or 10:15 PM for five cycles (7.5 hours). That counts back 90 minute cycles from 6 AM and allows 15 minutes to fall asleep.</p></details>
+        <details><summary>How many hours of sleep is 10 PM to 6 AM?</summary><p>10 PM to 6 AM is 8 hours in bed. Allowing 15 minutes to fall asleep, that is about 7 hours 45 minutes of sleep: five full 90 minute cycles plus 15 minutes.</p></details>
+        <details><summary>What time should I wake up if I go to bed at 11 PM?</summary><p>Set the alarm for 6:45 AM (five cycles, 7.5 hours of sleep) or 8:15 AM (six cycles, 9 hours). That allows 15 minutes to fall asleep, so sleep starts around 11:15 PM.</p></details>
         <details><summary>How does the sleep calculator work?</summary><p>Sleep runs in cycles of roughly 90 minutes. The calculator counts back whole cycles from your wake up time and adds the minutes you usually take to fall asleep, so the alarm is more likely to ring near the end of a cycle than in the middle of deep sleep.</p></details>
         <details><summary>How long is a sleep cycle?</summary><p>About 90 minutes on average, but it varies from person to person and through the night, roughly 70 to 120 minutes. If 90 minute timings leave you groggy, try 80 or 100 in the calculator.</p></details>
         <details><summary>How many hours of sleep do adults need?</summary><p>The CDC recommends 7 or more hours a night for adults, which is five cycles or more. Teenagers need 8 to 10 hours. Fewer than four cycles a night is short sleep for almost everyone.</p></details>
@@ -226,11 +299,25 @@
   function show(title, rows, foot) {
     out.innerHTML = `<h2 class="sc-title">${title}</h2><ul class="sc-times">${rows.map((r) => `<li class="sc-time${r.n >= 5 ? ' best' : ''}"><b>${r.t}</b><span>${r.n} cycles, ${hrs(r.sleep)} of sleep</span><em>${note(r.n)}</em></li>`).join('')}</ul><p class="sc-foot">${foot}</p>`;
   }
-  $('sc-bed').addEventListener('click', () => {
-    const [h, m] = (wake.value || '07:00').split(':').map(Number), w = h * 60 + m, L = Number(lat.value), C = Number(cyc.value);
+  const mins = (v, d) => { const [h, m] = (v || d).split(':').map(Number); return h * 60 + m; };
+  const hm = (m) => { const h = Math.floor(m / 60), r = m % 60; return r ? `${h} h ${r} min` : `${h} h`; };
+  function bedtimes() {
+    const w = mins(wake.value, '07:00'), L = Number(lat.value), C = Number(cyc.value);
     const rows = [6, 5, 4, 3].map((n) => ({ n, sleep: n * C, t: fmt(w - n * C - L) }));
     show(`To wake up at ${fmt(w)}, go to bed at`, rows, `Each time allows ${L} minutes to fall asleep. Aim for the first two.`);
-  });
+  }
+  $('sc-bed').addEventListener('click', bedtimes);
+  bedtimes();
+  const hout = $('sc-hours-result');
+  function hours() {
+    const b = mins($('sc-from').value, '22:00'), w = mins($('sc-to').value, '06:00'), L = Number(lat.value), C = Number(cyc.value);
+    const inBed = ((w - b) % 1440 + 1440) % 1440 || 1440, asleep = Math.max(0, inBed - L), n = Math.floor(asleep / C), extra = asleep - n * C;
+    const tip = extra === 0 ? 'Your alarm lands at the end of a cycle.'
+      : `To wake at the end of a cycle, set the alarm for ${fmt(w - extra)}${n < 6 ? ` or ${fmt(w - extra + C)}` : ''}.`;
+    hout.innerHTML = `<h2 class="sc-title">${fmt(b)} to ${fmt(w)}: about ${hm(asleep)} of sleep</h2><p class="sc-foot">${hm(inBed)} in bed, ${L} minutes to fall asleep, ${n} full ${C} minute cycles${extra ? ` plus ${extra} minutes` : ''}. ${n >= 5 ? 'A full night.' : n === 4 ? 'A short night.' : 'A very short night.'} ${tip}</p>`;
+  }
+  $('sc-hours').addEventListener('click', hours);
+  hours();
   $('sc-now').addEventListener('click', () => {
     const d = new Date(), now = d.getHours() * 60 + d.getMinutes(), L = Number(lat.value), C = Number(cyc.value);
     const rows = [3, 4, 5, 6].map((n) => ({ n, sleep: n * C, t: fmt(now + L + n * C) }));
