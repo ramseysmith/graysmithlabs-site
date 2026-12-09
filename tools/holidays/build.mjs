@@ -164,6 +164,18 @@ function listNames(names) {
   return `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
 }
 
+function fitSentences(parts, max) {
+  let out = "";
+  // Each part is a sentence or a list of alternatives, longest first; the first that fits wins.
+  for (const part of parts) {
+    for (const p of [part].flat().filter(Boolean)) {
+      const next = out ? `${out} ${p}` : p;
+      if (next.length <= max) { out = next; break; }
+    }
+  }
+  return out;
+}
+
 function clip(text, max) {
   if (text.length <= max) return text;
   const cut = text.slice(0, max - 1);
@@ -611,7 +623,10 @@ function indexPage(data, today, years, daysWithContent) {
   const tmr = new Date(date.getTime() + 864e5);
   const tomorrowName = (() => { const h = dayEntries(data, tmr.getUTCMonth() + 1, tmr.getUTCDate()).all[0]; return h ? show(h.name) : ""; })();
   const nb = nextBig ? { name: show(nextBig[1].name), off: Math.round((nextBig[0] - date.getTime()) / 864e5), href: COUNTDOWN[nextBig[1].name] ?? `${slug(nextBig[2], nextBig[3])}.html`, at: new Date(nextBig[0]).toISOString().slice(0, 10) } : null;
-  const title = `What Day Is It Today? ${longDate} | Today's Holidays`;
+  // Dec 9 2026: no date in the title. Google shows its own date box for "what day is it" and
+  // keeps a cached title for days, so a dated title often showed yesterday's date (0.07% CTR at
+  // position 5.7 on 85,897 impressions). The title now promises what the box lacks.
+  const title = "What Day Is It Today? Today's Date, Week Number and Holidays";
   const names = all.map((h) => show(h.name));
   const faq = [
     ["What day is it today?", `Today is ${longDate} in the United States. It is day ${f.doy} of ${f.len} in ${y}, in week ${f.week} of the year, with ${f.len - f.doy} days left. This page is rebuilt every night and corrects itself to the date on your device.`],
@@ -619,7 +634,14 @@ function indexPage(data, today, years, daysWithContent) {
     ...(names.length ? [["What national day is it today?", `Today, ${longDate}, is ${listNames(names)}. Tomorrow${tomorrowName ? ` is ${tomorrowName}` : " has its own list"}; the CelebriDay app names each day's holiday every morning.`]] : []),
     ...FAQ,
   ];
-  const description = clip(`Today is ${longDate}, day ${f.doy} of ${y} and week ${f.week}.${names.length ? ` Today's holidays: ${listNames(names)}.` : ""}${nb ? ` ${nb.name} is ${nb.off === 0 ? "today" : nb.off === 1 ? "tomorrow" : `in ${nb.off} days`}.` : ""}`, 158);
+  // Whole sentences only, added while they fit, so the snippet never ends in a cut sentence
+  // (Dec 8 ended "...Pretend to Be a Time Traveler Day. Christmas Day.").
+  const description = fitSentences([
+    `Today is ${longDate}, day ${f.doy} of the year and week ${f.week}.`,
+    nb && nb.off > 0 ? `${nb.name} is ${nb.off === 1 ? "tomorrow" : `in ${nb.off} days`}.` : "",
+    names.length ? [`Today's holidays: ${listNames(names)}.`, `Today's holidays include ${names[0]}.`] : "",
+    "See every holiday today and the days ahead.",
+  ], 158);
   const script = `<script>
 (function () {
   var M = ${JSON.stringify(MONTHS)}, W = ${JSON.stringify(WEEKDAYS)};
