@@ -5,7 +5,7 @@
     "ios": true,
     "android": true
   },
-  "mode": "first",
+  "mode": "single",
   "label": "A few favorites",
   "rating": {
     "store": "app_store",
@@ -19,5 +19,16 @@
       "all": "https://apps.apple.com/us/app/id6759199184?see-all=reviews"
     }
   },
-  "reviews": []
+  "reviews": [
+    {
+      "store": "app_store",
+      "country": "us",
+      "date": "2026-07-29",
+      "rating": 5,
+      "title": "Signing on the go",
+      "body": "Straightforward, which is what you want from an app like this. Easy to use. I haven't messed up a signing since.",
+      "nickname": "DirkBurke",
+      "id": "14364476311"
+    }
+  ]
 }
