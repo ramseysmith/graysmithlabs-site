@@ -691,12 +691,12 @@
     {
       "slug": "invoice-apps",
       "app": "tallyhand",
-      "title": "Invoice Apps for Service Businesses Compared",
-      "description": "Invoice apps for lawn care, cleaning and handyman work in 2026: Tallyhand, Invoice Simple, Invoice Fly, Tofu, Joist and Easy Invoice Maker.",
+      "title": "Best Invoice Apps for Small Business, Compared (2026)",
+      "description": "The best invoice app for a small business depends on the work: handyman, cleaning, lawn care, pet sitting, detailing or tutoring. Six iPhone apps compared.",
       "h1": "Invoice apps for small service businesses, compared",
       "topic": "Invoices",
       "answer": "Pick Invoice Maker by Tofu for card payments, Invoice Simple for read receipts, Joist for contractors with crews, Easy Invoice Maker to start simply, and Tallyhand if you work alone and want to describe the job in a sentence.",
-      "updated": "2026-11-25",
+      "updated": "2026-12-10",
       "how": [
         "<strong>Speed on the job.</strong> An invoice sent from the driveway, not at night at the kitchen table.",
         "<strong>Getting paid.</strong> Due date reminders and a clear way to pay.",
@@ -806,6 +806,10 @@
       },
       "faq": [
         [
+          "What is the best invoice app for a small business?",
+          "It depends on how you work. Invoice Maker by Tofu is best for taking card payments, Invoice Simple for knowing when a client opened the invoice, Joist for contractors with crews, and Tallyhand, our app, for one person businesses that want to describe the job in a sentence and send the invoice before leaving."
+        ],
+        [
           "What is the easiest invoice app for iPhone?",
           "Tallyhand is built for speed: you describe the job in one sentence and it fills in the invoice. Easy Invoice Maker is also simple to start."
         ],
@@ -816,6 +820,10 @@
         [
           "What should an invoice for lawn care or cleaning include?",
           "Your business name and contact, the client, the date and due date, each service with its price, the total, and how to pay. See our trade templates for <a href=\"../invoice-generator/lawn-care/\">lawn care</a> and <a href=\"../invoice-generator/cleaning/\">cleaning</a>."
+        ],
+        [
+          "Which invoice app works for handyman, pet sitting, detailing or tutoring work?",
+          "Any of the six works for a one person service business. Tallyhand was made for that kind of work: line items come from one sentence, and a job you repeat can be reused. To start with a free template in the browser, see our invoice templates for <a href=\"../invoice-generator/handyman/\">handyman work</a>, <a href=\"../invoice-generator/pet-sitting/\">pet sitting</a>, <a href=\"../invoice-generator/detailing/\">car detailing</a> and <a href=\"../invoice-generator/tutoring/\">tutoring</a>."
         ]
       ]
     }
