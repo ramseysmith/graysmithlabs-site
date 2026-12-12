@@ -5,7 +5,7 @@
     "ios": true,
     "android": true
   },
-  "mode": "single",
+  "mode": "first",
   "label": "A few favorites",
   "rating": {
     "store": "app_store",
@@ -19,16 +19,5 @@
       "all": "https://apps.apple.com/us/app/id6759490849?see-all=reviews"
     }
   },
-  "reviews": [
-    {
-      "store": "app_store",
-      "country": "us",
-      "date": "2026-05-30",
-      "rating": 5,
-      "title": "Fantastic Game",
-      "body": "Killed a few hours with this one.",
-      "nickname": "DJSmith59",
-      "id": "14123591164"
-    }
-  ]
+  "reviews": []
 }
