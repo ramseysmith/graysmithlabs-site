@@ -459,6 +459,17 @@ const BYLINE = `<p class="hd-by">Written and illustrated by <a href="../about.ht
 
 // ---------- pages ----------
 
+function nextDays(m, d, n) {
+  const out = [];
+  let [mm, dd] = [m, d];
+  for (let i = 0; i < n; i++) {
+    dd++;
+    if (dd > DAYS_IN[mm - 1]) { dd = 1; mm = mm === 12 ? 1 : mm + 1; }
+    out.push([mm, dd]);
+  }
+  return out;
+}
+
 function dayPage(data, m, d, years, prev, next, daysWithContent) {
   const { all } = dayEntries(data, m, d);
   const names = all.map((h) => show(h.name));
@@ -474,18 +485,28 @@ function dayPage(data, m, d, years, prev, next, daysWithContent) {
   const body = `  <div class="wrap hd">
     <p class="crumbs"><a href="./">Holidays</a> &nbsp;/&nbsp; <a href="${monthSlug(m)}.html">${MONTHS[m - 1]}</a> &nbsp;/&nbsp; ${d}</p>
     <h1>What holiday is it on ${when}?</h1>
-    <p class="lede">${when} is ${esc(listNames(names))}.${wk.length ? ` It falls on a ${wk.join(" and a ")}.` : ""}</p>
+    <p class="lede">The national days on ${when} are ${esc(listNames(names))}.${wk.length ? ` It falls on a ${wk.join(" and a ")}.` : ""}</p>
     ${BYLINE}
     <div class="hd-grid">
 ${all.map((h) => card(h, m, d)).join("\n")}
     </div>
-${relatedDays(data, m, d, daysWithContent)}${adSlot("day")}${appPitch("a holiday like this")}
+${relatedDays(data, m, d, daysWithContent)}${adSlot("day")}${appPitch("today's days")}
+    <section class="hd-related">
+      <h2>The next three days after ${when}</h2>
+      <ul class="hd-tiles">
+${nextDays(m, d, 3).map(([mm, dd]) => tile(data, mm, dd)).join("\n")}
+      </ul>
+      <p><a href="${monthSlug(m)}.html">See every ${MONTHS[m - 1]} holiday in the ${MONTHS[m - 1]} guide</a></p>
+    </section>
     <nav class="pager" aria-label="Nearby days">
       <a href="${slug(...prev)}.html"><span><span class="label">Previous day</span><b>${label(...prev)}</b></span></a>
       <a class="next" href="${slug(...next)}.html"><span><span class="label">Next day</span><b>${label(...next)}</b></span></a>
     </nav>
   </div>`;
-  const extraHead = isIndexed(data, m, d) ? "" : `<meta name="robots" content="noindex, follow">\n`;
+  const faqQ = `What national day is it on ${when}?`;
+  const faqA = `The national days on ${when} are ${listNames(names)}.`;
+  const faqLd = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: faqQ, acceptedAnswer: { "@type": "Answer", text: faqA } }] })}</script>\n`;
+  const extraHead = faqLd + (isIndexed(data, m, d) ? "" : `<meta name="robots" content="noindex, follow">\n`);
   return shell({ title, description, canonical, body, extraHead });
 }
 
