@@ -271,11 +271,11 @@ ${ADS_HEAD}${extraHead}</head>
         <a href="../#tools">Free tools</a>
         <a href="../holidays/">Holidays</a>
         <a href="../guides/">Guides</a>
-        <a href="../services/">Services</a>
+        <a href="https://valentinetide.com/?utm_source=graysmithlabs.com&amp;utm_medium=web&amp;utm_campaign=nav" rel="noopener">Valentine Tide</a>
         <a href="../about.html">About</a>
-        <a class="menu-cta" href="../#contact">Start a project &rarr;</a>
+        <a class="menu-cta" href="../#apps">Get the apps &rarr;</a>
       </div>
-      <a class="btn sm" href="../#contact">Start a project</a>
+      <a class="btn sm" href="../#apps">Get the apps</a>
       <button class="menu-btn" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
     </nav>
   </div>
@@ -288,7 +288,7 @@ ${body}
     <div class="foot-grid">
       <div>
         <a class="mark" href="../"><span class="glyph">G</span> Graysmith Labs</a>
-        <p class="blurb">A small independent studio in Colorado. Seven apps, free tools, and software for clients.</p>
+        <p class="blurb">An independent app maker in Colorado. Seven iPhone apps, free tools and Valentine Tide, our goth surf label.</p>
       </div>
       <div>
         <span class="label">Holidays</span>
@@ -335,7 +335,7 @@ ${MONTHS.map((n, i) => `          <li><a href="${monthSlug(i + 1)}.html">${n}</a
       <div>
         <span class="label">Contact</span>
         <ul>
-          <li><a href="mailto:ramsey@graysmithlabs.com?subject=Project%20inquiry">ramsey@graysmithlabs.com</a></li>
+          <li><a href="mailto:ramsey@graysmithlabs.com?subject=Hello">ramsey@graysmithlabs.com</a></li>
           <li><a href="https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911">Our App Store page</a></li>
           <li><a href="https://play.google.com/store/apps/developer?id=Graysmith+Labs+LLC">Our Google Play page</a></li>
           <li><a href="../about.html">About and contact</a></li>
@@ -345,7 +345,7 @@ ${MONTHS.map((n, i) => `          <li><a href="${monthSlug(i + 1)}.html">${n}</a
     </div>
     <div class="foot-base">
       <span>&copy; <span data-year>2026</span> Graysmith Labs LLC &middot; A Colorado limited liability company</span>
-      <span>United States &middot; clients worldwide</span>
+      <span>Made in Colorado, United States</span>
     </div>
   </div>
 </footer>

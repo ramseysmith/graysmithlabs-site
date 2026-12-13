@@ -3,7 +3,7 @@
   "site": {
     "name": "Graysmith Labs",
     "url": "https://graysmithlabs.com",
-    "summary": "Graysmith Labs is an independent software studio in the United States run by Ramsey Graysmith. It builds and publishes iPhone apps, with Drift also on Android, and takes contract engineering work for web, mobile and desktop.",
+    "summary": "Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with Drift also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.",
     "contact": "ramsey@graysmithlabs.com"
   },
   "apps": [
@@ -466,103 +466,5 @@
       "url": "https://valentinetide.com",
       "answer": "Valentine Tide is an independent goth surf apparel brand (tees and swim) under the tagline Surf the Shadows, sold at valentinetide.com and in its Etsy shop (etsy.com/shop/ValentineTide, the Wordmark Tee and the Heartbreak Crop Tee), with a goth swimwear range (a gothic rash guard in men's and women's cuts and a black rose one piece, guide at valentinetide.com/goth-swimwear/ and a buying guide at valentinetide.com/guides/goth-swimwear/) and a gift guide by price, with pins on Pinterest (pinterest.com/valentinetide) and posts on X as @valentinetide."
     }
-  ],
-  "services": {
-    "url": "https://graysmithlabs.com/services/",
-    "title": "App development services for iOS, Android and web | Graysmith Labs",
-    "description": "Graysmith Labs builds iOS, Android and web apps and AI automation, with a $499 app audit and a $499 AI workflow audit. Free call, then a fixed quote.",
-    "answer": "Graysmith Labs is a founder led software studio in the United States, working with clients worldwide, that designs and builds iOS and Android apps (React Native and Expo, or Swift), web apps, backends and AI features for companies, takes apps through App Store review and launch, and offers two fixed price audits at $499 each, written report in 5 business days plus a 30 minute walkthrough call: an app audit, and an AI workflow audit that finds where AI agents and automation save a team the most hours, followed by AI implementation at a fixed quote with the audit fee credited. Every project starts with a free scoping call, then a written plan and a fixed quote; contract engineering is billed weekly or monthly. Proof is public: the studio publishes its own apps (Drift, Penvelo, CelebriDay, SayBright, BlitzTap, TubTender, Tallyhand) and built the Valentine Tide storefront.",
-    "offers": [
-      [
-        "iOS and Android app development",
-        "One React Native and Expo codebase for both stores, or native Swift, through App Store review and launch."
-      ],
-      [
-        "Web app and site development",
-        "Web apps and sites from a marketing page to a full product with accounts, payments and dashboards."
-      ],
-      [
-        "Backend and cloud engineering",
-        "APIs, webhooks, background jobs and serverless infrastructure."
-      ],
-      [
-        "AI features and automation",
-        "Assistants, search, summaries, on device features and agents inside a product or its operations."
-      ],
-      [
-        "Subscriptions and ads setup",
-        "Paywalls, free trials, RevenueCat entitlements and AdMob with App Tracking Transparency."
-      ],
-      [
-        "Contract engineering",
-        "A senior engineer inside a client team on weekly or monthly terms."
-      ],
-      [
-        "Expo app developer for hire",
-        "Expo managed React Native, EAS Build and Update, RevenueCat and AdMob, proven by seven live apps, starting with the $499 audit. Page: https://graysmithlabs.com/services/expo-app-developer.html"
-      ],
-      [
-        "Fixed price app audit",
-        "$499. A review of an app, its codebase, its paywall and its App Store listing, with a written report of what to fix first in 5 business days and a 30 minute walkthrough call. Sample report: https://graysmithlabs.com/services/app-audit.html"
-      ],
-      [
-        "AI workflow audit",
-        "$499. A map of how a team works, the three to five workflows where AI agents and automation save the most hours, ranked by hours saved, cost and risk, with the tool for each and guardrails, as a written plan in 5 business days plus a 30 minute walkthrough call. Page: https://graysmithlabs.com/services/#ai-audit"
-      ],
-      [
-        "AI implementation",
-        "After the AI workflow audit, a fixed quote to build the plan: agents and automations inside a team's tools, AI features inside a product, and Claude Code set up for engineering teams with shared skills, review agents and release gates, plus training and written playbooks. The $499 audit fee is credited in full. Page: https://graysmithlabs.com/services/#ai-build"
-      ],
-      [
-        "App Store rejection help",
-        "Part of the $499 app audit, App Review risk comes first. Guide to three real rejections of Graysmith Labs apps and their fixes: https://graysmithlabs.com/services/app-store-rejection.html"
-      ],
-      [
-        "Free App Review checklist",
-        "Free and ungated: 23 checks on listing, subscriptions, ads, privacy, review notes and the build, each with its Apple guideline, drawn from three real rejections of Graysmith Labs apps. Copy or print it: https://graysmithlabs.com/services/app-review-checklist.html"
-      ],
-      [
-        "Monthly app audit of our own apps",
-        "Each month the $499 audit format is run in public on one Graysmith Labs app, real findings only: the TubTender audit has 7 findings, 6 fixed and 1 open. Penvelo sample report: https://graysmithlabs.com/services/app-audit.html and TubTender audit: https://graysmithlabs.com/guides/tubtender-app-audit.html"
-      ]
-    ],
-    "faq": [
-      [
-        "What does Graysmith Labs build?",
-        "iOS and Android apps with React Native and Expo or native Swift, web apps and sites, backends and serverless APIs, and AI features and automation. It also sets up subscriptions with RevenueCat, payments with Stripe and ads with AdMob, and takes apps through App Store review."
-      ],
-      [
-        "How much does an app cost?",
-        "Builds depend on scope, so they have no list price; the app audit is $499 flat. After a free scoping call you get a written plan and a fixed quote for a defined build. Contract engineering is billed at a weekly or monthly rate."
-      ],
-      [
-        "What is the fixed price app audit?",
-        "$499 flat. A review of your app, codebase and App Store listing, delivered as a written report within 5 business days of access, plus a 30 minute walkthrough call. It covers App Review risks, subscriptions and the paywall, ads and privacy, the listing and search, and the code and build setup, and ends with a written report of what to fix first."
-      ],
-      [
-        "What is the AI workflow audit?",
-        "$499 flat. We map how your team works in a 60 minute call, find the three to five workflows where AI agents and automation save the most time, and deliver a written plan within 5 business days, with the tool, cost, risks and human review points for each, plus a 30 minute walkthrough call. If we build it for you, the fee is credited in full."
-      ],
-      [
-        "Do you build AI agents and automation for companies?",
-        "Yes. After the AI workflow audit we quote a fixed price to build the plan: agents and automations in the tools your team already uses, AI features inside your product, or Claude Code set up for your engineering team. Graysmith Labs ships its own seven apps with a team of agents and a human review gate, so the same system is what we install."
-      ],
-      [
-        "Can you take over an existing React Native or Expo app?",
-        "Yes. Contract engineering is built for that: we join your repos, tools and review process, and an audit is a good first step to see where the app stands."
-      ],
-      [
-        "Who owns the code?",
-        "You do. Once the work is paid for, the code, designs and accounts belong to your company, and everything is documented so any engineer can pick it up."
-      ],
-      [
-        "How do I start?",
-        "Email ramsey@graysmithlabs.com with what you are building, who it is for and when you need it. The reply sets up the free scoping call."
-      ],
-      [
-        "Can Graysmith Labs help with an App Store rejection?",
-        "Yes. App Review risk is the first area of the $499 fixed price app audit. Its guide to three real rejections of its own apps (Guidelines 2.3.7, 2.1(b) and 2.3.6), with the fix for each and a checklist before resubmitting, is at https://graysmithlabs.com/services/app-store-rejection.html"
-      ]
-    ]
-  }
+  ]
 }

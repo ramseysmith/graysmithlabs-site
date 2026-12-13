@@ -4,15 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-adsense-account" content="ca-pub-8327362355420246">
-<title>Graysmith Labs | iPhone apps, free tools and app development</title>
-<meta name="description" content="A small independent studio in Colorado making seven apps, free web tools and a holiday calendar, and building apps for clients. App audit: $499 flat.">
+<title>Graysmith Labs | Small iPhone apps and free tools</title>
+<meta name="description" content="Seven iPhone apps, each good at one thing: sleep sounds, hot tub care, invoices, signing, affirmations, holidays and a reflex game. Free to download.">
 <link rel="canonical" href="https://graysmithlabs.com/">
 <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Graysmith Labs">
-<meta property="og:title" content="Graysmith Labs | iPhone apps, free tools and app development">
-<meta property="og:description" content="A small independent studio in Colorado making seven apps, free web tools and a holiday calendar, and building apps for clients. App audit: $499 flat.">
+<meta property="og:title" content="Graysmith Labs | Small iPhone apps and free tools">
+<meta property="og:description" content="Seven iPhone apps, each good at one thing: sleep sounds, hot tub care, invoices, signing, affirmations, holidays and a reflex game. Free to download.">
 <meta property="og:url" content="https://graysmithlabs.com/">
 <meta property="og:image" content="https://graysmithlabs.com/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -32,22 +32,65 @@
 [
  {
   "@context": "https://schema.org",
-  "@type": ["Organization", "ProfessionalService"],
+  "@type": "Organization",
+  "@id": "https://graysmithlabs.com/#org",
   "name": "Graysmith Labs",
   "legalName": "Graysmith Labs LLC",
   "url": "https://graysmithlabs.com/",
   "logo": "https://graysmithlabs.com/favicon.svg",
   "image": "https://graysmithlabs.com/assets/og.jpg",
   "email": "ramsey@graysmithlabs.com",
-  "description": "Small independent software studio in Colorado with seven apps of its own for iPhone, one also on Android,, free browser tools and a daily holiday calendar, that also builds apps and software for clients.",
+  "description": "Independent app maker in Colorado with seven iPhone apps, Drift also on Android, free browser tools, a daily holiday calendar and Valentine Tide, a goth surf apparel label.",
   "address": {
    "@type": "PostalAddress",
    "addressRegion": "CO",
    "addressCountry": "US"
   },
-  "areaServed": "Worldwide",
+  "brand": [
+   {
+    "@type": "Brand",
+    "name": "CelebriDay",
+    "url": "https://graysmithlabs.com/apps/celebriday.html"
+   },
+   {
+    "@type": "Brand",
+    "name": "Drift",
+    "url": "https://graysmithlabs.com/apps/drift.html"
+   },
+   {
+    "@type": "Brand",
+    "name": "TubTender",
+    "url": "https://graysmithlabs.com/apps/tubtender.html"
+   },
+   {
+    "@type": "Brand",
+    "name": "SayBright",
+    "url": "https://graysmithlabs.com/apps/saybright.html"
+   },
+   {
+    "@type": "Brand",
+    "name": "Tallyhand",
+    "url": "https://graysmithlabs.com/apps/tallyhand.html"
+   },
+   {
+    "@type": "Brand",
+    "name": "Penvelo",
+    "url": "https://graysmithlabs.com/apps/penvelo.html"
+   },
+   {
+    "@type": "Brand",
+    "name": "BlitzTap",
+    "url": "https://graysmithlabs.com/apps/blitztap.html"
+   },
+   {
+    "@type": "Brand",
+    "name": "Valentine Tide",
+    "url": "https://valentinetide.com"
+   }
+  ],
   "sameAs": [
    "https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911",
+   "https://play.google.com/store/apps/developer?id=Graysmith+Labs+LLC",
    "https://x.com/GraysmithLabs"
   ],
   "founder": {
@@ -57,63 +100,207 @@
  },
  {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@type": "WebSite",
+  "name": "Graysmith Labs",
+  "url": "https://graysmithlabs.com/",
+  "publisher": {
+   "@id": "https://graysmithlabs.com/#org"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Apps by Graysmith Labs",
+  "itemListElement": [
    {
-    "@type": "Question",
-    "name": "How much does a project cost?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "It depends on scope, so every project gets a written estimate after a free scoping call. Defined builds get a fixed price. Contract engineering is billed at a weekly or monthly rate."
+    "@type": "ListItem",
+    "position": 1,
+    "item": {
+     "@type": "SoftwareApplication",
+     "name": "CelebriDay",
+     "url": "https://graysmithlabs.com/apps/celebriday.html",
+     "applicationCategory": "LifestyleApplication",
+     "operatingSystem": "iOS",
+     "description": "A holiday for every day, with a drawing, a fun fact and a card to share.",
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     },
+     "downloadUrl": "https://apps.apple.com/us/app/id6760971240"
     }
    },
    {
-    "@type": "Question",
-    "name": "How long does it take?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "The timeline is set in the written plan before work starts. Because we share working builds regularly, you see real progress from the first week, not just status reports."
+    "@type": "ListItem",
+    "position": 2,
+    "item": {
+     "@type": "SoftwareApplication",
+     "name": "Drift",
+     "url": "https://graysmithlabs.com/apps/drift.html",
+     "applicationCategory": "HealthApplication",
+     "operatingSystem": "iOS, Android",
+     "description": "Sleep sounds that fade out on a timer, with a screen made for the dark.",
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     },
+     "downloadUrl": "https://apps.apple.com/us/app/id6758258891"
     }
    },
    {
-    "@type": "Question",
-    "name": "Who owns the code?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "You do. Once the work is paid for, the code, designs, and accounts belong to your company, and everything is documented so any engineer can pick it up."
+    "@type": "ListItem",
+    "position": 3,
+    "item": {
+     "@type": "SoftwareApplication",
+     "name": "TubTender",
+     "url": "https://graysmithlabs.com/apps/tubtender.html",
+     "applicationCategory": "UtilitiesApplication",
+     "operatingSystem": "iOS",
+     "description": "Tap your test strip colors and get exact hot tub doses, in order.",
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     },
+     "downloadUrl": "https://apps.apple.com/us/app/id6820791512"
     }
    },
    {
-    "@type": "Question",
-    "name": "Can you work inside our existing codebase and team?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Yes. Contract engineering is built for exactly that: we join your repos, tools, and review process and work like any other member of the team."
+    "@type": "ListItem",
+    "position": 4,
+    "item": {
+     "@type": "SoftwareApplication",
+     "name": "SayBright",
+     "url": "https://graysmithlabs.com/apps/saybright.html",
+     "applicationCategory": "HealthApplication",
+     "operatingSystem": "iOS",
+     "description": "Daily affirmations with your own voice, widgets and drawings that move.",
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     },
+     "downloadUrl": "https://apps.apple.com/us/app/id6767243151"
     }
    },
    {
-    "@type": "Question",
-    "name": "What happens after launch?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Software needs care after it ships. A monthly care plan covers operating system and store updates, fixes, monitoring, and ongoing improvements guided by real usage."
+    "@type": "ListItem",
+    "position": 5,
+    "item": {
+     "@type": "SoftwareApplication",
+     "name": "Tallyhand",
+     "url": "https://graysmithlabs.com/apps/tallyhand.html",
+     "applicationCategory": "BusinessApplication",
+     "operatingSystem": "iOS",
+     "description": "Say the job in one sentence and send a clean invoice or estimate.",
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     },
+     "downloadUrl": "https://apps.apple.com/us/app/id6827360818"
     }
    },
    {
-    "@type": "Question",
-    "name": "How do you use AI?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "AI accelerates and enhances the work. Every change is still reviewed and owned by the engineer doing it, so you get the speed without giving up quality."
+    "@type": "ListItem",
+    "position": 6,
+    "item": {
+     "@type": "SoftwareApplication",
+     "name": "Penvelo",
+     "url": "https://graysmithlabs.com/apps/penvelo.html",
+     "applicationCategory": "BusinessApplication",
+     "operatingSystem": "iOS",
+     "description": "Scan paper or open a PDF, sign with a finger, share it in seconds.",
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     },
+     "downloadUrl": "https://apps.apple.com/us/app/id6759199184"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 7,
+    "item": {
+     "@type": "SoftwareApplication",
+     "name": "BlitzTap",
+     "url": "https://graysmithlabs.com/apps/blitztap.html",
+     "applicationCategory": "GameApplication",
+     "operatingSystem": "iOS",
+     "description": "Spot the shape, tap it fast, keep the streak. A pocket reflex game.",
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     },
+     "downloadUrl": "https://apps.apple.com/us/app/id6759490849"
     }
    }
   ]
  },
  {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Graysmith Labs",
-  "url": "https://graysmithlabs.com/"
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Are the apps free?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Every app is free to download and useful without paying. Some offer an optional Premium upgrade, with the price shown in the app before you buy, and some show small ads that Premium removes."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Do I need an account?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. None of the apps asks you to sign up before you can use it."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What do the apps do with my data?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Each app has its own plain privacy page that lists exactly what it collects and why. You will find it linked from the app's page here and from its App Store listing."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Are the apps on Android?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Drift is on Google Play now. The others are iPhone apps for the moment, and more are coming to Android one at a time."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How do I get help with an app?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Email ramsey@graysmithlabs.com with the app name and what happened. A person reads every message."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What is Valentine Tide?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Valentine Tide is our goth surf apparel label: tees, a gothic rash guard and a black rose one piece, sold at valentinetide.com and in its Etsy shop."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Do you build apps for other companies?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. All of our time goes into our own apps and Valentine Tide, so we do not take client projects."
+    }
+   }
+  ]
  },
  {
   "@context": "https://schema.org",
@@ -202,11 +389,11 @@
         <a href="./#tools">Free tools</a>
         <a href="holidays/">Holidays</a>
         <a href="guides/">Guides</a>
-        <a href="services/">Services</a>
+        <a href="https://valentinetide.com/?utm_source=graysmithlabs.com&amp;utm_medium=web&amp;utm_campaign=nav" rel="noopener">Valentine Tide</a>
         <a href="about.html">About</a>
-        <a class="menu-cta" href="./#contact">Start a project &rarr;</a>
+        <a class="menu-cta" href="./#apps">Get the apps &rarr;</a>
       </div>
-      <a class="btn sm" href="./#contact">Start a project</a>
+      <a class="btn sm" href="./#apps">Get the apps</a>
       <button class="menu-btn" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
     </nav>
   </div>
@@ -216,11 +403,15 @@
     <div class="hh-copy">
       <h1>Small apps that make <em>ordinary days</em> better.</h1>
       <div>
-        <p class="lede">Graysmith Labs is a small independent studio in Colorado. We make seven iPhone apps, with Drift on Android too, and a set of free web tools, and we build software for other companies too.</p>
+        <p class="lede">Graysmith Labs is an independent app maker in Colorado. Seven iPhone apps, each drawn by hand and built to do one job well, with Drift on Android too. Free to download, and none needs an account.</p>
         <div class="btn-row">
           <a class="btn chunky" href="#apps">Meet the apps <span class="arrow" aria-hidden="true">&rarr;</span></a>
-          <a class="btn chunky alt" href="#studio">Hire the studio</a>
+          <a class="btn chunky alt" href="#tools">Try a free tool</a>
         </div>
+        <a class="hh-proof" href="#apps" aria-label="See all seven apps">
+          <span class="hh-icons" aria-hidden="true"><img src="assets/apps/celebriday/icon.png" alt="" width="34" height="34"><img src="assets/apps/drift/icon.png" alt="" width="34" height="34"><img src="assets/apps/tubtender/icon.png" alt="" width="34" height="34"><img src="assets/apps/saybright/icon.png" alt="" width="34" height="34"><img src="assets/apps/tallyhand/icon.png" alt="" width="34" height="34"><img src="assets/apps/penvelo/icon.png" alt="" width="34" height="34"><img src="assets/apps/blitztap/icon.png" alt="" width="34" height="34"></span>
+          <span><b>7 apps on the App Store</b><span>Drift on Google Play too</span></span>
+        </a>
       </div>
     </div>
     <div class="hs-frame"><div class="hs-scroll" tabindex="0" role="group" aria-label="Illustration of our seven apps">
@@ -251,7 +442,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div><p class="eyebrow">Our apps</p><h2>Seven apps, <em>each good at one thing.</em></h2></div>
-        <p>Designed, drawn and built here. All are free to download, and none needs an account to start.</p>
+        <p>Designed, drawn and built in Colorado. Tap a card for the full story, or go straight to the App Store.</p>
       </div>
       <div class="ac-grid">
         <article class="ac" style="--c1:#7c2d16;--c2:#c9582b">
@@ -310,12 +501,15 @@
           </a>
           <a class="ac-store" href="https://apps.apple.com/us/app/id6759490849?pt=128481288&amp;ct=home-strip&amp;mt=8" rel="noopener" data-app="blitztap" aria-label="BlitzTap on the App Store"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M11.2 8.5c0-1.6 1.3-2.3 1.3-2.4-.7-1.1-1.8-1.2-2.2-1.2-.9-.1-1.8.6-2.3.6s-1.2-.5-2-.5C4.9 5 3.9 5.6 3.4 6.6c-1.1 1.9-.3 4.7.8 6.2.5.7 1.1 1.6 1.9 1.5.8 0 1-.5 2-.5s1.2.5 2 .5 1.3-.8 1.8-1.5c.6-.8.8-1.6.8-1.7 0 0-1.5-.6-1.5-2.6ZM9.8 3.9c.4-.5.7-1.2.6-1.9-.6 0-1.3.4-1.8.9-.4.4-.7 1.1-.6 1.8.7.1 1.4-.3 1.8-.8Z"/></svg>Play a round</a>
         </article>
-        <a class="ac ac-hire" href="#studio">
-          <img src="assets/art/spots/build.svg" alt="" width="320" height="200" loading="lazy">
-          <h3>Yours could be next</h3>
-          <p>We design and build apps for clients with the same care.</p>
-          <span class="tc-go">See how we work <span class="arrow" aria-hidden="true">&rarr;</span></span>
-        </a>
+        <article class="ac ac-all">
+          <span class="ac-shelf" aria-hidden="true"><img src="assets/apps/celebriday/icon.png" alt="" width="64" height="64" loading="lazy"><img src="assets/apps/drift/icon.png" alt="" width="64" height="64" loading="lazy"><img src="assets/apps/tubtender/icon.png" alt="" width="64" height="64" loading="lazy"><img src="assets/apps/saybright/icon.png" alt="" width="64" height="64" loading="lazy"><img src="assets/apps/tallyhand/icon.png" alt="" width="64" height="64" loading="lazy"><img src="assets/apps/penvelo/icon.png" alt="" width="64" height="64" loading="lazy"><img src="assets/apps/blitztap/icon.png" alt="" width="64" height="64" loading="lazy"></span>
+          <h3>All seven, one shelf.</h3>
+          <p>Every Graysmith Labs app on the App Store, and Drift on Google Play.</p>
+          <div class="ac-all-links">
+            <a class="btn" href="https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911" rel="noopener">App Store <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            <a class="link" href="https://play.google.com/store/apps/developer?id=Graysmith+Labs+LLC" rel="noopener">Google Play</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -371,45 +565,21 @@
     </div>
   </section>
 
-  <section id="studio">
+  <section id="valentine-tide" class="vt-sec">
     <div class="wrap">
-      <div class="sec-head">
-        <div><p class="eyebrow">For companies</p><h2>Work with the people <em>who ship their own apps.</em></h2></div>
-        <p>You deal directly with the engineer doing the work. Every project starts with a free call and a written price. <a class="link" href="services/">Everything we do</a>.</p>
-      </div>
-      <div class="st-grid">
-        <article class="st-audit">
-          <div>
-            <p class="label">Best first step</p>
-            <h3>The app audit</h3>
-            <p class="st-price">$499 <span>flat</span></p>
-            <p>A review of your app, code, paywall and App Store listing. You get a written report of what to fix first within 5 business days, and a 30 minute walkthrough call.</p>
-            <div class="btn-row"><a class="btn chunky" href="#contact" data-engage="Audit">Request an audit <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="btn chunky alt" href="services/#audit">What it covers</a></div>
-          </div>
-          <img src="assets/art/spots/audit.svg" alt="" width="320" height="200" loading="lazy">
-        </article>
-        <a class="st" href="#contact" data-engage="Project build"><span class="tc-art" style="--tint:#e3ecf6"><img src="assets/art/spots/build.svg" alt="" width="320" height="200" loading="lazy"></span><h3>Build an app</h3><p>Fixed scope, fixed quote. Design you can click through, builds on your own phone, then launch.</p><span class="tc-go">Plan a build <span class="arrow" aria-hidden="true">&rarr;</span></span></a>
-        <a class="st" href="#contact" data-engage="Contract engineering"><span class="tc-art" style="--tint:#e3ece4"><img src="assets/art/spots/contract.svg" alt="" width="320" height="200" loading="lazy"></span><h3>Add an engineer</h3><p>Weekly or monthly. React Native, Expo, web, backend or AI work inside your repos and review process.</p><span class="tc-go">Add capacity <span class="arrow" aria-hidden="true">&rarr;</span></span></a>
-        <a class="st" href="#contact" data-engage="Care plan"><span class="tc-art" style="--tint:#fbe6da"><img src="assets/art/spots/care.svg" alt="" width="320" height="200" loading="lazy"></span><h3>Keep it healthy</h3><p>A monthly plan for live software: store and system updates, fixes, monitoring and small improvements.</p><span class="tc-go">Protect your app <span class="arrow" aria-hidden="true">&rarr;</span></span></a>
-      </div>
-      <article class="feature" id="work">
-        <div class="shot"><img src="assets/work/valentine-tide/home.jpg" alt="The Valentine Tide homepage: a gothic blackletter wordmark in bone and blood red on near black, with a Shop the drop button" loading="lazy"></div>
-        <div class="body">
-          <p class="eyebrow">Case study &middot; our sister brand</p>
-          <h3>A storefront for a goth surf label.</h3>
-          <p>Brand, shop and checkout for Valentine Tide: Stripe Checkout, print on demand through Printful, and a serverless backend on Cloudflare Workers.</p>
+      <article class="vt">
+        <div class="vt-copy">
+          <p class="eyebrow">Our apparel label</p>
+          <img class="vt-mark" src="assets/work/valentine-tide/wordmark.png" alt="Valentine Tide" width="420" height="66" loading="lazy">
+          <h2>Surf the <em>shadows.</em></h2>
+          <p>Valentine Tide is our goth surf label: tees, a gothic rash guard and a black rose one piece, printed to order for people who like the beach after dark.</p>
           <div class="btn-row">
-            <a class="btn" href="work/valentine-tide.html">Read the case study</a>
-            <a class="btn ghost" href="https://valentinetide.com" rel="noopener">Visit the site</a>
+            <a class="btn chunky vt-btn" href="https://valentinetide.com/?utm_source=graysmithlabs.com&amp;utm_medium=web&amp;utm_campaign=home" rel="noopener">Shop Valentine Tide <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            <a class="btn chunky vt-alt" href="https://valentinetide.com/goth-swimwear/?utm_source=graysmithlabs.com&amp;utm_medium=web&amp;utm_campaign=home" rel="noopener">Goth swimwear</a>
           </div>
         </div>
+        <a class="vt-art" href="https://valentinetide.com/?utm_source=graysmithlabs.com&amp;utm_medium=web&amp;utm_campaign=home" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/work/valentine-tide/tee.jpg" alt="" width="1200" height="1400" loading="lazy"></a>
       </article>
-      <ol class="path" aria-label="How a project runs">
-        <li><b>Call</b><span>Free. The problem, the users, the budget.</span></li>
-        <li><b>Plan</b><span>A written plan and a price before work starts.</span></li>
-        <li><b>Build</b><span>Working versions on your own device as we go.</span></li>
-        <li><b>Launch</b><span>Through store review, then a care plan if you want one.</span></li>
-      </ol>
     </div>
   </section>
 
@@ -417,17 +587,17 @@
     <div class="wrap about">
       <div>
         <p class="eyebrow">About</p>
-        <h2>Small studio, <em>a lot of drawings.</em></h2>
+        <h2>One small company, <em>a lot of drawings.</em></h2>
       </div>
       <div>
         <div class="prose">
-          <p>Graysmith Labs is a small studio in Colorado. The apps began as things worth having at home: quieter nights, clearer hot tub water, invoices that take a minute, a reason to celebrate a Wednesday.</p>
-          <p>Nearly everything you see, from the 500 and more holiday drawings to the duck in the tub, was drawn for these apps. Running our own products is also how we learn what we recommend to clients. <a class="link" href="about.html">How we check facts, choose apps and earn money</a>.</p>
+          <p>Graysmith Labs is an independent app maker in Colorado. The apps began as things worth having at home: quieter nights, clearer hot tub water, invoices that take a minute, a reason to celebrate a Wednesday.</p>
+          <p>Nearly everything you see, from the 500 and more holiday drawings to the duck in the tub, was drawn for these apps. The free tools on this site each do one job in the browser, and each leads to the app that does it better on your phone. <a class="link" href="about.html">How we check facts, choose apps and earn money</a>.</p>
         </div>
         <div class="facts" style="margin-top:36px">
           <div><span class="label">Company</span><p>Graysmith Labs LLC, a Colorado limited liability company</p></div>
-          <div><span class="label">Based in</span><p>The United States, working with clients worldwide.</p></div>
-          <div><span class="label">Contact</span><p><a class="link" href="mailto:ramsey@graysmithlabs.com?subject=Project%20inquiry">ramsey@graysmithlabs.com</a></p></div>
+          <div><span class="label">Made in</span><p>Colorado, United States</p></div>
+          <div><span class="label">Help with an app</span><p><a class="link" href="mailto:ramsey@graysmithlabs.com?subject=App%20help">ramsey@graysmithlabs.com</a></p></div>
         </div>
       </div>
     </div>
@@ -442,91 +612,49 @@
       </div>
       <div class="faq-list">
         <details>
-          <summary>How much does a project cost?</summary>
-          <p>It depends on scope, so every project gets a written estimate after a free scoping call. Defined builds get a fixed price. Contract engineering is billed at a weekly or monthly rate.</p>
+          <summary>Are the apps free?</summary>
+          <p>Every app is free to download and useful without paying. Some offer an optional Premium upgrade, with the price shown in the app before you buy, and some show small ads that Premium removes.</p>
         </details>
         <details>
-          <summary>How long does it take?</summary>
-          <p>The timeline is set in the written plan before work starts. Because we share working builds regularly, you see real progress from the first week, not just status reports.</p>
+          <summary>Do I need an account?</summary>
+          <p>No. None of the apps asks you to sign up before you can use it.</p>
         </details>
         <details>
-          <summary>Who owns the code?</summary>
-          <p>You do. Once the work is paid for, the code, designs, and accounts belong to your company, and everything is documented so any engineer can pick it up.</p>
+          <summary>What do the apps do with my data?</summary>
+          <p>Each app has its own plain privacy page that lists exactly what it collects and why. You will find it linked from the app's page here and from its App Store listing.</p>
         </details>
         <details>
-          <summary>Can you work inside our existing codebase and team?</summary>
-          <p>Yes. Contract engineering is built for exactly that: we join your repos, tools, and review process and work like any other member of the team.</p>
+          <summary>Are the apps on Android?</summary>
+          <p>Drift is on Google Play now. The others are iPhone apps for the moment, and more are coming to Android one at a time.</p>
         </details>
         <details>
-          <summary>What happens after launch?</summary>
-          <p>Software needs care after it ships. A monthly care plan covers operating system and store updates, fixes, monitoring, and ongoing improvements guided by real usage.</p>
+          <summary>How do I get help with an app?</summary>
+          <p>Email <a class="link" href="mailto:ramsey@graysmithlabs.com?subject=App%20help">ramsey@graysmithlabs.com</a> with the app name and what happened. A person reads every message.</p>
         </details>
         <details>
-          <summary>How do you use AI?</summary>
-          <p>AI accelerates and enhances the work. Every change is still reviewed and owned by the engineer doing it, so you get the speed without giving up quality.</p>
+          <summary>What is Valentine Tide?</summary>
+          <p>Valentine Tide is our goth surf apparel label: tees, a gothic rash guard and a black rose one piece, sold at valentinetide.com and in its Etsy shop.</p>
+        </details>
+        <details>
+          <summary>Do you build apps for other companies?</summary>
+          <p>No. All of our time goes into our own apps and Valentine Tide, so we do not take client projects.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <section id="contact">
+  <section id="get">
     <div class="wrap">
-      <div class="contact-card has-form">
+      <div class="contact-card end-card">
         <div>
-          <p class="eyebrow" style="color:#a9c7b0">Contact</p>
-          <h2>Have a project in mind? <em>Let's build it.</em></h2>
-          <p>Tell us what you are building, who it is for, and when you need it. Your message goes straight to the person who will do the work.</p>
-          <ul class="promise">
-            <li>A personal reply, usually within one business day</li>
-            <li>A free scoping call and written estimate</li>
-            <li>Happy to sign an NDA before we talk</li>
-          </ul>
+          <p class="eyebrow" style="color:#a9c7b0">Get the apps</p>
+          <h2>Find the one <em>you need today.</em></h2>
+          <p>Seven small apps, free to download, no account to start.</p>
         </div>
-        <form class="inquiry" id="inquiry" action="https://api.web3forms.com/submit" method="POST">
-          <input type="hidden" name="access_key" value="c607b5b0-645c-4985-8f5b-4fb1147f6bbf">
-          <input type="hidden" name="subject" value="New project inquiry from graysmithlabs.com">
-          <input type="hidden" name="from_name" value="graysmithlabs.com">
-          <input type="hidden" name="redirect" value="https://graysmithlabs.com/?sent=1#contact">
-          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
-          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
-          <div class="field"><label for="f-type">What do you need?</label>
-            <select id="f-type" name="type">
-              <option>Project build</option>
-              <option>Contract engineering</option>
-              <option>Care plan</option>
-              <option>Audit</option>
-              <option>AI features or automation</option>
-              <option>Not sure yet</option>
-            </select></div>
-          <div class="field"><label for="f-budget">Budget</label>
-            <select id="f-budget" name="budget">
-              <option>Not sure yet</option>
-              <option>Under $10k</option>
-              <option>$10k to $25k</option>
-              <option>$25k to $50k</option>
-              <option>$50k and up</option>
-            </select></div>
-          <div class="field"><label for="f-timeline">Timeline</label>
-            <select id="f-timeline" name="timeline">
-              <option>Just exploring</option>
-              <option>As soon as possible</option>
-              <option>Within a month</option>
-              <option>In 1 to 3 months</option>
-              <option>Later this year</option>
-            </select></div>
-          <div class="field wide"><label for="f-msg">Tell us about the project</label><textarea id="f-msg" name="message" rows="4" placeholder="What you are building, who it is for, and when you need it." required></textarea></div>
-          <div class="field wide form-foot">
-            <button class="btn" type="submit">Send inquiry <span class="arrow" aria-hidden="true">&rarr;</span></button>
-            <span class="form-note" id="form-note" role="status" aria-live="polite">Prefer email? Write to <a class="email-sm" href="mailto:ramsey@graysmithlabs.com?subject=Project%20inquiry">ramsey@graysmithlabs.com</a></span>
-          </div>
-        </form>
-        <div class="sent" id="sent" hidden tabindex="-1">
-          <span class="sent-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-          <h3>Thanks, <em>it's on its way.</em></h3>
-          <p>Your inquiry is in, and we will reply personally, usually within one business day. Keep an eye on your inbox for our reply.</p>
-          <a class="btn" href="#apps">Browse our apps while you wait</a>
+        <div class="end-links">
+          <a class="btn chunky" href="https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M11.2 8.5c0-1.6 1.3-2.3 1.3-2.4-.7-1.1-1.8-1.2-2.2-1.2-.9-.1-1.8.6-2.3.6s-1.2-.5-2-.5C4.9 5 3.9 5.6 3.4 6.6c-1.1 1.9-.3 4.7.8 6.2.5.7 1.1 1.6 1.9 1.5.8 0 1-.5 2-.5s1.2.5 2 .5 1.3-.8 1.8-1.5c.6-.8.8-1.6.8-1.7 0 0-1.5-.6-1.5-2.6ZM9.8 3.9c.4-.5.7-1.2.6-1.9-.6 0-1.3.4-1.8.9-.4.4-.7 1.1-.6 1.8.7.1 1.4-.3 1.8-.8Z"/></svg>All apps on the App Store</a>
+          <a class="btn chunky alt" href="https://play.google.com/store/apps/developer?id=Graysmith+Labs+LLC" rel="noopener">Drift on Google Play</a>
+          <p class="end-help">Need help with an app? <a href="mailto:ramsey@graysmithlabs.com?subject=App%20help">ramsey@graysmithlabs.com</a></p>
         </div>
       </div>
     </div>
@@ -537,7 +665,7 @@
     <div class="foot-grid">
       <div>
         <a class="mark" href="./"><span class="glyph">G</span> Graysmith Labs</a>
-        <p class="blurb">A small independent studio in Colorado. Seven apps, free tools, and software for clients.</p>
+        <p class="blurb">An independent app maker in Colorado. Seven iPhone apps, free tools and Valentine Tide, our goth surf label.</p>
       </div>
       <div>
         <span class="label">Apps</span>
@@ -552,11 +680,9 @@
         </ul>
       </div>
       <div>
-        <span class="label">Studio</span>
+        <span class="label">Company</span>
         <ul>
-          <li><a href="work/valentine-tide.html">Valentine Tide</a></li>
-          <li><a href="./services/">Services</a></li>
-          <li><a href="./kit/">Starter kit</a></li>
+          <li><a href="https://valentinetide.com/?utm_source=graysmithlabs.com&amp;utm_medium=web&amp;utm_campaign=footer" rel="noopener">Valentine Tide</a></li>
           <li><a href="./#faq">FAQ</a></li>
           <li><a href="./#about">About</a></li>
         </ul>
@@ -583,7 +709,7 @@
       <div>
         <span class="label">Contact</span>
         <ul>
-          <li><a href="mailto:ramsey@graysmithlabs.com?subject=Project%20inquiry">ramsey@graysmithlabs.com</a></li>
+          <li><a href="mailto:ramsey@graysmithlabs.com?subject=Hello">ramsey@graysmithlabs.com</a></li>
           <li><a href="https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911">Our App Store page</a></li>
           <li><a href="https://play.google.com/store/apps/developer?id=Graysmith+Labs+LLC">Our Google Play page</a></li>
           <li><a href="about.html">About and contact</a></li>
@@ -596,7 +722,7 @@
     </div>
     <div class="foot-base">
       <span>&copy; <span data-year>2026</span> Graysmith Labs LLC &middot; A Colorado limited liability company</span>
-      <span>United States &middot; clients worldwide</span>
+      <span>Made in Colorado, United States</span>
     </div>
   </div>
 </footer>

@@ -1073,3 +1073,61 @@ a:hover > .tc-art img { transform: scale(1.07) rotate(-1.5deg); }
 .audit-h { font-family: var(--serif); font-weight: 500; font-size: 22px; margin-top: 36px; }
 .guide-sec .audit-tag { font-size: 13px; color: var(--accent); margin: 6px 0 12px; }
 .guide-sec p strong { color: var(--ink); font-weight: 500; }
+
+/* ---------- Home, Dec 2026: apps and Valentine Tide only ---------- */
+.hh-proof { display: inline-flex; align-items: center; gap: 14px; margin-top: 26px; text-decoration: none; color: var(--ink); }
+.hh-icons { display: flex; }
+.hh-icons img { width: 34px; height: 34px; border-radius: 9px; border: 2px solid var(--paper); box-shadow: 0 2px 6px rgba(21, 23, 26, 0.18); transition: transform 0.2s cubic-bezier(0.2, 1.2, 0.4, 1); }
+.hh-icons img + img { margin-left: -9px; }
+.hh-proof:hover .hh-icons img { transform: translateY(-3px); }
+.hh-proof:hover .hh-icons img + img { transform: translateY(-3px) translateX(4px); }
+.hh-proof > span:last-child { display: grid; line-height: 1.3; font-size: 13.5px; }
+.hh-proof b { font-weight: 600; }
+.hh-proof > span:last-child > span { color: var(--muted); }
+
+.ac-all { color: var(--ink); background: var(--card); border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 26px 24px; min-height: 400px; }
+.ac-all:hover { box-shadow: var(--shadow); }
+.ac-shelf { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 10px; }
+.ac-shelf img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 22%; box-shadow: 0 3px 10px rgba(21, 23, 26, 0.16); }
+.ac-all h3 { font-size: 23px; }
+.ac-all p { font-size: 14px; color: var(--muted); line-height: 1.5; }
+.ac-all-links { display: flex; align-items: center; gap: 18px; margin-top: 6px; }
+.ac-all-links .link { font-size: 14px; white-space: nowrap; }
+
+.vt-sec { padding-top: 24px; }
+.vt { --vt-bone: #f5f0e8; --vt-blood: #a3121b; --vt-black: #181715; position: relative; overflow: clip; display: grid; grid-template-columns: 1.1fr 0.9fr; align-items: stretch; border-radius: 32px; background: radial-gradient(120% 90% at 0% 100%, #2a0d10 0%, transparent 60%), var(--vt-black); color: var(--vt-bone); box-shadow: 0 24px 60px rgba(18, 16, 17, 0.35); }
+.vt-copy { padding: 64px 56px; display: flex; flex-direction: column; justify-content: center; }
+.vt .eyebrow { color: #c98a8d; }
+.vt-mark { width: min(360px, 100%); height: auto; margin: 10px 0 22px; }
+.vt h2 { color: var(--vt-bone); font-size: clamp(30px, 3.6vw, 44px); }
+.vt h2 em { color: #e0525a; }
+.vt-copy > p:not(.eyebrow) { color: color-mix(in srgb, var(--vt-bone) 76%, transparent); margin-top: 16px; max-width: 44ch; }
+.vt .btn-row { margin-top: 28px; }
+.vt .btn.chunky.vt-btn { background: var(--vt-blood); border-color: var(--vt-blood); color: var(--vt-bone); box-shadow: 0 4px 0 #5a0a0f; }
+.vt .btn.chunky.vt-btn:hover { box-shadow: 0 6px 0 #5a0a0f; }
+.vt .btn.chunky.vt-alt { background: transparent; color: var(--vt-bone); border-color: #4a3a3c; box-shadow: 0 4px 0 #2a2224; }
+.vt-art { display: block; min-height: 100%; }
+.vt-art img { width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%); mask-image: linear-gradient(90deg, transparent 0, #000 22%); transition: transform 0.6s cubic-bezier(0.2, 1, 0.3, 1); }
+.vt:hover .vt-art img { transform: scale(1.03); }
+
+.end-card { align-items: center; }
+.end-card h2 { max-width: 14ch; }
+.end-links { display: grid; gap: 14px; justify-items: start; }
+.end-links .btn { display: inline-flex; align-items: center; gap: 9px; }
+.end-links .btn svg { width: 16px; height: 16px; fill: currentColor; }
+.contact-card .end-links .btn.chunky { box-shadow: 0 4px 0 #0c120e; }
+.contact-card .end-links .btn.chunky.alt { background: transparent; color: var(--cc-fg); border-color: #3c4d41; box-shadow: 0 4px 0 #101712; }
+.end-help { font-size: 14px; margin-top: 8px !important; }
+.end-help a { color: inherit; }
+
+@media (max-width: 860px) {
+  .vt { grid-template-columns: 1fr; }
+  .vt-copy { padding: 40px 28px 32px; }
+  .vt-art { max-height: 360px; overflow: hidden; }
+  .ac-all { min-height: 400px; }
+}
+@media (max-width: 560px) {
+  .hh-icons img { width: 28px; height: 28px; }
+  .end-card { padding: 44px 26px; }
+}
+@media (max-width: 860px) { .vt-art img { -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 20%); mask-image: linear-gradient(180deg, transparent 0, #000 20%); } }

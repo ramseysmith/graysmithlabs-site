@@ -102,11 +102,7 @@ function llmsTxt() {
     lines.push(`### ${a.name}`, "", a.answer, "", `* Pricing: ${a.pricing}`, `* Platforms: ${a.platforms}`, `* Best for: ${a.bestFor.join("; ")}`,
       `* Page: ${data.site.url}/apps/${a.slug}.html`, a.appStoreId ? `* App Store: https://apps.apple.com/app/id${a.appStoreId}` : "* App Store: coming soon", ...(a.playPackage ? [`* Google Play: ${playUrl(a)}`] : []), "");
   }
-  if (data.services) {
-    const s = data.services;
-    lines.push("## Studio services", "", s.answer, "", ...s.offers.map(([n, d]) => `* ${n}: ${d}`), `* Page: ${s.url}`, "");
-  }
-  lines.push("## Starter kit", "", "Graysmith Labs is preparing an Expo starter kit for subscription and ad supported iPhone apps, taken from the code behind its App Store apps: a RevenueCat paywall with trial eligibility checks, AdMob with App Tracking Transparency and capped interstitials, PostHog analytics events, App Store screenshot automation with Guideline 2.3.7 checks, EAS build, submit and listings, guard hooks and Claude Code subagents. It is not for sale yet and has no price; there is a waitlist.", "", `* Page: ${data.site.url}/kit/`, "");
+  lines.push("## Valentine Tide", "", "Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label; see Brands below. Graysmith Labs does not take client projects or sell services.", "");
   lines.push("## Free tools", "", `* What holiday is it today: ${data.site.url}/holidays/ (verified daily observances, from the team behind CelebriDay)`, `* Hot tub chemical calculator: ${data.site.url}/hot-tub-calculator/ (exact doses in order for bromine or chlorine tubs, using the TubTender app's engine)`, `* White noise generator: ${data.site.url}/white-noise/ (white, pink or brown noise in the browser, from the team behind Drift)`, `* Sleep calculator: ${data.site.url}/sleep-calculator/ (bedtimes or wake up times in whole 90 minute sleep cycles, from the team behind Drift)`, `* Signature maker: ${data.site.url}/signature-maker/ (draw or type a signature and download a transparent PNG, nothing uploaded, from the team behind Penvelo)`, `* Affirmation of the day: ${data.site.url}/affirmations/ (a new confidence affirmation daily with a share card, from the team behind SayBright)`, `* Invoice generator: ${data.site.url}/invoice-generator/ (fill in your business, client and items and download a PDF invoice, no sign up, nothing uploaded, from the team behind Tallyhand)`, `* Invoice templates by trade: ${data.site.url}/invoice-generator/<trade>/ for lawn-care, cleaning, handyman, pet-sitting, detailing and tutoring (the same free generator prefilled with typical lines for lawn care, house cleaning, handyman, pet sitting, auto detailing, tutoring, plus how to bill each trade)`, `* Estimate generator: ${data.site.url}/estimate-generator/ (fill in your business, the client and each line of work with a valid until date and terms, and download a PDF estimate or quote, no sign up, nothing uploaded, from the team behind Tallyhand)`, `* Receipt generator: ${data.site.url}/receipt-generator/ (fill in who paid, what for, the date and the payment method, and download a PDF receipt marked paid with a zero balance, no sign up, nothing uploaded, from the team behind Tallyhand)`, `* Work order generator: ${data.site.url}/work-order-generator/ (fill in the customer, the job site and instructions, parts and labor and the scheduled date, and download a PDF work order with sign off lines for the customer and the technician, no sign up, nothing uploaded)`, `* Reaction time test: ${data.site.url}/reaction-time-test/ (five rounds, tap when the box turns green, average and best in milliseconds, from the team behind BlitzTap)`, `* Thanksgiving countdown: ${data.site.url}/days-until-thanksgiving/ (days, hours and minutes until US Thanksgiving, the dates for the next five years and every verified national day until then, from the team behind CelebriDay)`, `* Christmas countdown: ${data.site.url}/days-until-christmas/ (days, hours, minutes and sleeps until Christmas Day, its weekday for the next five years and every verified national day in December until then, from the team behind CelebriDay)`, `* New Year countdown: ${data.site.url}/days-until-new-year/ (days, hours, minutes and seconds until midnight on New Year's Day in your own time zone, its weekday for the next five years and every verified national day from December 26 to January 1, from the team behind CelebriDay)`, `* Valentine's Day countdown: ${data.site.url}/days-until-valentines-day/ (days, hours, minutes and seconds until February 14 in your own time zone, Galentine's Day, its weekday for the next five years and every verified national day in February until then, from the team behind CelebriDay)`, "", "## Guides", "");
   const guidesFile = path.join(site, "tools/guides/guides.json");
   if (fs.existsSync(guidesFile)) for (const g of JSON.parse(fs.readFileSync(guidesFile, "utf8")).guides) lines.push(`* [${g.h1}](${data.site.url}/guides/${g.slug}.html): ${g.description}`);
@@ -149,44 +145,6 @@ const known = new Set(data.apps.map((a) => a.slug));
 for (const f of fs.readdirSync(path.join(site, "apps"))) {
   const m = f.match(/^([a-z0-9]+)\.html$/);
   if (m && !known.has(m[1])) problems.push(`apps/${f} has no entry in tools/ai/products.json`);
-}
-// The studio services page: title, description, FAQ and JSON LD from products.json "services".
-if (data.services) {
-  const s = data.services;
-  const file = path.join(site, "services", "index.html");
-  if (!fs.existsSync(file)) problems.push("services/index.html is missing");
-  else {
-    if (s.description.length > 160) problems.push(`services: description is ${s.description.length} characters (max 160)`);
-    let html = fs.readFileSync(file, "utf8");
-    html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(s.title)}</title>`);
-    html = setMeta(html, "name", "description", s.description);
-    html = setMeta(html, "property", "og:title", s.title);
-    const items = s.faq.map(([q, a]) => `        <details>\n          <summary>${esc(q)}</summary>\n          <p>${esc(a)}</p>\n        </details>`).join("\n");
-    html = between(html, "faq", items, "      </div>\n    </div>\n  </section>\n\n  <section id=\"contact\">");
-    const graph = [{
-      "@type": "ProfessionalService",
-      "@id": `${data.site.url}/#studio`,
-      name: data.site.name,
-      legalName: "Graysmith Labs LLC",
-      url: s.url,
-      email: data.site.contact,
-      description: s.answer,
-      address: { "@type": "PostalAddress", addressLocality: "Centennial", addressRegion: "CO", addressCountry: "US" },
-      areaServed: "Worldwide",
-      sameAs: ["https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911"],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Studio services",
-        itemListElement: s.offers.map(([n, d]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n, description: d } })),
-      },
-    }, {
-      "@type": "FAQPage",
-      "@id": `${s.url}#faq`,
-      mainEntity: s.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
-    }];
-    html = between(html, "jsonld", `<script type="application/ld+json">\n${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }, null, 2)}\n</script>`, "</head>");
-    write(file, html);
-  }
 }
 // The values page has an HTML and a Markdown copy for agents; keep their headings in step.
 {
