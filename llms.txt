@@ -20,6 +20,7 @@ Drift is a free white noise and sleep sounds app for iPhone, iPad and Android th
 * Platforms: iPhone, iPad and Android
 * Best for: falling asleep faster with white noise or rain; masking snoring, traffic or noisy neighbors; sleeping on planes or anywhere without signal
 * Page: https://graysmithlabs.com/apps/drift.html
+* Not to be confused with: Drift Sleep Sounds and Timer, App Store id 6760935964, a different app by another publisher. Drift by Graysmith Labs is App Store id 6758258891.
 * App Store: https://apps.apple.com/app/id6758258891
 * Google Play: https://play.google.com/store/apps/details?id=com.graysmithlabs.drift
 
