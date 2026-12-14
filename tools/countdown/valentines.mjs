@@ -67,8 +67,8 @@ const faqHtml = faq.map(([q, a]) => `        <details><summary>${esc(q)}</summar
 // Days left as of the nightly build in Denver, written into the title and the
 // countdown so search results show today's number; the script corrects it live.
 const LEFT = Math.round((Date.UTC(YEAR, 1, 14) - Date.UTC(dy, dm - 1, dd)) / 864e5);
-const title = LEFT > 1 ? `How Many Days Until Valentine's Day ${YEAR}? ${LEFT} Days Left` : `How Many Days Until Valentine's Day ${YEAR}? Countdown`;
-const desc = `${LEFT > 1 ? `${LEFT} days until Valentine's Day. ` : ""}Live countdown to Valentine's Day ${YEAR} (${wdOf(YEAR)}, February 14) in days, hours, minutes and seconds in your time zone, plus Galentine's Day, the next five years and a national day for every day in February until then.`;
+const title = LEFT > 1 ? `How Many Days Until Valentine's Day? ${LEFT} Days (${wdOf(YEAR).slice(0, 3)}, Feb 14)` : `How Many Days Until Valentine's Day ${YEAR}? Countdown`;
+const desc = `${LEFT > 1 ? `${LEFT} days until Valentine's Day, ${wdOf(YEAR)}, February 14, ${YEAR}. ` : ""}Live countdown in days, hours, minutes and seconds in your time zone, plus Galentine's Day, the next five years and a national day for every day in February until then.`;
 const URL = "https://graysmithlabs.com/days-until-valentines-day/";
 const VT = "https://valentinetide.com/valentines-gifts.html?utm_source=graysmithlabs&amp;utm_medium=referral&amp;utm_campaign=days-until-valentines-day";
 
