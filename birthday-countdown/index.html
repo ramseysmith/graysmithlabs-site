@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Countdown: Days, Hours and Minutes Until Your Birthday</title>
+<meta name="description" content="Free birthday countdown clock: enter a birthday and see the days, hours, minutes and seconds left, plus the age they turn and their half birthday. Works for friends too.">
+<link rel="canonical" href="https://graysmithlabs.com/birthday-countdown/">
+<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Graysmith Labs">
+<meta property="og:title" content="Birthday Countdown: Days, Hours and Minutes Until Your Birthday">
+<meta property="og:description" content="Free birthday countdown clock: enter a birthday and see the days, hours, minutes and seconds left, plus the age they turn and their half birthday. Works for friends too.">
+<meta property="og:url" content="https://graysmithlabs.com/birthday-countdown/">
+<meta property="og:image" content="https://graysmithlabs.com/assets/apps/celebriday/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GraysmithLabs">
+<meta name="twitter:image" content="https://graysmithlabs.com/assets/apps/celebriday/og.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<script src="../main.js" defer></script>
+<meta name="apple-itunes-app" content="app-id=6760971240">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://graysmithlabs.com/birthday-countdown/#tool",
+      "name": "Birthday countdown",
+      "url": "https://graysmithlabs.com/birthday-countdown/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "A free birthday countdown clock with days, hours, minutes and seconds to the next birthday, the age turned and the half birthday.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Graysmith Labs",
+        "url": "https://graysmithlabs.com"
+      },
+      "isRelatedTo": {
+        "@id": "https://graysmithlabs.com/apps/celebriday.html#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://graysmithlabs.com/birthday-countdown/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I count down to my birthday?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter your birthday in the box above. The clock shows the days, hours, minutes and seconds until your next birthday and updates every second. The year is optional; add it to see the age you turn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I count down to a friend's birthday?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Type in anyone's month and day and the clock counts to their next birthday. You can also add a name, which only appears on this page in your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my date saved or sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The calculation runs in your browser and nothing is uploaded. Your last date is remembered on this device only so the page opens ready next time, and Clear removes it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my birthday is on February 29?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In years without a February 29 the countdown aims for March 1, which is a common way to mark a leap day birthday. The next real February 29 is noted when it applies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a half birthday?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The date six months after your birthday. The page shows yours with its own countdown, handy for a small celebration or a half birthday card."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the countdown say today when it is my birthday?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On the day itself the clock shows that it is today instead of counting down to next year, then starts again after midnight in your time zone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I remember birthdays without checking a countdown?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CelebriDay is a free iPhone app that keeps the birthdays of the people you care about in one place, with reminders ahead of the day so you are never caught out."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Graysmith Labs",
+          "item": "https://graysmithlabs.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Birthday countdown",
+          "item": "https://graysmithlabs.com/birthday-countdown/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="../"><span class="glyph">G</span> Graysmith Labs</a>
+    <nav class="nav" aria-label="Main">
+      <div class="nav-links" id="nav-links">
+        <a href="../#apps">Apps</a>
+        <a href="../#tools">Free tools</a>
+        <a href="../holidays/">Holidays</a>
+        <a href="../guides/">Guides</a>
+        <a href="https://valentinetide.com/?utm_source=graysmithlabs.com&amp;utm_medium=web&amp;utm_campaign=nav" rel="noopener">Valentine Tide</a>
+        <a href="../about.html">About</a>
+        <a class="menu-cta" href="../#apps">Get the apps &rarr;</a>
+      </div>
+      <a class="btn sm" href="../#apps">Get the apps</a>
+      <button class="menu-btn" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap guide rt">
+    <img class="tool-art" src="../assets/art/spots/calendar.svg" alt="" width="320" height="200" style="background:#fdf0c4">
+    <p class="crumbs"><a href="../">Graysmith Labs</a> &nbsp;/&nbsp; Birthday countdown</p>
+    <h1>Birthday countdown</h1>
+    <p class="guide-answer">Pick a birthday and see the days, hours, minutes and seconds left until it, live. Add the birth year to see the age they turn, and get the half birthday too. Works for yours or anyone else's.</p>
+
+    <section class="rt-tool" aria-label="Birthday countdown">
+      <style>
+        .bd-form{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:0 0 18px}
+        .bd-form label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--muted)}
+        .bd-form input,.bd-form select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+        .bd-form .btn{align-self:end}
+        .bd-clock{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:8px 0}
+        .bd-clock div{background:var(--card);box-shadow:inset 0 0 0 1px var(--line);border-radius:16px;padding:18px 6px;text-align:center}
+        .bd-clock b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(28px,8vw,52px);line-height:1.05;font-variant-numeric:tabular-nums}
+        .bd-clock span{font-size:13px;color:var(--muted)}
+        .bd-line{font-family:var(--serif);font-size:clamp(20px,4vw,28px);margin:14px 0 4px}
+        .bd-facts{color:var(--muted);margin:0}
+      </style>
+      <form class="bd-form" id="bd-form">
+        <label>Name (optional)<input id="bd-name" type="text" maxlength="30" autocomplete="off" placeholder="Sam"></label>
+        <label>Month<select id="bd-m"></select></label>
+        <label>Day<input id="bd-d" type="number" min="1" max="31" inputmode="numeric" placeholder="14" required style="width:80px"></label>
+        <label>Year (optional)<input id="bd-y" type="number" min="1900" max="2100" inputmode="numeric" placeholder="1990" style="width:110px"></label>
+        <button class="btn" type="submit">Start countdown</button>
+        <button class="btn ghost" type="button" id="bd-clear">Clear</button>
+      </form>
+      <div id="bd-out" aria-live="off">
+        <div class="bd-clock" aria-hidden="true"><div><b id="bd-dd">0</b><span>days</span></div><div><b id="bd-hh">0</b><span>hours</span></div><div><b id="bd-mm">0</b><span>minutes</span></div><div><b id="bd-ss">0</b><span>seconds</span></div></div>
+        <p class="bd-line" id="bd-line" aria-live="polite">Enter a date to start the clock.</p>
+        <p class="bd-facts" id="bd-facts"></p>
+      </div>
+      <noscript><p class="guide-note">The countdown needs JavaScript turned on.</p></noscript>
+    </section>
+
+    <section class="guide-sec">
+      <h2>How the countdown works</h2>
+      <ol class="guide-steps">
+        <li>Choose the month and day. Add a name and the birth year if you like.</li>
+        <li>Press Start countdown. The clock counts to midnight at the start of the next birthday, in your local time.</li>
+        <li>With a year, you also see the age they turn and the half birthday date.</li>
+        <li>On the day itself the page says it is today, then counts to the following year.</li>
+      </ol>
+      <p class="guide-note">Everything runs in your browser. Nothing you type is sent to us, and the last date is kept on this device only until you press Clear.</p>
+    </section>
+
+    <section class="guide-sec">
+      <h2>Make a birthday count, not just the countdown</h2>
+      <ul class="guide-list">
+        <li><strong>Set the reminder early.</strong> A note a week ahead leaves time for a card or a call.</li>
+        <li><strong>Keep dates in one place.</strong> Scattered notes and calendar entries are how birthdays get missed.</li>
+        <li><strong>Mark the half birthday</strong> for kids and partners; it is a cheap reason to celebrate.</li>
+        <li><strong>Note what they like.</strong> A gift idea saved in March is easy in October.</li>
+      </ul>
+    </section>
+
+    <aside class="guide-app">
+      <img src="../assets/apps/celebriday/icon.png" alt="CelebriDay app icon" width="64" height="64">
+      <div>
+        <h2>CelebriDay for iPhone</h2>
+        <p>CelebriDay keeps the birthdays of friends, family and coworkers in one place and reminds you before each one, so a countdown is never something you have to check. Free to download.</p>
+        <div class="btn-row">
+          <a class="btn" href="https://apps.apple.com/us/app/id6760971240?pt=128481288&amp;ct=birthday-countdown&amp;mt=8" rel="noopener">Download on the App Store</a>
+          <a class="btn ghost" href="../apps/celebriday.html">About CelebriDay</a>
+        </div>
+      </div>
+    </aside>
+
+    <section class="guide-sec" id="faq">
+      <h2>Questions</h2>
+      <div class="faq-list">
+        <details><summary>How do I count down to my birthday?</summary><p>Enter your birthday in the box above. The clock shows the days, hours, minutes and seconds until your next birthday and updates every second. The year is optional; add it to see the age you turn.</p></details>
+        <details><summary>Can I count down to a friend's birthday?</summary><p>Yes. Type in anyone's month and day and the clock counts to their next birthday. You can also add a name, which only appears on this page in your browser.</p></details>
+        <details><summary>Is my date saved or sent anywhere?</summary><p>No. The calculation runs in your browser and nothing is uploaded. Your last date is remembered on this device only so the page opens ready next time, and Clear removes it.</p></details>
+        <details><summary>What if my birthday is on February 29?</summary><p>In years without a February 29 the countdown aims for March 1, which is a common way to mark a leap day birthday. The next real February 29 is noted when it applies.</p></details>
+        <details><summary>What is a half birthday?</summary><p>The date six months after your birthday. The page shows yours with its own countdown, handy for a small celebration or a half birthday card.</p></details>
+        <details><summary>Why does the countdown say today when it is my birthday?</summary><p>On the day itself the clock shows that it is today instead of counting down to next year, then starts again after midnight in your time zone.</p></details>
+        <details><summary>How can I remember birthdays without checking a countdown?</summary><p>CelebriDay is a free iPhone app that keeps the birthdays of the people you care about in one place, with reminders ahead of the day so you are never caught out.</p></details>
+        </div>
+    </section>
+  </div>
+<script>
+(function(){
+var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+var $=function(i){return document.getElementById(i)};
+var sm=$("bd-m");MN.forEach(function(n,i){var o=document.createElement("option");o.value=i;o.textContent=n;sm.appendChild(o)});
+var tgt=null,info=null,timer=null,KEY="bd-countdown-v1";
+function mk(y,m,d){var x=new Date(y,m,d,0,0,0,0);return x}
+function occ(y,m,d){ if(m===1&&d===29&&!(y%4===0&&(y%100!==0||y%400===0))) return mk(y,2,1); return mk(y,m,d)}
+function fmt(dt){return dt.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric",year:"numeric"})}
+function start(m,d,y,name){
+  var now=new Date(),t=occ(now.getFullYear(),m,d),today=mk(now.getFullYear(),now.getMonth(),now.getDate());
+  var isToday=(t.getTime()===today.getTime());
+  if(!isToday&&t<now) t=occ(now.getFullYear()+1,m,d);
+  tgt=isToday?null:t;
+  var who=name?name+"'s":"The";
+  var facts=[];
+  if(y){var age=t.getFullYear()-y;if(age>=0&&age<=150)facts.push((name?name+" turns":"They turn")+" "+age+(isToday?" today.":" on "+fmt(t)+"."))}
+  if(!y&&!isToday)facts.push("Next birthday: "+fmt(t)+".");
+  var hm=(m+6)%12,h=null;for(var k=-1;k<=2&&!h;k++){var c=occ(now.getFullYear()+k,hm,d);if(c>=today)h=c}
+  var hd=Math.round((h-today)/864e5);
+  facts.push("Half birthday: "+fmt(h)+(hd===0?" (today).":" ("+hd+" day"+(hd===1?"":"s")+" away)."));
+  $("bd-facts").textContent=facts.join(" ");
+  info={isToday:isToday,who:who,name:name};
+  tick();clearInterval(timer);timer=setInterval(tick,1000);
+}
+function tick(){
+  if(!info)return;
+  if(info.isToday||!tgt){["dd","hh","mm","ss"].forEach(function(k){$("bd-"+k).textContent="0"});$("bd-line").textContent=info.isToday?"It is "+(info.name?info.name+"'s":"the")+" birthday today. Happy birthday!":"";return}
+  var ms=tgt-new Date();
+  if(ms<=0){var f=JSON.parse(localStorage.getItem(KEY)||"null");if(f)start(f.m,f.d,f.y,f.n);return}
+  var s=Math.floor(ms/1000);
+  $("bd-dd").textContent=Math.floor(s/86400);$("bd-hh").textContent=Math.floor(s%86400/3600);$("bd-mm").textContent=Math.floor(s%3600/60);$("bd-ss").textContent=s%60;
+  $("bd-line").textContent=Math.ceil(ms/864e5)+" day"+(Math.ceil(ms/864e5)===1?"":"s")+" until "+info.who+" birthday.";
+}
+function go(m,d,y,n){
+  var max=new Date(2024,m+1,0).getDate();
+  if(!(d>=1&&d<=max)){$("bd-line").textContent="That month has "+max+" days at most. Check the day.";return}
+  try{localStorage.setItem(KEY,JSON.stringify({m:m,d:d,y:y,n:n}))}catch(e){}
+  start(m,d,y,n);
+}
+$("bd-form").addEventListener("submit",function(e){e.preventDefault();var y=parseInt($("bd-y").value,10);go(parseInt(sm.value,10),parseInt($("bd-d").value,10),isNaN(y)?null:y,$("bd-name").value.trim())});
+$("bd-clear").addEventListener("click",function(){try{localStorage.removeItem(KEY)}catch(e){}clearInterval(timer);info=null;tgt=null;$("bd-form").reset();["dd","hh","mm","ss"].forEach(function(k){$("bd-"+k).textContent="0"});$("bd-line").textContent="Enter a date to start the clock.";$("bd-facts").textContent=""});
+try{var f=JSON.parse(localStorage.getItem(KEY)||"null");if(f){sm.value=f.m;$("bd-d").value=f.d;if(f.y)$("bd-y").value=f.y;$("bd-name").value=f.n||"";start(f.m,f.d,f.y,f.n)}}catch(e){}
+})();
+</script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="mark" href="../"><span class="glyph">G</span> Graysmith Labs</a>
+        <p class="blurb">An independent app maker in Colorado. Seven iPhone apps, free tools and Valentine Tide, our goth surf label.</p>
+      </div>
+      <div>
+        <span class="label">Apps</span>
+        <ul>
+          <li><a href="../apps/drift.html">Drift</a></li>
+          <li><a href="../apps/penvelo.html">Penvelo</a></li>
+          <li><a href="../apps/blitztap.html">BlitzTap</a></li>
+          <li><a href="../apps/celebriday.html">CelebriDay</a></li>
+          <li><a href="../apps/saybright.html">SayBright</a></li>
+          <li><a href="../apps/tubtender.html">TubTender</a></li>
+          <li><a href="../apps/tallyhand.html">Tallyhand</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Company</span>
+        <ul>
+          <li><a href="https://valentinetide.com/?utm_source=graysmithlabs.com&amp;utm_medium=web&amp;utm_campaign=footer" rel="noopener">Valentine Tide</a></li>
+          <li><a href="../#faq">FAQ</a></li>
+          <li><a href="../#about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Free tools</span>
+        <ul>
+          <li><a href="../holidays/">Today's holiday</a></li>
+          <li><a href="../holidays/calendar.html">Holiday calendar feed</a></li>
+          <li><a href="../invoice-generator/">Invoice generator</a></li>
+          <li><a href="../estimate-generator/">Estimate generator</a></li>
+          <li><a href="../work-order-generator/">Work order generator</a></li>
+          <li><a href="../receipt-generator/">Receipt generator</a></li>
+          <li><a href="../signature-maker/">Signature maker</a></li>
+          <li><a href="../white-noise/">White noise generator</a></li>
+          <li><a href="../sleep-calculator/">Sleep calculator</a></li>
+          <li><a href="../hot-tub-calculator/">Hot tub calculator</a></li>
+          <li><a href="../reaction-time-test/">Reaction time test</a></li><li><a href="../f1-reaction-time-test/">Start lights test</a></li><li><a href="../birthday-countdown/">Birthday countdown</a></li><li><a href="../f1-reaction-time-test/">Start lights test</a></li><li><a href="../birthday-countdown/">Birthday countdown</a></li>
+          <li><a href="../days-until-christmas/">Christmas countdown</a></li>
+          <li><a href="../affirmations/">Affirmation of the day</a></li>
+          <li><a href="../guides/">Guides</a></li><li><a href="../best/">App comparisons</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Contact</span>
+        <ul>
+          <li><a href="mailto:ramsey@graysmithlabs.com?subject=Hello">ramsey@graysmithlabs.com</a></li>
+          <li><a href="https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911">Our App Store page</a></li>
+          <li><a href="https://play.google.com/store/apps/developer?id=Graysmith+Labs+LLC">Our Google Play page</a></li>
+          <li><a href="../about.html">About and contact</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; <span data-year>2026</span> Graysmith Labs LLC &middot; A Colorado limited liability company</span>
+      <span>Made in Colorado, United States</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
