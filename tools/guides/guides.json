@@ -3220,6 +3220,109 @@
           "SayBright for iPhone has a free plan with five affirmations a day and the whole Confidence category free, plus widgets, reminders and your own written affirmations."
         ]
       ]
+    },
+    {
+      "slug": "fill-out-a-pdf-form-for-free",
+      "app": "penvelo",
+      "title": "How to Fill Out a PDF Form for Free (Phone and Computer)",
+      "description": "Fill out a PDF form online for free: type into the fields on a computer or phone, add text if it has none, then sign and send it back.",
+      "h1": "How to fill out a PDF form for free",
+      "answer": "Open the PDF in a free viewer, click or tap each blank and type. On a computer, a browser or Preview on Mac does it with nothing to install. On an iPhone, the Files app has Markup with an Add Text tool. If the form has no fillable fields, add text boxes over the blanks, then sign it and send it back. Penvelo handles the signing step on iPhone.",
+      "updated": "2026-12-14",
+      "sections": [
+        {
+          "h2": "Step 1: Check whether the form has fillable fields",
+          "intro": "Some PDFs have real form fields and some are just a picture of a form. The fix is different for each.",
+          "steps": [
+            "Open the PDF and click or tap a blank. If a box lights up and a cursor appears, the form is fillable and you can type straight in.",
+            "If nothing happens, it is a flat PDF. You will place text boxes on top of the blanks instead (see the phone and computer methods below).",
+            "If you only have a paper copy, scan it first. Your phone camera or the Notes app scanner makes a PDF you can then fill and sign."
+          ]
+        },
+        {
+          "h2": "Fill a PDF form on a computer",
+          "intro": "You do not need to pay or create an account for a simple form.",
+          "steps": [
+            "On a Mac, open the PDF in Preview. Click a field to type. For a flat PDF, choose Tools, then Annotate, then Text and click the blank.",
+            "In a desktop browser, open the PDF in the browser's built in viewer. Fillable fields accept typing directly, and the download or print option saves a copy with your answers.",
+            "Check every blank before saving: names, dates, checkboxes and initials boxes.",
+            "Save it with a new file name so the blank original stays untouched."
+          ]
+        },
+        {
+          "h2": "Fill a PDF form on iPhone or iPad",
+          "intro": "The Files app can fill and mark up a PDF without installing anything.",
+          "steps": [
+            "Save the PDF to Files. From Mail, tap the attachment, tap the share button and choose Save to Files.",
+            "Open the PDF in Files. Tap a fillable field and type. If it is a flat PDF, tap the Markup button, tap the plus button and choose Add Text.",
+            "Drag the text box onto the blank and drag its corners to make it fit the line.",
+            "Tap Done, then share the PDF to Mail or Messages."
+          ],
+          "note": "Check the text sits on the line and does not cover printed words. Zoom in before you send."
+        },
+        {
+          "h2": "Sign the form after you fill it",
+          "intro": "Most forms that need filling in also need a signature and a date.",
+          "steps": [
+            "Fill in every blank first, so the signature is the last mark on the page.",
+            "On iPhone, Markup in Files can add a drawn signature. Penvelo is a free app from Graysmith Labs made only for signing: draw or type your signature once, place it on the line and tap Date to stamp today's date.",
+            "Penvelo does not type into blanks, so fill the form first, then open the finished PDF in Penvelo to sign it.",
+            "Share the signed PDF to Mail, Messages, AirDrop or Files."
+          ],
+          "note": "No account is needed and documents stay on your iPhone. The first 2 signed documents are free; after that Premium is weekly, monthly or yearly, and new subscribers get a free week."
+        },
+        {
+          "h2": "Common problems",
+          "list": [
+            "<strong>You cannot type in the form.</strong> It is a flat PDF. Use Add Text in Markup or Annotate in Preview.",
+            "<strong>The text is too small or too big.</strong> Resize the text box or change the font size in the annotation tools.",
+            "<strong>The date is wrong or missing.</strong> Type it in the date blank, or stamp it next to your signature.",
+            "<strong>The recipient says it looks blank.</strong> Some viewers hide field answers. Save a flattened copy by printing to PDF, then send that.",
+            "<strong>The file is too large to email.</strong> Share it by AirDrop or a link from the Files app instead."
+          ]
+        },
+        {
+          "h2": "Is a form filled and signed this way valid?",
+          "paras": [
+            "For most everyday paperwork, a typed and electronically signed PDF is accepted, because US law gives electronic signatures the same standing as ink for most ordinary agreements. Some documents, such as certain wills or court filings, still need a wet signature or a witness. When in doubt, ask the person who sent the form what they accept.",
+            "This guide is general information, not legal advice."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "How do I fill out a PDF form for free?",
+          "Open it in a free viewer such as a browser, Preview on Mac or the Files app on iPhone, click or tap each blank and type. If the form has no fields, add text boxes over the blanks."
+        ],
+        [
+          "How do I fill out a PDF form online without printing?",
+          "Fill it in on screen with a viewer or Markup, save a copy, sign it digitally and send the PDF back. No printer or scanner is needed unless you only have paper."
+        ],
+        [
+          "Why can I not type into my PDF?",
+          "It is probably a flat PDF with no form fields. Use an annotation tool such as Add Text in Markup or Annotate in Preview to place text over the blanks."
+        ],
+        [
+          "Can I fill a PDF form on my iPhone?",
+          "Yes. Open it in the Files app. Tap a fillable field to type, or use Markup then the plus button then Add Text for a flat PDF."
+        ],
+        [
+          "How do I sign a PDF after filling it in?",
+          "Fill in the blanks first, then add your signature. On iPhone you can use Markup in Files or a signing app such as Penvelo, which keeps your signature ready and stamps the date."
+        ],
+        [
+          "Does Penvelo fill in PDF forms?",
+          "No. Penvelo is for signing and dating a PDF. Fill the form in a viewer first, then open the finished PDF in Penvelo."
+        ],
+        [
+          "Is it safe to fill a form with private details online?",
+          "Prefer tools that work on your device so the file is not uploaded. Penvelo keeps documents on your iPhone with no account."
+        ],
+        [
+          "How do I fill a scanned or paper form?",
+          "Scan it with your phone camera or the Notes scanner to make a PDF, then add text boxes over the blanks and sign it."
+        ]
+      ]
     }
   ]
 }
