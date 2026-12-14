@@ -20,7 +20,7 @@
       "title": "Drift: White Noise and Sleep Sounds, iPhone and Android",
       "description": "Drift is a free sleep sounds app for iPhone and Android with white noise, rain, ocean and fan, a fade out sleep timer and offline playback.",
       "answer": "Drift is a free white noise and sleep sounds app for iPhone, iPad and Android that works offline, even on a plane: white noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone are free, with a sleep timer and sound that keeps playing with the screen locked. It is a free alternative to Calm for masking snoring or traffic, and Premium at $1.99 a month, with a free first week, adds pink noise, green noise, thunder, forest, night, fire, wind, cafe, 174 Hz and 528 Hz tones and Alpha, Theta and Delta binaural beats, and removes ads.",
-      "pricing": "Free with seven sounds (including white and brown noise) and ads. Premium is $1.99 a month and unlocks all twenty sounds with no ads, or $14.99 a year; eligible new subscribers get a free week. Premium sounds can be previewed for 30 seconds a day. After five rated mornings, Nights shows Sleep insights from the person's own nights: the first insight is free, and Premium shows all of them (best sound, start time and timer, the week against the week before, a suggestion for tonight).",
+      "pricing": "Free with seven sounds (including white and brown noise) and ads. Premium is $1.99 a month and unlocks all twenty sounds with no ads, or $14.99 a year, or $39.99 once as a one time Lifetime purchase with no subscription; eligible new subscribers to a subscription get a free week. Premium sounds can be previewed for 30 seconds a day. After five rated mornings, Nights shows Sleep insights from the person's own nights: the first insight is free, and Premium shows all of them (best sound, start time and timer, the week against the week before, a suggestion for tonight).",
       "bestFor": [
         "falling asleep faster with white noise or rain",
         "masking snoring, traffic or noisy neighbors",
@@ -122,6 +122,14 @@
         [
           "Can I type my signature instead of drawing it?",
           "Yes. Draw it with your finger or type your name and pick a script font."
+        ],
+        [
+          "How do I sign a rental lease on my iPhone?",
+          "Save the lease PDF from your email to the Files app, open it in Penvelo, drag your signature onto the signature line, stamp the date beside it and share the signed PDF back by Mail or Messages. No account is needed and the lease is not uploaded."
+        ],
+        [
+          "Can I scan and sign a paper form on my iPhone?",
+          "Yes. Use the camera scanner, which finds the edges of the page automatically, then add your signature and the date and share the finished PDF. Scanning works one page at a time."
         ]
       ]
     },
