@@ -323,7 +323,7 @@ ${MONTHS.map((n, i) => `          <li><a href="${monthSlug(i + 1)}.html">${n}</a
           <li><a href="../white-noise/">White noise generator</a></li>
           <li><a href="../sleep-calculator/">Sleep calculator</a></li>
           <li><a href="../hot-tub-calculator/">Hot tub calculator</a></li>
-          <li><a href="../reaction-time-test/">Reaction time test</a></li>
+          <li><a href="../reaction-time-test/">Reaction time test</a></li><li><a href="../f1-reaction-time-test/">Start lights test</a></li>
           <li><a href="../days-until-thanksgiving/">Thanksgiving countdown</a></li>
           <li><a href="../days-until-christmas/">Christmas countdown</a></li>
           <li><a href="../days-until-new-year/">New Year countdown</a></li>
