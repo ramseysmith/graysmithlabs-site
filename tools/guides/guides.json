@@ -3323,6 +3323,179 @@
           "Scan it with your phone camera or the Notes scanner to make a PDF, then add text boxes over the blanks and sign it."
         ]
       ]
+    },
+    {
+      "slug": "hot-tub-chemicals-for-beginners",
+      "app": "tubtender",
+      "title": "Hot Tub Chemicals for Beginners: What to Buy and How to Use",
+      "description": "Hot tub chemicals for beginners: the few you need, what each one does, the order to add them and a simple weekly routine, with safe ranges.",
+      "h1": "Hot tub chemicals for beginners",
+      "answer": "A home hot tub needs only a few chemicals: a sanitizer (chlorine or bromine), something to raise or lower pH, an alkalinity adjuster and sometimes a calcium hardness product. Test first, add one chemical at a time in this order: alkalinity, pH, calcium, then sanitizer. Run the jets with the cover open, wait about 20 minutes between additions and always follow the label.",
+      "updated": "2026-12-14",
+      "sections": [
+        {
+          "h2": "The chemicals you actually need",
+          "intro": "Start small. Most owners run a tub with four items and a test kit.",
+          "table": {
+            "head": [
+              "Chemical",
+              "What it does",
+              "When you need it"
+            ],
+            "rows": [
+              [
+                "Sanitizer (chlorine or bromine)",
+                "Kills germs and keeps the water clear",
+                "Every week, the one you add most"
+              ],
+              [
+                "pH up or pH down",
+                "Keeps water comfortable and lets the sanitizer work",
+                "When pH reads outside 7.2 to 7.8"
+              ],
+              [
+                "Alkalinity increaser",
+                "Steadies pH so it stops bouncing",
+                "When alkalinity reads under 80 ppm"
+              ],
+              [
+                "Calcium hardness increaser",
+                "Protects surfaces and equipment",
+                "When calcium reads under 150 ppm"
+              ],
+              [
+                "Test strips or a drop kit",
+                "Tell you what to add, and how much",
+                "Before every addition"
+              ]
+            ]
+          },
+          "after": "Not sure which sanitizer to pick? See <a href=\"bromine-vs-chlorine-hot-tub.html\">bromine vs chlorine for a hot tub</a>."
+        },
+        {
+          "h2": "How to add hot tub chemicals, step by step",
+          "intro": "The order matters because each reading affects the next one.",
+          "steps": [
+            "Test the water with a strip or drop kit and write the readings down.",
+            "Turn the jets on and open the cover so gas can escape while you work.",
+            "Fix total alkalinity first. It steadies pH, so fixing it first stops pH from bouncing back.",
+            "Fix pH next. Add pH down if it reads above 7.8 or pH up if it reads under 7.2.",
+            "Check calcium hardness. Low calcium can etch surfaces and add to foaming; high calcium scales, and only fresh water lowers it.",
+            "Add sanitizer last so it is fresh when you get in. Wait about 20 minutes between chemicals, then retest.",
+            "Add a little at a time. It is easy to add more and hard to take chemicals back out."
+          ],
+          "note": "Never mix chemicals together in a bucket, and add them to the water, not the other way around. Always follow your product label for amounts."
+        },
+        {
+          "h2": "Safe ranges to aim for",
+          "table": {
+            "head": [
+              "Reading",
+              "Aim for",
+              "Safe to soak"
+            ],
+            "rows": [
+              [
+                "Free chlorine",
+                "About 4 ppm",
+                "3 to 10 ppm"
+              ],
+              [
+                "Bromine",
+                "About 5 ppm",
+                "4 to 8 ppm"
+              ],
+              [
+                "pH",
+                "About 7.5",
+                "7.2 to 7.8"
+              ],
+              [
+                "Total alkalinity",
+                "About 90 ppm",
+                "80 to 120 ppm"
+              ],
+              [
+                "Calcium hardness",
+                "About 200 ppm",
+                "150 to 400 ppm"
+              ]
+            ]
+          },
+          "after": "For exact amounts for your tub size, use the <a href=\"../hot-tub-calculator/\">hot tub chemical calculator</a>."
+        },
+        {
+          "h2": "A simple weekly routine",
+          "steps": [
+            "Two or three times a week: test sanitizer and pH, and adjust.",
+            "Once a week: test alkalinity and add a small shock dose if the tub was busy.",
+            "Every two weeks: rinse the filter.",
+            "Once a month: test calcium hardness. Test again after every refill.",
+            "Every three to four months: drain and refill, sooner if the tub is used every day."
+          ],
+          "note": "Our <a href=\"how-often-to-test-hot-tub-water.html\">testing schedule</a> and <a href=\"hot-tub-log-sheet.html\">free log sheet</a> make the routine easy to keep."
+        },
+        {
+          "h2": "Hot tub chemicals for sensitive skin",
+          "paras": [
+            "Most skin and eye irritation comes from water that is out of range, not from using sanitizer at all. A pH that is too low or too high, or too little sanitizer that lets germs grow, is a common cause. Keeping readings in range is the first fix.",
+            "A few habits help: shower before you soak, keep lotions and oils off, do not soak right after shocking, rinse off after, and keep the filter clean. Some people find bromine gentler than chlorine and others do not, so try one for a few weeks. If irritation keeps happening, stop soaking and ask a doctor."
+          ]
+        },
+        {
+          "h2": "Common beginner mistakes",
+          "list": [
+            "<strong>Skipping the test.</strong> Guessing doses wastes chemicals and can leave water unsafe.",
+            "<strong>Fixing pH before alkalinity.</strong> The pH just drifts back.",
+            "<strong>Adding everything at once.</strong> Chemicals can react and cloud the water.",
+            "<strong>Mixing chlorine and bromine.</strong> Pick one sanitizer and stick with it.",
+            "<strong>Adding chemicals with the cover closed.</strong> Gas builds up under it."
+          ]
+        },
+        {
+          "h2": "What to keep on hand",
+          "intro": "Any brand works; what matters is that the chemicals list their strength on the label.",
+          "steps": [
+            "Test strips that read your sanitizer, pH and alkalinity: <a href=\"https://www.amazon.com/s?k=hot+tub+test+strips&amp;tag=graysmithlabs-20\" target=\"_blank\" rel=\"sponsored nofollow noopener\">hot tub test strips on Amazon</a>.",
+            "Your sanitizer: <a href=\"https://www.amazon.com/s?k=spa+chlorine+granules&amp;tag=graysmithlabs-20\" target=\"_blank\" rel=\"sponsored nofollow noopener\">spa chlorine granules</a>.",
+            "pH up and pH down, and an alkalinity increaser."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "What chemicals do I need for a hot tub?",
+          "A sanitizer (chlorine or bromine), pH up or down, an alkalinity increaser and a test kit. Add calcium hardness increaser only if your water reads low."
+        ],
+        [
+          "How do I use hot tub chemicals?",
+          "Test the water, then add one chemical at a time in this order: alkalinity, pH, calcium, sanitizer. Run the jets with the cover open and wait about 20 minutes between additions."
+        ],
+        [
+          "How often should I add chemicals to a hot tub?",
+          "Test two or three times a week and add sanitizer and pH adjusters as the readings call for. Check alkalinity weekly and calcium monthly."
+        ],
+        [
+          "Can I use pool chemicals in a hot tub?",
+          "Not the same products. Hot tubs are small and hot, so use products labelled for spas, and follow the label for amounts."
+        ],
+        [
+          "What is the best hot tub chemical for sensitive skin?",
+          "No single product fixes it. Keep pH and sanitizer in range, shower before soaking and keep the filter clean. If irritation continues, see a doctor."
+        ],
+        [
+          "Do I need to shock a hot tub?",
+          "Most owners shock weekly or after heavy use, using spa shock as the label directs, then wait before soaking."
+        ],
+        [
+          "What is the easiest way to keep track of hot tub chemicals?",
+          "Write readings in a log, or use TubTender on iPhone to log tests and see what to add next."
+        ],
+        [
+          "How much chemical do I add to my hot tub?",
+          "It depends on tub size and the product's strength. Use the free hot tub calculator or follow your product label."
+        ]
+      ]
     }
   ]
 }
