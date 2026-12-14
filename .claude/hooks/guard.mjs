@@ -322,6 +322,14 @@ export function checkCommand(cmd, cwd) {
     return 'Publish over the air updates with: bash ~/Documents/Github/graysmith_labs_agent/scripts/ota_ready.sh <app dir> "<message>" (it gates the smoke sha, the paywall doctor, tsc and RevenueCat test keys, then publishes).';
   if (/REVENUECAT_TEST_KEY=/.test(cmd) && /\beas(-cli)?\s+(build|update)\b|\bexpo\s+export\b|build:(testflight|play)/.test(cmd))
     return 'A RevenueCat test key must never reach a store build or update: RevenueCat closes release builds that carry one. Test keys are for Debug builds only (HQ scripts/paywall_preview.sh).';
+  // A wait on another job by `pgrep -f <pattern>` matches the waiting shell itself, whose own
+  // command line holds the pattern, so it never ends (Dec 13 2026: two render queues waited on
+  // themselves for an hour). Wait on a done file or a pid instead.
+  if (/\b(while|until)\s+!?\s*pgrep\s+[^;]*-\w*f[^;]*;\s*do\b/.test(cmd))
+    return 'A while or until loop on pgrep -f matches its own shell and never ends. Wait on a pid (`while kill -0 $PID`) or a done file (`until [ -f done ]`).';
+  // macOS /bin/bash is 3.2: no associative arrays (Dec 13 2026, a render queue died on it).
+  if (/\bdeclare\s+-A\b/.test(cmd))
+    return 'macOS bash is 3.2 and has no declare -A. Use a case function or a JSON file read with node.';
   if (/Co-Authored-By|Claude-Session/i.test(cmd))
     return 'Remove the Co-Authored-By and Claude-Session trailers. Commits are Ramsey\'s alone.';
   if (/\bgh\s+pr\s+(create|edit)\b/.test(cmd) && /Generated with|claude\.com\/claude-code|claude\.ai\/code/i.test(cmd))
