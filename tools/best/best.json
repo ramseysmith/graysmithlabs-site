@@ -499,12 +499,12 @@
     {
       "slug": "affirmation-apps",
       "app": "saybright",
-      "title": "Best Affirmation Apps for iPhone: 4 Compared (2026)",
-      "description": "SayBright for a short daily habit, I am for the biggest following, Motivation for quotes, ThinkUp for your own voice. Compared on free use and price.",
+      "title": "Best Affirmation Apps for iPhone: 5 Compared (2026)",
+      "description": "SayBright for a short daily habit, I am for the biggest following, Motivation for quotes, Mantra for a big library, ThinkUp for your own voice.",
       "h1": "Affirmation apps for iPhone, compared",
       "topic": "Affirmations",
-      "answer": "Pick SayBright for a short daily habit at a low price, I am for the biggest following, Motivation if you want quotes, and ThinkUp if recording your own voice is the point. All of them can put words on your Lock Screen or Home Screen; what differs is how much is free.",
-      "updated": "2026-11-25",
+      "answer": "Pick SayBright for a short daily habit at a low price, I am for the biggest following, Motivation if you want quotes, Mantra for the biggest library of I am lines, and ThinkUp if recording your own voice is the point. All of them can put words on your Lock Screen or Home Screen; what differs is how much is free.",
+      "updated": "2026-12-14",
       "how": [
         "<strong>Habit first.</strong> Reminders and streaks that bring you back each day.",
         "<strong>Your topics.</strong> Confidence, gratitude, self love: affirmations that fit you.",
@@ -545,6 +545,17 @@
           "cons": "More quotes than personal affirmations."
         },
         {
+          "name": "Mantra",
+          "best": "Best for a big library of I am lines",
+          "body": "Mantra has more than 1,000 affirmations that start with I am, in over 30 categories, with hundreds of backgrounds and ambient sound. You press and hold to say each line, and it has Home Screen and Lock Screen widgets. It has around 35,000 ratings.",
+          "pros": [
+            "Large I am library",
+            "Press and hold to say each line",
+            "Home Screen and Lock Screen widgets"
+          ],
+          "cons": "Some 2026 reviews say its reminders stopped after a few days."
+        },
+        {
           "name": "ThinkUp",
           "best": "Best for recording your own voice",
           "body": "ThinkUp built its name on recording affirmations in your own voice over music, backed by expert endorsements.",
@@ -574,6 +585,11 @@
           "Yes",
           "Free",
           "Quotes"
+        ],
+        "Mantra": [
+          "Yes",
+          "Yes",
+          "1,000+ I am lines"
         ],
         "ThinkUp": [
           "Limited",
