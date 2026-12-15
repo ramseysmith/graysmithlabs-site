@@ -921,6 +921,16 @@ section.first { border-top: 0; }
 .rt-score { font-size: 16px; }
 .rt-score b { font-family: var(--serif); font-weight: 500; font-size: 22px; }
 .rt-cta { font-size: 13.5px; color: var(--muted); margin-top: 6px; }
+.rt-scale { margin-top: 14px; }
+.rt-bar { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); border-radius: 10px; overflow: hidden; font-size: 11.5px; text-align: center; }
+.rt-bar span { padding: 7px 2px; background: var(--card); color: var(--muted); border-right: 1px solid var(--line); }
+.rt-bar span.on { background: var(--accent); color: var(--accent-ink); }
+.rt-bar span:last-child { border-right: 0; }
+.rt-bar { box-shadow: inset 0 0 0 1px var(--line); }
+.rt-bar i { position: absolute; top: -3px; bottom: -3px; width: 4px; margin-left: -2px; border-radius: 2px; background: var(--ink); }
+.rt-ticks { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 4px; }
+.rt-share-row { margin-top: 14px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.rt-msg { font-size: 13px; color: var(--muted); }
 @media (max-width: 560px) { .rt-pad { min-height: 260px; } .rt-rounds { grid-template-columns: repeat(3, 1fr); } }
 
 /* ---------- Home, Nov 2026 ---------- */

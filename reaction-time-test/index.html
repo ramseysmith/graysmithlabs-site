@@ -209,7 +209,7 @@
       <img src="../assets/apps/blitztap/icon.png?v=1.7.1" alt="BlitzTap app icon" width="64" height="64">
       <div>
         <h2>BlitzTap for iPhone</h2>
-        <p>BlitzTap is a free reaction time game for iPhone and iPad: a target shape appears and you tap its match in a grid before the timer runs out. Classic, Time Attack, Zen and a Daily Challenge with the same 30 targets for every player, four tiers down to about a second, and no energy timers.</p>
+        <p>BlitzTap is a free reaction time game for iPhone and iPad. A Reaction Test gives your average next to the typical range, and Home shows your reaction time from every game you play with a 7 day trend. In the games a target shape appears and you tap its match in a grid before the timer runs out: Classic, Time Attack, Zen and a Daily Challenge with the same 30 targets for every player, with no energy timers.</p>
         <div class="btn-row">
           <a class="btn" href="https://apps.apple.com/us/app/id6759490849?pt=128481288&amp;ct=reaction-time-test&amp;mt=8" rel="noopener">Download on the App Store</a>
           <a class="btn ghost" href="../apps/blitztap.html">About BlitzTap</a>
@@ -237,17 +237,32 @@
   const list = document.getElementById('rt-rounds'), out = document.getElementById('rt-result');
   let state = 'idle', times = [], timer = 0, t0 = 0;
   const set = (s, b, m) => { state = s; pad.dataset.state = s; big.textContent = b; small.textContent = m; };
-  const rate = (ms) => ms < 200 ? 'very fast' : ms < 250 ? 'quick' : ms < 300 ? 'about average' : ms < 350 ? 'a little slow' : 'slow for this test';
+  const rate = (ms) => ms < 200 ? 'very fast' : ms < 250 ? 'quick' : ms < 300 ? 'about average' : ms < 350 ? 'a little slow' : 'slow';
   function arm() {
     set('wait', 'Wait for green', `Round ${times.length + 1} of ${ROUNDS}`);
     clearTimeout(timer);
     timer = setTimeout(() => { set('go', 'Tap!', ''); t0 = performance.now(); }, 1500 + Math.random() * 3000);
   }
+  const BANDS = [[200, 'Very fast'], [250, 'Quick'], [300, 'Average'], [350, 'A little slow'], [400, 'Slow']];
+  function scale(avg) {
+    const pos = Math.max(2, Math.min(98, (avg - 150) / 250 * 100));
+    const on = BANDS.findIndex(([to]) => avg < to), hi = on < 0 ? BANDS.length - 1 : on;
+    const segs = BANDS.map(([to, name], i) => `<span${i === hi ? ' class="on"' : ''}>${name}</span>`).join('');
+    return `<div class="rt-scale" role="img" aria-label="Your average of ${avg} ms on a scale from 150 to 400 ms: ${rate(avg)}"><div class="rt-bar">${segs}<i style="left:${pos}%"></i></div><div class="rt-ticks"><span>150</span><span>200</span><span>250</span><span>300</span><span>350</span><span>400 ms</span></div></div>`;
+  }
+  async function share(avg, best) {
+    const url = 'https://graysmithlabs.com/reaction-time-test/';
+    const text = `My reaction time: ${avg} ms average, best ${best} ms (${rate(avg)}). Can you beat it?`;
+    const msg = document.getElementById('rt-msg');
+    if (navigator.share) { try { await navigator.share({ text, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(`${text} ${url}`); msg.textContent = 'Copied. Paste it anywhere.'; } catch (e) { msg.textContent = `${text} ${url}`; }
+  }
   function draw() { list.innerHTML = times.map((t, i) => `<li><span>Round ${i + 1}</span><b>${t} ms</b></li>`).join(''); }
   function finish() {
     const avg = Math.round(times.reduce((a, b) => a + b, 0) / times.length), best = Math.min(...times);
     set('done', `${avg} ms average`, 'Tap to try again');
-    out.innerHTML = `<p class="rt-score"><b>${avg} ms</b> average, best <b>${best} ms</b>. That is ${rate(avg)} for a tap or click test.</p><p class="rt-cta">Want to get faster? <a href="https://apps.apple.com/us/app/id6759490849?pt=128481288&amp;ct=reaction-time-test&amp;mt=8" rel="noopener">BlitzTap</a> turns reaction training into one minute rounds on iPhone.</p>`;
+    out.innerHTML = `<p class="rt-score"><b>${avg} ms</b> average, best <b>${best} ms</b>. That is ${rate(avg)} for a tap or click test.</p>${scale(avg)}<p class="rt-share-row"><button type="button" class="btn ghost rt-share" id="rt-share">Share my score</button> <span class="rt-msg" id="rt-msg" aria-live="polite"></span></p><p class="rt-cta">Want to see it get faster? <a href="https://apps.apple.com/us/app/id6759490849?pt=128481288&amp;ct=reaction-time-test&amp;mt=8" rel="noopener">BlitzTap</a> for iPhone has a Reaction Test and tracks your reaction time across every game you play, with your best today and a 7 day trend.</p>`;
+    document.getElementById('rt-share').addEventListener('click', () => share(avg, best));
   }
   function hit(e) {
     if (e) e.preventDefault();
