@@ -1185,7 +1185,7 @@
       "description": "Bromine at 4 to 8 ppm holds steady in hot water with less smell; free chlorine at 3 to 10 ppm costs less and works faster. How to switch safely.",
       "h1": "Bromine vs chlorine for a hot tub",
       "answer": "Choose bromine if you want a level that holds steadily in hot water with a floater and less smell; choose chlorine if you want the cheaper, faster option and do not mind dosing after each soak. Both keep a hot tub clean when the level is right: bromine 4 to 8 ppm or free chlorine 3 to 10 ppm, with pH at 7.2 to 7.8. Never mix the two products or put them in the same feeder, and drain the tub before changing from one to the other.",
-      "updated": "2026-11-25",
+      "updated": "2026-12-14",
       "sections": [
         {
           "h2": "Bromine and chlorine side by side",
@@ -1327,6 +1327,14 @@
         [
           "Is bromine or chlorine better for a hot tub?",
           "Bromine is steadier in hot water and smells less. Chlorine costs less, works faster and lasts better in sun. Either is fine if you keep it in range."
+        ],
+        [
+          "Is bromine the same as chlorine?",
+          "No. They are different elements from the same chemical family, and both kill germs in water. Bromine stays active longer in hot water and its used up form can be turned back into bromine with shock; used up chlorine is gone and has to be replaced."
+        ],
+        [
+          "What is the difference between bromine and bromide?",
+          "Bromide is bromine that has already done its work, plus the sodium bromide you add as a reserve after a refill. It does not sanitize on its own. Shock turns bromide back into active bromine, which is what the bromine colors on a test strip measure."
         ],
         [
           "Can I switch from chlorine to bromine without draining?",
