@@ -316,10 +316,10 @@
       "art": "alkalinity",
       "app": "tubtender",
       "title": "How to Lower Hot Tub Alkalinity: Target 80 to 120 ppm",
-      "description": "Add pH decreaser until pH is about 7.2, run the jets with the cover off for 30 to 60 minutes, retest next day. Most tubs need two to four rounds.",
+      "description": "Add pH decreaser until pH is about 7.2, run the jets cover off for 30 to 60 minutes, retest next day. Dose table for 300 to 500 gallon tubs.",
       "h1": "How to lower hot tub alkalinity",
-      "answer": "To lower hot tub alkalinity, add pH decreaser (dry acid) or muriatic acid until pH reads about 7.2, which uses up alkalinity, then run the jets with the cover off for 30 to 60 minutes so pH climbs back without the alkalinity returning. Retest the next day and repeat until total alkalinity sits between 80 and 120 ppm; most tubs get there in two to four rounds.",
-      "updated": "2026-11-18",
+      "answer": "To lower hot tub alkalinity, add pH decreaser (dry acid) or muriatic acid until pH reads about 7.2, which uses up alkalinity, then run the jets with the cover off for 30 to 60 minutes so pH climbs back without the alkalinity returning. Retest the next day and repeat until total alkalinity sits between 80 and 120 ppm; each round removes about 10 to 25 ppm, so a tub at 150 to 180 ppm usually needs three to five rounds.",
+      "updated": "2026-12-14",
       "sections": [
         {
           "h2": "Why acid and air, not acid alone",
@@ -338,6 +338,78 @@
             "Aerate. Turn the jets and air blower on and leave the cover off for 30 to 60 minutes. pH rises; alkalinity stays down.",
             "Retest the next day. Alkalinity still above 120 ppm? Repeat from step 2. Once it is in range, set pH to about 7.4 to 7.6 and shock as usual."
           ]
+        },
+        {
+          "h2": "How much pH decreaser to lower alkalinity",
+          "intro": "One round means dosing until pH reads 7.2. These amounts come from the same water chemistry engine as the free hot tub calculator, for water at 102°F, dry acid at 93.2% and muriatic acid at 31.45%. Split any dose over a quarter cup and retest between halves.",
+          "table": {
+            "head": [
+              "Tub size",
+              "Start reading",
+              "pH decreaser (dry acid)",
+              "Muriatic acid",
+              "Alkalinity after one round"
+            ],
+            "rows": [
+              [
+                "300 gallons",
+                "pH 7.8, alkalinity 150 ppm",
+                "1.2 oz (about 2 tbsp)",
+                "about 5¼ tsp",
+                "about 138 ppm"
+              ],
+              [
+                "300 gallons",
+                "pH 8.0, alkalinity 180 ppm",
+                "1.7 oz (about 3 tbsp)",
+                "1.2 fl oz",
+                "about 164 ppm"
+              ],
+              [
+                "400 gallons",
+                "pH 7.8, alkalinity 150 ppm",
+                "1.6 oz (about 2½ tbsp)",
+                "1.2 fl oz",
+                "about 138 ppm"
+              ],
+              [
+                "400 gallons",
+                "pH 8.0, alkalinity 180 ppm",
+                "2.2 oz (about 4 tbsp)",
+                "1.6 fl oz",
+                "about 164 ppm"
+              ],
+              [
+                "400 gallons",
+                "pH 8.2, alkalinity 240 ppm",
+                "3.3 oz (about 5½ tbsp)",
+                "2.5 fl oz",
+                "about 216 ppm"
+              ],
+              [
+                "500 gallons",
+                "pH 7.8, alkalinity 150 ppm",
+                "2 oz (about 3½ tbsp)",
+                "1.5 fl oz",
+                "about 138 ppm"
+              ],
+              [
+                "500 gallons",
+                "pH 8.0, alkalinity 180 ppm",
+                "2.8 oz (about 5 tbsp)",
+                "2.1 fl oz",
+                "about 164 ppm"
+              ],
+              [
+                "500 gallons",
+                "pH 8.2, alkalinity 240 ppm",
+                "4.1 oz (about 7 tbsp)",
+                "3.1 fl oz",
+                "about 216 ppm"
+              ]
+            ]
+          },
+          "note": "Each round only removes the alkalinity it takes to move pH down to 7.2, which is why one big dose does not finish the job. Your strength and temperature change the amount; enter your own readings in the <a href=\"../hot-tub-calculator/\">hot tub calculator</a> for an exact dose. Above about 220 ppm near a drain date, a partial drain and refill is usually faster than six or more rounds."
         },
         {
           "h2": "Target readings",
@@ -408,6 +480,10 @@
           "Add pH decreaser or muriatic acid until pH is about 7.2, then run the jets with the cover off for 30 to 60 minutes so pH rises again. Retest the next day and repeat until alkalinity is 80 to 120 ppm."
         ],
         [
+          "How much pH decreaser do I need to lower alkalinity in a hot tub?",
+          "Enough to bring pH to 7.2 in one round: for a 400 gallon tub at pH 8.0 and 180 ppm that is about 2.2 oz of dry acid or 1.6 fl oz of muriatic acid, which lowers alkalinity to about 164 ppm. Repeat daily after aerating."
+        ],
+        [
           "Can I lower alkalinity without lowering pH?",
           "Not with one product. Acid always lowers both. Aeration then raises pH back without adding alkalinity, so the pair of steps lowers alkalinity while pH ends where it began."
         ],
@@ -417,7 +493,7 @@
         ],
         [
           "How long does it take to lower hot tub alkalinity?",
-          "Usually two to four days, one round of acid and aeration per day, with a retest each morning. Very high readings may need a partial drain."
+          "Usually three to five days for a tub at 150 to 180 ppm, one round of acid and aeration per day with a retest each morning, since each round removes about 10 to 25 ppm. Very high readings may need a partial drain."
         ],
         [
           "Should I fix alkalinity or pH first?",
