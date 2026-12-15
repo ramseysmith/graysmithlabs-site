@@ -5,7 +5,7 @@
     "ios": true,
     "android": true
   },
-  "mode": "single",
+  "mode": "first",
   "label": "A few favorites",
   "rating": {
     "store": "app_store",
@@ -19,16 +19,5 @@
       "all": "https://apps.apple.com/us/app/id6760971240?see-all=reviews"
     }
   },
-  "reviews": [
-    {
-      "store": "app_store",
-      "country": "us",
-      "date": "2026-07-29",
-      "rating": 5,
-      "title": "Nice",
-      "body": "I am now the guy who knows what today is and gives everyone else something to talk about. I like that it's not cluttered. Nice app 👍",
-      "nickname": "DirkBurke",
-      "id": "14364466658"
-    }
-  ]
+  "reviews": []
 }
