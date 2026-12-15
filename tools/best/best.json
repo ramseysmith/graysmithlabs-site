@@ -398,8 +398,8 @@
       "description": "Looking for a reaction time test app? Compare BlitzTap, Human Benchmark, Reaction Time Test and Training and Reflex on iPhone, with who each suits.",
       "h1": "Reaction time apps and reflex games, compared",
       "topic": "Reflexes",
-      "answer": "To measure one reaction time in milliseconds, use Human Benchmark or our free browser test. To practice under pressure as a game, try BlitzTap. Reaction Time: Test and Training has the most variety, and Reflex suits racing fans.",
-      "updated": "2026-11-25",
+      "answer": "To measure one reaction time in a browser, use Human Benchmark or our free reaction time test. To test and then train it as a game on iPhone, try BlitzTap, which has a Reaction Test and tracks your time across its games. Reaction Time: Test and Training has the most variety, and Reflex suits racing fans.",
+      "updated": "2026-12-14",
       "how": [
         "<strong>Training, not just testing.</strong> A test tells you a number; a game you come back to moves it.",
         "<strong>Fair to play.</strong> No energy systems, wait timers or pay to win.",
@@ -410,14 +410,14 @@
         {
           "name": "BlitzTap",
           "ours": true,
-          "best": "Best for practice as a game",
-          "body": "A target shape appears and you tap its match in a grid before the timer runs out. The timer shrinks tier by tier until it is close to one second, which trains speed and visual search together. Play Classic, a 60 second Time Attack, a no timer Zen mode, or the Daily Challenge, where every player gets the same 30 targets. It is free with ads, and a one time purchase removes them.",
+          "best": "Best for testing and training in one app",
+          "body": "A Reaction Test gives your average over five tries, in seconds, next to the typical range, and Home shows your reaction time from every game you play with your best today and a 7 day trend. The games train speed and visual search: a target shape appears and you tap its match in a grid before the timer runs out, in Classic, a 60 second Time Attack, a no timer Zen mode, or the Daily Challenge, where every player gets the same 30 targets. It is free with ads, and a one time purchase removes them.",
           "pros": [
-            "Four modes and a shared Daily Challenge",
-            "No energy timers and nothing pay to win",
-            "One time purchase, no subscription"
+            "Reaction Test plus a reaction time trend from every game",
+            "Four games and a shared Daily Challenge",
+            "No energy timers, nothing pay to win, no subscription"
           ],
-          "cons": "It scores rounds, not a single millisecond reading."
+          "cons": "Fewer kinds of test than a dedicated test toolbox."
         },
         {
           "name": "Human Benchmark",
@@ -458,8 +458,8 @@
       "rows": {
         "BlitzTap": [
           "Yes, ads",
-          "Game",
-          "Daily Challenge, no energy timers"
+          "Test and games",
+          "Reaction time trend, Daily Challenge"
         ],
         "Human Benchmark": [
           "Yes",
