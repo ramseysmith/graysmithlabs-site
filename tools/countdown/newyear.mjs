@@ -66,6 +66,7 @@ const named = ["National Fruitcake Day", "National Bacon Day", "First Foot Day"]
 const faq = [
   ["How many days until New Year's?", `The countdown at the top of this page shows the exact number of days, hours, minutes and seconds until midnight on New Year's Day in your own time zone. New Year's Day ${YEAR} is ${wdOf(YEAR)}, January 1, and New Year's Eve is ${eveOf(YEAR)}, December 31, ${YEAR - 1}.`],
   [`What day of the week is New Year's Day ${YEAR}?`, `January 1, ${YEAR} falls on a ${wdOf(YEAR)}, and New Year's Eve is the ${eveOf(YEAR)} before it. New Year's Day is always January 1, so only the weekday changes from year to year.`],
+  ["How many weeks until New Year's?", (() => { const n = Math.round((Date.UTC(YEAR, 0, 1) - Date.UTC(dy, dm - 1, dd)) / 864e5); return n < 1 ? "It is New Year's Day." : `As of today there are ${n} days, or ${Math.floor(n / 7)} weeks and ${n % 7} days, until New Year's Day ${YEAR}. Divide the days on the countdown by 7 for the weeks.`; })()],
   ["Does the countdown use my time zone?", "Yes. It counts down to midnight on January 1 on your own device's clock, so it reaches zero at the moment the new year starts where you are, not in New York or London."],
   [`When is New Year's Day ${YEAR + 1}?`, `New Year's Day ${YEAR + 1} is ${wdOf(YEAR + 1)}, January 1, ${YEAR + 1}.`],
   ["Is New Year's Day a federal holiday?", "Yes. New Year's Day is a federal holiday in the United States. When January 1 falls on a Saturday, federal workers get the Friday before off, and when it falls on a Sunday, the Monday after. New Year's Eve is not a federal holiday."],
@@ -168,7 +169,7 @@ ${ADS_HEAD}</head>
 ${header}<main id="main">
   <div class="wrap guide">
     <p class="crumbs"><a href="../holidays/">Holidays</a> &nbsp;/&nbsp; Days until New Year's</p>
-    <h1>How many days until New Year's?</h1>
+    <h1>How many days until New Year's?${LEFT > 1 ? ` <span id="cd-h1">${LEFT} days to go</span>` : ""}</h1>
     <p class="guide-answer" id="cd-answer">New Year's Day ${YEAR} is on ${wdOf(YEAR)}, January 1, and New Year's Eve is ${eveOf(YEAR)}, December 31. The countdown below shows the days, hours and minutes left until midnight in your own time zone, and the list shows a national day to celebrate on every day from Christmas to New Year's.</p>
 
     <section class="cd-tool" aria-label="New Year countdown">
@@ -240,6 +241,7 @@ ${faqHtml}
     $('cd-line').textContent = 'Happy New Year! Today is the day.';
     $('cd-answer').textContent = 'Today is New Year\\'s Day, ' + fmt(target) + '. Happy New Year! The next one is ' + fmt(ny(now.getFullYear() + 1)) + '.';
   } else {
+    if ($('cd-h1')) $('cd-h1').textContent = days + (days === 1 ? ' day' : ' days') + ' to go';
     $('cd-line').textContent = days + (days === 1 ? ' day' : ' days') + ' until New Year\\'s Day, ' + fmt(target) + '.';
     $('cd-answer').textContent = 'There ' + (days === 1 ? 'is 1 day' : 'are ' + days + ' days') + ' until New Year\\'s Day, ' + fmt(target) + '. The countdown below shows the hours and minutes left until midnight in your own time zone, and the list shows a national day to celebrate on each day from Christmas to New Year\\'s.';
   }

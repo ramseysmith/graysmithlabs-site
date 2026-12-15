@@ -581,12 +581,14 @@ function todayAppCard(nb, tomorrow) {
   const heading = tomorrow
     ? `Tomorrow is <span id="td-tomorrow">${esc(tomorrow)}</span>. Your iPhone can tell you first.`
     : `Get today's holiday on your iPhone every morning`;
+  const cdLinks = nb && (nb.name === "Christmas Day" || nb.name === "New Year's Day") ? `        <p>Counting down? See <a href="../days-until-christmas/">how many days until Christmas</a> and <a href="../days-until-new-year/">how many days until New Year's</a>.</p>` : "";
   const lead = `You looked up the date. CelebriDay brings the day to you: each morning a note names the holiday, with a fun fact and a card made for sharing${xmas ? `, and its Coming up tab counts down to Christmas` : ""}.`;
   return `    <aside class="hd-app td-app">
       <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
       <div>
         <h2>${heading}</h2>
         <p>${lead} Free to download for iPhone; today and tomorrow are free.</p>
+${cdLinks}
         <p class="btn-row">
           <a class="btn" href="${APP_URL}" rel="noopener">Get CelebriDay on the App Store</a>
           <a class="btn ghost" href="${esc(GCAL)}" rel="noopener">Add to Google Calendar</a>

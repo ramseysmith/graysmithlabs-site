@@ -66,6 +66,7 @@ const datesHtml = dates.map(([y, d]) => `            <tr><th scope="row">${y}</t
 const faq = [
   ["How many days until Christmas?", `The countdown at the top of this page shows the exact number of days, hours and minutes until Christmas in your own time zone. Christmas ${YEAR} is ${wdOf(YEAR)}, December 25.`],
   [`What day of the week is Christmas ${YEAR}?`, `Christmas Day ${YEAR} falls on a ${wdOf(YEAR)}, and Christmas Eve is the ${WEEKDAYS[new Date(Date.UTC(YEAR, 11, 24)).getUTCDay()]} before it. Christmas is always December 25, so only the weekday changes from year to year.`],
+  ["How many weeks until Christmas?", (() => { const n = Math.round((Date.UTC(YEAR, 11, 25) - Date.UTC(dy, dm - 1, dd)) / 864e5); return n < 1 ? "Christmas is here." : `As of today there are ${n} days, or ${Math.floor(n / 7)} weeks and ${n % 7} days, until Christmas ${YEAR}. Divide the days on the countdown by 7 for the weeks.`; })()],
   ["How many sleeps until Christmas?", "The number of sleeps is the same as the number of days shown in the countdown: each night between now and Christmas Eve counts as one sleep, and the last one is the night of December 24."],
   [`When is Christmas ${YEAR + 1}?`, `Christmas ${YEAR + 1} is ${wdOf(YEAR + 1)}, December 25.`],
   ["Is Christmas a federal holiday?", "Yes. Christmas Day has been a federal holiday in the United States since 1870. When December 25 falls on a Saturday, federal workers get the Friday before off, and when it falls on a Sunday, the Monday after."],
@@ -168,7 +169,7 @@ ${ADS_HEAD}</head>
 ${header}<main id="main">
   <div class="wrap guide">
     <p class="crumbs"><a href="../holidays/">Holidays</a> &nbsp;/&nbsp; Days until Christmas</p>
-    <h1>How many days until Christmas?</h1>
+    <h1>How many days until Christmas?${LEFT > 1 ? ` <span id="cd-h1">${LEFT} days to go</span>` : ""}</h1>
     <p class="guide-answer" id="cd-answer">Christmas ${YEAR} is on ${wdOf(YEAR)}, December 25. The countdown below shows the days, hours and minutes left in your own time zone, and the list shows a national day to celebrate on every day of December on the way there.</p>
 
     <section class="cd-tool" aria-label="Christmas countdown">
@@ -243,6 +244,7 @@ ${faqHtml}
     $('cd-answer').textContent = 'Today is Christmas, ' + fmt(target) + '. Merry Christmas! Next year it falls on ' + fmt(xmas(now.getFullYear() + 1)) + '.';
   } else {
     const sleeps = days === 1 ? '1 sleep' : days + ' sleeps';
+    if ($('cd-h1')) $('cd-h1').textContent = days + (days === 1 ? ' day' : ' days') + ' to go';
     $('cd-line').textContent = days + (days === 1 ? ' day' : ' days') + ' (' + sleeps + ') until Christmas, ' + fmt(target) + '.';
     $('cd-answer').textContent = 'There ' + (days === 1 ? 'is 1 day' : 'are ' + days + ' days') + ' until Christmas, which falls on ' + fmt(target) + '. The countdown below shows the hours and minutes left in your own time zone, and the list shows a national day to celebrate on each day of December until then.';
   }
