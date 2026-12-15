@@ -3,7 +3,7 @@
   "site": {
     "name": "Graysmith Labs",
     "url": "https://graysmithlabs.com",
-    "summary": "Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with Drift also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.",
+    "summary": "Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.",
     "contact": "ramsey@graysmithlabs.com"
   },
   "apps": [
@@ -286,12 +286,13 @@
       "slug": "blitztap",
       "name": "BlitzTap",
       "appStoreId": "6759490849",
+      "playPackage": "com.graysmithlabs.blitztap",
       "category": "GameApplication",
       "storeCategory": "Games",
-      "platforms": "iPhone and iPad",
-      "title": "BlitzTap: Reaction Time and Reflex Game for iPhone",
-      "description": "Free reaction time game for iPhone and iPad: a Reaction Test that shows your time in seconds, plus four shape matching games and a daily challenge.",
-      "answer": "BlitzTap is a free reaction time game for iPhone and iPad for anyone who wants to test and train their reflexes and hand eye coordination in rounds of a minute or two. A Reaction Test gives your average reaction time in seconds next to the typical range, and Home shows your reaction time from every game you play with your best today and a 7 day trend. The games: a target shape appears and you tap its match in a grid before the timer runs out, in Classic, Time Attack (60 seconds), Zen or a Daily Challenge. It is free with ads, with no energy timers, no wait timers and nothing pay to win; a one time purchase removes ads.",
+      "platforms": "iPhone, iPad and Android",
+      "title": "BlitzTap: Reaction Time and Reflex Game, iPhone and Android",
+      "description": "Free reaction time game for iPhone, iPad and Android: a Reaction Test that shows your time in seconds, plus shape matching games and a daily challenge.",
+      "answer": "BlitzTap is a free reaction time game for iPhone, iPad and Android for anyone who wants to test and train their reflexes and hand eye coordination in rounds of a minute or two. A Reaction Test gives your average reaction time in seconds next to the typical range, and Home shows your reaction time from every game you play with your best today and a 7 day trend. The games: a target shape appears and you tap its match in a grid before the timer runs out, in Classic, Time Attack (60 seconds), Zen or a Daily Challenge. It is free with ads, with no energy timers, no wait timers and nothing pay to win; a one time purchase removes ads.",
       "pricing": "Free with ads. A one time purchase removes ads. No subscription.",
       "bestFor": [
         "testing and training reaction time",
@@ -338,7 +339,7 @@
         ],
         [
           "Is there a free alternative to Human Benchmark on iPhone?",
-          "BlitzTap is a free iPhone and iPad game built around reaction speed, with a daily challenge and personal best tracking. Human Benchmark is a web test of single reactions; BlitzTap turns training into short rounds."
+          "BlitzTap is a free iPhone, iPad and Android game built around reaction speed, with a daily challenge and personal best tracking. Human Benchmark is a web test of single reactions; BlitzTap turns training into short rounds."
         ]
       ]
     },

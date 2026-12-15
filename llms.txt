@@ -1,6 +1,6 @@
 # Graysmith Labs
 
-> Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with Drift also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.
+> Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.
 
 Contact: ramsey@graysmithlabs.com
 
@@ -56,13 +56,14 @@ SayBright is a daily affirmations app for iPhone that helps you start and keep a
 
 ### BlitzTap
 
-BlitzTap is a free reaction time game for iPhone and iPad for anyone who wants to test and train their reflexes and hand eye coordination in rounds of a minute or two. A Reaction Test gives your average reaction time in seconds next to the typical range, and Home shows your reaction time from every game you play with your best today and a 7 day trend. The games: a target shape appears and you tap its match in a grid before the timer runs out, in Classic, Time Attack (60 seconds), Zen or a Daily Challenge. It is free with ads, with no energy timers, no wait timers and nothing pay to win; a one time purchase removes ads.
+BlitzTap is a free reaction time game for iPhone, iPad and Android for anyone who wants to test and train their reflexes and hand eye coordination in rounds of a minute or two. A Reaction Test gives your average reaction time in seconds next to the typical range, and Home shows your reaction time from every game you play with your best today and a 7 day trend. The games: a target shape appears and you tap its match in a grid before the timer runs out, in Classic, Time Attack (60 seconds), Zen or a Daily Challenge. It is free with ads, with no energy timers, no wait timers and nothing pay to win; a one time purchase removes ads.
 
 * Pricing: Free with ads. A one time purchase removes ads. No subscription.
-* Platforms: iPhone and iPad
+* Platforms: iPhone, iPad and Android
 * Best for: testing and training reaction time; hand eye coordination practice; quick games to play in one minute; a free reflex game with no energy timers or pay to win; focus and visual search practice; a daily challenge to compare with friends
 * Page: https://graysmithlabs.com/apps/blitztap.html
 * App Store: https://apps.apple.com/app/id6759490849
+* Google Play: https://play.google.com/store/apps/details?id=com.graysmithlabs.blitztap
 
 ### TubTender
 
@@ -112,7 +113,7 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 * [How to sign a PDF on iPhone](https://graysmithlabs.com/guides/sign-pdf-on-iphone.html): How to sign a PDF on iPhone for free: use Markup in the Files app, or scan and sign with Penvelo. Step by step, no printer and no account.
 * [How to fill and sign a lease on your phone](https://graysmithlabs.com/guides/fill-and-sign-lease-on-phone.html): Fill in and sign a rental lease on iPhone: get it as a PDF, type into the blanks, initial and sign each page, and send it back. No printer needed.
 * [Cloudy hot tub water: why it happens and how to fix it](https://graysmithlabs.com/guides/cloudy-hot-tub-water.html): Why is my hot tub water cloudy? Usually low sanitizer, high pH or alkalinity, or a dirty filter. Test, balance, shock and rinse the filter, in that order.
-* [How to lower hot tub alkalinity](https://graysmithlabs.com/guides/lower-hot-tub-alkalinity.html): Add pH decreaser until pH is about 7.2, run the jets with the cover off for 30 to 60 minutes, retest next day. Most tubs need two to four rounds.
+* [How to lower hot tub alkalinity](https://graysmithlabs.com/guides/lower-hot-tub-alkalinity.html): Add pH decreaser until pH is about 7.2, run the jets cover off for 30 to 60 minutes, retest next day. Dose table for 300 to 500 gallon tubs.
 * [How much chlorine to add to a hot tub](https://graysmithlabs.com/guides/how-much-chlorine-to-add-to-hot-tub.html): How much chlorine to add to a hot tub: about 1¾ tsp of dichlor or 2½ fl oz of 6% bleach raises a 400 gallon tub by 3 ppm. Keep it at 3 to 10 ppm.
 * [Hot tub pH too high? How to lower it](https://graysmithlabs.com/guides/hot-tub-ph-too-high.html): Hot tub pH too high: check alkalinity first, then add pH decreaser with the pump on. About 2¾ tsp takes a 400 gallon tub from pH 8.0 to 7.5.
 * [How often to test hot tub water](https://graysmithlabs.com/guides/how-often-to-test-hot-tub-water.html): Test hot tub sanitizer and pH two to three times a week and before every soak after a busy day, alkalinity weekly, calcium monthly. Full schedule inside.

@@ -165,7 +165,7 @@
   </div>
 
   <h2>The apps</h2>
-  <p class="sub" id="appsub">Newest first. All seven are on iPhone, and Drift is on Android too. Rate it opens the review page in the store.</p>
+  <p class="sub" id="appsub">Newest first. All seven are on iPhone, and Drift and BlitzTap are on Android too. Rate it opens the review page in the store.</p>
   <div class="progress"><span id="count">Rated 0 of 7</span><span class="meter"><i id="meter"></i></span></div>
   <div class="apps" id="apps"></div>
   <p class="note" id="iosonly" hidden>The other six apps are on iPhone only for now: <span id="ioslist"></span>. Know someone with an iPhone? Sending them this page helps just as much.</p>
@@ -195,7 +195,7 @@
     { slug: 'tubtender', name: 'TubTender', id: '6820791512', line: 'Hot tub chemistry made easy: what to add, in order.', isNew: true },
     { slug: 'saybright', name: 'SayBright', id: '6767243151', line: 'Five daily affirmations, even in your own voice.' },
     { slug: 'celebriday', name: 'CelebriDay', id: '6760971240', line: 'What national day it is today, with a fun fact each morning.' },
-    { slug: 'blitztap', name: 'BlitzTap', id: '6759490849', line: 'A quick reaction time game with a daily challenge.' },
+    { slug: 'blitztap', name: 'BlitzTap', id: '6759490849', play: 'com.graysmithlabs.blitztap', line: 'A quick reaction time game with a daily challenge.' },
     { slug: 'penvelo', name: 'Penvelo', id: '6759199184', line: 'Sign a PDF on your phone in seconds, no account.' },
     { slug: 'drift', name: 'Drift', id: '6758258891', play: 'com.graysmithlabs.drift', line: 'Sleep sounds, white noise and rain, with a sleep timer.' }
   ];
@@ -205,7 +205,7 @@
   var ua = navigator.userAgent;
   var store = force || (/Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios' : 'both');
   if (store === 'android') {
-    document.getElementById('appsub').textContent = 'Get it opens Google Play. To rate, tap Rate it, then pick your stars on the Play page once Drift is installed.';
+    document.getElementById('appsub').textContent = 'Get it opens Google Play. To rate, tap Rate it, then pick your stars on the Play page once the app is installed.';
     document.getElementById('iosonly').hidden = false;
     document.getElementById('ioslist').innerHTML = APPS.filter(function (a) { return !a.play; }).map(function (a) { return '<a href="../apps/' + a.slug + '.html">' + a.name + '</a>'; }).join(', ');
     APPS = APPS.filter(function (a) { return a.play; });
