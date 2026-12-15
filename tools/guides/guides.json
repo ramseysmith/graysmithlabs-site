@@ -2067,7 +2067,7 @@
       "description": "Free printable bill of sale template for a car, trailer, boat or other item, with an as is clause, odometer line and signature lines. No email.",
       "h1": "Bill of sale template (free printable PDF)",
       "answer": "<a href=\"../assets/printables/bill-of-sale-template.pdf\">Download the bill of sale template (PDF)</a>: one page for a private sale of a car, trailer, boat or other item, with the seller, buyer, item, price, an as is line, an odometer line, signatures and an optional notary block. Before you use it, check your state DMV, because many states publish their own bill of sale form.",
-      "updated": "2026-11-26",
+      "updated": "2026-12-14",
       "sections": [
         {
           "h2": "What is on the template",
@@ -2114,6 +2114,55 @@
           "note": "Each person keeps a signed copy. Take photos of both IDs and the signed page if you sell to a stranger."
         },
         {
+          "h2": "Bill of sale example, filled in",
+          "intro": "Here is the template filled in for a private used car sale. The names, car and numbers are made up; copy the shape, not the details.",
+          "table": {
+            "head": [
+              "Line on the form",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Date of sale",
+                "March 14, 2027"
+              ],
+              [
+                "Seller",
+                "Jordan Lee, 41 Pine Street, Springfield"
+              ],
+              [
+                "Buyer",
+                "Sam Rivera, 9 Oak Avenue, Springfield"
+              ],
+              [
+                "Item",
+                "2016 Honda Civic LX, silver, 4 door"
+              ],
+              [
+                "VIN or serial number",
+                "All 17 characters, copied from the title, not from memory"
+              ],
+              [
+                "Odometer",
+                "84,210 miles, actual mileage"
+              ],
+              [
+                "Price and payment",
+                "$7,500, paid in full by cashier&#x27;s check"
+              ],
+              [
+                "As is line",
+                "Sold as is, with no warranty from the seller"
+              ],
+              [
+                "Signatures",
+                "Both sign and print their names, each with the date"
+              ]
+            ]
+          },
+          "note": "A handwritten bill of sale on plain paper with the same lines works in most states for a private sale. Write clearly, use ink, and make a copy for each side."
+        },
+        {
           "h2": "Check your state first",
           "paras": [
             "A bill of sale is a receipt for a private sale. For a titled vehicle, the title transfer is what changes ownership, and the bill of sale sits beside it. States differ on the details: some publish their own bill of sale form and expect it, some put a bill of sale section on the title itself, some ask for a notary, and some ask for one only for certain sales.",
@@ -2152,6 +2201,10 @@
         [
           "Is this bill of sale template free?",
           "Yes. Print or copy it as often as you like. No email or account is needed."
+        ],
+        [
+          "What does a filled out bill of sale look like?",
+          "It names the date, the seller and buyer with addresses, the item with its VIN or serial number, the odometer reading for a vehicle, the price and how it was paid, an as is line and both signatures. The filled in example on this page shows each line for a used car sale."
         ],
         [
           "Does my state have its own bill of sale form?",
