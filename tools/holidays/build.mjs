@@ -40,6 +40,8 @@ const APP_URL = `https://apps.apple.com/us/app/celebriday/id${APP_ID}`;
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const DAYS_IN = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+// Dec 15 2026: AdSense rejected the site again for Low value content while 273 noindexed
+// thin day pages still carried the ad script, so pages marked noindex never load ads.
 // AdSense: tags only when ads.json enabled is true; ads.txt follows the publisher id (tools/holidays/ads.mjs).
 function adSlot(kind) {
   const id = ADS?.slots?.[kind];
@@ -259,7 +261,7 @@ function shell({ title, description, canonical, body, extraHead = "" }) {
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="holidays.css">
 <script src="../main.js" defer></script>
-${ADS_HEAD}${extraHead}</head>
+${/noindex/.test(extraHead) ? "" : ADS_HEAD}${extraHead}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
