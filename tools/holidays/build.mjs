@@ -142,6 +142,12 @@ function resolveRule(rule, year) {
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const slug = (m, d) => `${MONTHS[m - 1].toLowerCase()}-${d}`;
 const monthSlug = (m) => MONTHS[m - 1].toLowerCase();
+// Dec 16 2026: day and month pages carry most of the site's impressions but never linked the
+// month's weird holidays guide (5 internal links each, December at 0 impressions). Link every
+// guide that exists on disk, so a new month's guide gets its links on the next build.
+const weirdGuide = (m) => fs.existsSync(path.join(SITE, "guides", `weird-holidays-${monthSlug(m)}.html`))
+  ? `../guides/weird-holidays-${monthSlug(m)}.html` : null;
+const weirdLink = (m) => { const g = weirdGuide(m); return g ? `<p class="hd-guide"><a href="${g}">More weird holidays in ${MONTHS[m - 1]}, the strangest days of the month</a></p>` : ""; };
 const label = (m, d) => `${MONTHS[m - 1]} ${d}`;
 const isLeap = (y) => new Date(Date.UTC(y, 1, 29)).getUTCMonth() === 1;
 
@@ -499,6 +505,7 @@ ${relatedDays(data, m, d, daysWithContent)}${adSlot("day")}${appPitch("today's d
 ${nextDays(m, d, 3).map(([mm, dd]) => tile(data, mm, dd)).join("\n")}
       </ul>
       <p><a href="${monthSlug(m)}.html">See every ${MONTHS[m - 1]} holiday in the ${MONTHS[m - 1]} guide</a></p>
+      ${weirdLink(m)}
     </section>
     <nav class="pager" aria-label="Nearby days">
       <a href="${slug(...prev)}.html"><span><span class="label">Previous day</span><b>${label(...prev)}</b></span></a>
@@ -541,6 +548,7 @@ function monthPage(data, m, years, daysWithContent) {
     <ul class="hd-tiles">
 ${tiles.join("\n")}
     </ul>
+    ${weirdLink(m)}
 ${adSlot("month")}${appPitch("a new holiday")}
     <nav class="pager" aria-label="Other months">
       <a href="${monthSlug(m === 1 ? 12 : m - 1)}.html"><span><span class="label">Previous month</span><b>${MONTHS[(m + 10) % 12]}</b></span></a>
@@ -641,7 +649,10 @@ function indexPage(data, today, years, daysWithContent) {
   // Dec 9 2026: no date in the title. Google shows its own date box for "what day is it" and
   // keeps a cached title for days, so a dated title often showed yesterday's date (0.07% CTR at
   // position 5.7 on 85,897 impressions). The title now promises what the box lacks.
-  const title = "What Day Is It Today? Today's Date, Week Number and Holidays";
+  // Dec 16 2026 (lesson L32): Google answers "what day is it" in its own box, so the snippet now
+  // leads with the query it does not answer: "what is today's national day" (1,057 impressions,
+  // position 9.2, 0 clicks in 28 days). The description opens with the day's national days.
+  const title = "What Day Is It Today? Today's National Day, Date and Week";
   const names = all.map((h) => show(h.name));
   const faq = [
     ["What day is it today?", `Today is ${longDate} in the United States. It is day ${f.doy} of ${f.len} in ${y}, in week ${f.week} of the year, with ${f.len - f.doy} days left. This page is rebuilt every night and corrects itself to the date on your device.`],
@@ -652,9 +663,9 @@ function indexPage(data, today, years, daysWithContent) {
   // Whole sentences only, added while they fit, so the snippet never ends in a cut sentence
   // (Dec 8 ended "...Pretend to Be a Time Traveler Day. Christmas Day.").
   const description = fitSentences([
-    `Today is ${longDate}, day ${f.doy} of the year and week ${f.week}.`,
+    names.length ? [`Today's national day: ${listNames(names)}.`, `Today's national day: ${names[0]}.`] : "",
+    `It is ${longDate}, day ${f.doy} of the year and week ${f.week}.`,
     nb && nb.off > 0 ? `${nb.name} is ${nb.off === 1 ? "tomorrow" : `in ${nb.off} days`}.` : "",
-    names.length ? [`Today's holidays: ${listNames(names)}.`, `Today's holidays include ${names[0]}.`] : "",
     "See every holiday today and the days ahead.",
   ], 158);
   const script = `<script>
