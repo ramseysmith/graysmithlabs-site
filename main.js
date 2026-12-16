@@ -31,6 +31,10 @@
       apple.classList.add("ghost");
       play.parentNode.insertBefore(play, apple);
     });
+    document.querySelectorAll(".store-badges").forEach(function (row) {
+      var play = row.querySelector(".sb-google");
+      if (play) row.insertBefore(play, row.firstChild);
+    });
     document.querySelectorAll("a[data-play]").forEach(function (a) {
       a.href = a.getAttribute("data-play");
       a.setAttribute("aria-label", a.getAttribute("aria-label").replace("the App Store", "Google Play"));

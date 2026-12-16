@@ -12,6 +12,7 @@
 // Apple shows a campaign only after first downloads from 5 people, so pages of one
 // kind share a token: guide, best, inv-trade, holiday-day, holiday-home, app-page.
 // Tools keep one each. Review links, developer links and JSON LD are left alone.
+import { badgeHtml } from "./badges.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -41,7 +42,7 @@ const PLAY = /href="(https:\/\/play\.google\.com\/store\/apps\/details\?id=[\w.]
 // Tags every App Store and Google Play app link in one page. rel is the page path
 // relative to the site root (it picks the campaign token).
 export function tagHtml(html, rel, count = { links: 0 }) {
-  return html
+  return badgeHtml(html, rel)
     .replace(LINK, (all, base, query = "") => {
       if (query.includes("action=")) return all;
       count.links++;

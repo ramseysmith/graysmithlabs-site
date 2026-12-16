@@ -1534,7 +1534,7 @@
       "slug": "sleep-sounds-offline-on-a-plane",
       "art": "plane",
       "app": "drift",
-      "title": "Sleep Sounds That Work Offline on a Plane (iPhone)",
+      "title": "Sleep Sounds That Work Offline on a Plane (iPhone, Android)",
       "description": "Yes, you can play sleep sounds offline on a plane. Use an app whose sounds ship inside it, test in airplane mode before you fly, and set a sleep timer.",
       "h1": "Sleep sounds that work offline on a plane",
       "answer": "Yes: a sleep sounds app plays on a plane as long as its sounds are stored on your phone, so pick one whose sounds ship inside the app (Drift, for example) or download your sounds before you board, and test it in airplane mode at home. Steady sounds like fan or a deep white noise mask engine roar best, at the lowest volume that covers it.",
@@ -1621,7 +1621,7 @@
           "A steady sound with low tones, such as fan or a deep white noise, blends into engine noise better than changing sounds like waves."
         ],
         [
-          "Will the sound keep playing when my iPhone locks?",
+          "Will the sound keep playing when my phone locks?",
           "In apps that support background audio, yes. Test it at home by locking the screen for a minute before you rely on it in the air."
         ],
         [
@@ -1637,10 +1637,10 @@
     {
       "slug": "brown-noise-for-sleep",
       "app": "drift",
-      "title": "Brown Noise for Sleep: What It Is and How to Use It (iPhone)",
-      "description": "Brown noise is a deep, soft rumble with more low tones than white noise. How it differs, who it suits, and how to play it free all night on iPhone.",
+      "title": "Brown Noise for Sleep: What It Is and How to Use It",
+      "description": "Brown noise is a deep rumble with more low tones than white noise. How it differs, who it suits, and how to play it free all night on iPhone or Android.",
       "h1": "Brown noise for sleep: what it is and how to use it",
-      "answer": "Brown noise is random sound with most of its energy in the low tones, so it sounds like a deep, soft rumble (a waterfall or a strong wind far away) instead of the bright hiss of white noise. Many light sleepers find it easier to fall asleep to, and you can play it free all night on an iPhone with a white noise app such as Drift, at the lowest volume that covers the noise around you.",
+      "answer": "Brown noise is random sound with most of its energy in the low tones, so it sounds like a deep, soft rumble (a waterfall or a strong wind far away) instead of the bright hiss of white noise. Many light sleepers find it easier to fall asleep to, and you can play it free all night on an iPhone or Android phone with a white noise app such as Drift, at the lowest volume that covers the noise around you.",
       "updated": "2026-11-19",
       "sections": [
         {
@@ -1685,13 +1685,13 @@
           ]
         },
         {
-          "h2": "How to play brown noise all night on an iPhone",
+          "h2": "How to play brown noise all night on iPhone or Android",
           "steps": [
             "Install a sleep sounds app whose sounds play with the screen locked and work offline, so a weak signal never stops it at 3 AM.",
             "Pick Brown Noise and set the volume just loud enough to cover the noise around you, then turn it down a step.",
             "Put the phone a little away from your head, on a nightstand or the floor, instead of under the pillow.",
             "Choose no timer if you wake when the sound stops, or a timer of an hour or two with a fade out if you only need help falling asleep.",
-            "Lock the phone and turn on a Sleep focus so notifications do not light the screen."
+            "Lock the phone and turn on a Sleep focus (Do Not Disturb on Android) so notifications do not light the screen."
           ]
         },
         {
@@ -1728,8 +1728,8 @@
           "A deep, steady rumble, like a waterfall, a strong wind far away or the inside of an airplane cabin, with none of the hiss of white noise."
         ],
         [
-          "Can I play brown noise on my iPhone for free?",
-          "Yes. Drift plays Brown Noise free with no time limit, keeps playing with the screen locked and works offline. iPhone also has a built in Background Sounds setting under Accessibility, Audio and Visual, though it has fewer choices and no sleep timer."
+          "Can I play brown noise on my phone for free?",
+          "Yes. Drift plays Brown Noise free with no time limit, keeps playing with the screen locked and works offline, on iPhone and Android. iPhone also has a built in Background Sounds setting under Accessibility, Audio and Visual, though it has fewer choices and no sleep timer."
         ],
         [
           "Why is it called brown noise?",
@@ -1743,7 +1743,7 @@
       "art": "sleep",
       "ppid": "b2c0a3d0-16fe-45e1-ad2b-406d2cfc275b",
       "title": "Rain Sounds for Sleep: Why They Work and How to Play Them",
-      "description": "Why rain sounds help you fall asleep, rain versus white and brown noise, and how to play gentle rain free all night on iPhone with the screen locked.",
+      "description": "Why rain sounds help you fall asleep, rain versus white and brown noise, and how to play rain free all night on iPhone or Android with the screen locked.",
       "h1": "Rain sounds for sleep: why they work and how to play them all night",
       "answer": "Rain sounds help many people fall asleep because steady rainfall covers the sudden noises that wake you, like traffic, a door or a snore, and its soft, uneven patter feels calmer than the flat hiss of white noise. To use it, play a gentle rain track that loops without a gap, at the lowest volume that covers the room, from a free sleep sounds app such as Drift that keeps playing with the screen locked and works offline.",
       "updated": "2026-11-28",
@@ -1790,13 +1790,13 @@
           "after": "Hear white, pink and brown noise side by side in the free <a href=\"../white-noise/\">white noise generator</a>, or read more about the deepest one in the guide to <a href=\"brown-noise-for-sleep.html\">brown noise for sleep</a>."
         },
         {
-          "h2": "How to play rain sounds all night on an iPhone",
+          "h2": "How to play rain sounds all night on iPhone or Android",
           "steps": [
             "Pick an app whose rain loops without a gap, keeps playing with the screen locked and works offline, so a weak signal or a tap on the screen never stops it at 3 AM.",
             "Start the rain and set the volume just loud enough to cover the noise around you, then turn it down a step.",
             "Put the phone on a nightstand or the floor a little away from your head, not under the pillow.",
             "Leave the timer off if you wake when the sound stops, or choose an hour or two with a fade out if you only need help falling asleep.",
-            "Lock the phone and turn on a Sleep focus so notifications do not light up the room."
+            "Lock the phone and turn on a Sleep focus (Do Not Disturb on Android) so notifications do not light up the room."
           ]
         },
         {
@@ -1834,8 +1834,8 @@
           "Neither is better for everyone. White noise covers voices and sharp sounds more evenly; rain feels softer and more natural, which many people prefer. Brown noise is best for low sounds like traffic."
         ],
         [
-          "How do I play rain sounds on my iPhone for free?",
-          "Drift plays Rain free with no time limit, keeps playing with the screen locked and works offline. iPhone also has Background Sounds under Settings, Accessibility, Audio and Visual, with a rain option but fewer choices and no sleep timer."
+          "How do I play rain sounds on my phone for free?",
+          "Drift plays Rain free with no time limit, keeps playing with the screen locked and works offline, on iPhone and Android. iPhone also has Background Sounds under Settings, Accessibility, Audio and Visual, with a rain option but fewer choices and no sleep timer."
         ],
         [
           "Why does rain make me sleepy?",
@@ -1908,7 +1908,7 @@
         },
         {
           "h2": "Train it in one minute rounds",
-          "intro": "BlitzTap is a free iPhone and iPad game from Graysmith Labs built for choice reaction practice: a target shape appears and you tap its match in a grid before the timer runs out. As your score climbs the grid grows, distractors multiply and the timer shrinks to about a second by Tier 4, so it keeps you at the edge of your speed.",
+          "intro": "BlitzTap is a free game for iPhone, iPad and Android from Graysmith Labs built for choice reaction practice: a target shape appears and you tap its match in a grid before the timer runs out. As your score climbs the grid grows, distractors multiply and the timer shrinks to about a second by Tier 4, so it keeps you at the edge of your speed.",
           "note": "Classic, Time Attack (60 seconds), Zen and a Daily Challenge with the same 30 targets for every player. Personal bests are tracked, so you can see the change week to week."
         }
       ],
