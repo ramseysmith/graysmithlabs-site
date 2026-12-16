@@ -775,7 +775,22 @@ section.first { border-top: 0; }
 /* Store badges (tools/links/badges.mjs): the official Apple and Google artwork, unmodified.
    Apple's SVG sits at 40 px with a quarter of its height as clear space; Google's PNG carries its
    own padding, so at 60 px its artwork is 40 px tall too. */
-.store-get { margin-top: 18px; }
+.store-get { margin-top: 18px; display: flex; align-items: center; gap: 24px; }
+.store-main { min-width: 0; }
+.store-qr { display: none; }
+/* Desktop search visitors cannot install from a badge: a QR (tools/qr) opens their phone's store. */
+@media (min-width: 900px) and (hover: hover) and (pointer: fine) {
+  .store-qr { display: flex; flex-direction: column; align-items: center; gap: 8px; flex: none; margin-left: auto; padding: 12px 12px 10px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); }
+  .store-qr img { width: 112px; height: 112px; border-radius: 6px; }
+  .store-qr span { font-size: 12px; color: var(--muted); max-width: 14ch; text-align: center; line-height: 1.35; }
+}
+.get-page { max-width: 560px; margin: 0 auto; padding: 72px 20px 48px; text-align: center; }
+.get-page .get-icon { display: block; margin: 0 auto; border-radius: 22px; box-shadow: var(--shadow); }
+.get-page h1 { margin: 18px auto 0; font-size: 40px; }
+.get-page .get-sub { color: var(--muted); margin-top: 8px; }
+.get-page .store-get { justify-content: center; }
+.get-page .store-plat { display: none; }
+.get-page .store-badges { justify-content: center; }
 .store-plat { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent) !important; line-height: 1.2 !important; }
 .store-plat::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent); }
 .store-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 6px -10px 0; }

@@ -25,6 +25,7 @@ export function campaign(file) {
   const p = file.split(path.sep).join("/");
   if (p === "index.html") return "home-strip";
   if (p.startsWith("guides/")) return "guide";
+  if (p.startsWith("get/")) return "qr"; // tools/qr: the QR codes on the badge cards
   if (p.startsWith("best/")) return "best";
   if (p.startsWith("apps/")) return "app-page";
   if (/^holidays\/(index\.html)$/.test(p)) return "holiday-home";

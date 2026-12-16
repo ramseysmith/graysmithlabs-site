@@ -25,31 +25,52 @@ export const inScope = (rel) => {
 };
 
 const ROW = /([ \t]*)<div class="btn-row">\n?([\s\S]*?)<\/div>/g;
-const A = /<a class="btn[^"]*" href="([^"]+)"[^>]*>([^<]*)<\/a>/g;
+// A card this file already wrote: rendered again, so a change here reaches hand written pages too.
+const CARD = /([ \t]*)<div class="store-get">\n([\s\S]*?)\n\1<\/div>/g;
+const A = /<a class="(?:btn|sb)[^"]*" href="([^"]+)"[^>]*>([^<]*)<\/a>/g;
+const MORE = /<a href="([^"]+)">([^<]*)<\/a>/g;
+const IMG_A = /<a class="sb sb-(apple|google)" href="([^"]+)"/g;
+
+// The QR (tools/qr/build.mjs) is for desktop visitors; the /get/ page it opens has none.
+const render = (pad, up, rel, app, apple, play, more) => {
+  const rest = more.map(([h, t]) => `<a href="${h}">${t}</a>`).join(" &middot; ");
+  const qr = rel.split(path.sep).join("/").startsWith("get/") ? "" : `
+${pad}  <div class="store-qr">
+${pad}    <img src="${up}assets/qr/${app.slug}-get.svg" alt="QR code that opens ${app.name} on the App Store or Google Play" width="120" height="120" loading="lazy">
+${pad}    <span>Scan with your phone camera</span>
+${pad}  </div>`;
+  return `${pad}<div class="store-get">
+${pad}  <div class="store-main">
+${pad}    <p class="store-plat">Free on ${app.platforms || "iPhone and Android"}</p>
+${pad}    <div class="store-badges">
+${pad}      <a class="sb sb-apple" href="${apple}" rel="noopener"><img src="${up}assets/badges/app-store-badge-black.svg" alt="Download ${app.name} on the App Store" width="120" height="40" loading="lazy"></a>
+${pad}      <a class="sb sb-google" href="${play}" rel="noopener"><img src="${up}assets/badges/google-play-badge.png" alt="Get ${app.name} on Google Play" width="155" height="60" loading="lazy"></a>
+${pad}    </div>${rest ? `\n${pad}    <p class="store-more">${rest}</p>` : ""}
+${pad}  </div>${qr}
+${pad}</div>`;
+};
+const appOf = (play) => byPackage[/id=([\w.]+)/.exec(play)?.[1]];
 
 export function badgeHtml(html, rel) {
   if (!inScope(rel)) return html;
   const up = "../".repeat(rel.split(path.sep).join("/").split("/").length - 1);
-  let changed = false;
-  const out = html.replace(ROW, (all, pad, inner) => {
-    const links = [...inner.matchAll(A)];
-    const apple = links.find((m) => m[1].startsWith("https://apps.apple.com/"));
-    const play = links.find((m) => m[1].startsWith("https://play.google.com/store/apps/details"));
-    if (!apple || !play) return all;
-    const app = byPackage[/id=([\w.]+)/.exec(play[1])[1]];
-    if (!app) return all;
-    changed = true;
-    const rest = links.filter((m) => m !== apple && m !== play)
-      .map((m) => `<a href="${m[1]}">${m[2]}</a>`).join(" &middot; ");
-    return `${pad}<div class="store-get">
-${pad}  <p class="store-plat">Free on ${app.platforms || "iPhone and Android"}</p>
-${pad}  <div class="store-badges">
-${pad}    <a class="sb sb-apple" href="${apple[1]}" rel="noopener"><img src="${up}assets/badges/app-store-badge-black.svg" alt="Download ${app.name} on the App Store" width="120" height="40" loading="lazy"></a>
-${pad}    <a class="sb sb-google" href="${play[1]}" rel="noopener"><img src="${up}assets/badges/google-play-badge.png" alt="Get ${app.name} on Google Play" width="155" height="60" loading="lazy"></a>
-${pad}  </div>${rest ? `\n${pad}  <p class="store-more">${rest}</p>` : ""}
-${pad}</div>`;
-  });
-  if (!changed && !out.includes('class="store-badges"')) return html;
+  const out = html
+    .replace(ROW, (all, pad, inner) => {
+      const links = [...inner.matchAll(A)];
+      const apple = links.find((m) => m[1].startsWith("https://apps.apple.com/"));
+      const play = links.find((m) => m[1].startsWith("https://play.google.com/store/apps/details"));
+      const app = play && appOf(play[1]);
+      if (!apple || !app) return all;
+      const more = links.filter((m) => m !== apple && m !== play).map((m) => [m[1], m[2]]);
+      return render(pad, up, rel, app, apple[1], play[1], more);
+    })
+    .replace(CARD, (all, pad, inner) => {
+      const hrefs = Object.fromEntries([...inner.matchAll(IMG_A)].map((m) => [m[1], m[2]]));
+      const app = hrefs.google && appOf(hrefs.google);
+      if (!hrefs.apple || !app) return all;
+      const moreP = /<p class="store-more">([\s\S]*?)<\/p>/.exec(inner)?.[1] || "";
+      return render(pad, up, rel, app, hrefs.apple, hrefs.google, [...moreP.matchAll(MORE)].map((m) => [m[1], m[2]]));
+    });
   // the trademark lines, once, at the foot of every page that shows the badges
   if (out.includes('class="store-badges"') && !out.includes('class="tm"')) {
     return out.replace(/(\n[ \t]*)<div class="foot-base">/, `$1<p class="tm">${TRADEMARKS}</p>$1<div class="foot-base">`);
