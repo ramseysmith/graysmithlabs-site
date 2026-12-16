@@ -1029,6 +1029,11 @@ section.first { border-top: 0; }
 .ac-store { position: absolute; left: 50%; bottom: 16px; translate: -50% 0; display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; padding: 11px 18px; border-radius: 999px; background: #fffdf7; color: #15171a; font-weight: 600; font-size: 14px; text-decoration: none; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); transition: scale 0.15s; }
 .ac-store:hover { scale: 1.06; }
 .ac-store svg { width: 15px; height: 15px; fill: currentColor; }
+/* Apps on Google Play too: the App Store pill and a round Google Play button side by side (main.js puts Play first on Android). */
+.ac-stores { position: absolute; left: 50%; bottom: 16px; translate: -50% 0; display: flex; gap: 8px; }
+.ac-stores .ac-store { position: static; translate: none; }
+.ac-play { padding: 11px 13px; }
+.ac-play svg { width: 17px; height: 17px; }
 .ac-hire { --c1: #e7dfcc; color: var(--ink); background: var(--card); border: 2px dashed var(--line); display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 22px; text-decoration: none; }
 .ac-hire img { width: 100%; height: auto; }
 .ac-hire p { font-size: 14px; color: var(--muted); }
@@ -1132,7 +1137,9 @@ a:hover > .tc-art img { transform: scale(1.07) rotate(-1.5deg); }
 .ac-shelf img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 22%; box-shadow: 0 3px 10px rgba(21, 23, 26, 0.16); }
 .ac-all h3 { font-size: 23px; }
 .ac-all p { font-size: 14px; color: var(--muted); line-height: 1.5; }
-.ac-all-links { display: flex; align-items: center; gap: 18px; margin-top: 6px; }
+.ac-all-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; }
+.ac-all-links .btn { gap: 7px; padding: 11px 16px; font-size: 14px; }
+.ac-all-links .btn svg { width: 15px; height: 15px; fill: currentColor; flex: none; }
 .ac-all-links .link { font-size: 14px; white-space: nowrap; }
 
 .vt-sec { padding-top: 24px; }
