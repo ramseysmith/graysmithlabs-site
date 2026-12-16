@@ -13,6 +13,7 @@
 // kind share a token: guide, best, inv-trade, holiday-day, holiday-home, app-page.
 // Tools keep one each. Review links, developer links and JSON LD are left alone.
 import { badgeHtml } from "./badges.mjs";
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -36,6 +37,13 @@ export function campaign(file) {
   return (p.startsWith("white-noise/") ? "white-noise-generator" : p.split("/")[0].replace(/\.html$/, "")).slice(0, 30);
 }
 
+// Pages link styles.css and main.js with a hash of their content (Ramsey, Dec 16 2026: the new home
+// card markup met a cached old stylesheet, max-age 600, and the store buttons sat on top of each
+// other). A changed file gets a new URL, so no page ever pairs new markup with an old stylesheet.
+const ASSET = /(href|src)="((?:\.\.\/)*|\/)?(styles\.css|main\.js)(?:\?v=\w+)?"/g;
+const hashes = Object.fromEntries(["styles.css", "main.js"].map((f) =>
+  [f, crypto.createHash("sha1").update(fs.readFileSync(path.join(SITE, f))).digest("hex").slice(0, 8)]));
+
 const LINK = /href="(https:\/\/apps\.apple\.com\/(?:us\/)?app\/(?:[a-z0-9-]+\/)?id\d+)(\?[^"]*)?"/g;
 // Play reads the install referrer, so the same campaign name shows in Play Console.
 const PLAY = /href="(https:\/\/play\.google\.com\/store\/apps\/details\?id=[\w.]+)((?:&amp;|&)[^"]*)?"/g;
@@ -44,6 +52,7 @@ const PLAY = /href="(https:\/\/play\.google\.com\/store\/apps\/details\?id=[\w.]
 // relative to the site root (it picks the campaign token).
 export function tagHtml(html, rel, count = { links: 0 }) {
   return badgeHtml(html, rel)
+    .replace(ASSET, (all, attr, up = "", file) => `${attr}="${up}${file}?v=${hashes[file]}"`)
     .replace(LINK, (all, base, query = "") => {
       if (query.includes("action=")) return all;
       count.links++;
