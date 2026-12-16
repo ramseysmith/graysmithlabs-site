@@ -327,6 +327,16 @@ export function checkCommand(cmd, cwd) {
   // themselves for an hour). Wait on a done file or a pid instead.
   if (/\b(while|until)\s+!?\s*pgrep\s+[^;]*-\w*f[^;]*;\s*do\b/.test(cmd))
     return 'A while or until loop on pgrep -f matches its own shell and never ends. Wait on a pid (`while kill -0 $PID`) or a done file (`until [ -f done ]`).';
+  // Disk and memory cleanup goes through one safe tool (Ramsey, Dec 16 2026: "a safe, I want to
+  // stress safe, way to clean up memory"). A session once ran `simctl erase all`, which wipes every
+  // simulator, his own testing one included. Blocked: erasing or deleting simulators (except the
+  // unavailable ones), and rm on the simulator, emulator, model, Gradle, plugin and temp roots.
+  const dc = 'bash ~/Documents/Github/graysmith_labs_agent/scripts/local/disk_clean.sh';
+  const run = commandOnly(cmd);
+  if (/\bsimctl\s+erase\b/.test(run) || (/\bsimctl\s+delete\b/.test(run) && !/\bsimctl\s+delete\s+unavailable\s*($|[;&|)])/.test(run)) || /\bavdmanager\s+delete\b/.test(run))
+    return `Never erase or delete simulators or emulators by hand: they hold Ramsey's testing state. To free disk run ${dc} (report, then apply); to free memory, bash ~/Documents/Github/graysmith_labs_agent/scripts/local/mem_guard.sh free. Removing a graysmith_* device is Ramsey's call.`;
+  if (/\brm\s+(-\w+\s+)*-\w*[rR]/.test(run) && /\brm\s[^;&|\n]*(Library\/Developer|CoreSimulator|\.cache\/huggingface|\.gradle|\.android|\.claude\/plugins|Library\/Caches|\/var\/folders|\$\{?TMPDIR\b)/.test(cmd.replace(/<<-?\s*['"]?(\w+)['"]?[\s\S]*?\n\1\b/g, '')))
+    return `Clean caches, temp and build folders only with ${dc} (report shows what goes; apply does the safe steps, apply --deep the slow to rebuild ones). It deletes inside an allowlist, skips anything in use and logs every removal. Deleting your own job's files under your own scratch folder is fine.`;
   // macOS /bin/bash is 3.2: no associative arrays (Dec 13 2026, a render queue died on it).
   if (/\bdeclare\s+-A\b/.test(cmd))
     return 'macOS bash is 3.2 and has no declare -A. Use a case function or a JSON file read with node.';

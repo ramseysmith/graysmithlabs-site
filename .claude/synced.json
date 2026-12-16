@@ -1,7 +1,10 @@
 {
-  "note": "Synced from ramseysmith/graysmith_labs_agent by scripts/claude_assets.mjs. Change these files in HQ and run the sync; edits made here are overwritten.",
+  "note": "Synced from ramseysmith/graysmith_labs_agent by scripts/claude_assets.mjs. Change these files in HQ and run the sync; sync refuses to overwrite a file edited here (move the fix to HQ first, or --force).",
   "files": {
     ".claude/hooks/guard.mjs": "templates/app/.claude/hooks/guard.mjs",
     ".claude/settings.json#hooks": "templates/app/.claude/settings.json"
+  },
+  "hashes": {
+    ".claude/hooks/guard.mjs": "6907555cbfc307098e45a1f254dbe8d57ebfc348"
   }
 }
