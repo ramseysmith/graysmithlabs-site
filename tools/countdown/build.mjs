@@ -95,12 +95,12 @@ const html = `<!DOCTYPE html>
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
 <meta property="og:url" content="${URL}">
-<meta property="og:image" content="https://graysmithlabs.com/assets/apps/celebriday/og.jpg?v=1.8.1">
+<meta property="og:image" content="https://graysmithlabs.com/assets/apps/celebriday/og.jpg?v=1.9.0.1216">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@GraysmithLabs">
-<meta name="twitter:image" content="https://graysmithlabs.com/assets/apps/celebriday/og.jpg?v=1.8.1">
+<meta name="twitter:image" content="https://graysmithlabs.com/assets/apps/celebriday/og.jpg?v=1.9.0.1216">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -203,7 +203,7 @@ ${datesHtml}
     <p class="guide-note">After Thanksgiving, keep counting with the <a href="../days-until-christmas/">Christmas countdown</a>: days, hours and sleeps until December 25, with a national day for every day from Black Friday to Christmas Eve.</p>
 
     <aside class="guide-app">
-      <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
+      <img src="../assets/apps/celebriday/icon.png?v=1.9.0.1216" alt="CelebriDay app icon" width="64" height="64">
       <div>
         <h2>Get the countdown on your iPhone</h2>
         <p>CelebriDay counts down to Thanksgiving on its Today screen and names the national day each morning, with a fun fact and a card to share for every one of its 700 plus holidays. Today and tomorrow are free.</p>

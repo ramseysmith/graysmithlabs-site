@@ -253,13 +253,13 @@ function shell({ title, description, canonical, body, extraHead = "" }) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
-<meta property="og:image" content="${ORIGIN}/assets/apps/celebriday/og.jpg?v=1.8.1">
+<meta property="og:image" content="${ORIGIN}/assets/apps/celebriday/og.jpg?v=1.9.0.1216">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="CelebriDay app screens on iPhone, free on the App Store">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@GraysmithLabs">
-<meta name="twitter:image" content="${ORIGIN}/assets/apps/celebriday/og.jpg?v=1.8.1">
+<meta name="twitter:image" content="${ORIGIN}/assets/apps/celebriday/og.jpg?v=1.9.0.1216">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -429,7 +429,7 @@ const QR = `        <div class="hd-qr">
 
 function appPitch(context) {
   return `      <aside class="hd-app">
-        <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
+        <img src="../assets/apps/celebriday/icon.png?v=1.9.0.1216" alt="CelebriDay app icon" width="64" height="64">
         <div>
           <h2>Get ${context} every morning</h2>
           <p>The drawings on this page come from CelebriDay, our iPhone app. It names the day's holiday each morning, with a fun fact and a card made for sharing. Today and tomorrow are free; Premium opens the whole year.</p>
@@ -594,7 +594,7 @@ function todayAppCard(nb, tomorrow) {
   const cdLinks = nb && (nb.name === "Christmas Day" || nb.name === "New Year's Day") ? `        <p>Counting down? See <a href="../days-until-christmas/">how many days until Christmas</a> and <a href="../days-until-new-year/">how many days until New Year's</a>.</p>` : "";
   const lead = `You looked up the date. CelebriDay brings the day to you: each morning a note names the holiday, with a fun fact and a card made for sharing${xmas ? `, and its Coming up tab counts down to Christmas` : ""}.`;
   return `    <aside class="hd-app td-app">
-      <img src="../assets/apps/celebriday/icon.png?v=1.8.1" alt="CelebriDay app icon" width="64" height="64">
+      <img src="../assets/apps/celebriday/icon.png?v=1.9.0.1216" alt="CelebriDay app icon" width="64" height="64">
       <div>
         <h2>${heading}</h2>
         <p>${lead} Free to download for iPhone; today and tomorrow are free.</p>
