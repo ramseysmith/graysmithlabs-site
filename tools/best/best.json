@@ -839,7 +839,7 @@
         ],
         [
           "Is there a free invoice app with no account?",
-          "Tallyhand needs no account and the first 3 invoices or estimates are free with every feature. For a one off, our free <a href=\"../invoice-generator/\">invoice generator</a> works in the browser."
+          "Tallyhand needs no account and the first 3 invoices or estimates are free with every feature. For a one off, our free <a href=\"../invoice-generator/\">invoice generator</a> works in the browser, and once the client pays, the free <a href=\"../receipt-generator/\">receipt generator</a> makes the paid receipt."
         ],
         [
           "What should an invoice for lawn care or cleaning include?",
