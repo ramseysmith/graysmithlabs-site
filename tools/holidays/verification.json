@@ -5,7 +5,8 @@
   "name": "New Year's Day",
   "status": "verified",
   "note": "Fixed public holiday on January 1",
-  "source": "https://www.timeanddate.com/holidays/common/new-year-day"
+  "source": "https://www.timeanddate.com/holidays/common/new-year-day",
+  "storySource": "https://www.mentalfloss.com/history/why-does-new-year-start-january-1"
  },
  {
   "month": 1,
@@ -5787,7 +5788,8 @@
   "name": "Kwanzaa Begins",
   "status": "verified",
   "note": "Kwanzaa begins Dec 26",
-  "source": "https://nhpbs.org/pressroom/release_detail.asp?hp_id=6081"
+  "source": "https://nhpbs.org/pressroom/release_detail.asp?hp_id=6081",
+  "storySource": "https://www.history.com/articles/kwanzaa-history"
  },
  {
   "month": 12,
@@ -5867,7 +5869,8 @@
   "name": "New Years Eve",
   "status": "verified",
   "note": "Dec 31 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=5"
+  "source": "https://nationaldaycalendar.com/december/days?week=5",
+  "storySource": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball"
  },
  {
   "month": 12,
