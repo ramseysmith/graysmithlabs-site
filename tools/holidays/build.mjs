@@ -478,6 +478,20 @@ function nextDays(m, d, n) {
   return out;
 }
 
+// A body link from every day and month page in a countdown's season to that countdown, so
+// Google recrawls the countdown pages when their searches peak (Dec 18 2026: the New Year
+// countdown fell out of Google Dec 7 while only the footer linked it).
+function seasonLinks(m, d, lead) {
+  const links = [];
+  if (m === 11) links.push(`<a href="../days-until-thanksgiving/">how many days until Thanksgiving</a>`, `<a href="../days-until-christmas/">how many days until Christmas</a>`);
+  if (m === 12 && d <= 25) links.push(`<a href="../days-until-christmas/">how many days until Christmas</a>`);
+  if (m === 12) links.push(`<a href="../days-until-new-year/">how many days until New Year's</a>`);
+  if ((m === 1 && d >= 2) || (m === 2 && d <= 14)) links.push(`<a href="../days-until-valentines-day/">how many days until Valentine's Day</a>`);
+  if (!links.length) return "";
+  const list = links.length === 1 ? links[0] : `${links.slice(0, -1).join(", ")} and ${links[links.length - 1]}`;
+  return `${lead}<p class="hd-count">Counting down? See ${list}.</p>`;
+}
+
 function dayPage(data, m, d, years, prev, next, daysWithContent) {
   const { all } = dayEntries(data, m, d);
   const names = all.map((h) => show(h.name));
@@ -505,7 +519,7 @@ ${relatedDays(data, m, d, daysWithContent)}${adSlot("day")}${appPitch("today's d
 ${nextDays(m, d, 3).map(([mm, dd]) => tile(data, mm, dd)).join("\n")}
       </ul>
       <p><a href="${monthSlug(m)}.html">See every ${MONTHS[m - 1]} holiday in the ${MONTHS[m - 1]} guide</a></p>
-      ${weirdLink(m)}
+      ${weirdLink(m)}${seasonLinks(m, d, "\n      ")}
     </section>
     <nav class="pager" aria-label="Nearby days">
       <a href="${slug(...prev)}.html"><span><span class="label">Previous day</span><b>${label(...prev)}</b></span></a>
@@ -548,7 +562,7 @@ function monthPage(data, m, years, daysWithContent) {
     <ul class="hd-tiles">
 ${tiles.join("\n")}
     </ul>
-    ${weirdLink(m)}
+    ${weirdLink(m)}${seasonLinks(m, m === 1 ? 2 : 1, "\n    ")}
 ${adSlot("month")}${appPitch("a new holiday")}
     <nav class="pager" aria-label="Other months">
       <a href="${monthSlug(m === 1 ? 12 : m - 1)}.html"><span><span class="label">Previous month</span><b>${MONTHS[(m + 10) % 12]}</b></span></a>
