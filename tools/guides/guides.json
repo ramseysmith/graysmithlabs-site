@@ -1940,6 +1940,83 @@
       ]
     },
     {
+      "slug": "fill-and-sign-w9-on-iphone",
+      "art": "contract",
+      "app": "penvelo",
+      "title": "How to Fill Out and Sign a W-9 on Your iPhone",
+      "description": "Fill out IRS Form W-9 on iPhone: get the PDF, type your name, tax classification and TIN, sign and date Part II, and send it back securely.",
+      "h1": "How to fill out and sign a W-9 on your iPhone",
+      "answer": "To fill out a W-9 on your iPhone, download the form from irs.gov or open the copy you were sent, type into the fields with Markup in the Files app (name, tax classification, address and your SSN or EIN), then sign and date Part II and send it back to whoever asked for it. You give a W-9 to the requester, never to the IRS.",
+      "updated": "2026-12-19",
+      "sections": [
+        {
+          "h2": "What a W-9 is and who asks for it",
+          "paras": [
+            "Form W-9, Request for Taxpayer Identification Number and Certification, is how a client, bank or platform gets your correct name and tax number so it can report what it pays you. Freelancers and contractors are asked for one before the first payment, and again when details change.",
+            "You fill it in and return it to the person or company that asked. It does not go to the IRS, and there is nothing to pay. Use the current version from irs.gov (the March 2024 revision added line 3b)."
+          ]
+        },
+        {
+          "h2": "Step 1: Get the W-9 as a PDF on your phone",
+          "steps": [
+            "If it came by email, tap the attachment, tap the share button and choose Save to Files.",
+            "If you need a blank one, open irs.gov in Safari, search for Form W-9 and download the PDF, then save it to Files.",
+            "If you were handed paper, scan it into a PDF with the Notes app (open a note, tap the camera button, choose Scan Documents), or with Penvelo's scanner."
+          ]
+        },
+        {
+          "h2": "Step 2: Fill in the lines",
+          "intro": "Open the PDF in the Files app. The IRS form has fillable fields, so tap a field and type. For a scanned copy, tap Markup, then the plus button and Add Text.",
+          "list": [
+            "Line 1: your name exactly as it appears on your income tax return",
+            "Line 2: your business name or disregarded entity name, only if it differs from line 1",
+            "Line 3a: tick one federal tax classification (an individual or single member LLC usually ticks the first box)",
+            "Line 3b: only for partnerships, trusts and some LLCs with foreign partners or owners",
+            "Line 4: exemption codes, which most people leave blank",
+            "Lines 5 and 6: your address and city, state and ZIP code",
+            "Part I: your Social Security number, or your EIN if you are filing as a business"
+          ]
+        },
+        {
+          "h2": "Step 3: Sign and date Part II",
+          "paras": [
+            "Part II is the certification. Read the statements, then sign on the Signature of U.S. person line and add the date beside it.",
+            "In Markup, tap the plus button and choose Add Signature, then place it on the line and add the date with a text box. In Penvelo, draw or type your signature once, place it on the line, pinch to resize and tap Date to stamp today's date. Your signature stays saved for the next form."
+          ]
+        },
+        {
+          "h2": "Step 4: Send it back safely",
+          "paras": [
+            "A W-9 holds your Social Security number, so send it the way the requester asks: an upload portal or encrypted email is safer than a plain email attachment. If they only take email, ask first whether a password protected PDF or a phone call with your number works instead.",
+            "Many requesters accept a signed PDF. The IRS allows electronic signatures on Form W-9 when the requester's system meets its rules, so if they ask for ink, print, sign and scan instead. This is general information, not tax advice."
+          ],
+          "after": "Signing other paperwork too? See <a href=\"../best/document-signing-apps.html\">our comparison of document signing apps for iPhone</a>."
+        }
+      ],
+      "faq": [
+        [
+          "Can I fill out a W-9 on my phone?",
+          "Yes. Save the PDF to the Files app, tap each field to type, then sign and date Part II with Markup or a signing app such as Penvelo and send it back."
+        ],
+        [
+          "Do I send my W-9 to the IRS?",
+          "No. You give the completed W-9 to the person or company that asked for it. They use it to report payments to you."
+        ],
+        [
+          "Is an electronic signature OK on a W-9?",
+          "Usually. The IRS allows electronic signatures on Form W-9 when the requester's system meets its requirements. If the requester asks for ink, print, sign and scan the form."
+        ],
+        [
+          "Should I use my SSN or EIN on a W-9?",
+          "Use the number that matches the name on line 1. A sole proprietor can use an SSN or an EIN; an LLC taxed as a corporation or partnership uses its EIN."
+        ],
+        [
+          "Is it safe to email a W-9?",
+          "A plain email attachment is not very secure because the form holds your tax number. Use the requester's upload portal or encrypted email when you can."
+        ]
+      ]
+    },
+    {
       "slug": "sign-one-document-without-docusign",
       "art": "audit",
       "app": "penvelo",
