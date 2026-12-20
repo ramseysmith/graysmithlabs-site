@@ -5772,7 +5772,8 @@
   "name": "Christmas Day",
   "status": "verified",
   "note": "Dec 25 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=4"
+  "source": "https://nationaldaycalendar.com/december/days?week=4",
+  "storySource": "https://www.history.com/articles/why-is-christmas-celebrated-on-december-25"
  },
  {
   "month": 12,
@@ -5805,7 +5806,8 @@
   "name": "National Fruitcake Day",
   "status": "verified",
   "note": "Dec 27 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=5"
+  "source": "https://nationaldaycalendar.com/december/days?week=5",
+  "storySource": "https://www.nationaldaycalendar.com/national-day/national-fruitcake-day-december-27"
  },
  {
   "month": 12,
@@ -5821,7 +5823,8 @@
   "name": "National Card Playing Day",
   "status": "verified",
   "note": "Dec 28 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=5"
+  "source": "https://nationaldaycalendar.com/december/days?week=5",
+  "storySource": "https://www.timeanddate.com/holidays/fun/card-playing-day"
  },
  {
   "month": 12,
