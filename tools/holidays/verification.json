@@ -73,7 +73,8 @@
   "name": "National Bird Day",
   "status": "verified",
   "note": "January 5 each year",
-  "source": "https://www.awarenessdays.com/awareness-days-calendar/bird-day"
+  "source": "https://www.awarenessdays.com/awareness-days-calendar/bird-day",
+  "storySource": "https://en.wikipedia.org/wiki/Bird_Day"
  },
  {
   "month": 1,
@@ -89,7 +90,8 @@
   "name": "Epiphany",
   "status": "verified",
   "note": "January 6 in Western churches; Orthodox churches on the Julian calendar keep January 19",
-  "source": "https://www.timeanddate.com/holidays/spain/epiphany"
+  "source": "https://www.timeanddate.com/holidays/spain/epiphany",
+  "storySource": "https://en.wikipedia.org/wiki/Epiphany_(holiday)"
  },
  {
   "month": 1,
@@ -105,7 +107,8 @@
   "name": "Orthodox Christmas",
   "status": "verified",
   "note": "Jan 7 (Julian calendar churches)",
-  "source": "https://www.timeanddate.com/holidays/common/orthodox-christmas-day"
+  "source": "https://www.timeanddate.com/holidays/common/orthodox-christmas-day",
+  "storySource": "https://www.timeanddate.com/holidays/common/orthodox-christmas-day"
  },
  {
   "month": 1,
@@ -129,7 +132,8 @@
   "name": "Earth Rotation Day",
   "status": "verified",
   "note": "Jan 8",
-  "source": "https://www.nationaldaycalendar.com/international/earths-rotation-day-january-8"
+  "source": "https://www.nationaldaycalendar.com/international/earths-rotation-day-january-8",
+  "storySource": "https://aps.org/apsnews/2007/02/foucault-earth-rotates"
  },
  {
   "month": 1,
