@@ -22,7 +22,8 @@
   "name": "Science Fiction Day",
   "status": "verified",
   "note": "Jan 2 listing",
-  "source": "https://www.daysoftheyear.com/days/jan/02/"
+  "source": "https://www.daysoftheyear.com/days/jan/02/",
+  "storySource": "https://en.wikipedia.org/wiki/National_Science_Fiction_Day"
  },
  {
   "month": 1,
@@ -38,7 +39,8 @@
   "name": "Festival of Sleep Day",
   "status": "verified",
   "note": "Jan 3",
-  "source": "https://timeanddate.com/holidays/fun/festival-of-sleep-day"
+  "source": "https://timeanddate.com/holidays/fun/festival-of-sleep-day",
+  "storySource": "https://www.timeanddate.com/holidays/fun/festival-of-sleep-day"
  },
  {
   "month": 1,
@@ -62,7 +64,8 @@
   "name": "World Braille Day",
   "status": "verified",
   "note": "Jan 4, UN observance",
-  "source": "https://en.wikipedia.org/wiki/World_Braille_Day"
+  "source": "https://en.wikipedia.org/wiki/World_Braille_Day",
+  "storySource": "https://www.un.org/en/desa/first-ever-world-braille-day-underscores-importance-written-language-human-rights"
  },
  {
   "month": 1,
