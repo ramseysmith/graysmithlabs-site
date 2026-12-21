@@ -2,6 +2,7 @@
 // Adds sourced day page stories without running editorial.mjs.
 //
 //   node tools/holidays/story_add.mjs stories.json [--index]
+//   node tools/holidays/story_add.mjs --thin    (the queue: indexed pages still under 300 story words)
 //
 // stories.json: { "1-31|Backwards Day": { "story": "...", "ways": ["..."], "src": "https://..." } }
 // The key is "month-day|name", the name exactly as in verification.json.
@@ -19,6 +20,32 @@ import path from "node:path";
 
 const HERE = path.dirname(new URL(import.meta.url).pathname);
 const file = process.argv[2];
+// --thin: the work queue. Indexed day pages (no noindex in the built page) whose
+// longest story is under 300 words, starting with the next date ahead of today.
+if (file === "--thin") {
+  const SITE = path.join(HERE, "../..");
+  const MON = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+  const E = JSON.parse(fs.readFileSync(path.join(HERE, "editorial.json"), "utf8")).story;
+  const V = JSON.parse(fs.readFileSync(path.join(HERE, "verification.json"), "utf8"));
+  const best = {};
+  for (const [k, v] of Object.entries(E)) {
+    const m = k.match(/^(\d+)-(\d+)\|/); if (!m) continue;
+    const w = String(v?.story ?? v ?? "").split(/\s+/).filter(Boolean).length;
+    const s = `${MON[m[1] - 1]}-${m[2]}`; best[s] = Math.max(best[s] || 0, w);
+  }
+  const now = new Date(), today = now.getMonth() * 31 + now.getDate();
+  const rows = [];
+  for (let mo = 0; mo < 12; mo++) for (let d = 1; d <= 31; d++) {
+    const s = `${MON[mo]}-${d}`, f = path.join(SITE, "holidays", `${s}.html`);
+    if (!fs.existsSync(f) || /noindex/.test(fs.readFileSync(f, "utf8")) || (best[s] || 0) >= 300) continue;
+    const names = V.filter((r) => r.month === mo + 1 && r.day === d).map((r) => `${mo + 1}-${d}|${r.name}`);
+    rows.push({ ahead: (mo * 31 + d - today + 372) % 372, line: `${s} (${best[s] || 0} words): ${names.join("; ")}` });
+  }
+  rows.sort((a, b) => a.ahead - b.ahead);
+  console.log(`${rows.length} indexed day pages under 300 story words, next date first:`);
+  for (const r of rows) console.log("  " + r.line);
+  process.exit(0);
+}
 if (!file) { console.error("usage: node tools/holidays/story_add.mjs stories.json [--index]"); process.exit(1); }
 const index = process.argv.includes("--index");
 const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
