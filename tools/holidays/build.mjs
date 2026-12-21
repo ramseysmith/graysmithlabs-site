@@ -19,6 +19,7 @@ import { pathToFileURL } from "node:url";
 import { tagSite } from "../links/tag.mjs";
 import { ADS, ADS_HEAD } from "./ads.mjs";
 import { stampFile } from "../sitemap/lastmod.mjs";
+import { writeEmbed, WIDGET_PAGE } from "./embed.mjs";
 
 const args = Object.fromEntries(
   process.argv.slice(2).reduce((acc, a, i, all) => {
@@ -775,6 +776,7 @@ ${bigTiles.join("\n")}
     </ul>
 ${adSlot("today")}${appPitch("a new holiday")}
     <p class="hd-more"><a class="link" href="calendar.html">Add every national day to your iPhone or Google Calendar &rarr;</a></p>
+    <p class="hd-more"><a class="link" href="widget.html">Put today's holiday on your own website, free &rarr;</a></p>
     <h2 class="hd-h2">Browse by month</h2>
     <ul class="hd-months">
 ${MONTHS.map((n, i) => `      <li><a href="${monthSlug(i + 1)}.html">${n}</a></li>`).join("\n")}
@@ -853,7 +855,7 @@ const CAL_FAQ = [
   ["How do I add national days to Google Calendar?", "On a computer, click Add to Google Calendar on this page, then Add. Google refreshes subscribed calendars on its own schedule, usually within a day."],
   ["Does the calendar update by itself?", "Yes. It is rebuilt every morning and always covers the past month and the year ahead, so moving days like Thanksgiving and Mother's Day land on the right date each year without you doing anything."],
   ["Which days are in the feed?", "The same days as our holiday pages: federal holidays, awareness days, food days and fun days, each one published only after its date was checked at a source we can name."],
-  ["Can I put this calendar on my website or in a newsletter?", "Yes. Link to this page or to the feed address. Teachers, social media managers and bloggers use it to plan posts and lessons."],
+  ["Can I put this calendar on my website or in a newsletter?", "Yes. Link to this page or to the feed address. To show the holiday itself on a web page, use our free holiday widget at graysmithlabs.com/holidays/widget.html."],
 ];
 
 function calendarPage(data, todayIso) {
@@ -968,6 +970,7 @@ for (let m = 1; m <= 12; m++) fs.writeFileSync(path.join(OUT, `${monthSlug(m)}.h
 fs.writeFileSync(path.join(OUT, "index.html"), indexPage(data, today, years, daysWithContent));
 fs.writeFileSync(path.join(OUT, "calendar.ics"), calendarFeed(data, today));
 fs.writeFileSync(path.join(OUT, "calendar.html"), calendarPage(data, today));
+writeEmbed({ data, resolveRule, isIndexed, artOf, storyOf, show, slug, monthSlug, label, esc, shell, byline: BYLINE, pitch: appPitch("one national day") }, OUT, today);
 
 // Check (item 109): no built holiday page links a noindexed day page.
 {
@@ -1009,6 +1012,7 @@ else if (fs.existsSync(adsTxt) && /^google\.com, pub-/.test(fs.readFileSync(adsT
 updateSitemap([
   `${ORIGIN}/holidays/`,
   CAL_PAGE,
+  WIDGET_PAGE,
   ...MONTHS.map((n) => `${ORIGIN}/holidays/${n.toLowerCase()}.html`),
   ...days.filter(([m, d]) => isIndexed(data, m, d)).map(([m, d]) => `${ORIGIN}/holidays/${slug(m, d)}.html`),
 ]);

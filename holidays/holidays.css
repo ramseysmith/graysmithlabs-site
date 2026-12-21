@@ -121,3 +121,10 @@
 .td-note { font-size: 13px; color: var(--muted); margin: 0; }
 .td-app { margin-bottom: 40px; }
 @media (max-width: 520px) { .td-now { padding: 20px 16px 16px; } .td-facts { grid-template-columns: 1fr 1fr; } }
+
+/* widget.html: the snippets and the live widget */
+.hd-code { position: relative; margin: 0 0 20px; }
+.hd-code pre { margin: 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.hd-code code { font-family: var(--mono); font-size: 13.5px; line-height: 1.55; }
+.hd-code .btn { margin-top: 10px; }
+.hd-widget { margin: 0 0 32px; }

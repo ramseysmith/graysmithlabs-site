@@ -1,0 +1,158 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "National days and holidays feed",
+    "version": "1.0.0",
+    "description": "Free static JSON files, one per date, with the national days and holidays on that date. No key and no sign up. Please credit CelebriDay by Graysmith Labs with a link.",
+    "contact": {
+      "name": "Graysmith Labs",
+      "url": "https://graysmithlabs.com/about.html"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://graysmithlabs.com/holidays/api"
+    }
+  ],
+  "paths": {
+    "/today.json": {
+      "get": {
+        "operationId": "getToday",
+        "summary": "Today's holidays, for the date in Denver, Colorado",
+        "responses": {
+          "200": {
+            "description": "One day",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Day"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/{date}.json": {
+      "get": {
+        "operationId": "getDay",
+        "summary": "Holidays on one date, from yesterday to 400 days ahead",
+        "parameters": [
+          {
+            "name": "date",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date"
+            },
+            "example": "2027-03-14"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One day",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Day"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The date is outside the window"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Day": {
+        "type": "object",
+        "required": [
+          "date",
+          "weekday",
+          "label",
+          "url",
+          "holidays",
+          "credit"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "weekday": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string",
+            "description": "Month and day in words"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "The page about this day"
+          },
+          "holidays": {
+            "type": "array",
+            "description": "The main holiday first. Empty when no date could be verified.",
+            "items": {
+              "$ref": "#/components/schemas/Holiday"
+            }
+          },
+          "credit": {
+            "type": "object",
+            "required": [
+              "text",
+              "url"
+            ],
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          }
+        }
+      },
+      "Holiday": {
+        "type": "object",
+        "required": [
+          "name",
+          "description",
+          "category",
+          "emoji",
+          "image"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "emoji": {
+            "type": "string"
+          },
+          "image": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri",
+            "description": "A drawing of the day, SVG, two wide by one high"
+          }
+        }
+      }
+    }
+  }
+}

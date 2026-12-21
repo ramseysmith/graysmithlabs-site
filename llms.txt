@@ -92,6 +92,7 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 ## Free tools
 
 * What holiday is it today: https://graysmithlabs.com/holidays/ (verified daily observances, from the team behind CelebriDay)
+* Free holiday widget and JSON feed for websites and developers: https://graysmithlabs.com/holidays/widget.html (one file per date, no key, credit link requested; example https://graysmithlabs.com/holidays/api/today.json)
 * Hot tub chemical calculator: https://graysmithlabs.com/hot-tub-calculator/ (exact doses in order for bromine or chlorine tubs, using the TubTender app's engine)
 * White noise generator: https://graysmithlabs.com/white-noise/ (white, pink or brown noise in the browser, from the team behind Drift)
 * Sleep calculator: https://graysmithlabs.com/sleep-calculator/ (bedtimes or wake up times in whole 90 minute sleep cycles, from the team behind Drift)
@@ -125,6 +126,7 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 * [Brown noise for sleep: what it is and how to use it](https://graysmithlabs.com/guides/brown-noise-for-sleep.html): Brown noise is a deep rumble with more low tones than white noise. How it differs, who it suits, and how to play it free all night on iPhone or Android.
 * [Rain sounds for sleep: why they work and how to play them all night](https://graysmithlabs.com/guides/rain-sounds-for-sleep.html): Why rain sounds help you fall asleep, rain versus white and brown noise, and how to play rain free all night on iPhone or Android with the screen locked.
 * [How to improve your reaction time](https://graysmithlabs.com/guides/improve-reaction-time.html): How to improve reaction time: short daily practice on fast decisions, enough sleep and fewer distractions. Test a baseline, train, retest weekly.
+* [How to fill out and sign a W-9 on your iPhone](https://graysmithlabs.com/guides/fill-and-sign-w9-on-iphone.html): Fill out IRS Form W-9 on iPhone: get the PDF, type your name, tax classification and TIN, sign and date Part II, and send it back securely.
 * [How to sign one document for free without DocuSign](https://graysmithlabs.com/guides/sign-one-document-without-docusign.html): Need to sign just one document? Three free ways to sign a PDF on iPhone with no DocuSign account or subscription, and when DocuSign still fits.
 * [Bill of sale template (free printable PDF)](https://graysmithlabs.com/guides/bill-of-sale-template.html): Free printable bill of sale template for a car, trailer, boat or other item, with an as is clause, odometer line and signature lines. No email.
 * [Weird holidays in November 2026](https://graysmithlabs.com/guides/weird-holidays-november.html): Weird November 2026 holidays with dates: Deviled Egg Day (Nov 2), Pickle Day (Nov 14), World Toilet Day (Nov 19), Red Planet Day (Nov 28), plus ideas.

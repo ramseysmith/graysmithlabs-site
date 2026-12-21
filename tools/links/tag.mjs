@@ -31,6 +31,7 @@ export function campaign(file) {
   if (p.startsWith("apps/")) return "app-page";
   if (/^holidays\/(index\.html)$/.test(p)) return "holiday-home";
   if (p === "holidays/calendar.html") return "holiday-calendar";
+  if (p === "holidays/widget.html") return "holiday-widget";
   if (/^holidays\/[a-z]+-\d+\.html$/.test(p)) return "site_day";
   if (p.startsWith("holidays/")) return "holiday-day";
   if (/^invoice-generator\/[^/]+\/index\.html$/.test(p)) return "inv-trade";
