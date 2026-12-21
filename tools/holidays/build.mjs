@@ -57,11 +57,15 @@ function adSlot(kind) {
 // (tools/holidays/indexed.json; AdSense called the thin ones Low value content).
 const INDEXED = JSON.parse(fs.readFileSync(path.join(HERE, "indexed.json"), "utf8"));
 const INDEXED_DAYS = new Set([...INDEXED.seen, ...INDEXED.keep]);
-// A page also needs something of its own to say: a story on at least one observance.
+// A page also needs something of its own to say: a story of 300 words or more on at
+// least one observance (the AdSense Low value content bar). A shorter story still
+// shows, but the page stays noindex until tools/holidays/story_add.mjs fills it.
+const STORY_MIN = 300;
+const storyWords = (s) => String(s?.story ?? s ?? "").split(/\s+/).filter(Boolean).length;
 const isIndexed = (data, m, d) => {
   if (!INDEXED.enabled) return true;
   const { all, moving } = dayEntries(data, m, d);
-  return (INDEXED_DAYS.has(slug(m, d)) || moving.length > 0) && all.some((h) => storyOf(h, m, d));
+  return (INDEXED_DAYS.has(slug(m, d)) || moving.length > 0) && all.some((h) => storyWords(storyOf(h, m, d)) >= STORY_MIN);
 };
 
 const CATEGORY_LABEL = {
