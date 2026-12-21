@@ -5746,7 +5746,8 @@
   "name": "Winter Solstice",
   "status": "verified",
   "note": "Dec 21 in 2026 (Winter Begins listing); the astronomical moment can fall on Dec 22 UTC in some years but is Dec 21 in US time zones",
-  "source": "https://nationaldaycalendar.com/december/days?week=4"
+  "source": "https://nationaldaycalendar.com/december/days?week=4",
+  "storySource": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/"
  },
  {
   "month": 12,
@@ -5786,7 +5787,8 @@
   "name": "Festivus",
   "status": "verified",
   "note": "Dec 23 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=4"
+  "source": "https://nationaldaycalendar.com/december/days?week=4",
+  "storySource": "https://en.wikipedia.org/wiki/Festivus"
  },
  {
   "month": 12,
@@ -5802,7 +5804,8 @@
   "name": "National Eggnog Day",
   "status": "verified",
   "note": "Dec 24 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=4"
+  "source": "https://nationaldaycalendar.com/december/days?week=4",
+  "storySource": "https://www.smithsonianmag.com/smart-news/long-rich-boozy-history-eggnog-180961511/"
  },
  {
   "month": 12,
