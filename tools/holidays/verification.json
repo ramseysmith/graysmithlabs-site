@@ -5315,7 +5315,8 @@
   "name": "World Hello Day",
   "status": "verified",
   "note": "Nov 21",
-  "source": "https://en.wikipedia.org/wiki/World_Hello_Day"
+  "source": "https://en.wikipedia.org/wiki/World_Hello_Day",
+  "storySource": "https://www.worldhelloday.org/"
  },
  {
   "month": 11,
@@ -5460,7 +5461,8 @@
   "name": "Computer Security Day",
   "status": "verified",
   "note": "Nov 30",
-  "source": "https://days.fead.co/en/united-states/national-computer-security-day"
+  "source": "https://days.fead.co/en/united-states/national-computer-security-day",
+  "storySource": "https://www.fbi.gov/history/famous-cases/morris-worm"
  },
  {
   "month": 12,
@@ -5611,7 +5613,8 @@
   "name": "Christmas Card Day",
   "status": "verified",
   "note": "Dec 9 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=2"
+  "source": "https://nationaldaycalendar.com/december/days?week=2",
+  "storySource": "https://www.vam.ac.uk/articles/the-history-of-the-christmas-card"
  },
  {
   "month": 12,
