@@ -5467,7 +5467,8 @@
   "name": "World AIDS Day",
   "status": "verified",
   "note": "Dec 1",
-  "source": "https://canadianequality.ca/dei-calendar-december-2024/"
+  "source": "https://canadianequality.ca/dei-calendar-december-2024/",
+  "storySource": "https://www.who.int/campaigns/world-aids-day"
  },
  {
   "month": 12,
@@ -5571,7 +5572,8 @@
   "name": "National Pearl Harbor Remembrance Day",
   "status": "verified",
   "note": "date confirmed from search result title/URL",
-  "source": "https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2022/12/06/a-proclamation-on-national-pearl-harbor-remembrance-day-2022-2022"
+  "source": "https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2022/12/06/a-proclamation-on-national-pearl-harbor-remembrance-day-2022-2022",
+  "storySource": "https://www.nps.gov/valr/learn/historyculture/index.htm"
  },
  {
   "month": 12,
@@ -5619,7 +5621,8 @@
   "name": "Human Rights Day",
   "status": "verified",
   "note": "Dec 10 listing",
-  "source": "https://nationaltoday.com/december-10-holidays/"
+  "source": "https://nationaltoday.com/december-10-holidays/",
+  "storySource": "https://www.un.org/en/observances/human-rights-day"
  },
  {
   "month": 12,
