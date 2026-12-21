@@ -293,7 +293,8 @@
   "name": "Winnie the Pooh Day",
   "status": "verified",
   "note": "Jan 18",
-  "source": "https://www.punchbowl.com/holidays/national-winnie-the-pooh-day"
+  "source": "https://www.punchbowl.com/holidays/national-winnie-the-pooh-day",
+  "storySource": "https://en.wikipedia.org/wiki/Winnipeg_(bear)"
  },
  {
   "month": 1,
@@ -512,7 +513,8 @@
   "name": "Backwards Day",
   "status": "verified",
   "note": "Listed on January 31",
-  "source": "https://timeanddate.com/holidays/fun/backwards-day"
+  "source": "https://timeanddate.com/holidays/fun/backwards-day",
+  "storySource": "https://www.calendarr.com/united-states/backwards-day/"
  },
  {
   "month": 1,
