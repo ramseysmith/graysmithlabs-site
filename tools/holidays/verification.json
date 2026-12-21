@@ -3291,7 +3291,8 @@
   "name": "National Moon Day",
   "status": "verified",
   "note": "July 20, anniversary of the 1969 Moon landing",
-  "source": "https://days.fead.co/en/united-states/national-moon-day"
+  "source": "https://days.fead.co/en/united-states/national-moon-day",
+  "storySource": "https://www.nasa.gov/history/apollo-11/"
  },
  {
   "month": 7,
@@ -4953,7 +4954,8 @@
   "name": "Halloween",
   "status": "verified",
   "note": "Oct 31 listing",
-  "source": "https://www.nationaldaycalendar.com/read/october-31-2023-halloween-national-magic-day-national-doorbell-day-national-knock-knock-joke-day-national-caramel-apple-day-girl-scout-founders-day-reformation-day"
+  "source": "https://www.nationaldaycalendar.com/read/october-31-2023-halloween-national-magic-day-national-doorbell-day-national-knock-knock-joke-day-national-caramel-apple-day-girl-scout-founders-day-reformation-day",
+  "storySource": "https://www.history.com/topics/halloween/history-of-halloween"
  },
  {
   "month": 10,
@@ -5132,7 +5134,8 @@
   "name": "Veterans Day",
   "status": "verified",
   "note": "Nov 11",
-  "source": "https://www.punchbowl.com/holidays/veterans-day"
+  "source": "https://www.punchbowl.com/holidays/veterans-day",
+  "storySource": "https://department.va.gov/veterans-day/history-of-veterans-day/"
  },
  {
   "month": 11,
