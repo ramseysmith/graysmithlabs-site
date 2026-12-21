@@ -1235,7 +1235,8 @@
   "name": "Freedom of Information Day",
   "status": "verified",
   "note": "checked Oct 23: ALA, March 16",
-  "source": "https://www.ala.org/aasl/advocacy/promo/information-day"
+  "source": "https://www.ala.org/aasl/advocacy/promo/information-day",
+  "storySource": "https://www.ala.org/advocacy/FOI-Day"
  },
  {
   "month": 3,
@@ -1430,7 +1431,8 @@
   "name": "National Black Forest Cake Day",
   "status": "verified",
   "note": "checked Oct 23: March 28 listing",
-  "source": "https://www.nationaldaycalendar.com/national-day/national-black-forest-cake-day-march-28"
+  "source": "https://www.nationaldaycalendar.com/national-day/national-black-forest-cake-day-march-28",
+  "storySource": "https://en.wikipedia.org/wiki/Black_Forest_gateau"
  },
  {
   "month": 3,
@@ -1830,7 +1832,8 @@
   "name": "Earth Day",
   "status": "verified",
   "note": "checked Oct 23: April 22",
-  "source": "https://www.trvst.world/awareness-dates/april/22/"
+  "source": "https://www.trvst.world/awareness-dates/april/22/",
+  "storySource": "https://www.earthday.org/history/"
  },
  {
   "month": 4,
