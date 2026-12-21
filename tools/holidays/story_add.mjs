@@ -1,0 +1,56 @@
+#!/usr/bin/env node
+// Adds sourced day page stories without running editorial.mjs.
+//
+//   node tools/holidays/story_add.mjs stories.json [--index]
+//
+// stories.json: { "1-31|Backwards Day": { "story": "...", "ways": ["..."], "src": "https://..." } }
+// The key is "month-day|name", the name exactly as in verification.json.
+//
+// Why: editorial.mjs rereads the whole CelebriDay clone, so whenever the app's art
+// or data moved it rewrites hundreds of SVGs and day pages that have nothing to do
+// with the new stories (Dec 20 2026: 380 pages and 37 new SVGs, all reverted).
+// This writes only the new keys into stories-site.json and editorial.json, records
+// storySource in verification.json and, with --index, adds the day to indexed.json
+// keep. Then rebuild as holidays.yml does: build.mjs --site ., ics-check.mjs,
+// tools/links/seasonal.mjs, tools/links/tag.mjs. git status must list only the
+// edited day pages, sitemap.xml and these four files.
+import fs from "node:fs";
+import path from "node:path";
+
+const HERE = path.dirname(new URL(import.meta.url).pathname);
+const file = process.argv[2];
+if (!file) { console.error("usage: node tools/holidays/story_add.mjs stories.json [--index]"); process.exit(1); }
+const index = process.argv.includes("--index");
+const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+const DASH = /[\u2013\u2014]|\w - \w|\w-\w+ \w/;
+
+const read = (f) => { const raw = fs.readFileSync(path.join(HERE, f), "utf8"); return { raw, json: JSON.parse(raw) }; };
+const indentOf = (raw) => ((raw.match(/^[{[]\n( +)/) || [, " "])[1]).length;
+const write = (f, r) => fs.writeFileSync(path.join(HERE, f), JSON.stringify(r.json, null, indentOf(r.raw)) + "\n");
+
+const add = JSON.parse(fs.readFileSync(file, "utf8"));
+const S = read("stories-site.json"), E = read("editorial.json"), V = read("verification.json"), I = read("indexed.json");
+let bad = 0;
+for (const [key, x] of Object.entries(add)) {
+  const m = key.match(/^(\d{1,2})-(\d{1,2})\|(.+)$/);
+  if (!m) { console.error(`FAIL ${key}: key must be month-day|name`); bad++; continue; }
+  const [month, day, name] = [Number(m[1]), Number(m[2]), m[3]];
+  const row = V.json.find((r) => r.month === month && r.day === day && r.name === name);
+  const words = (x.story || "").split(/\s+/).filter(Boolean).length;
+  const why = [];
+  if (!row) why.push("no verification.json row with that name");
+  if (!x.src || !/^https:\/\//.test(x.src)) why.push("src (story source URL) missing");
+  if (words < 300) why.push(`story is ${words} words, needs 300`);
+  if (!Array.isArray(x.ways) || x.ways.length < 2) why.push("ways needs 2 or more lines");
+  const dash = [x.story, ...(x.ways || [])].find((t) => DASH.test(t || ""));
+  if (dash) why.push("dash in prose: " + (dash.match(DASH) || [""])[0]);
+  if (why.length) { console.error(`FAIL ${key}: ${why.join("; ")}`); bad++; continue; }
+  S.json[key] = { story: x.story, ways: x.ways };
+  E.json.story[key] = { story: x.story, ways: x.ways };
+  row.storySource = x.src;
+  const slug = `${MONTHS[month - 1]}-${day}`;
+  if (index && !I.json.keep.includes(slug) && !I.json.seen.includes(slug)) I.json.keep.push(slug);
+  console.log(`ok ${key}: ${words} words, ${index ? "indexed" : "index unchanged"} (${slug})`);
+}
+if (bad) { console.error(`${bad} refused; nothing written`); process.exit(1); }
+write("stories-site.json", S); write("editorial.json", E); write("verification.json", V); if (index) write("indexed.json", I);
