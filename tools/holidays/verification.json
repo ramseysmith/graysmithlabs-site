@@ -5427,7 +5427,8 @@
   "name": "Red Planet Day",
   "status": "verified",
   "note": "Nov 28 listing",
-  "source": "https://www.trvst.world/awareness-dates/november/28"
+  "source": "https://www.trvst.world/awareness-dates/november/28",
+  "storySource": "https://science.nasa.gov/mission/mariner-4/"
  },
  {
   "month": 11,
@@ -5660,7 +5661,8 @@
   "name": "Poinsettia Day",
   "status": "verified",
   "note": "Dec 12, National Poinsettia Day",
-  "source": "https://nationaldaycalendar.com/december/days?week=2"
+  "source": "https://nationaldaycalendar.com/december/days?week=2",
+  "storySource": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2021-12-03-poinsettia-history"
  },
  {
   "month": 12,
@@ -5759,7 +5761,8 @@
   "name": "World Arabic Language Day",
   "status": "verified",
   "note": "Dec 18, UN Arabic Language Day",
-  "source": "https://en.wikipedia.org/wiki/UN_Arabic_Language_Day"
+  "source": "https://en.wikipedia.org/wiki/UN_Arabic_Language_Day",
+  "storySource": "https://www.un.org/en/observances/arabic-language-day"
  },
  {
   "month": 12,
