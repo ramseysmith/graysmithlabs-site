@@ -14,6 +14,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { tagHtml } from "../links/tag.mjs";
 import { ADS_HEAD } from "../holidays/ads.mjs";
+import { dayRow } from "../holidays/linkable.mjs";
 
 const SITE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 // With no year given it builds for the next Thanksgiving still ahead in Denver, so
@@ -53,7 +54,7 @@ if (!days.length) throw new Error("no November observances found in holidays/dat
 const listHtml = days
   .map(({ d, names }) => {
     const wd = WEEKDAYS[new Date(Date.UTC(YEAR, 10, d)).getUTCDay()];
-    return `        <li data-day="${d}"><a href="../holidays/november-${d}.html"><b>${wd}, November ${d}</b><span>${names.map(esc).join(", ")}</span></a></li>`;
+    return `        <li data-day="${d}">${dayRow(SITE, `november-${d}.html`, `<b>${wd}, November ${d}</b><span>${names.map(esc).join(", ")}</span>`)}</li>`;
   })
   .join("\n");
 
@@ -153,11 +154,11 @@ ${faqLd}
 .cd-grid span { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
 .cd-line { margin-top: 16px; font-size: 16px; }
 .cd-days { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; }
-.cd-days a { display: grid; grid-template-columns: minmax(150px, 210px) 1fr; gap: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); text-decoration: none; }
+.cd-days a, .cd-days .cd-row { display: grid; grid-template-columns: minmax(150px, 210px) 1fr; gap: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); text-decoration: none; }
 .cd-days a:hover { border-color: var(--accent); }
 .cd-days b { font-weight: 500; }
 .cd-days span { color: var(--muted); }
-@media (max-width: 560px) { .cd-days a { grid-template-columns: 1fr; gap: 2px; } .cd-tool { padding: 20px 14px; } .cd-grid { gap: 6px; } }
+@media (max-width: 560px) { .cd-days a, .cd-days .cd-row { grid-template-columns: 1fr; gap: 2px; } .cd-tool { padding: 20px 14px; } .cd-grid { gap: 6px; } }
 </style>
 ${ADS_HEAD}</head>
 ${header}<main id="main">

@@ -68,6 +68,10 @@ const isIndexed = (data, m, d) => {
   const { all, moving } = dayEntries(data, m, d);
   return (INDEXED_DAYS.has(slug(m, d)) || moving.length > 0) && all.some((h) => storyWords(storyOf(h, m, d)) >= STORY_MIN);
 };
+// Item 109 (Dec 21 2026): AdSense judges what its reviewer clicks into, so no built page links
+// a noindexed day page. Such a day shows as plain text; it links again once its story passes.
+const dayHref = (data, m, d) => (isIndexed(data, m, d) ? `${slug(m, d)}.html` : null);
+const linkOr = (href, cls, inner) => (href ? `<a${cls ? ` class="${cls}"` : ""} href="${href}">${inner}</a>` : `<div${cls ? ` class="${cls}"` : ""}>${inner}</div>`);
 
 const CATEGORY_LABEL = {
   food: "Food", awareness: "Awareness", fun: "Fun", cultural: "Culture", nature: "Nature",
@@ -420,7 +424,7 @@ function card(h, m, d, level = "h2") {
 function tile(data, m, d, line) {
   const { all } = dayEntries(data, m, d);
   if (!all.length) return "";
-  return `      <li><a class="hd-tile" href="${slug(m, d)}.html">${drawing(all[0], m, d)}<b>${line ?? label(m, d)}</b><span>${esc(all.map((h) => show(h.name)).join(", "))}</span></a></li>`;
+  return `      <li>${linkOr(dayHref(data, m, d), "hd-tile", `${drawing(all[0], m, d)}<b>${line ?? label(m, d)}</b><span>${esc(all.map((h) => show(h.name)).join(", "))}</span>`)}</li>`;
 }
 
 // Search Console, Nov 2026: 98% of the today page's impressions and most clicks are on
@@ -456,7 +460,7 @@ function relatedDays(data, m, d, daysWithContent) {
     const [mm, dd] = order[(start + i) % order.length];
     if (!daysWithContent.has(`${mm}-${dd}`)) continue;
     const list = data.fixed.find((e) => e.month === mm && e.day === dd)?.holidays ?? [];
-    if (list[0]?.category === own.category) picks.push([mm, dd]);
+    if (list[0]?.category === own.category && isIndexed(data, mm, dd)) picks.push([mm, dd]);
   }
   if (!picks.length) return "";
   return `    <section class="hd-related">
@@ -652,7 +656,7 @@ function indexPage(data, today, years, daysWithContent) {
   big.sort((a, b) => a[0] - b[0]);
   const bigTiles = big.slice(0, 8).map(([at, h, mm, dd]) => {
     const off = Math.round((at - date.getTime()) / 864e5), dt = new Date(at);
-    return `      <li><a class="hd-tile" href="${slug(mm, dd)}.html">${drawing(h, mm, dd)}<b>${esc(show(h.name))}</b><span>${WEEKDAYS[dt.getUTCDay()]}, ${label(mm, dd)}, ${dt.getUTCFullYear()}</span><span class="hd-off" data-at="${dt.toISOString().slice(0, 10)}">${off === 0 ? "Today" : off === 1 ? "Tomorrow" : `In ${off} days`}</span></a></li>`;
+    return `      <li>${linkOr(dayHref(data, mm, dd), "hd-tile", `${drawing(h, mm, dd)}<b>${esc(show(h.name))}</b><span>${WEEKDAYS[dt.getUTCDay()]}, ${label(mm, dd)}, ${dt.getUTCFullYear()}</span><span class="hd-off" data-at="${dt.toISOString().slice(0, 10)}">${off === 0 ? "Today" : off === 1 ? "Tomorrow" : `In ${off} days`}</span>`)}</li>`;
   });
   const todayBlock = all.length
     ? all.map((h) => card(h, m, d)).join("\n")
@@ -664,7 +668,7 @@ function indexPage(data, today, years, daysWithContent) {
   const nextBig = big.find(([at]) => at >= date.getTime());
   const tmr = new Date(date.getTime() + 864e5);
   const tomorrowName = (() => { const h = dayEntries(data, tmr.getUTCMonth() + 1, tmr.getUTCDate()).all[0]; return h ? show(h.name) : ""; })();
-  const nb = nextBig ? { name: show(nextBig[1].name), off: Math.round((nextBig[0] - date.getTime()) / 864e5), href: COUNTDOWN[nextBig[1].name] ?? `${slug(nextBig[2], nextBig[3])}.html`, at: new Date(nextBig[0]).toISOString().slice(0, 10) } : null;
+  const nb = nextBig ? { name: show(nextBig[1].name), off: Math.round((nextBig[0] - date.getTime()) / 864e5), href: COUNTDOWN[nextBig[1].name] ?? dayHref(data, nextBig[2], nextBig[3]), at: new Date(nextBig[0]).toISOString().slice(0, 10) } : null;
   // Dec 9 2026: no date in the title. Google shows its own date box for "what day is it" and
   // keeps a cached title for days, so a dated title often showed yesterday's date (0.07% CTR at
   // position 5.7 on 85,897 impressions). The title now promises what the box lacks.
@@ -751,7 +755,7 @@ function indexPage(data, today, years, daysWithContent) {
         <li><b>Day <span id="td-doy">${f.doy}</span></b><span>of <span id="td-len">${f.len}</span></span></li>
         <li><b>Week <span id="td-week">${f.week}</span></b><span>of the year</span></li>
         <li><b><span id="td-left">${f.len - f.doy}</span> days</b><span>left in <span id="td-year">${y}</span></span></li>
-${nb ? `        <li><a href="${nb.href}"><b><span class="hd-off" data-at="${nb.at}">${nb.off === 0 ? "Today" : nb.off === 1 ? "Tomorrow" : `In ${nb.off} days`}</span></b><span>${esc(nb.name)} &rarr;</span></a></li>\n` : ""}      </ul>
+${nb ? `        <li>${linkOr(nb.href, "", `<b><span class="hd-off" data-at="${nb.at}">${nb.off === 0 ? "Today" : nb.off === 1 ? "Tomorrow" : `In ${nb.off} days`}</span></b><span>${esc(nb.name)}${nb.href ? " &rarr;" : ""}</span>`)}</li>\n` : ""}      </ul>
       <p class="td-note">The date in the United States, updated every night. If your device shows a different date, the page switches to yours.</p>
     </section>
 ${todayAppCard(nb, tomorrowName)}
@@ -761,7 +765,7 @@ ${todayAppCard(nb, tomorrowName)}
     <div class="hd-grid" id="today-grid">
 ${todayBlock}
     </div>
-${all.length ? `    <p class="hd-more"><a class="link" id="today-link" href="${slug(m, d)}.html">The page for today &rarr;</a></p>\n` : ""}    <h2 class="hd-h2">Coming up this week</h2>
+${all.length && isIndexed(data, m, d) ? `    <p class="hd-more"><a class="link" id="today-link" href="${slug(m, d)}.html">The page for today &rarr;</a></p>\n` : ""}    <h2 class="hd-h2">Coming up this week</h2>
     <ul class="hd-tiles">
 ${week.join("\n")}
     </ul>
@@ -832,7 +836,7 @@ function calendarFeed(data, todayIso) {
   ];
   for (const { h, at } of calendarEvents(data, todayIso)) {
     const m = at.getUTCMonth() + 1, d = at.getUTCDate(), end = new Date(at.getTime() + 864e5);
-    const page = fs.existsSync(path.join(OUT, `${slug(m, d)}.html`)) ? `${ORIGIN}/holidays/${slug(m, d)}.html` : `${ORIGIN}/holidays/`;
+    const page = isIndexed(data, m, d) ? `${ORIGIN}/holidays/${slug(m, d)}.html` : `${ORIGIN}/holidays/`;
     const uid = `${ymd(at)}-${show(h.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}@graysmithlabs.com`;
     lines.push("BEGIN:VEVENT", `UID:${uid}`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${ymd(at)}`, `DTEND;VALUE=DATE:${ymd(end)}`,
       `SUMMARY:${icsText(`${h.emoji ? `${h.emoji} ` : ""}${show(h.name)}`)}`,
@@ -882,7 +886,7 @@ function calendarPage(data, todayIso) {
     <p class="hd-cal-url">Feed address for any calendar app: <code>${CAL_URL}</code></p>
     <h2 class="hd-h2">Coming up in the feed</h2>
     <ul class="hd-cal-list">
-${upcoming.map(({ h, at }) => `      <li><a href="${fs.existsSync(path.join(OUT, `${slug(at.getUTCMonth() + 1, at.getUTCDate())}.html`)) ? `${slug(at.getUTCMonth() + 1, at.getUTCDate())}.html` : "./"}"><b>${WEEKDAYS[at.getUTCDay()]}, ${label(at.getUTCMonth() + 1, at.getUTCDate())}</b> <span>${esc(show(h.name))}</span></a></li>`).join("\n")}
+${upcoming.map(({ h, at }) => `      <li><a href="${dayHref(data, at.getUTCMonth() + 1, at.getUTCDate()) ?? "./"}"><b>${WEEKDAYS[at.getUTCDay()]}, ${label(at.getUTCMonth() + 1, at.getUTCDate())}</b> <span>${esc(show(h.name))}</span></a></li>`).join("\n")}
     </ul>
     <h2 class="hd-h2">How to add it</h2>
     <div class="hd-faq">
@@ -951,15 +955,29 @@ for (const f of fs.readdirSync(OUT)) {
   if (match && !daysWithContent.has(`${MONTHS.findIndex((n) => n.toLowerCase() === match[1]) + 1}-${match[2]}`)) fs.unlinkSync(path.join(OUT, f));
 }
 
-days.forEach(([m, d], i) => {
-  const prev = days[(i - 1 + days.length) % days.length];
-  const next = days[(i + 1) % days.length];
+// The pager steps to the nearest indexed day on each side (item 109).
+const linked = days.filter(([m, d]) => isIndexed(data, m, d));
+const ord = (m, d) => m * 100 + d;
+days.forEach(([m, d]) => {
+  const pool = linked.length ? linked : days;
+  const prev = [...pool].reverse().find(([a, b]) => ord(a, b) < ord(m, d)) ?? pool[pool.length - 1];
+  const next = pool.find(([a, b]) => ord(a, b) > ord(m, d)) ?? pool[0];
   fs.writeFileSync(path.join(OUT, `${slug(m, d)}.html`), dayPage(data, m, d, years, prev, next, daysWithContent));
 });
 for (let m = 1; m <= 12; m++) fs.writeFileSync(path.join(OUT, `${monthSlug(m)}.html`), monthPage(data, m, years, daysWithContent));
 fs.writeFileSync(path.join(OUT, "index.html"), indexPage(data, today, years, daysWithContent));
 fs.writeFileSync(path.join(OUT, "calendar.ics"), calendarFeed(data, today));
 fs.writeFileSync(path.join(OUT, "calendar.html"), calendarPage(data, today));
+
+// Check (item 109): no built holiday page links a noindexed day page.
+{
+  const hidden = new Set(days.filter(([m, d]) => !isIndexed(data, m, d)).map(([m, d]) => `${slug(m, d)}.html`));
+  const bad = [];
+  for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith(".html"))) {
+    for (const [, href] of fs.readFileSync(path.join(OUT, f), "utf8").matchAll(/href="([a-z]+-\d+\.html)"/g)) if (hidden.has(href)) bad.push(`${f} -> ${href}`);
+  }
+  if (bad.length) { console.error(`holidays: ${bad.length} links to noindexed day pages, first ${bad.slice(0, 5).join(", ")}`); process.exit(1); }
+}
 
 // Today's card on the home page.
 {
