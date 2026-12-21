@@ -5518,7 +5518,8 @@
   "name": "National Cookie Day",
   "status": "verified",
   "note": "date confirmed from search result title/URL",
-  "source": "https://nationaldaycalendar.com/national-cookie-day-december-4/"
+  "source": "https://nationaldaycalendar.com/national-cookie-day-december-4/",
+  "storySource": "https://whatscookingamerica.net/History/CookieHistory.htm"
  },
  {
   "month": 12,
@@ -5542,7 +5543,8 @@
   "name": "International Volunteer Day",
   "status": "verified",
   "note": "Dec 5, UN observance",
-  "source": "https://canadianequality.ca/dei-calendar-december-2024/"
+  "source": "https://canadianequality.ca/dei-calendar-december-2024/",
+  "storySource": "https://www.un.org/en/observances/volunteer-day"
  },
  {
   "month": 12,
@@ -5641,7 +5643,8 @@
   "name": "International Mountain Day",
   "status": "verified",
   "note": "Dec 11",
-  "source": "https://days.fead.co/en/world/international-mountain-day"
+  "source": "https://days.fead.co/en/world/international-mountain-day",
+  "storySource": "https://www.fao.org/international-mountain-day/en/"
  },
  {
   "month": 12,
