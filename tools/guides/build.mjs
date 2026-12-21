@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tagHtml } from '../links/tag.mjs';
 import { stampFile, stripLastmod } from '../sitemap/lastmod.mjs';
+import { dayLinked } from '../holidays/linkable.mjs';
 
 const site = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const BASE = 'https://graysmithlabs.com';
@@ -217,4 +218,12 @@ for (const [rel, raw] of pages) {
   }
 }
 if (!check) stampFile(site); // lastmod from each page's git date (tools/sitemap/lastmod.mjs)
+// Item 109 (Dec 21 2026): a guide never links a noindexed holiday day page (AdSense
+// Low value content). Link the month page instead until that day has its 300 word story.
+const thin = [];
+for (const [rel, raw] of pages) {
+  if (!rel.endsWith('.html')) continue;
+  for (const [, f] of raw.matchAll(/href="[^"]*holidays\/([a-z]+-\d+\.html)"/g)) if (!dayLinked(site, f)) thin.push(`${rel} -> ${f}`);
+}
+if (thin.length) { console.error(`guides: ${thin.length} links to noindexed day pages: ${thin.slice(0, 5).join(', ')}`); process.exit(1); }
 if (check && stale) process.exit(1);
