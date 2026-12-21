@@ -234,7 +234,8 @@
   "name": "Hot Pastrami Sandwich Day",
   "status": "verified",
   "note": "Jan 14",
-  "source": "https://days.fead.co/en/united-states/national-hot-pastrami-sandwich-day"
+  "source": "https://days.fead.co/en/united-states/national-hot-pastrami-sandwich-day",
+  "storySource": "https://en.wikipedia.org/wiki/Pastrami_on_rye"
  },
  {
   "month": 1,
@@ -446,7 +447,8 @@
   "name": "Holocaust Remembrance Day",
   "status": "verified",
   "note": "International Holocaust Remembrance Day, January 27 (UN); Israel's Yom HaShoah is a separate spring date",
-  "source": "https://en.wikipedia.org/wiki/International_Holocaust_Remembrance_Day"
+  "source": "https://en.wikipedia.org/wiki/International_Holocaust_Remembrance_Day",
+  "storySource": "https://www.un.org/en/observances/commemoration-holocaust-victims-day"
  },
  {
   "month": 1,
@@ -5771,7 +5773,8 @@
   "name": "Forefathers Day",
   "status": "verified",
   "note": "Dec 22 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=4"
+  "source": "https://nationaldaycalendar.com/december/days?week=4",
+  "storySource": "https://en.wikipedia.org/wiki/Forefathers%27_Day"
  },
  {
   "month": 12,
