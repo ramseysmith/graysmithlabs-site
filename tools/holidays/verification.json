@@ -2690,7 +2690,8 @@
   "name": "Flag Day",
   "status": "verified",
   "note": "US Flag Day is June 14",
-  "source": "https://nhpbs.org/pressroom/release_detail.asp?hp_id=5413"
+  "source": "https://nhpbs.org/pressroom/release_detail.asp?hp_id=5413",
+  "storySource": "https://www.va.gov/opa/publications/celebrate/flagday.pdf"
  },
  {
   "month": 6,
@@ -2770,7 +2771,8 @@
   "name": "Juneteenth",
   "status": "verified",
   "note": "US federal holiday on June 19",
-  "source": "https://legalclarity.org/federal-holiday-in-june-juneteenth-on-june-19/"
+  "source": "https://legalclarity.org/federal-holiday-in-june-juneteenth-on-june-19/",
+  "storySource": "https://nmaahc.si.edu/explore/stories/historical-legacy-juneteenth"
  },
  {
   "month": 6,
@@ -3026,7 +3028,8 @@
   "name": "Independence Day",
   "status": "verified",
   "note": "US federal holiday on July 4",
-  "source": "https://publicholidays.com/independence-day/"
+  "source": "https://publicholidays.com/independence-day/",
+  "storySource": "https://www.archives.gov/founding-docs/declaration-history"
  },
  {
   "month": 7,
