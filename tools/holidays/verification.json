@@ -2474,7 +2474,8 @@
   "name": "World No Tobacco Day",
   "status": "verified",
   "note": "checked Oct 23: WHO, May 31",
-  "source": "https://www.emro.who.int/tfi/world-no-tobacco-day/index.html"
+  "source": "https://www.emro.who.int/tfi/world-no-tobacco-day/index.html",
+  "storySource": "https://www.who.int/campaigns/world-no-tobacco-day"
  },
  {
   "month": 6,
@@ -2594,7 +2595,8 @@
   "name": "World Oceans Day",
   "status": "verified",
   "note": "UN observance on June 8 each year",
-  "source": "https://unoceans.un.org/unworldoceansday.org/about/index.html"
+  "source": "https://unoceans.un.org/unworldoceansday.org/about/index.html",
+  "storySource": "https://www.un.org/en/observances/oceans-day"
  },
  {
   "month": 6,
@@ -2788,7 +2790,8 @@
   "name": "World Refugee Day",
   "status": "verified",
   "note": "UN day on June 20",
-  "source": "https://www.newsonair.gov.in/refugee-day-being-observed-on-june-20"
+  "source": "https://www.newsonair.gov.in/refugee-day-being-observed-on-june-20",
+  "storySource": "https://www.un.org/en/observances/refugee-day"
  },
  {
   "month": 6,
