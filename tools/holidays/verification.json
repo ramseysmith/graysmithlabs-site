@@ -3677,7 +3677,8 @@
   "name": "International Left Handers Day",
   "status": "verified",
   "note": "Search result title/URL lists it on this date",
-  "source": "https://www.timeanddate.com/holidays/fun/left-handers-day"
+  "source": "https://www.timeanddate.com/holidays/fun/left-handers-day",
+  "storySource": "https://www.lefthandersday.com/"
  },
  {
   "month": 8,
@@ -4280,7 +4281,8 @@
   "name": "Talk Like a Pirate Day",
   "status": "verified",
   "note": "International Talk Like a Pirate Day, September 19",
-  "source": "https://www.nationaldaycalendar.com/national-day/international-talk-like-a-pirate-day-september-19"
+  "source": "https://www.nationaldaycalendar.com/national-day/international-talk-like-a-pirate-day-september-19",
+  "storySource": "https://www.talklikeapirate.com/"
  },
  {
   "month": 9,
@@ -4521,7 +4523,8 @@
   "name": "World Animal Day",
   "status": "verified",
   "note": "Oct 4 widely sourced",
-  "source": "https://days.fead.co/en/world/world-animal-day"
+  "source": "https://days.fead.co/en/world/world-animal-day",
+  "storySource": "https://www.worldanimalday.org.uk/about"
  },
  {
   "month": 10,
