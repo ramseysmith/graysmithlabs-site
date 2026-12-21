@@ -5556,7 +5556,8 @@
   "name": "St. Nicholas Day",
   "status": "verified",
   "note": "date confirmed from search result title/URL",
-  "source": "https://www.britannica.com/print/article/858488"
+  "source": "https://www.britannica.com/print/article/858488",
+  "storySource": "https://www.stnicholascenter.org/who-is-st-nicholas"
  },
  {
   "month": 12,
@@ -5670,7 +5671,8 @@
   "name": "St. Lucia Day",
   "status": "verified",
   "note": "Dec 13, Saint Lucy feast and festival of light",
-  "source": "https://nationaltoday.com/st-lucia-national-day/"
+  "source": "https://nationaltoday.com/st-lucia-national-day/",
+  "storySource": "https://sweden.se/culture/traditions/lucia"
  },
  {
   "month": 12,
@@ -5702,7 +5704,8 @@
   "name": "Bill of Rights Day",
   "status": "verified",
   "note": "Dec 15 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=3"
+  "source": "https://nationaldaycalendar.com/december/days?week=3",
+  "storySource": "https://www.archives.gov/founding-docs/bill-of-rights"
  },
  {
   "month": 12,
