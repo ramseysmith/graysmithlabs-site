@@ -199,7 +199,7 @@
       "description": "Why is my hot tub water cloudy? Usually low sanitizer, high pH or alkalinity, or a dirty filter. Test, balance, shock and rinse the filter, in that order.",
       "h1": "Cloudy hot tub water: why it happens and how to fix it",
       "answer": "Cloudy hot tub water almost always comes from low sanitizer, pH or alkalinity that has crept too high, or a clogged filter, and old water full of dissolved solids makes all three worse. Test the water first, bring alkalinity and then pH into range, shock to restore the sanitizer, rinse the filter, and run the jets with the cover open; most haze clears within a day.",
-      "updated": "2026-10-21",
+      "updated": "2026-12-21",
       "sections": [
         {
           "h2": "Step 1: test before you add anything",
@@ -261,7 +261,8 @@
             "Add a spa clarifier. It clumps fine particles so the filter can catch them. Follow its label and rinse the filter a day later.",
             "Check the filter's age. Most spa filters need replacing about once a year, or sooner in a busy tub.",
             "Think about the water's age. Most hot tubs need draining and refilling every three to four months. Water near its drain date is often faster to replace than to fix.",
-            "Look at what goes in with the bathers. Lotion, makeup, hair products and detergent in swimsuits all cloud water. A quick rinse before soaking helps."
+            "Look at what goes in with the bathers. Lotion, makeup, hair products and detergent in swimsuits all cloud water. A quick rinse before soaking helps.",
+            "On a salt system, check the salt level. Low salt means the cell makes too little sanitizer. The <a href=\"../hot-tub-salt-calculator/\">hot tub salt calculator</a> shows how much to add."
           ]
         },
         {
@@ -1947,7 +1948,7 @@
       "description": "Fill out IRS Form W-9 on iPhone: get the PDF, type your name, tax classification and TIN, sign and date Part II, and send it back securely.",
       "h1": "How to fill out and sign a W-9 on your iPhone",
       "answer": "To fill out a W-9 on your iPhone, download the form from irs.gov or open the copy you were sent, type into the fields with Markup in the Files app (name, tax classification, address and your SSN or EIN), then sign and date Part II and send it back to whoever asked for it. You give a W-9 to the requester, never to the IRS.",
-      "updated": "2026-12-19",
+      "updated": "2026-12-21",
       "sections": [
         {
           "h2": "What a W-9 is and who asks for it",
@@ -1991,6 +1992,21 @@
             "Many requesters accept a signed PDF. The IRS allows electronic signatures on Form W-9 when the requester's system meets its rules, so if they ask for ink, print, sign and scan instead. This is general information, not tax advice."
           ],
           "after": "Signing other paperwork too? See <a href=\"../best/document-signing-apps.html\">our comparison of document signing apps for iPhone</a>."
+        },
+        {
+          "h2": "W-9, 1099 and the $2,000 line for 2026",
+          "paras": [
+            "A client uses your W-9 to fill in Form 1099-NEC after the year ends. For payments made in 2026, the IRS instructions ask a business to file one when it paid you $2,000 or more for services during the year. The line used to be $600.",
+            "A client can still ask for a W-9 for a smaller job, since nobody knows in January what the year will add up to. The threshold only decides who files the form. Income below it still belongs on your tax return."
+          ],
+          "after": "Source: <a href=\"https://www.irs.gov/instructions/i1099mec\">IRS instructions for Forms 1099-MISC and 1099-NEC</a>."
+        },
+        {
+          "h2": "W-9 sent? Get the invoice out",
+          "paras": [
+            "Many clients hold the first payment until they have both a W-9 and an invoice, so send them together. Use the same name on both, the one on line 1 of the form.",
+            "Make the invoice free in your browser with the <a href=\"../invoice-generator/\">invoice generator</a>. Quoting first? Start with the <a href=\"../estimate-generator/\">estimate generator</a>. Once the money arrives, the <a href=\"../receipt-generator/\">receipt generator</a> gives the client proof of payment and gives you a record for tax time."
+          ]
         }
       ],
       "faq": [
@@ -2013,6 +2029,10 @@
         [
           "Is it safe to email a W-9?",
           "A plain email attachment is not very secure because the form holds your tax number. Use the requester's upload portal or encrypted email when you can."
+        ],
+        [
+          "Do I need a W-9 for a job under $2,000?",
+          "Give one if the client asks. For payments made in 2026 a business generally files Form 1099-NEC only at $2,000 or more, but it can collect a W-9 before it knows the total for the year."
         ]
       ]
     },
@@ -3545,7 +3565,7 @@
       "description": "Hot tub chemicals for beginners: the few you need, what each one does, the order to add them and a simple weekly routine, with safe ranges.",
       "h1": "Hot tub chemicals for beginners",
       "answer": "A home hot tub needs only a few chemicals: a sanitizer (chlorine or bromine), something to raise or lower pH, an alkalinity adjuster and sometimes a calcium hardness product. Test first, add one chemical at a time in this order: alkalinity, pH, calcium, then sanitizer. Run the jets with the cover open, wait about 20 minutes between additions and always follow the label.",
-      "updated": "2026-12-14",
+      "updated": "2026-12-21",
       "sections": [
         {
           "h2": "The chemicals you actually need",
@@ -3584,7 +3604,7 @@
               ]
             ]
           },
-          "after": "Not sure which sanitizer to pick? See <a href=\"bromine-vs-chlorine-hot-tub.html\">bromine vs chlorine for a hot tub</a>."
+          "after": "Not sure which sanitizer to pick? See <a href=\"bromine-vs-chlorine-hot-tub.html\">bromine vs chlorine for a hot tub</a>. Running a salt system? The <a href=\"../hot-tub-salt-calculator/\">hot tub salt calculator</a> says how much salt to add for your tub size."
         },
         {
           "h2": "How to add hot tub chemicals, step by step",
