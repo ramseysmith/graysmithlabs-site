@@ -2432,7 +2432,8 @@
   "name": "National Mint Julep Day",
   "status": "verified",
   "note": "checked Oct 23: May 30 listing",
-  "source": "https://www.nationaldaycalendar.com/national-day/national-mint-julep-day-may-30"
+  "source": "https://www.nationaldaycalendar.com/national-day/national-mint-julep-day-may-30",
+  "storySource": "https://en.wikipedia.org/wiki/Mint_julep"
  },
  {
   "month": 5,
@@ -3761,7 +3762,8 @@
   "name": "National Radio Day",
   "status": "verified",
   "note": "Listed on August 20 alongside World Mosquito Day",
-  "source": "https://nhpbs.org/pressroom/release_detail.asp?hp_id=6729"
+  "source": "https://nhpbs.org/pressroom/release_detail.asp?hp_id=6729",
+  "storySource": "https://www.cbsnews.com/detroit/news/a-brief-history-of-wwj/"
  },
  {
   "month": 8,
@@ -4997,7 +4999,8 @@
   "name": "King Tut Day",
   "status": "verified",
   "note": "",
-  "source": "https://abcnews.go.com/blogs/extras/2011/11/04/nov-4-king-tut-day"
+  "source": "https://abcnews.go.com/blogs/extras/2011/11/04/nov-4-king-tut-day",
+  "storySource": "https://www.history.com/this-day-in-history/november-4/entrance-to-king-tuts-tomb-discovered"
  },
  {
   "month": 11,
@@ -5021,7 +5024,8 @@
   "name": "National Nachos Day",
   "status": "verified",
   "note": "",
-  "source": "https://www.hopperhq.com/social-media-holiday-calendar/november/national-nachos-day/"
+  "source": "https://www.hopperhq.com/social-media-holiday-calendar/november/national-nachos-day/",
+  "storySource": "https://en.wikipedia.org/wiki/Ignacio_Anaya"
  },
  {
   "month": 11,
