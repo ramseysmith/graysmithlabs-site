@@ -904,7 +904,8 @@
   "name": "National Tortilla Chip Day",
   "status": "verified",
   "note": "Listed on February 24",
-  "source": "https://nationaldaycalendar.com/celebrations/national-tortilla-chip-day-february-24"
+  "source": "https://nationaldaycalendar.com/celebrations/national-tortilla-chip-day-february-24",
+  "storySource": "https://en.wikipedia.org/wiki/Tortilla_chips"
  },
  {
   "month": 2,
@@ -1275,7 +1276,8 @@
   "name": "National Poultry Day",
   "status": "verified",
   "note": "checked Oct 23: March 19",
-  "source": "https://celebratepicturebooks.com/2025/03/19/"
+  "source": "https://celebratepicturebooks.com/2025/03/19/",
+  "storySource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214543"
  },
  {
   "month": 3,
@@ -1339,7 +1341,8 @@
   "name": "National Puppy Day",
   "status": "verified",
   "note": "checked Oct 23: March 23",
-  "source": "https://www.weathernationtv.com/news/may-national-puppy-day-also-world-meteorological-day"
+  "source": "https://www.weathernationtv.com/news/may-national-puppy-day-also-world-meteorological-day",
+  "storySource": "https://www.dogster.com/lifestyle/what-and-when-is-national-puppy-day/"
  },
  {
   "month": 3,
