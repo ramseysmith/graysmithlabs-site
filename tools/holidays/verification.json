@@ -768,7 +768,8 @@
   "name": "Singles Awareness Day",
   "status": "verified",
   "note": "Observed February 15",
-  "source": "https://en.wikipedia.org/wiki/Singles_Awareness_Day"
+  "source": "https://en.wikipedia.org/wiki/Singles_Awareness_Day",
+  "storySource": "https://www.census.gov/newsroom/stories/unmarried-single-americans-week.html"
  },
  {
   "month": 2,
@@ -840,7 +841,8 @@
   "name": "World Day of Social Justice",
   "status": "verified",
   "note": "UN day on February 20",
-  "source": "https://www.provedor-jus.pt/en/?p=18500"
+  "source": "https://www.provedor-jus.pt/en/?p=18500",
+  "storySource": "https://www.un.org/en/observances/social-justice-day"
  },
  {
   "month": 2,
@@ -1269,7 +1271,8 @@
   "name": "Lacy Oatmeal Cookie Day",
   "status": "verified",
   "note": "checked Oct 23: March 18 listing",
-  "source": "https://nationaldaycalendar.com/national-day/national-lacy-oatmeal-cookie-day-march-18"
+  "source": "https://nationaldaycalendar.com/national-day/national-lacy-oatmeal-cookie-day-march-18",
+  "storySource": "https://www.britannica.com/topic/cookie"
  },
  {
   "month": 3,
