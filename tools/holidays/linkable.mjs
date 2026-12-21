@@ -10,6 +10,12 @@ export function dayLinked(site, file) {
 }
 
 // One countdown row: a link when the day page is indexed, else the same row as plain text.
+// A thin day links its month page at that day's tile (month pages are indexed), so the row
+// still has a next click.
+const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
 export function dayRow(site, file, inner) {
-  return dayLinked(site, file) ? `<a href="../holidays/${file}">${inner}</a>` : `<div class="cd-row">${inner}</div>`;
+  if (dayLinked(site, file)) return `<a href="../holidays/${file}">${inner}</a>`;
+  const [, month, day] = file.match(/^([a-z]+)-(\d+)\.html$/) || [];
+  const m = MONTHS.indexOf(month) + 1;
+  return m ? `<a href="../holidays/${month}.html#d${m}-${day}">${inner}</a>` : `<div class="cd-row">${inner}</div>`;
 }

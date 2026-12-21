@@ -424,7 +424,7 @@ function card(h, m, d, level = "h2") {
 function tile(data, m, d, line) {
   const { all } = dayEntries(data, m, d);
   if (!all.length) return "";
-  return `      <li>${linkOr(dayHref(data, m, d), "hd-tile", `${drawing(all[0], m, d)}<b>${line ?? label(m, d)}</b><span>${esc(all.map((h) => show(h.name)).join(", "))}</span>`)}</li>`;
+  return `      <li id="d${m}-${d}">${linkOr(dayHref(data, m, d), "hd-tile", `${drawing(all[0], m, d)}<b>${line ?? label(m, d)}</b><span>${esc(all.map((h) => show(h.name)).join(", "))}</span>`)}</li>`;
 }
 
 // Search Console, Nov 2026: 98% of the today page's impressions and most clicks are on
