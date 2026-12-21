@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tagHtml } from '../links/tag.mjs';
+import { stampFile, stripLastmod } from '../sitemap/lastmod.mjs';
 
 const site = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const BASE = 'https://graysmithlabs.com';
@@ -255,7 +256,8 @@ for (const [rel, raw] of pages) {
   const content = rel.endsWith('.html') ? tagHtml(raw, rel) : raw;
   const file = path.join(site, rel);
   const current = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
-  if (current === content) continue;
+  // stampFile below owns lastmod, so the sitemap compares without it
+  if (rel === 'sitemap.xml' ? stripLastmod(current) === stripLastmod(content) : current === content) continue;
   stale++;
   if (check) console.log(`stale: ${rel}`);
   else {
@@ -264,4 +266,5 @@ for (const [rel, raw] of pages) {
     console.log(`wrote ${rel}`);
   }
 }
+if (!check) stampFile(site); // lastmod from each page's git date (tools/sitemap/lastmod.mjs)
 if (check && stale) process.exit(1);

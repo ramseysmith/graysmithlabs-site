@@ -18,6 +18,7 @@ import os from "node:os";
 import { pathToFileURL } from "node:url";
 import { tagSite } from "../links/tag.mjs";
 import { ADS, ADS_HEAD } from "./ads.mjs";
+import { stampFile } from "../sitemap/lastmod.mjs";
 
 const args = Object.fromEntries(
   process.argv.slice(2).reduce((acc, a, i, all) => {
@@ -904,7 +905,7 @@ ${CAL_FAQ.map(([q, a]) => `      <div><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`)
 function updateSitemap(urls) {
   const file = path.join(SITE, "sitemap.xml");
   let xml = fs.readFileSync(file, "utf8");
-  xml = xml.replace(/\s*<url><loc>https:\/\/graysmithlabs\.com\/holidays\/[^<]*<\/loc><\/url>/g, "");
+  xml = xml.replace(/\s*<url><loc>https:\/\/graysmithlabs\.com\/holidays\/[^<]*<\/loc>(?:<lastmod>[^<]*<\/lastmod>)?<\/url>/g, "");
   const block = urls.map((u) => `  <url><loc>${u}</loc></url>\n`).join("");
   xml = xml.replace(/\s*<\/urlset>/, `\n${block}</urlset>`);
   fs.writeFileSync(file, xml);
@@ -996,3 +997,5 @@ updateSitemap([
 console.log(`built ${days.length} day pages, 12 month pages and the today page for ${today}`);
 // Day, month and app pages carry App Store links; keep their campaign tokens.
 tagSite({ root: SITE, quiet: true });
+// lastmod from each page's git date, after every page is written (tools/sitemap/lastmod.mjs)
+stampFile(SITE);
