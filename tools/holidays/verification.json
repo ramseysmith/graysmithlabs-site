@@ -5589,7 +5589,8 @@
   "name": "National Brownie Day",
   "status": "verified",
   "note": "date confirmed from search result title/URL",
-  "source": "https://nationaldaycalendar.com/national-brownie-day-december-8/"
+  "source": "https://nationaldaycalendar.com/national-brownie-day-december-8/",
+  "storySource": "https://www.history.com/news/brownies-history"
  },
  {
   "month": 12,
@@ -5698,7 +5699,8 @@
   "name": "National Bouillabaisse Day",
   "status": "verified",
   "note": "Dec 14 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=3"
+  "source": "https://nationaldaycalendar.com/december/days?week=3",
+  "storySource": "https://www.britannica.com/topic/bouillabaisse"
  },
  {
   "month": 12,
@@ -5797,7 +5799,8 @@
   "name": "Go Caroling Day",
   "status": "verified",
   "note": "Dec 20 listing",
-  "source": "https://nationaldaycalendar.com/december/days?week=4"
+  "source": "https://nationaldaycalendar.com/december/days?week=4",
+  "storySource": "https://www.britannica.com/art/carol"
  },
  {
   "month": 12,
