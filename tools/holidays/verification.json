@@ -5209,7 +5209,8 @@
   "name": "America Recycles Day",
   "status": "verified",
   "note": "Nov 15 listing",
-  "source": "https://nationaltoday.com/november-15-holidays/"
+  "source": "https://nationaltoday.com/november-15-holidays/",
+  "storySource": "https://kab.org/america-recycles-day/"
  },
  {
   "month": 11,
@@ -5225,7 +5226,8 @@
   "name": "International Day for Tolerance",
   "status": "verified",
   "note": "Nov 16 listing",
-  "source": "https://nationaltoday.com/november-16-holidays/"
+  "source": "https://nationaltoday.com/november-16-holidays/",
+  "storySource": "https://www.un.org/en/observances/tolerance-day"
  },
  {
   "month": 11,
@@ -5282,7 +5284,8 @@
   "name": "Universal Childrens Day",
   "status": "verified",
   "note": "Nov 20, UN observance",
-  "source": "https://timeanddate.com/holidays/un/universal-childrens-day"
+  "source": "https://timeanddate.com/holidays/un/universal-childrens-day",
+  "storySource": "https://www.un.org/en/observances/world-childrens-day"
  },
  {
   "month": 11,
