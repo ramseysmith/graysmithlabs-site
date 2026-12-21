@@ -28,8 +28,10 @@ if (file === "--thin") {
   const E = JSON.parse(fs.readFileSync(path.join(HERE, "editorial.json"), "utf8")).story;
   const V = JSON.parse(fs.readFileSync(path.join(HERE, "verification.json"), "utf8"));
   const best = {};
+  const live = new Set(V.filter((r) => r.status === "verified").map((r) => `${r.month}-${r.day}|${r.name}`));
   for (const [k, v] of Object.entries(E)) {
     const m = k.match(/^(\d+)-(\d+)\|/); if (!m) continue;
+    if (!live.has(k)) continue; // an unchecked name is not on the page, so its story does not count
     const w = String(v?.story ?? v ?? "").split(/\s+/).filter(Boolean).length;
     const s = `${MON[m[1] - 1]}-${m[2]}`; best[s] = Math.max(best[s] || 0, w);
   }
@@ -38,7 +40,7 @@ if (file === "--thin") {
   for (let mo = 0; mo < 12; mo++) for (let d = 1; d <= 31; d++) {
     const s = `${MON[mo]}-${d}`, f = path.join(SITE, "holidays", `${s}.html`);
     if (!fs.existsSync(f) || /noindex/.test(fs.readFileSync(f, "utf8")) || (best[s] || 0) >= 300) continue;
-    const names = V.filter((r) => r.month === mo + 1 && r.day === d).map((r) => `${mo + 1}-${d}|${r.name}`);
+    const names = V.filter((r) => r.month === mo + 1 && r.day === d && r.status === "verified").map((r) => `${mo + 1}-${d}|${r.name}`);
     rows.push({ ahead: (mo * 31 + d - today + 372) % 372, line: `${s} (${best[s] || 0} words): ${names.join("; ")}` });
   }
   rows.sort((a, b) => a.ahead - b.ahead);
@@ -66,6 +68,7 @@ for (const [key, x] of Object.entries(add)) {
   const words = (x.story || "").split(/\s+/).filter(Boolean).length;
   const why = [];
   if (!row) why.push("no verification.json row with that name");
+  else if (row.status !== "verified") why.push(`status is ${row.status}, so the page does not show it`);
   if (!x.src || !/^https:\/\//.test(x.src)) why.push("src (story source URL) missing");
   if (words < 300) why.push(`story is ${words} words, needs 300`);
   if (!Array.isArray(x.ways) || x.ways.length < 2) why.push("ways needs 2 or more lines");
