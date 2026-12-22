@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Birthday Countdown: Days, Hours and Minutes Until Your Birthday</title>
-<meta name="description" content="Free birthday countdown clock: enter a birthday and see the days, hours, minutes and seconds left, plus the age they turn and their half birthday. Works for friends too.">
+<meta name="description" content="How many days until your birthday? Enter the date for a live clock in days, hours and minutes, the weekday it falls on for five years, and a link to send a friend.">
 <link rel="canonical" href="https://graysmithlabs.com/birthday-countdown/">
 <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Graysmith Labs">
 <meta property="og:title" content="Birthday Countdown: Days, Hours and Minutes Until Your Birthday">
-<meta property="og:description" content="Free birthday countdown clock: enter a birthday and see the days, hours, minutes and seconds left, plus the age they turn and their half birthday. Works for friends too.">
+<meta property="og:description" content="How many days until your birthday? Enter the date for a live clock in days, hours and minutes, the weekday it falls on for five years, and a link to send a friend.">
 <meta property="og:url" content="https://graysmithlabs.com/birthday-countdown/">
 <meta property="og:image" content="https://graysmithlabs.com/assets/apps/celebriday/og.jpg?v=1.9.0.1216">
 <meta property="og:image:width" content="1200">
@@ -75,10 +75,26 @@
         },
         {
           "@type": "Question",
+          "name": "What day of the week is my birthday on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter your birthday above and the page lists the weekday it falls on this time and for the four birthdays after that, so you can see which year lands on a weekend. A birthday usually moves one weekday later each year, and two when a February 29 falls in between."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I send a birthday countdown to someone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Start the countdown, then tap Send this countdown to share a link. Whoever opens it sees the same live clock in their own time zone. The birth year is left out of the link."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is my date saved or sent anywhere?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The calculation runs in your browser and nothing is uploaded. Your last date is remembered on this device only so the page opens ready next time, and Clear removes it."
+            "text": "No. The calculation runs in your browser and nothing is uploaded. Your last date is remembered on this device only so the page opens ready next time, and Clear removes it. If you send a countdown, the link itself holds the month, day and name, never the birth year."
           }
         },
         {
@@ -188,6 +204,11 @@
         <div class="bd-clock" aria-hidden="true"><div><b id="bd-dd">0</b><span>days</span></div><div><b id="bd-hh">0</b><span>hours</span></div><div><b id="bd-mm">0</b><span>minutes</span></div><div><b id="bd-ss">0</b><span>seconds</span></div></div>
         <p class="bd-line" id="bd-line" aria-live="polite">Enter a date to start the clock.</p>
         <p class="bd-facts" id="bd-facts"></p>
+        <div id="bd-more" hidden>
+          <p class="bd-facts" id="bd-days"></p>
+          <div class="btn-row" style="margin-top:14px"><button class="btn ghost" type="button" id="bd-share">Send this countdown</button></div>
+          <p class="bd-facts" id="bd-note" role="status"></p>
+        </div>
       </div>
       <noscript><p class="guide-note">The countdown needs JavaScript turned on.</p></noscript>
     </section>
@@ -230,7 +251,9 @@
       <div class="faq-list">
         <details><summary>How do I count down to my birthday?</summary><p>Enter your birthday in the box above. The clock shows the days, hours, minutes and seconds until your next birthday and updates every second. The year is optional; add it to see the age you turn.</p></details>
         <details><summary>Can I count down to a friend's birthday?</summary><p>Yes. Type in anyone's month and day and the clock counts to their next birthday. You can also add a name, which only appears on this page in your browser.</p></details>
-        <details><summary>Is my date saved or sent anywhere?</summary><p>No. The calculation runs in your browser and nothing is uploaded. Your last date is remembered on this device only so the page opens ready next time, and Clear removes it.</p></details>
+        <details><summary>What day of the week is my birthday on?</summary><p>Enter your birthday above and the page lists the weekday it falls on this time and for the four birthdays after that, so you can see which year lands on a weekend. A birthday usually moves one weekday later each year, and two when a February 29 falls in between.</p></details>
+        <details><summary>Can I send a birthday countdown to someone?</summary><p>Yes. Start the countdown, then tap Send this countdown to share a link. Whoever opens it sees the same live clock in their own time zone. The birth year is left out of the link.</p></details>
+        <details><summary>Is my date saved or sent anywhere?</summary><p>No. The calculation runs in your browser and nothing is uploaded. Your last date is remembered on this device only so the page opens ready next time, and Clear removes it. If you send a countdown, the link itself holds the month, day and name, never the birth year.</p></details>
         <details><summary>What if my birthday is on February 29?</summary><p>In years without a February 29 the countdown aims for March 1, which is a common way to mark a leap day birthday. The next real February 29 is noted when it applies.</p></details>
         <details><summary>What is a half birthday?</summary><p>The date six months after your birthday. The page shows yours with its own countdown, handy for a small celebration or a half birthday card.</p></details>
         <details><summary>Why does the countdown say today when it is my birthday?</summary><p>On the day itself the clock shows that it is today instead of counting down to next year, then starts again after midnight in your time zone.</p></details>
@@ -243,7 +266,7 @@
 var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
 var $=function(i){return document.getElementById(i)};
 var sm=$("bd-m");MN.forEach(function(n,i){var o=document.createElement("option");o.value=i;o.textContent=n;sm.appendChild(o)});
-var tgt=null,info=null,timer=null,KEY="bd-countdown-v1";
+var link="",tgt=null,info=null,timer=null,KEY="bd-countdown-v1";
 function mk(y,m,d){var x=new Date(y,m,d,0,0,0,0);return x}
 function occ(y,m,d){ if(m===1&&d===29&&!(y%4===0&&(y%100!==0||y%400===0))) return mk(y,2,1); return mk(y,m,d)}
 function fmt(dt){return dt.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric",year:"numeric"})}
@@ -252,7 +275,7 @@ function start(m,d,y,name){
   var isToday=(t.getTime()===today.getTime());
   if(!isToday&&t<now) t=occ(now.getFullYear()+1,m,d);
   tgt=isToday?null:t;
-  var who=name?name+"'s":"The";
+  var who=name?name+"'s":"the";
   var facts=[];
   if(y){var age=t.getFullYear()-y;if(age>=0&&age<=150)facts.push((name?name+" turns":"They turn")+" "+age+(isToday?" today.":" on "+fmt(t)+"."))}
   if(!y&&!isToday)facts.push("Next birthday: "+fmt(t)+".");
@@ -260,14 +283,18 @@ function start(m,d,y,name){
   var hd=Math.round((h-today)/864e5);
   facts.push("Half birthday: "+fmt(h)+(hd===0?" (today).":" ("+hd+" day"+(hd===1?"":"s")+" away)."));
   $("bd-facts").textContent=facts.join(" ");
-  info={isToday:isToday,who:who,name:name};
+  var base=t.getFullYear(),wk=[];for(var q=0;q<5;q++)wk.push(occ(base+q,m,d).toLocaleDateString(undefined,{weekday:"long"})+" in "+(base+q));
+  $("bd-days").textContent="Falls on a "+wk.join(", ")+".";
+  $("bd-more").hidden=false;$("bd-note").textContent="";
+  link=location.origin+location.pathname+"#b="+(m+1)+"."+d+(name?"."+encodeURIComponent(name):"");
+  info={isToday:isToday,who:who,name:name,m:m,d:d,y:y};
   tick();clearInterval(timer);timer=setInterval(tick,1000);
 }
 function tick(){
   if(!info)return;
   if(info.isToday||!tgt){["dd","hh","mm","ss"].forEach(function(k){$("bd-"+k).textContent="0"});$("bd-line").textContent=info.isToday?"It is "+(info.name?info.name+"'s":"the")+" birthday today. Happy birthday!":"";return}
   var ms=tgt-new Date();
-  if(ms<=0){var f=JSON.parse(localStorage.getItem(KEY)||"null");if(f)start(f.m,f.d,f.y,f.n);return}
+  if(ms<=0){start(info.m,info.d,info.y,info.name);return}
   var s=Math.floor(ms/1000);
   $("bd-dd").textContent=Math.floor(s/86400);$("bd-hh").textContent=Math.floor(s%86400/3600);$("bd-mm").textContent=Math.floor(s%3600/60);$("bd-ss").textContent=s%60;
   $("bd-line").textContent=Math.ceil(ms/864e5)+" day"+(Math.ceil(ms/864e5)===1?"":"s")+" until "+info.who+" birthday.";
@@ -279,7 +306,22 @@ function go(m,d,y,n){
   start(m,d,y,n);
 }
 $("bd-form").addEventListener("submit",function(e){e.preventDefault();var y=parseInt($("bd-y").value,10);go(parseInt(sm.value,10),parseInt($("bd-d").value,10),isNaN(y)?null:y,$("bd-name").value.trim())});
-$("bd-clear").addEventListener("click",function(){try{localStorage.removeItem(KEY)}catch(e){}clearInterval(timer);info=null;tgt=null;$("bd-form").reset();["dd","hh","mm","ss"].forEach(function(k){$("bd-"+k).textContent="0"});$("bd-line").textContent="Enter a date to start the clock.";$("bd-facts").textContent=""});
+$("bd-clear").addEventListener("click",function(){try{localStorage.removeItem(KEY)}catch(e){}clearInterval(timer);info=null;tgt=null;$("bd-form").reset();["dd","hh","mm","ss"].forEach(function(k){$("bd-"+k).textContent="0"});$("bd-line").textContent="Enter a date to start the clock.";$("bd-facts").textContent="";$("bd-more").hidden=true;if(location.hash)history.replaceState(null,"",location.pathname)});
+$("bd-share").addEventListener("click",function(){
+  var text=(info&&info.name?info.name+"'s":"A")+" birthday countdown";
+  var say=function(t){$("bd-note").textContent=t};
+  if(navigator.share){navigator.share({title:text,text:text,url:link}).catch(function(){});return}
+  if(navigator.clipboard)navigator.clipboard.writeText(link).then(function(){say("Link copied. Paste it in a message.")},function(){say(link)});else say(link);
+});
+/* A shared link holds only the month, day and name, after the #, which browsers never send to the server. */
+function shared(){
+  var h=/^#b=(\d{1,2})\.(\d{1,2})(?:\.(.{1,200}))?$/.exec(location.hash);if(!h)return false;
+  var m=h[1]-1,d=+h[2],n="";if(m<0||m>11||d<1||d>new Date(2024,m+1,0).getDate())return false;
+  try{n=decodeURIComponent(h[3]||"").slice(0,30)}catch(e){}
+  sm.value=m;$("bd-d").value=d;$("bd-y").value="";$("bd-name").value=n;start(m,d,null,n);return true;
+}
+window.addEventListener("hashchange",shared);
+if(!shared())
 try{var f=JSON.parse(localStorage.getItem(KEY)||"null");if(f){sm.value=f.m;$("bd-d").value=f.d;if(f.y)$("bd-y").value=f.y;$("bd-name").value=f.n||"";start(f.m,f.d,f.y,f.n)}}catch(e){}
 })();
 </script>
