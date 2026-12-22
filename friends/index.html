@@ -40,11 +40,13 @@
   .meter { flex: 1; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
   .meter i { display: block; height: 100%; width: 0; background: var(--gold); border-radius: 99px; transition: width .6s cubic-bezier(.2, .8, .2, 1); }
   .apps { display: grid; gap: 10px; }
-  .app { position: relative; display: grid; grid-template-columns: 56px 1fr; grid-template-areas: "icon name" "icon line" "btns btns"; column-gap: 14px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px; box-shadow: var(--shadow); transition: border-color .3s, transform .3s; }
+  .app { position: relative; display: grid; grid-template-columns: 56px 1fr; grid-template-areas: "icon name" "icon line" "btns btns" "soc soc"; column-gap: 14px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px; box-shadow: var(--shadow); transition: border-color .3s, transform .3s; }
   .app img { grid-area: icon; width: 56px; height: 56px; border-radius: 13px; display: block; }
   .app h3 { grid-area: name; align-self: end; font: 600 18px var(--serif); margin: 0; display: flex; align-items: center; gap: 8px; }
   .app p { grid-area: line; align-self: start; margin: 1px 0 0; font-size: 13px; color: var(--muted); line-height: 1.4; }
   .new { font: 600 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 2px 7px; }
+  .app .fsoc { grid-area: soc; margin: 10px 0 0; font: 500 13px var(--mono); color: var(--muted); text-align: center; }
+  .app .fsoc a { color: var(--accent); padding: 6px 2px; display: inline-block; }
   .fbtns { grid-area: btns; display: grid; grid-template-columns: 1fr 1.4fr; gap: 8px; margin-top: 12px; }
   .fbtn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; font: 500 14px var(--mono); border-radius: 999px; padding: 11px 14px; min-height: 44px; text-decoration: none; border: 1px solid var(--line); color: var(--ink); background: var(--paper); cursor: pointer; }
   .fbtn:hover { border-color: var(--ink); }
@@ -175,6 +177,7 @@
   <div class="more">
     <button type="button" id="share"><span class="ic">↗</span><span><b>Send this page to a friend</b><span class="t">Someone who sleeps badly, runs a small business, or owns a hot tub would love one of these.</span></span></button>
     <a href="https://x.com/GraysmithLabs" target="_blank" rel="noopener"><span class="ic">𝕏</span><span><b>Follow @GraysmithLabs</b><span class="t">Build notes and new apps as they ship. A like or repost spreads them further.</span></span></a>
+    <a href="https://www.youtube.com/@GraysmithLabs" target="_blank" rel="noopener"><span class="ic">▶</span><span><b>Subscribe to Graysmith Labs on YouTube</b><span class="t">Short videos of every app. Each app has its own channel and Instagram too, linked on its card above.</span></span></a>
     <a href="https://www.etsy.com/shop/ValentineTide" target="_blank" rel="noopener"><span class="ic">♥</span><span><b>Favorite Valentine Tide on Etsy</b><span class="t">My goth surf clothing brand. Favoriting the shop helps Etsy show it to others.</span></span></a>
     <a href="https://www.pinterest.com/valentinetide/" target="_blank" rel="noopener"><span class="ic">📌</span><span><b>Follow Valentine Tide on Pinterest</b><span class="t">Save a pin you like; saves are how Pinterest decides what to show.</span></span></a>
     <a href="https://graysmithlabs.com/" target="_blank" rel="noopener"><span class="ic">🧪</span><span><b>Explore graysmithlabs.com</b><span class="t">Every app, free web tools like the sleep calculator and signature maker, and what I am building next.</span></span></a>
@@ -191,13 +194,13 @@
 (function () {
   // Newest first: Tallyhand (live Nov 11 2026) down to Drift, the first app.
   var APPS = [
-    { slug: 'tallyhand', name: 'Tallyhand', id: '6827360818', line: 'Invoices for solo service pros, from one sentence.', isNew: true },
-    { slug: 'tubtender', name: 'TubTender', id: '6820791512', line: 'Hot tub chemistry made easy: what to add, in order.', isNew: true },
-    { slug: 'saybright', name: 'SayBright', id: '6767243151', line: 'Five daily affirmations, even in your own voice.' },
-    { slug: 'celebriday', name: 'CelebriDay', id: '6760971240', line: 'What national day it is today, with a fun fact each morning.' },
-    { slug: 'blitztap', name: 'BlitzTap', id: '6759490849', play: 'com.graysmithlabs.blitztap', line: 'A quick reaction time game with a daily challenge.' },
-    { slug: 'penvelo', name: 'Penvelo', id: '6759199184', line: 'Sign a PDF on your phone in seconds, no account.' },
-    { slug: 'drift', name: 'Drift', id: '6758258891', play: 'com.graysmithlabs.drift', line: 'Sleep sounds, white noise and rain, with a sleep timer.' }
+    { slug: 'tallyhand', ig: 'tallyhand.app', yt: 'Tallyhand', name: 'Tallyhand', id: '6827360818', line: 'Invoices for solo service pros, from one sentence.', isNew: true },
+    { slug: 'tubtender', ig: 'tubtender.app', yt: 'TubTender', name: 'TubTender', id: '6820791512', line: 'Hot tub chemistry made easy: what to add, in order.', isNew: true },
+    { slug: 'saybright', ig: 'saybright.app', yt: 'SayBrightAffirmations', name: 'SayBright', id: '6767243151', line: 'Five daily affirmations, even in your own voice.' },
+    { slug: 'celebriday', ig: 'celebridayapp', yt: 'CelebriDay', name: 'CelebriDay', id: '6760971240', line: 'What national day it is today, with a fun fact each morning.' },
+    { slug: 'blitztap', ig: 'blitztap.app', yt: 'BlitzTapReaction', name: 'BlitzTap', id: '6759490849', play: 'com.graysmithlabs.blitztap', line: 'A quick reaction time game with a daily challenge.' },
+    { slug: 'penvelo', yt: 'Penvelo', name: 'Penvelo', id: '6759199184', line: 'Sign a PDF on your phone in seconds, no account.' },
+    { slug: 'drift', ig: 'driftwhitenoisesleep', yt: 'DriftWhiteNoise', name: 'Drift', id: '6758258891', play: 'com.graysmithlabs.drift', line: 'Sleep sounds, white noise and rain, with a sleep timer.' }
   ];
   // Android phones see only the apps on Google Play; iPhones only the App Store;
   // computers see both stores. ?store=android or ?store=ios forces one.
@@ -249,12 +252,18 @@
     if (store !== 'ios' && a.play) out += pair(a, p + '&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Dfriends', p + '&amp;showAllReviews=true', both ? 'Google Play' : '');
     return out;
   }
+  function socials(a) {
+    var out = [];
+    if (a.ig) out.push('<a href="https://www.instagram.com/' + a.ig + '/" target="_blank" rel="noopener">Instagram</a>');
+    if (a.yt) out.push('<a href="https://www.youtube.com/@' + a.yt + '" target="_blank" rel="noopener">YouTube</a>');
+    return out.length ? '<p class="fsoc">Follow ' + a.name + ': ' + out.join(' · ') + '</p>' : '';
+  }
   $('apps').innerHTML = APPS.map(function (a) {
     return '<div class="app" id="app-' + a.slug + '"><span class="stamp">★ thank you</span>' +
       '<img src="../assets/apps/' + a.slug + '/icon.png" alt="" loading="lazy">' +
       '<h3>' + a.name + (a.isNew ? ' <span class="new">New</span>' : '') + '</h3><p>' + a.line + '</p><div class="fbtns">' +
       buttons(a) +
-      '</div></div>';
+      '</div>' + socials(a) + '</div>';
   }).join('');
   $('apps').addEventListener('click', function (e) {
     var t = e.target.closest('.rate'); if (!t) return;
