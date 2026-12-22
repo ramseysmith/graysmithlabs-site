@@ -9,6 +9,8 @@
 // The receipt generator (/receipt-generator/) sets window.IG_DOC = { kind: 'receipt' }:
 // Paid on in place of Date, no due date, Received from, the payment method in the
 // header, Amount paid with a zero balance line and a PAID stamp on the sheet.
+// The estimate also takes a deposit, as a percent of the total with tax or as an amount,
+// and prints Deposit due and Balance. It never exceeds the total. Blank or zero prints nothing.
 // The work order generator (/work-order-generator/) sets window.IG_DOC = { kind: 'workorder' }:
 // Scheduled in place of Due, Customer in place of Bill to, Job site and instructions in
 // place of How to pay, and a sign off block for the customer and the technician.
@@ -42,6 +44,7 @@
   var blank = {
     biz: '', from: '', client: '', to: '', number: L.first, currency: 'USD',
     date: today(0), due: RCPT ? '' : today(L.days), tax: '', pay: '', notes: '',
+    deposit: '', depType: 'percent',
     items: [{ d: '', q: '1', r: '' }]
   };
 
@@ -89,6 +92,19 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
     });
   }
+  // Deposit in cents on a total in cents (tax included). Percents keep two decimals and
+  // round half a cent up. Capped at the total so the balance is never negative.
+  function depositOf(total, text, type) {
+    var want;
+    if (type === 'amount') want = cents(text);
+    else {
+      var pct = Number(String(text || '').replace(/[%\s]/g, '').replace(',', '.'));
+      want = isFinite(pct) && pct > 0 ? Math.round((total * Math.round(pct * 100)) / 10000) : 0;
+    }
+    // A minus sign means no deposit, not a positive one.
+    if (/^\s*-/.test(String(text || '')) || want <= 0 || total <= 0) return { due: 0, capped: false };
+    return { due: Math.min(want, total), capped: want > total };
+  }
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   function fmtDate(iso) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return '';
@@ -113,9 +129,10 @@
   }
 
   function fill() {
-    ['biz', 'from', 'client', 'to', 'number', 'currency', 'date', 'due', 'tax', 'pay', 'notes'].forEach(function (k) {
+    ['biz', 'from', 'client', 'to', 'number', 'currency', 'date', 'due', 'tax', 'deposit', 'pay', 'notes'].forEach(function (k) {
       if (form.elements[k]) form.elements[k].value = state[k] || '';
     });
+    if (form.elements.depType) form.elements.depType.value = state.depType || 'percent';
     renderItems();
   }
 
@@ -137,6 +154,12 @@
     var totals = '';
     if (tax) totals += '<tr><td>Subtotal</td><td>' + money(subtotal, cur) + '</td></tr><tr><td>Tax (' + rate + '%)</td><td>' + money(tax, cur) + '</td></tr>';
     totals += '<tr class="g"><td>' + L.total + '</td><td>' + money(subtotal + tax, cur) + '</td></tr>';
+    if (EST) {
+      var dep = depositOf(subtotal + tax, state.deposit, state.depType);
+      if (dep.due) totals += '<tr><td>Deposit due</td><td>' + money(dep.due, cur) + '</td></tr><tr><td>Balance</td><td>' + money(subtotal + tax - dep.due, cur) + '</td></tr>';
+      var note = document.getElementById('ig-dep-note');
+      if (note) note.textContent = dep.capped ? 'The deposit is more than the total, so the full total shows as due.' : '';
+    }
     if (RCPT) totals += '<tr><td>Balance due</td><td>' + money(0, cur) + '</td></tr>';
     sheet.innerHTML =
       '<div class="inv-top"><div><p class="inv-biz">' + esc(state.biz || 'Your business') + '</p><div class="inv-muted">' + esc(state.from) + '</div></div>' +

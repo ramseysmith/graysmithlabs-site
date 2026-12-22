@@ -91,6 +91,14 @@
         },
         {
           "@type": "Question",
+          "name": "How much deposit should a contractor ask for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no single right number. Ask for enough to cover the materials you have to buy before you start and to hold the date, then write the deposit and the balance on the estimate and say when the rest is due. Some states limit it by law. In California, the down payment on a home improvement job or swimming pool cannot be more than $1,000 or 10 percent of the contract price, whichever is less, excluding finance charges. Rules differ by state and by type of job, so check with your state contractor board before you ask."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How long should an estimate be valid?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -160,6 +168,11 @@
   body * { visibility:hidden; }
   .ig-sheet, .ig-sheet * { visibility:visible; }
   .ig-sheet { position:absolute; left:0; top:0; width:100%; box-shadow:none; border-radius:0; padding:0; }
+  /* Drop everything but the sheet, so the PDF is not padded with blank pages. */
+  body > :not(main), .skip, .guide > :not(.ig), .ig > form, .ig > div > p { display:none !important; }
+  html, body { background:#fff; }
+  body::before, body::after { display:none; }
+  .guide, .ig { margin:0; padding:0; }
   @page { margin:36px 40px; }
 }
 </style>
@@ -223,6 +236,11 @@
         <fieldset>
           <legend>Totals and notes</legend>
           <label>Tax rate (%) <input name="tax" inputmode="decimal" placeholder="0"></label>
+          <div class="ig-two">
+            <label>Deposit <input name="deposit" inputmode="decimal" placeholder="0"></label>
+            <label>Deposit as <select name="depType"><option value="percent">Percent of total</option><option value="amount">Amount</option></select></label>
+          </div>
+          <span class="ig-msg" id="ig-dep-note" aria-live="polite"></span>
           <label>Terms <textarea name="pay" placeholder="50% deposit to book the date, the rest when the job is done"></textarea></label>
           <label>Notes <textarea name="notes" placeholder="Materials at cost. Any extra work is quoted before it starts."></textarea></label>
         </fieldset>
@@ -248,6 +266,14 @@
         <li><strong>Write your terms.</strong> A deposit to book, when the rest is due, and that extra work is priced before it starts. Clear terms stop most disputes.</li>
         <li><strong>Download, send and follow up.</strong> Send the PDF the same day you see the job, and check in after three days if you have not heard back.</li>
       </ol>
+    </section>
+
+    <section class="guide-sec" id="deposit">
+      <h2>How much deposit should a contractor ask for?</h2>
+      <p>There is no single right number. Ask for enough to cover the materials you have to buy before you start and to hold the date, then write the deposit and the balance on the estimate and say when the rest is due. Some states limit it by law. In California, the down payment on a home improvement job or swimming pool cannot be more than $1,000 or 10 percent of the contract price, whichever is less, excluding finance charges. Rules differ by state and by type of job, so check with your state contractor board before you ask.</p>
+      <p>Source for the California limit: <a href="https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Home_Improvement_Contracts/What_is_a_Contract.aspx" rel="noopener">Contractors State License Board</a>, read December 2026. This is general information, not legal advice.</p>
+      <p>To put it on your estimate, type a percent or an amount in the Deposit box above. The PDF then shows Deposit due and Balance, worked out on the total with tax.</p>
+      <p>Once the client says yes, <a href="https://apps.apple.com/us/app/id6827360818?pt=128481288&amp;ct=estimate-generator&amp;ppid=7edcdae5-3773-4dbf-b711-11424888c1ad&amp;mt=8" rel="noopener">Tallyhand for iPhone</a> turns an estimate into an invoice with one tap. It has no deposit field, so work out the deposit here.</p>
     </section>
 
     <section class="guide-sec" id="templates">
