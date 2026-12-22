@@ -26,17 +26,19 @@
     "bytes": 2155738
   },
   "blitztap": {
-    "version": "1.8.1",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/bd/91/1cbd91ae-d057-2524-e7a5-8317d663f48a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "version": "1.9.0",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/f0/7d/f7f07d2a-5cce-6cbb-4630-1d080f18aff8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
     "shots": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/29/2c/92292c71-89f7-be17-b37b-ab5c58492d16/1-react.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/35/8a/34358a34-6794-e675-03e1-0e70019a945b/2-home.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/05/52/cc055223-3714-ea01-41f5-a635da1ca12b/3-play.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/62/f0/af62f083-f0df-1e32-7eb5-786e748fd559/4-streak.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/a2/b2/88a2b256-82b9-575b-ba59-3f302819479a/5-stats.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/c8/62/18c86217-4e76-a9f9-1ab0-052c1b71db58/6-best.png/1320x2868bb.jpg"
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/64/85/5e6485b7-2865-ad39-f1b2-685d3739beb7/1-react.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/9f/04/329f04b4-23f1-9516-a74c-f8fe1f04fc64/2-home.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/35/b9/fe35b997-450e-7543-dddc-dad6b62323dc/3-play.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/0c/c5/540cc574-63fc-ccfc-4655-38710dcc0b9f/5-stats.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/2d/cd/762dcd32-86b2-3b82-23eb-d6f1b3fb1b44/6-best.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/8a/5e/068a5ef1-932a-2237-2002-2699e5180326/7-rush.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/8e/35/228e3592-b221-4ff4-b7e5-a08767121da1/9-badges.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/aa/ad/eeaaad4a-f04a-f5b2-5fc6-db505ca54767/9-story.png/1320x2868bb.jpg"
     ],
-    "bytes": 1699775
+    "bytes": 2353904
   },
   "saybright": {
     "version": "1.7.0",
