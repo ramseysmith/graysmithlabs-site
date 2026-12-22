@@ -63,6 +63,36 @@ ${items}
   </section>`;
 }
 
+// The app's own social accounts (Ramsey, Dec 22 2026: "link all the socials with the apps"): products.json `social`.
+const SOCIAL_NAMES = { instagram: "Instagram", youtube: "YouTube", tiktok: "TikTok", pinterest: "Pinterest", x: "X" };
+const socialLinks = (o) => Object.entries(o.social || {}).filter(([k, u]) => SOCIAL_NAMES[k] && u).map(([k, u]) => [SOCIAL_NAMES[k], u]);
+const socialAnchors = (o) => socialLinks(o).map(([n, u]) => `<a href="${esc(u)}" rel="noopener">${n}</a>`).join(" &middot; ");
+// On an app page the line sits right under the store badges card.
+function appSocial(html, app) {
+  const block = `        <p class="app-social">Follow ${esc(app.name)}: ${socialAnchors(app)}</p>`;
+  const re = /<!-- ai:social -->[\s\S]*?<!-- \/ai:social -->\n?/;
+  const wrapped = `<!-- ai:social -->\n${block}\n<!-- /ai:social -->\n`;
+  if (!socialLinks(app).length) return html.replace(re, "");
+  if (re.test(html)) return html.replace(re, wrapped);
+  const m = /([ \t]*)<div class="store-get[^"]*">\n[\s\S]*?\n\1<\/div>\n/.exec(html);
+  if (!m) { problems.push(`${app.slug}: no store badges card to put the social links under`); return html; }
+  const at = m.index + m[0].length;
+  return html.slice(0, at) + wrapped + html.slice(at);
+}
+function homeSocial() {
+  const rows = data.apps.filter((a) => socialLinks(a).length).map((a) => `        <li><a class="hs-app" href="apps/${a.slug}.html">${esc(a.name)}</a><span>${socialAnchors(a)}</span></li>`).join("\n");
+  return `  <section id="follow">
+    <div class="wrap">
+      <p class="eyebrow">Follow along</p>
+      <h2>Every app has its <em>own channel.</em></h2>
+      <p class="muted" style="margin-top:14px">Short videos and tips for each app. Graysmith Labs itself is on ${socialAnchors(data.site)}.</p>
+      <ul class="home-social">
+${rows}
+      </ul>
+    </div>
+  </section>`;
+}
+
 const playUrl = (app) => `https://play.google.com/store/apps/details?id=${app.playPackage}`;
 // playPackage is set only once the app is public on Google Play.
 function storeUrls(app) {
@@ -90,6 +120,7 @@ function jsonLd(app, faq) {
     featureList: app.features,
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD", description: app.pricing },
     publisher: { "@type": "Organization", name: data.site.name, url: data.site.url },
+    ...(socialLinks(app).length ? { sameAs: socialLinks(app).map(([, u]) => u) } : {}),
   }];
   if (faq.length) graph.push({
     "@type": "FAQPage",
@@ -146,6 +177,7 @@ for (const app of data.apps) {
   const outsideHead = html.replace(/<!-- ai:head -->[\s\S]*?<!-- \/ai:head -->/, "");
   const banner = !app.appStoreId || outsideHead.includes('name="apple-itunes-app"') ? "" : `<meta name="apple-itunes-app" content="app-id=${app.appStoreId}">\n`;
   html = between(html, "head", banner + jsonLd(app, faq), "</head>");
+  html = appSocial(html, app);
   write(file, html);
 }
 // Every app page on the site must be tracked, so a new app cannot skip this.
@@ -163,6 +195,10 @@ for (const f of fs.readdirSync(path.join(site, "apps"))) {
     const a = h(/^#{2,3} (.+)$/gm, fs.readFileSync(md, "utf8")), b = h(/<h[23][^>]*>([^<]+)<\/h[23]>/g, fs.readFileSync(html, "utf8"));
     if (a.join("|") !== b.join("|")) problems.push(`agents: index.md headings differ from index.html (${a.filter((x) => !b.includes(x)).concat(b.filter((x) => !a.includes(x))).join(", ")})`);
   }
+}
+{
+  const file = path.join(site, "index.html");
+  write(file, between(fs.readFileSync(file, "utf8"), "social", homeSocial(), '<footer class="site-foot">'));
 }
 write(path.join(site, "llms.txt"), llmsTxt());
 

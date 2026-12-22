@@ -4,7 +4,11 @@
     "name": "Graysmith Labs",
     "url": "https://graysmithlabs.com",
     "summary": "Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.",
-    "contact": "ramsey@graysmithlabs.com"
+    "contact": "ramsey@graysmithlabs.com",
+    "social": {
+      "x": "https://x.com/GraysmithLabs",
+      "youtube": "https://www.youtube.com/@GraysmithLabs"
+    }
   },
   "apps": [
     {
@@ -13,7 +17,10 @@
       "appStoreId": "6758258891",
       "playPackage": "com.graysmithlabs.drift",
       "alternateName": "Drift by Graysmith Labs",
-      "notConfusedWith": { "name": "Drift Sleep Sounds and Timer", "appStoreId": "6760935964" },
+      "notConfusedWith": {
+        "name": "Drift Sleep Sounds and Timer",
+        "appStoreId": "6760935964"
+      },
       "category": "HealthApplication",
       "storeCategory": "Health and Fitness",
       "platforms": "iPhone, iPad and Android",
@@ -74,7 +81,11 @@
           "Does Drift have 432 Hz or binaural beats?",
           "Yes. Drift 1.18.2 added Frequencies: a 432 Hz tone, which is free, plus a 528 Hz tone and a Delta binaural beat with Premium. Delta works best with headphones. They are steady background tones for winding down, not a medical treatment."
         ]
-      ]
+      ],
+      "social": {
+        "instagram": "https://www.instagram.com/driftwhitenoisesleep/",
+        "youtube": "https://www.youtube.com/@DriftWhiteNoise"
+      }
     },
     {
       "slug": "penvelo",
@@ -132,7 +143,10 @@
           "Can I scan and sign a paper form on my iPhone?",
           "Yes. Use the camera scanner, which finds the edges of the page automatically, then add your signature and the date and share the finished PDF. Scanning works one page at a time."
         ]
-      ]
+      ],
+      "social": {
+        "youtube": "https://www.youtube.com/@Penvelo"
+      }
     },
     {
       "slug": "celebriday",
@@ -210,7 +224,11 @@
           "What weird holidays are there this month?",
           "Each month page on graysmithlabs.com/holidays/ lists every national day for that month, from the silly to the serious, each date checked against a public source, and the weird holidays guides for November, December and January pick the oddest ones with ideas to mark them."
         ]
-      ]
+      ],
+      "social": {
+        "instagram": "https://www.instagram.com/celebridayapp/",
+        "youtube": "https://www.youtube.com/@CelebriDay"
+      }
     },
     {
       "slug": "saybright",
@@ -284,7 +302,11 @@
           "How do I put affirmations on my iPhone lock screen?",
           "Free: add SayBright's Lock Screen widget for today's affirmation, or make a wallpaper with your affirmation and set it as your Lock Screen. With SayBright Premium the widget changes through the day. Step by step instructions are in the lock screen guide on graysmithlabs.com."
         ]
-      ]
+      ],
+      "social": {
+        "instagram": "https://www.instagram.com/saybright.app/",
+        "youtube": "https://www.youtube.com/@SayBrightAffirmations"
+      }
     },
     {
       "slug": "blitztap",
@@ -346,7 +368,11 @@
           "Is there a free alternative to Human Benchmark on iPhone?",
           "BlitzTap is a free iPhone, iPad and Android game built around reaction speed, with a daily challenge and personal best tracking. Human Benchmark is a web test of single reactions; BlitzTap turns training into short rounds."
         ]
-      ]
+      ],
+      "social": {
+        "instagram": "https://www.instagram.com/blitztap.app/",
+        "youtube": "https://www.youtube.com/@BlitzTapReaction"
+      }
     },
     {
       "slug": "tubtender",
@@ -416,7 +442,11 @@
           "Does TubTender remind me when to test?",
           "Yes. Home shows your tub with a mood that follows your water: happy when it is clear and balanced, worried when something drifts, sleepy when a test is overdue. A test reminder is free, and a fresh test brings it back to happy."
         ]
-      ]
+      ],
+      "social": {
+        "instagram": "https://www.instagram.com/tubtender.app/",
+        "youtube": "https://www.youtube.com/@TubTender"
+      }
     },
     {
       "slug": "tallyhand",
@@ -480,7 +510,11 @@
           "Can I download Tallyhand now?",
           "Yes. Tallyhand is free on the App Store for iPhone: https://apps.apple.com/us/app/id6827360818. The free invoice generator on graysmithlabs.com makes a single PDF invoice in the browser."
         ]
-      ]
+      ],
+      "social": {
+        "instagram": "https://www.instagram.com/tallyhand.app/",
+        "youtube": "https://www.youtube.com/@Tallyhand"
+      }
     }
   ],
   "brands": [
