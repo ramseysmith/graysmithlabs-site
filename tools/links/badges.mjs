@@ -18,7 +18,8 @@ const SITE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 const all = JSON.parse(fs.readFileSync(path.join(SITE, "tools/ai/products.json"), "utf8")).apps;
 const byPackage = Object.fromEntries(all.filter((a) => a.playPackage).map((a) => [a.playPackage, a]));
 const byAppleId = Object.fromEntries(all.map((a) => [String(a.appStoreId), a]));
-const isAppPage = (rel) => /^apps\/[a-z]+\.html$/.test(rel.split(path.sep).join("/"));
+// The press page lists iPhone only apps too, so it gets the badge pair like an app page.
+const isAppPage = (rel) => /^(apps\/[a-z]+|press\/index)\.html$/.test(rel.split(path.sep).join("/"));
 
 export const TRADEMARKS = "Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.";
 

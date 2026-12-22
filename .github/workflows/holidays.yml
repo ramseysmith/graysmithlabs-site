@@ -31,6 +31,9 @@ jobs:
       - run: node tools/countdown/newyear.mjs
       - run: node tools/countdown/valentines.mjs
       - run: node tools/links/seasonal.mjs
+      # The press kit: facts from products.json, downloads from the versions live in the store.
+      - run: node tools/press/build.mjs
+      - run: node --test tools/press/build.test.mjs
       - run: node tools/links/tag.mjs
       # Review feed for the in app review sheet (HQ docs/review-sheet.md): only real 5 star
       # quotes, word for word, plus the sheet switch per store from tools/reviews/config.json.
@@ -44,5 +47,5 @@ jobs:
         run: |
           git config user.name "Ramsey Graysmith"
           git config user.email "smith.s.ramsey@gmail.com"
-          git add -A -- '*.html' holidays sitemap.xml reviews
+          git add -A -- '*.html' holidays sitemap.xml reviews press
           git diff --cached --quiet || (git commit -m "Holiday pages for $(TZ=America/Denver date +'%B %-d')" && git push)
