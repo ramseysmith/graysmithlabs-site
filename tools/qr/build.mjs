@@ -85,6 +85,11 @@ function page(app) {
 }
 
 fs.mkdirSync(path.join(SITE, "assets/qr"), { recursive: true });
+// The signature maker's card (desktop) goes straight to Penvelo's store page: Penvelo is iPhone
+// only, so it has no get page. Same campaign as the button on that card.
+const { providerToken } = JSON.parse(fs.readFileSync(path.join(SITE, "tools/links/config.json"), "utf8"));
+const penvelo = `https://apps.apple.com/us/app/id6759199184?${providerToken ? `pt=${providerToken}&` : ""}ct=signature-maker&mt=8`;
+fs.writeFileSync(path.join(SITE, "assets/qr/penvelo-signature-maker.svg"), svg(penvelo, "QR code that opens Penvelo on the App Store"));
 for (const app of apps) {
   fs.writeFileSync(path.join(SITE, qrPath(app.slug)), svg(getUrl(app.slug), `QR code that opens ${app.name} on the App Store or Google Play`));
   fs.mkdirSync(path.join(SITE, "get", app.slug), { recursive: true });

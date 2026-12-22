@@ -102,6 +102,11 @@
   ]
 }
 </script>
+<style>
+.sg-next[hidden], .sg-next.sg-ios .sg-qr, .sg-next.sg-desk .sg-phone { display:none; }
+.sg-next .sg-qr { margin:0; flex:none; text-align:center; font-size:13px; color:var(--muted); }
+.sg-next .sg-qr img { display:block; margin:0 auto 6px; width:132px; height:132px; border-radius:8px; }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -179,6 +184,21 @@
       <noscript><p class="guide-note">The signature maker needs JavaScript turned on.</p></noscript>
     </section>
 
+    <!-- Shown only after a finished download (script below). Penvelo draws and types its own
+         signature and cannot take in this PNG, so the card never says it can. -->
+    <aside class="guide-app sg-next" id="sg-next" hidden>
+      <img src="../assets/apps/penvelo/icon.png?v=1.9.4" alt="Penvelo app icon" width="64" height="64">
+      <div>
+        <h2>Now sign the document on your iPhone</h2>
+        <p>Penvelo scans a paper page or opens a PDF. Draw or type your signature in the app, drag it onto the line, stamp the date and share the signed PDF. No account and no cloud uploads.</p>
+        <div class="btn-row">
+          <a class="btn sg-phone" href="https://apps.apple.com/us/app/id6759199184?pt=128481288&amp;ct=signature-maker&amp;mt=8" rel="noopener">Download on the App Store</a>
+          <a class="btn ghost" href="../apps/penvelo.html">About Penvelo</a>
+        </div>
+      </div>
+      <figure class="sg-qr"><img src="../assets/qr/penvelo-signature-maker.svg" alt="QR code that opens Penvelo on the App Store" width="132" height="132"><figcaption>Scan with your iPhone camera</figcaption></figure>
+    </aside>
+
     <section class="guide-sec">
       <h2>How to make an electronic signature</h2>
       <ol class="guide-steps">
@@ -200,17 +220,6 @@
       <p>Signing on an iPhone? These guides walk through it: <a href="../guides/sign-pdf-on-iphone.html">how to sign a PDF on iPhone</a>, <a href="../guides/fill-and-sign-lease-on-phone.html">how to fill and sign a lease on your phone</a>, and <a href="../guides/fill-and-sign-w9-on-iphone.html">how to fill out and sign a W-9</a>. Choosing an app? See our <a href="../best/document-signing-apps.html">comparison of document signing apps for iPhone</a>.</p>
     </section>
 
-    <aside class="guide-app">
-      <img src="../assets/apps/penvelo/icon.png?v=1.9.4" alt="Penvelo app icon" width="64" height="64">
-      <div>
-        <h2>Penvelo for iPhone</h2>
-        <p>Penvelo keeps your signature ready on your phone: scan a paper document with the camera or open a PDF, drag your signature onto the line, stamp the date and share the signed PDF. No account and no cloud uploads, and your first 2 documents are free.</p>
-        <div class="btn-row">
-          <a class="btn" href="https://apps.apple.com/us/app/id6759199184?pt=128481288&amp;ct=signature-maker&amp;mt=8" rel="noopener">Download on the App Store</a>
-          <a class="btn ghost" href="../apps/penvelo.html">About Penvelo</a>
-        </div>
-      </div>
-    </aside>
 
     <section class="guide-sec" id="faq">
       <h2>Questions</h2>
@@ -322,8 +331,13 @@
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'signature.png';
       document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
       msg.textContent = 'Saved signature.png. On iPhone, open it from Downloads and tap Share, then Save Image.';
+      // Penvelo is for iPhone and iPad, so an Android phone gets no card.
+      if (!/Android/.test(navigator.userAgent)) $('sg-next').hidden = false;
     }, 'image/png');
   });
+  // A phone or iPad gets the store button, a computer gets the code to scan.
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  $('sg-next').classList.add(ios ? 'sg-ios' : 'sg-desk');
   window.addEventListener('resize', () => { if (mode === 'draw') size(); });
   size(); preview();
 })();
