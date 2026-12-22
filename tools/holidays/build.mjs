@@ -20,6 +20,7 @@ import { tagSite } from "../links/tag.mjs";
 import { ADS, ADS_HEAD } from "./ads.mjs";
 import { stampFile } from "../sitemap/lastmod.mjs";
 import { writeEmbed, WIDGET_PAGE } from "./embed.mjs";
+import { amazonForDate, DISCLOSURE } from "./amazon.mjs";
 
 const args = Object.fromEntries(
   process.argv.slice(2).reduce((acc, a, i, all) => {
@@ -475,6 +476,22 @@ ${picks.map(([mm, dd]) => tile(data, mm, dd)).join("\n")}
 
 const BYLINE = `<p class="hd-by">Written and illustrated by <a href="../about.html">Graysmith Labs</a>, the makers of CelebriDay.</p>`;
 
+// The Amazon link under today's holidays (tools/holidays/amazon.mjs). The page is written for
+// one date, so it also carries the links for the days around it, for a device on another date.
+function amazonBlock(data, date) {
+  const near = {};
+  for (let i = -2; i <= 4; i++) {
+    const at = new Date(date.getTime() + i * 864e5);
+    const l = amazonForDate(data, at, resolveRule);
+    if (l) near[at.toISOString().slice(0, 10)] = { h: l.holiday, t: l.label, u: l.url };
+  }
+  const now = near[date.toISOString().slice(0, 10)];
+  const inner = now ? `<a data-amz="${esc(now.h)}" href="${esc(now.u)}" rel="sponsored nofollow noopener">${esc(now.t)}</a> <small>${DISCLOSURE}</small>` : "";
+  return { near, html: `    <p class="hd-amz" id="td-amz"${now ? "" : " hidden"}>${inner}</p>\n` };
+}
+
+const AMZ_CSS = `<style>.hd-amz{margin:20px 0 34px;font-size:15px}.hd-amz a{text-decoration:underline;text-underline-offset:3px;margin-right:6px}.hd-amz small{color:var(--muted);font-size:13px;display:inline-block}</style>\n`;
+
 // ---------- pages ----------
 
 function nextDays(m, d, n) {
@@ -692,8 +709,27 @@ function indexPage(data, today, years, daysWithContent) {
     nb && nb.off > 0 ? `${nb.name} is ${nb.off === 1 ? "tomorrow" : `in ${nb.off} days`}.` : "",
     "See every holiday today and the days ahead.",
   ], 158);
+  const amz = amazonBlock(data, date);
   const script = `<script>
+/* A tap on the Amazon link: the holiday's name and the page under a new random number. No cookie, nothing about the person. */
 (function () {
+  if (!/(^|\\.)graysmithlabs\\.com$/.test(location.hostname)) return;
+  function tap(e) {
+    var a = e.target.closest && e.target.closest("a[data-amz]");
+    if (!a || (e.type === "auxclick" && e.button !== 1)) return;
+    try {
+      fetch("https://us.i.posthog.com/i/v0/e/", { method: "POST", keepalive: true, body: JSON.stringify({
+        api_key: "phc_vMLLD6ip4tqbFEKexKPgbqgaG45ScfsZcBfvfULsNC8L", event: "web_affiliate_tap",
+        distinct_id: "web-tap-" + Math.random().toString(36).slice(2, 12),
+        properties: { holiday: a.getAttribute("data-amz"), page: location.pathname, $process_person_profile: false }
+      }) }).catch(function () {});
+    } catch (err) {}
+  }
+  document.addEventListener("click", tap, true);
+  document.addEventListener("auxclick", tap, true);
+})();
+(function () {
+  var AMZ = ${JSON.stringify(amz.near).replace(/</g, "\\u003c")}, SAID = ${JSON.stringify(DISCLOSURE)};
   var M = ${JSON.stringify(MONTHS)}, W = ${JSON.stringify(WEEKDAYS)};
   var now = new Date(), y = now.getFullYear(), m = now.getMonth() + 1, d = now.getDate();
   var built = ${JSON.stringify(today)};
@@ -709,8 +745,19 @@ function indexPage(data, today, years, daysWithContent) {
     set("td-date", M[m - 1] + " " + d + ", " + y);
     set("td-doy", doy); set("td-len", len); set("td-week", week); set("td-left", len - doy); set("td-year", y);
   }
+  function amazon() {
+    var el = document.getElementById("td-amz"), l = AMZ[local];
+    if (!el) return;
+    el.textContent = "";
+    el.hidden = !l;
+    if (!l) return;
+    var a = document.createElement("a"); a.href = l.u; a.rel = "sponsored nofollow noopener"; a.setAttribute("data-amz", l.h); a.textContent = l.t;
+    var s = document.createElement("small"); s.textContent = SAID;
+    el.appendChild(a); el.appendChild(document.createTextNode(" ")); el.appendChild(s);
+  }
   function go() {
     facts();
+    amazon();
     document.querySelectorAll("[data-at]").forEach(function (el) {
       var n = Math.round((Date.parse(el.dataset.at) - Date.UTC(y, m - 1, d)) / 864e5);
       if (n >= 0) el.textContent = n === 0 ? "Today" : n === 1 ? "Tomorrow" : "In " + n + " days";
@@ -768,7 +815,7 @@ ${todayAppCard(nb, tomorrowName)}
     <div class="hd-grid" id="today-grid">
 ${todayBlock}
     </div>
-${all.length && isIndexed(data, m, d) ? `    <p class="hd-more"><a class="link" id="today-link" href="${slug(m, d)}.html">The page for today &rarr;</a></p>\n` : ""}    <h2 class="hd-h2">Coming up this week</h2>
+${all.length && isIndexed(data, m, d) ? `    <p class="hd-more"><a class="link" id="today-link" href="${slug(m, d)}.html">The page for today &rarr;</a></p>\n` : ""}${amz.html}    <h2 class="hd-h2">Coming up this week</h2>
     <ul class="hd-tiles">
 ${week.join("\n")}
     </ul>
@@ -789,7 +836,7 @@ ${faq.map(([q, a]) => `      <div><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).joi
     </div>
   </div>`;
   const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) })}</script>\n`;
-  return shell({ title, description, canonical: `${ORIGIN}/holidays/`, body, extraHead: ld + script });
+  return shell({ title, description, canonical: `${ORIGIN}/holidays/`, body, extraHead: AMZ_CSS + ld + script });
 }
 
 
