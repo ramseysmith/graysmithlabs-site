@@ -64,10 +64,12 @@
       if (tEl && tList.length) tEl.textContent = tList[0].name;
       if (!heading || !grid) return;
       heading.textContent = W[now.getDay()] + ", " + M[m - 1] + " " + d;
+      var fd = document.getElementById("fun-date");
+      if (fd) fd.textContent = heading.textContent;
       if (link) link.href = M[m - 1].toLowerCase() + "-" + d + ".html";
       if (!list.length) return;
       var nEl = document.getElementById("today-names");
-      if (nEl) { var ns = list.map(function (h) { return h.name; }); nEl.textContent = ns.length < 3 ? ns.join(" and ") : ns.slice(0, -1).join(", ") + " and " + ns[ns.length - 1]; }
+      if (nEl) { var ns = list.map(function (h) { return h.name; }); nEl.textContent = ns.length < 3 ? ns.join(" and ") : ns.slice(0, -1).join(", ") + " and " + ns[ns.length - 1]; var fn = document.getElementById("fun-names"); if (fn) fn.textContent = nEl.textContent; }
       grid.innerHTML = "";
       list.forEach(function (h) {
         var a = document.createElement("article"); a.className = "hd-card";
@@ -110,6 +112,7 @@
   <div class="wrap hd">
     <p class="eyebrow">Today's date and holidays</p>
     <h1 class="td-h1">What day is it today?</h1>
+    <p class="lede">Fun holidays today, <span id="fun-date">Monday, December 21</span>: <span id="fun-names">Winter Solstice and National Flashlight Day</span>. Each is on our checked list of national days, with what it celebrates and ways to join in below. Our CelebriDay app names the day each morning, and today and tomorrow are free.</p>
     <section class="td-now" aria-label="Today's date">
       <p class="td-big"><span class="td-small">Today is</span> <b id="td-weekday">Monday</b><span id="td-date">December 21, 2026</span></p>
       <ul class="td-facts">
