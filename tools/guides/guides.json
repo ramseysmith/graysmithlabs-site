@@ -120,9 +120,15 @@
       "title": "How to Fill and Sign a Lease on Your Phone",
       "description": "Fill in and sign a rental lease on iPhone: get it as a PDF, type into the blanks, initial and sign each page, and send it back. No printer needed.",
       "h1": "How to fill and sign a lease on your phone",
-      "answer": "To fill and sign a lease on your phone, open the lease PDF in the Files app, type your details into the blanks with Markup, add your initials and signature wherever the lease asks for them, then send the finished PDF back to your landlord. If you were handed paper, scan it into a PDF first.",
-      "updated": "2026-10-28",
+      "answer": "To sign a rental agreement on your iPhone, save the PDF to the Files app, open it, tap Markup, add your signature, initials and the date wherever it asks, then send it back to your landlord. Read every page first and keep a signed copy. A signing app such as Penvelo does the same with no account.",
+      "updated": "2026-12-21",
       "sections": [
+        {
+          "h2": "The short version, for a lease or rental agreement",
+          "paras": [
+            "To fill and sign a lease on your phone, open the lease PDF in the Files app, type your details into the blanks with Markup, add your initials and signature wherever the lease asks for them, then send the finished PDF back to your landlord. If you were handed paper, scan it into a PDF first."
+          ]
+        },
         {
           "h2": "Step 1: Get the lease as a PDF",
           "paras": [
@@ -1850,9 +1856,15 @@
       "title": "How to Improve Reaction Time: What Works, 10 Minutes a Day",
       "description": "How to improve reaction time: short daily practice on fast decisions, enough sleep and fewer distractions. Test a baseline, train, retest weekly.",
       "h1": "How to improve your reaction time",
-      "answer": "You can improve your reaction time with short daily practice on tasks that ask for fast decisions, enough sleep, and fewer distractions while you play or drive. Practice mostly makes you faster at the kind of task you practice, so train something close to what you want to be quick at, take a baseline with a free <a href=\"../reaction-time-test/\">reaction time test</a>, and retest once a week on the same device.",
-      "updated": "2026-11-19",
+      "answer": "To practice hand eye coordination, spend ten minutes a day on tasks where you see something and answer with your hands: catch a ball off a wall, play table tennis, or play a tap the target game. Practice mostly improves the task you practice. BlitzTap, our free phone game, is one way to do it.",
+      "updated": "2026-12-21",
       "sections": [
+        {
+          "h2": "Practice for reaction time",
+          "paras": [
+            "You can improve your reaction time with short daily practice on tasks that ask for fast decisions, enough sleep, and fewer distractions while you play or drive. Practice mostly makes you faster at the kind of task you practice, so train something close to what you want to be quick at, take a baseline with a free <a href=\"../reaction-time-test/\">reaction time test</a>, and retest once a week on the same device."
+          ]
+        },
         {
           "h2": "Simple and choice reaction time",
           "intro": "There are two kinds, and they train differently.",
@@ -2207,9 +2219,15 @@
       "title": "Bill of Sale Template, Free Printable PDF",
       "description": "Free printable bill of sale template for a car, trailer, boat or other item, with an as is clause, odometer line and signature lines. No email.",
       "h1": "Bill of sale template (free printable PDF)",
-      "answer": "<a href=\"../assets/printables/bill-of-sale-template.pdf\">Download the bill of sale template (PDF)</a>: one page for a private sale of a car, trailer, boat or other item, with the seller, buyer, item, price, an as is line, an odometer line, signatures and an optional notary block. Before you use it, check your state DMV, because many states publish their own bill of sale form.",
-      "updated": "2026-12-14",
+      "answer": "You can sign a bill of sale without DocuSign: save the PDF to your iPhone, add your signature and the date with Markup or a signing app such as Penvelo, then send a copy to the other person. Ask your DMV first whether a vehicle sale needs ink signatures or a notary.",
+      "updated": "2026-12-21",
       "sections": [
+        {
+          "h2": "Download the free template",
+          "paras": [
+            "<a href=\"../assets/printables/bill-of-sale-template.pdf\">Download the bill of sale template (PDF)</a>: one page for a private sale of a car, trailer, boat or other item, with the seller, buyer, item, price, an as is line, an odometer line, signatures and an optional notary block. Before you use it, check your state DMV, because many states publish their own bill of sale form."
+          ]
+        },
         {
           "h2": "What is on the template",
           "table": {
@@ -3863,6 +3881,133 @@
         [
           "Can I import my invoices from Invoice Simple?",
           "No. Tallyhand has no importer. Keep your PDFs or export from Invoice Simple first."
+        ]
+      ]
+    },
+    {
+      "slug": "raise-hot-tub-alkalinity-with-baking-soda",
+      "art": "alkalinity",
+      "app": "tubtender",
+      "title": "Baking Soda to Raise Hot Tub Alkalinity: How Much",
+      "description": "About 1 oz of baking soda raises a 400 gallon hot tub by 10 ppm. Dose table for 300 to 500 gallons, how to add it and when to retest.",
+      "h1": "How much baking soda raises hot tub alkalinity?",
+      "answer": "Yes, baking soda raises hot tub alkalinity. Add about 1 ounce, roughly 2 tablespoons, to a 400 gallon tub to raise total alkalinity by about 10 ppm. Put in half first with the pump running, wait 20 minutes, retest, and stop once the reading is between 80 and 120 ppm.",
+      "updated": "2026-12-21",
+      "sections": [
+        {
+          "h2": "Baking soda dose by tub size",
+          "intro": "Plain baking soda is sodium bicarbonate, the same ingredient sold as alkalinity increaser. These amounts scale the label rate of a 100 percent sodium bicarbonate product, <a href=\"https://lesliespool.com/leslies-alkalinity-up-2-lbs/48051.html\" rel=\"noopener\">1.5 pounds per 10,000 gallons for about 10 ppm</a>, down to hot tub size.",
+          "table": {
+            "head": [
+              "Tub size",
+              "Raise by 10 ppm",
+              "Raise by 20 ppm",
+              "Raise by 30 ppm"
+            ],
+            "rows": [
+              [
+                "300 gallons",
+                "about 0.7 oz",
+                "about 1.4 oz",
+                "about 2.2 oz"
+              ],
+              [
+                "400 gallons",
+                "about 1 oz",
+                "about 1.9 oz",
+                "about 2.9 oz"
+              ],
+              [
+                "500 gallons",
+                "about 1.2 oz",
+                "about 2.4 oz",
+                "about 3.6 oz"
+              ]
+            ]
+          },
+          "note": "Weigh it if you can. Test strips are coarse and tub volumes are often guesses, so treat every amount as a starting point and retest."
+        },
+        {
+          "h2": "How to add it",
+          "steps": [
+            "Test total alkalinity and pH first. If alkalinity is already 80 ppm or more, do not add any.",
+            "Work out the gap to your target, for example 90 ppm, and read the dose for your tub size.",
+            "Turn the circulation pump on and open the cover. Never mix baking soda with another chemical before it goes in.",
+            "Sprinkle half the dose across the water, or dissolve it in a bucket of tub water first.",
+            "Wait 20 minutes, test again, then add the rest only if you still need it.",
+            "Test pH too. Baking soda can nudge it up a little."
+          ],
+          "note": "Follow the label on your own product, and keep chemicals away from children."
+        },
+        {
+          "h2": "Baking soda is not the pH fix",
+          "paras": [
+            "Use it for low alkalinity. If only pH is low, a pH increaser (soda ash) is the usual product. If alkalinity is too high, see <a href=\"lower-hot-tub-alkalinity.html\">how to lower hot tub alkalinity</a>.",
+            "The free <a href=\"../hot-tub-calculator/\">hot tub calculator</a> works out the amount from your own readings and tub size."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Can I use regular baking soda in a hot tub?",
+          "Yes. Plain baking soda is sodium bicarbonate. Check that the box lists nothing else."
+        ],
+        [
+          "How long after adding baking soda can I soak?",
+          "Wait at least 20 minutes with the pump running, then test. Soak only when your sanitizer and pH are also in range."
+        ],
+        [
+          "Will baking soda raise pH?",
+          "A little. Its main effect is on total alkalinity, so retest pH after you add it."
+        ]
+      ]
+    },
+    {
+      "slug": "white-noise-for-babies",
+      "art": "sleep",
+      "app": "drift",
+      "title": "White Noise for a Baby: Volume, Distance and Timing",
+      "description": "Using white noise for a baby: keep it quiet, as far from the head as possible, and only for a short time. What the AAP parent site says.",
+      "h1": "Is white noise safe for a baby?",
+      "answer": "White noise can be used for a baby with care. Keep it quiet, place the speaker or phone as far from your baby’s head as possible, never in the crib, and play it for a short time only. The American Academy of Pediatrics warns that some sleep machines can get dangerously loud.",
+      "updated": "2026-12-21",
+      "sections": [
+        {
+          "h2": "What the pediatric guidance says",
+          "paras": [
+            "The American Academy of Pediatrics parent site, HealthyChildren.org, says some infant sleep machines can produce hazardous noise levels, and that if you use one you should <a href=\"https://www.healthychildren.org/English/safety-prevention/all-around/Pages/how-noise-affects-your-child.aspx\" rel=\"noopener\">place it as far away from the baby’s head as possible and use it for a short time only</a>.",
+            "That applies to a phone playing noise too. This page is general information, not medical advice. Ask your pediatrician about your own child."
+          ]
+        },
+        {
+          "h2": "A careful way to set it up",
+          "steps": [
+            "Put the phone or speaker across the room, never in or on the crib.",
+            "Start at the lowest volume that still takes the edge off household noise.",
+            "Set a sleep timer so the sound does not run all night.",
+            "Stand where your baby sleeps and listen. If you have to raise your voice to talk over it, it is too loud."
+          ]
+        },
+        {
+          "h2": "Playing it from a phone",
+          "paras": [
+            "Drift is a free app for iPhone, iPad and Android with white noise, brown noise, rain and fan, a fade out sleep timer and offline playback with the screen locked. It is free with ads, and it is a general sleep sounds app, not a baby monitor or a medical device. It does not limit how loud your phone plays, so set the volume yourself.",
+            "You can also use the free <a href=\"../white-noise/\">white noise generator</a> in your browser."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "How far should white noise be from a baby?",
+          "As far from your baby’s head as you can put it, and never inside the crib."
+        ],
+        [
+          "Can white noise play all night for a baby?",
+          "The American Academy of Pediatrics parent site says to use a sleep machine for a short time only, so set a timer."
+        ],
+        [
+          "How loud should it be?",
+          "As quiet as still helps. Some machines can reach hazardous levels, so do not use a high setting."
         ]
       ]
     }
