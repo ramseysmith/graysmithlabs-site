@@ -1,4 +1,65 @@
 /* Graysmith Labs. Small progressive enhancements shared by every page. */
+/* Visits from AI assistants. Only a visit that arrives from one is counted: the assistant's name
+   and the page, then any app store tap in the same tab. No cookie, no full referrer, no search text.
+   The label lives in sessionStorage and ends with the tab. Read by the HQ nightly; the host list is
+   tested by tools/links/assistant.test.mjs. */
+// assistant:start
+function assistantSource(referrer, search) {
+  var HOSTS = {
+    "chatgpt.com": "chatgpt", "chat.openai.com": "chatgpt",
+    "claude.ai": "claude",
+    "perplexity.ai": "perplexity",
+    "gemini.google.com": "gemini",
+    "copilot.microsoft.com": "copilot", "copilot.com": "copilot",
+    "grok.com": "grok", "grok.x.com": "grok",
+    "chat.deepseek.com": "other", "chat.mistral.ai": "other", "meta.ai": "other", "you.com": "other"
+  };
+  function match(host) {
+    host = String(host || "").toLowerCase().replace(/\.$/, "");
+    for (var h in HOSTS) if (host === h || host.slice(-h.length - 1) === "." + h) return HOSTS[h];
+    return null;
+  }
+  var utm = "";
+  try { utm = (new URLSearchParams(search).get("utm_source") || "").toLowerCase(); } catch (e) {}
+  // gltest marks our own live checks; the nightly leaves them out.
+  if (utm === "gltest") return "test";
+  var named = /^(chatgpt|claude|perplexity|gemini|copilot|grok)$/.test(utm) ? utm : match(utm);
+  if (named) return named;
+  var host = "";
+  try { host = new URL(referrer).hostname; } catch (e) {}
+  return match(host);
+}
+// assistant:end
+(function () {
+  if (!/(^|\.)graysmithlabs\.com$/.test(location.hostname)) return;
+  var visit = null;
+  try { visit = JSON.parse(sessionStorage.getItem("gl_ai")); } catch (e) {}
+  function send(event, extra) {
+    var props = { ai_source: visit.s, page: location.pathname, $process_person_profile: false };
+    for (var k in extra) props[k] = extra[k];
+    try {
+      fetch("https://us.i.posthog.com/i/v0/e/", { method: "POST", keepalive: true, body: JSON.stringify({
+        api_key: "phc_vMLLD6ip4tqbFEKexKPgbqgaG45ScfsZcBfvfULsNC8L", event: event, distinct_id: visit.v, properties: props
+      }) }).catch(function () {});
+    } catch (e) {}
+  }
+  if (!visit) {
+    var source = assistantSource(document.referrer, location.search);
+    if (!source) return;
+    visit = { s: source, v: "web-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 10) };
+    try { sessionStorage.setItem("gl_ai", JSON.stringify(visit)); } catch (e) {}
+    send("web_ai_visit", {});
+  }
+  function tap(e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || (e.type === "auxclick" && e.button !== 1)) return;
+    var store = a.hostname === "apps.apple.com" ? "apple" : a.hostname === "play.google.com" ? "play" : null;
+    if (store) send("web_store_tap", { store: store });
+  }
+  document.addEventListener("click", tap, true);
+  document.addEventListener("auxclick", tap, true);
+})();
+
 (function () {
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var head = document.querySelector(".site-head");
