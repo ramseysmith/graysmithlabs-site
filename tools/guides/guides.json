@@ -2044,7 +2044,7 @@
       "description": "Need to sign just one document? Three free ways to sign a PDF on iPhone with no DocuSign account or subscription, and when DocuSign still fits.",
       "h1": "How to sign one document for free without DocuSign",
       "answer": "If someone sent you a DocuSign link, you can sign it for free without creating an account: open the email, tap Review Document and follow the prompts. If you only have a PDF or a paper form to sign yourself, you do not need DocuSign at all: sign it with Markup in the iPhone Files app, or with a signing app such as Penvelo, which needs no account and keeps the document on your phone.",
-      "updated": "2026-10-28",
+      "updated": "2026-12-21",
       "sections": [
         {
           "h2": "First: did someone send you a DocuSign link?",
@@ -2109,7 +2109,7 @@
               ],
               [
                 "Paper forms",
-                "No",
+                "Photo scan in the app",
                 "Scan in Notes first",
                 "Built in scanner"
               ],
@@ -2128,6 +2128,46 @@
             ]
           },
           "after": "Need a signature image for a Word file or a website form instead? The <a href=\"../signature-maker/\">free signature maker</a> draws or types one and downloads a transparent PNG, with nothing uploaded. Weighing more apps? Our <a href=\"../best/document-signing-apps.html\">comparison of document signing apps for iPhone</a> sets DocuSign, Adobe Acrobat and others side by side."
+        },
+        {
+          "h2": "DocuSign plans, checked December 21, 2026",
+          "intro": "DocuSign charges for sending documents to other people. In US dollars, before any tax:",
+          "table": {
+            "head": [
+              "Plan",
+              "Price",
+              "Sending limit"
+            ],
+            "rows": [
+              [
+                "Signing what others send, or your own",
+                "Free",
+                "No monthly signing limit"
+              ],
+              [
+                "Personal",
+                "$11 a month, billed as $132 a year",
+                "5 envelopes a month"
+              ],
+              [
+                "Standard",
+                "$30 per user a month, billed as $360 a year",
+                "100 envelopes per user a year"
+              ]
+            ]
+          },
+          "note": "Sources: <a href=\"https://ecom.docusign.com/plans-and-pricing/esignature\" rel=\"noopener\">DocuSign's plans and pricing page</a> and <a href=\"https://apps.apple.com/us/app/docusign-upload-sign-docs/id474990205\" rel=\"noopener\">DocuSign's App Store listing</a> (free signing). Prices can change, so check them there."
+        },
+        {
+          "h2": "Penvelo as a DocuSign alternative: when to switch and when to stay",
+          "intro": "Stay with DocuSign if any of these describe you. Penvelo does none of them.",
+          "list": [
+            "You send documents to other people to sign.",
+            "You need several signers in a set order, reminders or a record of who signed when.",
+            "Your files are Word or Excel documents rather than PDFs or paper.",
+            "Your company or the other side requires DocuSign."
+          ],
+          "after": "Penvelo fits one narrower job: you are the only signer, the document is a PDF or a sheet of paper, and you want it done on your iPhone or iPad with no account and no upload."
         },
         {
           "h2": "Is it legally valid without DocuSign?",
@@ -2153,6 +2193,10 @@
         [
           "Can Penvelo send a document to someone else to sign?",
           "No. Penvelo is for signing your own documents. To collect signatures from other people, use a service built for that, such as DocuSign."
+        ],
+        [
+          "Is Penvelo a DocuSign alternative?",
+          "For signing a PDF or paper form yourself, yes. For sending documents to other people to sign, no: Penvelo does not do that, so stay with DocuSign or another sending service."
         ]
       ]
     },
@@ -3728,6 +3772,97 @@
         [
           "How much chemical do I add to my hot tub?",
           "It depends on tub size and the product's strength. Use the free hot tub calculator or follow your product label."
+        ]
+      ]
+    },
+    {
+      "slug": "invoice-simple-alternative",
+      "art": "audit",
+      "app": "tallyhand",
+      "title": "Invoice Simple Alternative: Tallyhand Compared",
+      "description": "Invoice Simple and Tallyhand side by side: plans, invoice limits and what each does, with sources. Includes who should stay with Invoice Simple.",
+      "h1": "An Invoice Simple alternative for one person service businesses",
+      "answer": "Tallyhand is an alternative to Invoice Simple if you work alone, use an iPhone or iPad and want to type or say a job in one sentence and get the invoice. Stay with Invoice Simple if you want card payments taken through the invoicing app, alerts when a client opens an invoice, expense tracking or a web version. Tallyhand is our app.",
+      "updated": "2026-12-21",
+      "sections": [
+        {
+          "h2": "Price and limits, checked December 21, 2026",
+          "table": {
+            "head": [
+              "",
+              "Invoice Simple",
+              "Tallyhand"
+            ],
+            "rows": [
+              [
+                "Without paying",
+                "Free download, then a free trial of a plan",
+                "First 3 invoices, estimates or work orders in total"
+              ],
+              [
+                "Entry plan",
+                "Essentials Monthly, $6.99: up to 3 invoices a month",
+                "Premium, $5.99 a month: unlimited"
+              ],
+              [
+                "Middle plan",
+                "Plus Monthly, $14.99: up to 10 invoices a month",
+                "None"
+              ],
+              [
+                "Unlimited invoices",
+                "Premium Monthly, $21.99",
+                "Premium, $5.99 a month or $29.99 a year"
+              ]
+            ]
+          },
+          "note": "US prices. Invoice Simple facts are from <a href=\"https://apps.apple.com/us/app/invoice-simple-invoice-maker/id694831622\" rel=\"noopener\">its App Store listing</a>, which also lists other monthly prices, so check the one the app shows you. Tallyhand Premium has a free week to try it."
+        },
+        {
+          "h2": "Who should stay with Invoice Simple",
+          "intro": "Its listing describes these, and Tallyhand does not have them:",
+          "list": [
+            "Card payments accepted on the invoice and processed for you. Tallyhand adds your payment link and Venmo, Cash App, PayPal or Zelle buttons; it does not process cards.",
+            "Alerts when an invoice is opened or paid.",
+            "Expense tracking.",
+            "A web app as well as a phone app.",
+            "A long record: its listing shows 123K ratings. Tallyhand is new."
+          ]
+        },
+        {
+          "h2": "What Tallyhand does",
+          "list": [
+            "Turns one typed or spoken sentence into line items and a total, on the device.",
+            "Shares invoices, estimates and receipts as PDFs by text, email or AirDrop.",
+            "Reminds you on the due date and when a client is late.",
+            "Makes work orders with a checklist, photos and the customer's signature on your iPhone, then turns them into an invoice.",
+            "Works without an account, and your data stays on the iPhone."
+          ]
+        },
+        {
+          "h2": "Before you switch",
+          "paras": [
+            "Export or save the invoices you need from Invoice Simple before you cancel. Tallyhand has no importer, so you add clients and past work yourself.",
+            "Subscriptions bought through Apple are cancelled in iPhone Settings, under your name, then Subscriptions. Deleting an app does not cancel it."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "What is a good alternative to Invoice Simple?",
+          "It depends on what you need. For one person who wants unlimited invoices, estimates and receipts from an iPhone, Tallyhand Premium is $5.99 a month or $29.99 a year in the US. If you need card processing, open alerts, expense tracking or a web version, Invoice Simple covers those and Tallyhand does not."
+        ],
+        [
+          "How much does Invoice Simple cost?",
+          "On December 21, 2026 its App Store listing showed Essentials Monthly at $6.99 for up to 3 invoices a month, Plus Monthly at $14.99 for up to 10 and Premium Monthly at $21.99 for unlimited invoices. It lists other prices too, so check the app."
+        ],
+        [
+          "Is Tallyhand free?",
+          "Your first 3 invoices, estimates or work orders are free with every feature and no account. After that it needs Premium."
+        ],
+        [
+          "Can I import my invoices from Invoice Simple?",
+          "No. Tallyhand has no importer. Keep your PDFs or export from Invoice Simple first."
         ]
       ]
     }
