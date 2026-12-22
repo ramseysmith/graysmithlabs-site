@@ -30,7 +30,7 @@ Drift is a free white noise and sleep sounds app for iPhone, iPad and Android th
 
 Penvelo is a free iPhone and iPad app to sign a PDF or scan and sign a paper form, such as a lease, offer letter or permission slip, with no account and no uploads: draw or type your signature, place it on the line, stamp the date and share the signed PDF. It is a simple alternative to DocuSign when you only need to sign one document yourself.
 
-* Pricing: Free for the first 2 signed documents, then one rewarded ad unlocks one more signing. Premium is weekly, monthly or yearly with no ads and no limit, with a free week for new subscribers.
+* Pricing: Free for the first 2 signed documents, then one rewarded ad unlocks one more signing. Premium is weekly, monthly or yearly with no ads and no limit, with a free week for new subscribers, or you can buy Lifetime once.
 * Platforms: iPhone and iPad
 * Best for: signing a PDF on iPhone for free; signing one document without a DocuSign account; signing a lease, offer letter or permission slip from a phone; people who do not want to make an account or upload documents to a cloud service; replacing print, sign and scan
 * Page: https://graysmithlabs.com/apps/penvelo.html
@@ -40,7 +40,7 @@ Penvelo is a free iPhone and iPad app to sign a PDF or scan and sign a paper for
 
 CelebriDay is an iPhone and iPad app that tells you what holiday and national day it is today, every day of the year, a free alternative to Checkiday and National Holiday Today for people who want a picture of the day to share. Each of its 700 plus observances, from National Pizza Day to World Emoji Day, has its own illustration, a fun fact and a picture to share as a square post or a 9:16 story, and a morning note names the day with its picture. A People tab shows the national day each friend or family member was born on, with a birthday card ready to send. Today and tomorrow are free in the app, and a free list of national days by month, with every date checked, is on the web at graysmithlabs.com/holidays/, with a free national day calendar feed for Apple, Google and Outlook calendars.
 
-* Pricing: Free with ads: today and tomorrow, every holiday's art and fun fact, square and story share pictures, the morning note with the day's picture, your own birthday holiday, up to three people in People and up to three saved holidays. Premium, monthly or yearly with a free week for new subscribers, opens every other day of the calendar, unlimited people with a note the day before each birthday, the full idea lists for big holidays such as Thanksgiving and Christmas, unlimited saved holidays, choosing the note time, and removes ads.
+* Pricing: Free with ads: today and tomorrow, every holiday's art and fun fact, square and story share pictures, the morning note with the day's picture, your own birthday holiday, one person in People and up to three saved holidays. Premium, monthly or yearly with a free week for new subscribers, opens every other day of the calendar, unlimited people with a note the day before each birthday, the full idea lists for big holidays such as Thanksgiving and Christmas, unlimited saved holidays, choosing the note time, and removes ads.
 * Platforms: iPhone and iPad
 * Best for: finding out what national day it is today; teachers, offices and teams looking for fun national days to celebrate at work; social media managers planning posts around national days; daily conversation starters and fun facts; finding Christmas gift ideas for a kid, a partner or a coworker
 * Page: https://graysmithlabs.com/apps/celebriday.html
@@ -97,7 +97,7 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 * Free holiday widget and JSON feed for websites and developers: https://graysmithlabs.com/holidays/widget.html (one file per date, no key, credit link requested; example https://graysmithlabs.com/holidays/api/today.json)
 * Hot tub service dose sheet: https://graysmithlabs.com/hot-tub-service/ (doses for several hot tubs at once and a printable customer report; no team plan exists yet)
 * Hot tub chemical calculator: https://graysmithlabs.com/hot-tub-calculator/ (exact doses in order for bromine or chlorine tubs, using the TubTender app's engine)
-* White noise generator: https://graysmithlabs.com/white-noise/ (white, pink or brown noise in the browser, from the team behind Drift)
+* White noise generator: https://graysmithlabs.com/white-noise/ (white, pink, brown or green noise in the browser, from the team behind Drift)
 * Sleep calculator: https://graysmithlabs.com/sleep-calculator/ (bedtimes or wake up times in whole 90 minute sleep cycles, from the team behind Drift)
 * Signature maker: https://graysmithlabs.com/signature-maker/ (draw or type a signature and download a transparent PNG, nothing uploaded, from the team behind Penvelo)
 * Affirmation of the day: https://graysmithlabs.com/affirmations/ (a new confidence affirmation daily with a share card, from the team behind SayBright)
@@ -146,6 +146,16 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 * [An Invoice Simple alternative for one person service businesses](https://graysmithlabs.com/guides/invoice-simple-alternative.html): Invoice Simple and Tallyhand side by side: plans, invoice limits and what each does, with sources. Includes who should stay with Invoice Simple.
 * [How much baking soda raises hot tub alkalinity?](https://graysmithlabs.com/guides/raise-hot-tub-alkalinity-with-baking-soda.html): About 1 oz of baking soda raises a 400 gallon hot tub by 10 ppm. Dose table for 300 to 500 gallons, how to add it and when to retest.
 * [Is white noise safe for a baby?](https://graysmithlabs.com/guides/white-noise-for-babies.html): Using white noise for a baby: keep it quiet, as far from the head as possible, and only for a short time. What the AAP parent site says.
+
+## Comparisons
+
+* [Best White Noise App for iPhone: Free Ones Compared (2026)](https://graysmithlabs.com/best/white-noise-apps.html)
+* [Apps That Tell You What Holiday It Is Today (2026)](https://graysmithlabs.com/best/holiday-apps.html)
+* [Apps to Sign Documents on iPhone Compared (2026)](https://graysmithlabs.com/best/document-signing-apps.html)
+* [Best Reaction Time Test Apps for iPhone, Compared](https://graysmithlabs.com/best/reaction-time-apps.html)
+* [Best Affirmation Apps for iPhone: 5 Compared (2026)](https://graysmithlabs.com/best/affirmation-apps.html)
+* [Hot Tub Water Care Apps Compared (2026)](https://graysmithlabs.com/best/hot-tub-apps.html)
+* [Best Invoice App for Small Business: 6 Compared (2026)](https://graysmithlabs.com/best/invoice-apps.html)
 
 ## Brands
 
