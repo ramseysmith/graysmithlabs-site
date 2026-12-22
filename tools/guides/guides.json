@@ -1026,7 +1026,7 @@
           "h2": "Working out the amounts",
           "paras": [
             "A log tells you what is off; it does not tell you how much to add. The free <a href=\"../hot-tub-calculator/\">hot tub calculator</a> takes your tub size and readings and gives the amounts in order: alkalinity, pH, calcium, then sanitizer. Running a salt system? The <a href=\"../hot-tub-salt-calculator/\">hot tub salt calculator</a> gives the salt to add or the water to drain.",
-     "Looking after other people's tubs? The <a href=\"../hot-tub-service/\">hot tub service sheet</a> works out doses for several tubs at once and prints a customer report."
+            "Looking after other people's tubs? The <a href=\"../hot-tub-service/\">hot tub service sheet</a> works out doses for several tubs at once and prints a customer report."
           ]
         },
         {
@@ -1158,7 +1158,7 @@
           "paras": [
             "Hot tub targets are different from pool targets: higher sanitizer, a much smaller volume and no stabilizer for most tubs. Use the free <a href=\"hot-tub-log-sheet.html\">hot tub log sheet</a> for the spa, and the <a href=\"../hot-tub-calculator/\">hot tub calculator</a> for amounts.",
             "TubTender for iPhone keeps the hot tub log for you: tap the colors on your test strip, and it saves the test, lists what to add for your tub size and reminds you when the next test is due. It is made for hot tubs and swim spas, not for pools.",
-     "Servicing several hot tubs? The <a href=\"../hot-tub-service/\">hot tub service sheet</a> works out doses for all of them and prints a customer report."
+            "Servicing several hot tubs? The <a href=\"../hot-tub-service/\">hot tub service sheet</a> works out doses for all of them and prints a customer report."
           ]
         }
       ],
@@ -4010,6 +4010,205 @@
         [
           "How loud should it be?",
           "As quiet as still helps. Some machines can reach hazardous levels, so do not use a high setting."
+        ]
+      ]
+    },
+    {
+      "slug": "reaction-game-without-ads-between-rounds",
+      "app": "blitztap",
+      "title": "Is There a Reaction Game Without an Ad Every Round?",
+      "description": "BlitzTap's Reaction Test runs five tries with no ad between them. In its games a full screen ad waits at least three rounds. What shows ads, plainly.",
+      "h1": "Is there a reaction game without an ad after every round?",
+      "answer": "Yes. In BlitzTap, the Reaction Test runs its five tries with no ad between them and none when your average appears. In the games, a full screen ad comes at most once every three finished rounds. It is free on iPhone, iPad and Android.",
+      "updated": "2026-12-22",
+      "sections": [
+        {
+          "h2": "Exactly when BlitzTap shows an ad",
+          "intro": "An ad after every round is what makes people delete a reaction game, so here are the rules the app follows for full screen ads.",
+          "list": [
+            "Never between the five tries of the Reaction Test, and never when its result appears.",
+            "Never during your first session after installing.",
+            "In the games, only after at least three finished rounds since the last one.",
+            "At least two minutes apart.",
+            "Never over a round that set a new best."
+          ]
+        },
+        {
+          "h2": "What the free version does show",
+          "paras": [
+            "BlitzTap is free because of ads, so it is not ad free unless you pay. There is a banner on the Home screen, a full screen ad now and then between game rounds as above, and optional video ads you can choose to watch, for example to continue a game.",
+            "A one time purchase removes ads. There is no subscription."
+          ]
+        },
+        {
+          "h2": "How to take the Reaction Test",
+          "steps": [
+            "Open BlitzTap and start the Reaction Test from Home.",
+            "Wait for the piece in the target to light up.",
+            "Tap as fast as you can, five times over. A tap before it lights up counts as early.",
+            "Read your average next to the typical range of about 0.2 to 0.3 seconds."
+          ],
+          "after": "No phone nearby? The <a href=\"../reaction-time-test/\">reaction time test in your browser</a> measures a tap or click with no download."
+        }
+      ],
+      "faq": [
+        [
+          "Does the BlitzTap Reaction Test have ads between rounds?",
+          "No. The five tries run one after another with no ad between them, and no full screen ad appears with the result."
+        ],
+        [
+          "Is BlitzTap completely free of ads?",
+          "No. The free version has a Home screen banner, an occasional full screen ad between game rounds and optional video ads. A one time purchase removes ads."
+        ],
+        [
+          "Do I need a subscription to remove the ads?",
+          "No. Removing ads is a single one time purchase."
+        ],
+        [
+          "Can I play BlitzTap on Android?",
+          "Yes. BlitzTap is on the App Store for iPhone and iPad and on Google Play for Android."
+        ]
+      ]
+    },
+    {
+      "slug": "white-noise-app-free-before-paying",
+      "app": "drift",
+      "title": "Which White Noise App Can I Use Before Paying?",
+      "description": "Drift plays white noise, brown noise, rain, fan and more all night with no account and no payment. What is free, what is Premium and where ads appear.",
+      "h1": "Which white noise app can I use before paying?",
+      "answer": "Drift. Install it and play white noise, brown noise, rain, ocean, stream, fan or a 432 Hz tone all night with no account, no card and no time limit. It keeps playing with the screen locked and works offline, on iPhone, iPad and Android. The free version shows ads.",
+      "updated": "2026-12-22",
+      "sections": [
+        {
+          "h2": "What is free and what is Premium",
+          "table": {
+            "head": [
+              "",
+              "Free",
+              "Premium"
+            ],
+            "rows": [
+              [
+                "Sounds",
+                "White noise, brown noise, rain, ocean, stream, fan, 432 Hz",
+                "All twenty, adding pink noise, green noise, thunder, forest, night, fire, wind, cafe and five more tones"
+              ],
+              [
+                "How long it plays",
+                "No time limit",
+                "No time limit"
+              ],
+              [
+                "Sleep timer",
+                "15 minutes to 2 hours, with a fade out",
+                "The same"
+              ],
+              [
+                "Account",
+                "None needed",
+                "None needed"
+              ],
+              [
+                "Ads",
+                "Yes",
+                "None"
+              ]
+            ]
+          },
+          "after": "You can preview a Premium sound for a short while each day before deciding. If a Premium screen appears, you can close it and keep using the free sounds."
+        },
+        {
+          "h2": "Where the free version shows ads",
+          "paras": [
+            "There is a banner ad in the app. A full screen ad can appear at most once each time you open Drift, only after you have finished at least one listening session of ten minutes or more, and only when you pick a sound while nothing is playing. It never appears while a sound is playing, so it does not cut into your night."
+          ]
+        },
+        {
+          "h2": "Set it up for tonight",
+          "steps": [
+            "Install Drift and tap White Noise or Brown Noise. Sound starts at once.",
+            "Set the volume just loud enough to cover the noise around you.",
+            "Leave the timer off to play until morning, or pick up to two hours.",
+            "Lock the phone and put it away from your head, on a nightstand."
+          ],
+          "after": "Want to hear the colors of noise first? The free <a href=\"../white-noise/\">white noise generator</a> plays them in your browser."
+        }
+      ],
+      "faq": [
+        [
+          "Can I use Drift without paying or signing up?",
+          "Yes. Seven sounds are free with no account, no card and no time limit. The free version shows ads."
+        ],
+        [
+          "Which sounds in Drift are free?",
+          "White noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone. Pink noise, green noise and the rest of the twenty sounds come with Premium."
+        ],
+        [
+          "Does the free white noise keep playing with the screen locked?",
+          "Yes. Free sounds keep playing with the screen locked and need no internet."
+        ],
+        [
+          "Will an ad interrupt the sound while I sleep?",
+          "No full screen ad appears while a sound is playing."
+        ]
+      ]
+    },
+    {
+      "slug": "hot-tub-chemical-calculator-app-gallons",
+      "app": "tubtender",
+      "title": "A Hot Tub Calculator App That Takes Your Gallons",
+      "description": "TubTender asks for your gallons once, saves them and sizes every dose to your tub. Free test and dose plan on iPhone, no account. What is paid.",
+      "h1": "Is there a hot tub chemical calculator app that takes my gallons?",
+      "answer": "Yes. TubTender for iPhone asks how many gallons your tub holds (50 to 3,000, or enter liters), saves the number and sizes every dose to it. Match your test strip colors and it lists what to add, how much and in what order, free with no account.",
+      "updated": "2026-12-22",
+      "sections": [
+        {
+          "h2": "Enter your size once",
+          "paras": [
+            "You type the number yourself or tap a common size, and it stays saved with your tub, so you are not asked again each time you test. Bromine or chlorine is saved the same way."
+          ]
+        },
+        {
+          "h2": "Do not know your gallons?",
+          "paras": [
+            "The maker's manual or website usually lists it. If not, the <a href=\"../hot-tub-calculator/\">free calculator on this site</a> can work it out by timing a hose or from the tub's inside measurements, and you can type the result into the app."
+          ]
+        },
+        {
+          "h2": "How a dose works",
+          "steps": [
+            "Dip a test strip and tap the colors that match.",
+            "Choose the strength of the products you own, or scan the bottle label.",
+            "Follow the steps in order, with the wait between them.",
+            "Check the verdict and countdown before anyone soaks."
+          ]
+        },
+        {
+          "h2": "What is free and what is not",
+          "list": [
+            "Free: testing, the dose plan sized to your tub, test reminders, the refill, cloudy and foamy water guides and your last 5 tests.",
+            "Premium, monthly or yearly with a free week to try it: trend charts, full history, every fix it guide, care reminders and more than one tub.",
+            "TubTender is for iPhone. There is no Android app.",
+            "Dose amounts are general guidance based on your readings. Always follow your product labels and your tub maker's instructions."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Can I enter the exact gallons of my hot tub?",
+          "Yes. TubTender accepts 50 to 3,000 gallons, or the same range in liters, and saves it."
+        ],
+        [
+          "Is the dose calculator free?",
+          "Yes. Testing and the dose plan are free with no account. Premium adds trend charts, full history, more guides, care reminders and more than one tub."
+        ],
+        [
+          "Does TubTender work for bromine and chlorine?",
+          "Yes, both. You pick your sanitizer when you set up the tub."
+        ],
+        [
+          "Is there an Android version?",
+          "No. TubTender is on the App Store for iPhone only."
         ]
       ]
     }
