@@ -59,12 +59,15 @@ export function tagHtml(html, rel, count = { links: 0 }) {
       count.links++;
       // A custom product page id (ppid) is kept so the link opens that page.
       const ppid = /[?&;]ppid=([\w-]+)/.exec(query)?.[1];
-      return `href="${base}?${providerToken ? `pt=${providerToken}&amp;` : ""}ct=${campaign(rel)}${ppid ? `&amp;ppid=${ppid}` : ""}&amp;mt=8"`;
+      // ct=challenge marks the badges of a reaction time challenge link and is kept too.
+      const ct = /[?&;]ct=challenge(?=&|$)/.test(query) ? "challenge" : campaign(rel);
+      return `href="${base}?${providerToken ? `pt=${providerToken}&amp;` : ""}ct=${ct}${ppid ? `&amp;ppid=${ppid}` : ""}&amp;mt=8"`;
     })
     .replace(PLAY, (all, base, query = "") => {
       if (query.includes("showAllReviews")) return all;
       count.links++;
-      return `href="${base}&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3D${campaign(rel)}"`;
+      const ct = /utm_campaign%3Dchallenge(?=&|$)/.test(query) ? "challenge" : campaign(rel);
+      return `href="${base}&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3D${ct}"`;
     });
 }
 

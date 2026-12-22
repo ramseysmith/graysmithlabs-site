@@ -118,6 +118,11 @@
   ]
 }
 </script>
+<style>
+.rt-chal { margin: 0 0 20px; padding: 14px 18px; border-radius: 14px; border: 2px solid var(--accent); font-weight: 600; }
+.rt-verdict { font-family: var(--serif); font-size: 24px; line-height: 1.25; margin-top: 20px; }
+.rt-offer { margin-top: 20px; }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -144,6 +149,7 @@
     <img class="tool-art" src="../assets/art/spots/reaction.svg" alt="" width="320" height="200" style="background:#fdf0c4">
     <p class="crumbs"><a href="../apps/blitztap.html">BlitzTap</a> &nbsp;/&nbsp; Reaction time test</p>
     <h1>Reaction time test</h1>
+    <p class="rt-chal" id="rt-chal" hidden></p>
     <p class="guide-answer">Tap or click the box the moment it turns green. After five rounds you get your average and best reaction time in milliseconds; most adults average about 250 to 300 ms on a test like this, and under 200 ms is very fast.</p>
 
     <section class="rt-tool" aria-label="Reaction time test">
@@ -153,6 +159,13 @@
       </button>
       <ol class="rt-rounds" id="rt-rounds" aria-label="Round times"></ol>
       <div class="rt-result" id="rt-result" aria-live="polite"></div>
+      <!-- Shown only after a challenge run (?beat=). ct=challenge is kept by tools/links/tag.mjs. -->
+      <div class="rt-offer" id="rt-offer" hidden>
+        <div class="store-badges">
+          <a class="sb sb-apple" href="https://apps.apple.com/us/app/id6759490849?pt=128481288&amp;ct=challenge&amp;mt=8" rel="noopener"><img src="../assets/badges/app-store-badge-black.svg" alt="Download BlitzTap on the App Store" width="120" height="40" loading="lazy"></a>
+          <a class="sb sb-google" href="https://play.google.com/store/apps/details?id=com.graysmithlabs.blitztap&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Dchallenge" rel="noopener"><img src="../assets/badges/google-play-badge.png" alt="Get BlitzTap on Google Play" width="155" height="60" loading="lazy"></a>
+        </div>
+      </div>
       <noscript><p class="guide-note">The test needs JavaScript turned on.</p></noscript>
     </section>
 
@@ -246,6 +259,28 @@
   const pad = document.getElementById('rt-pad'), big = document.getElementById('rt-big'), small = document.getElementById('rt-small');
   const list = document.getElementById('rt-rounds'), out = document.getElementById('rt-result');
   let state = 'idle', times = [], timer = 0, t0 = 0;
+  // Challenge link: ?beat=<whole ms, 100 to 999>. Anything else is the ordinary page, never clamped.
+  const offer = document.getElementById('rt-offer');
+  const valid = (ms) => ms >= 100 && ms <= 999;
+  const raw = new URLSearchParams(location.search).getAll('beat');
+  const beat = raw.length === 1 && /^[1-9][0-9]{2}$/.test(raw[0]) ? Number(raw[0]) : null;
+  if (beat !== null) {
+    const chal = document.getElementById('rt-chal');
+    chal.textContent = `A friend averaged ${beat} ms. Beat it: your average of five rounds against theirs, lower is faster.`;
+    chal.hidden = false;
+  }
+  function verdict(avg) {
+    const diff = Math.abs(avg - beat);
+    const p = document.createElement('p'), note = document.createElement('p');
+    p.className = 'rt-verdict';
+    p.textContent = avg < beat ? `You won by ${diff} ms. Your average was ${avg} ms, your friend's was ${beat} ms.`
+      : avg > beat ? `You lost by ${diff} ms. Your average was ${avg} ms, your friend's was ${beat} ms.`
+      : `You tied. Both averages are ${beat} ms.`;
+    note.className = 'guide-note';
+    note.textContent = 'Phones, browsers and the BlitzTap app time taps a little differently, so treat a close result as close.';
+    out.prepend(p, note);
+    offer.hidden = false;
+  }
   const set = (s, b, m) => { state = s; pad.dataset.state = s; big.textContent = b; small.textContent = m; };
   const rate = (ms) => ms < 200 ? 'very fast' : ms < 250 ? 'quick' : ms < 300 ? 'about average' : ms < 350 ? 'a little slow' : 'slow';
   function arm() {
@@ -261,8 +296,9 @@
     return `<div class="rt-scale" role="img" aria-label="Your average of ${avg} ms on a scale from 150 to 400 ms: ${rate(avg)}"><div class="rt-bar">${segs}<i style="left:${pos}%"></i></div><div class="rt-ticks"><span>150</span><span>200</span><span>250</span><span>300</span><span>350</span><span>400 ms</span></div></div>`;
   }
   async function share(avg, best) {
-    const url = 'https://graysmithlabs.com/reaction-time-test/';
-    const text = `My reaction time: ${avg} ms average, best ${best} ms (${rate(avg)}). Can you beat it?`;
+    let url = 'https://graysmithlabs.com/reaction-time-test/';
+    let text = `My reaction time: ${avg} ms average, best ${best} ms (${rate(avg)}). Can you beat it?`;
+    if (beat !== null && valid(avg)) { url += `?beat=${avg}`; text = `My reaction time is ${avg} ms on average. Can you beat it?`; }
     const msg = document.getElementById('rt-msg');
     if (navigator.share) { try { await navigator.share({ text, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
     try { await navigator.clipboard.writeText(`${text} ${url}`); msg.textContent = 'Copied. Paste it anywhere.'; } catch (e) { msg.textContent = `${text} ${url}`; }
@@ -272,11 +308,13 @@
     const avg = Math.round(times.reduce((a, b) => a + b, 0) / times.length), best = Math.min(...times);
     set('done', `${avg} ms average`, 'Tap to try again');
     out.innerHTML = `<p class="rt-score"><b>${avg} ms</b> average, best <b>${best} ms</b>. That is ${rate(avg)} for a tap or click test.</p>${scale(avg)}<p class="rt-share-row"><button type="button" class="btn ghost rt-share" id="rt-share">Share my score</button> <span class="rt-msg" id="rt-msg" aria-live="polite"></span></p><p class="rt-cta">Want to see it get faster? <a href="https://apps.apple.com/us/app/id6759490849?pt=128481288&amp;ct=reaction-time-test&amp;mt=8" rel="noopener">BlitzTap</a> for iPhone and <a href="https://play.google.com/store/apps/details?id=com.graysmithlabs.blitztap&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Dreaction-time-test" rel="noopener">Android</a> has a Reaction Test and tracks your reaction time across every game you play, with your best today and a 7 day trend.</p>`;
-    document.getElementById('rt-share').addEventListener('click', () => share(avg, best));
+    const btn = document.getElementById('rt-share');
+    btn.addEventListener('click', () => share(avg, best));
+    if (beat !== null) { if (valid(avg)) btn.textContent = 'Share your time back'; verdict(avg); }
   }
   function hit(e) {
     if (e) e.preventDefault();
-    if (state === 'idle' || state === 'done') { times = []; draw(); out.innerHTML = ''; arm(); return; }
+    if (state === 'idle' || state === 'done') { times = []; draw(); out.innerHTML = ''; offer.hidden = true; arm(); return; }
     if (state === 'wait') { clearTimeout(timer); set('early', 'Too early', 'Wait for green. Tap to retry this round.'); return; }
     if (state === 'early') { arm(); return; }
     if (state === 'go') {
