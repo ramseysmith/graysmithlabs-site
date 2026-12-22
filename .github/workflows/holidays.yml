@@ -36,6 +36,10 @@ jobs:
       - run: node tools/press/build.mjs
       - run: node --test tools/press/build.test.mjs
       - run: node tools/links/tag.mjs
+      # app-versions.json: released versions per app, read by the in app update card. New App Store
+      # versions are added here; a failed lookup keeps the list as it was.
+      - run: node --test tools/versions/build.test.mjs
+      - run: node tools/versions/build.mjs
       # Review feed for the in app review sheet (HQ docs/review-sheet.md): only real 5 star
       # quotes, word for word, plus the sheet switch per store from tools/reviews/config.json.
       - run: node --test tools/reviews/build.test.mjs
@@ -48,5 +52,5 @@ jobs:
         run: |
           git config user.name "Ramsey Graysmith"
           git config user.email "smith.s.ramsey@gmail.com"
-          git add -A -- '*.html' holidays sitemap.xml reviews press
+          git add -A -- '*.html' holidays sitemap.xml reviews press app-versions.json
           git diff --cached --quiet || (git commit -m "Holiday pages for $(TZ=America/Denver date +'%B %-d')" && git push)
