@@ -4017,7 +4017,7 @@
       "slug": "reaction-game-without-ads-between-rounds",
       "app": "blitztap",
       "title": "Is There a Reaction Game Without an Ad Every Round?",
-      "description": "BlitzTap's Reaction Test runs five tries with no ad between them. In its games a full screen ad waits at least three rounds. What shows ads, plainly.",
+      "description": "BlitzTap's Reaction Test runs five tries with no ad between them. In its games a full screen ad waits at least three rounds. Free on iPhone, iPad and Android.",
       "h1": "Is there a reaction game without an ad after every round?",
       "answer": "Yes. In BlitzTap, the Reaction Test runs its five tries with no ad between them and none when your average appears. In the games, a full screen ad comes at most once every three finished rounds. It is free on iPhone, iPad and Android.",
       "updated": "2026-12-22",
@@ -4053,6 +4053,10 @@
       ],
       "faq": [
         [
+         "How often does BlitzTap show a full screen ad?",
+         "In the games, at most once every three finished rounds and at least two minutes apart, never during your first session and never over a round that set a new best. The Reaction Test shows none between its tries."
+        ],
+        [
           "Does the BlitzTap Reaction Test have ads between rounds?",
           "No. The five tries run one after another with no ad between them, and no full screen ad appears with the result."
         ],
@@ -4076,7 +4080,7 @@
       "title": "Which White Noise App Can I Use Before Paying?",
       "description": "Drift plays white noise, brown noise, rain, fan and more all night with no account and no payment. What is free, what is Premium and where ads appear.",
       "h1": "Which white noise app can I use before paying?",
-      "answer": "Drift. Install it and play white noise, brown noise, rain, ocean, stream, fan or a 432 Hz tone all night with no account, no card and no time limit. It keeps playing with the screen locked and works offline, on iPhone, iPad and Android. The free version shows ads.",
+      "answer": "Drift is one you can use before paying: play white noise, brown noise, rain, ocean, stream, fan or a 432 Hz tone all night with no account, card or time limit. It plays with the screen locked, works offline on iPhone, iPad and Android, and shows ads.",
       "updated": "2026-12-22",
       "sections": [
         {
@@ -4156,7 +4160,7 @@
     {
       "slug": "hot-tub-chemical-calculator-app-gallons",
       "app": "tubtender",
-      "title": "A Hot Tub Calculator App That Takes Your Gallons",
+      "title": "Hot Tub Chemical Calculator App for Your Gallons",
       "description": "TubTender asks for your gallons once, saves them and sizes every dose to your tub. Free test and dose plan on iPhone, no account. What is paid.",
       "h1": "Is there a hot tub chemical calculator app that takes my gallons?",
       "answer": "Yes. TubTender for iPhone asks how many gallons your tub holds (50 to 3,000, or enter liters), saves the number and sizes every dose to it. Match your test strip colors and it lists what to add, how much and in what order, free with no account.",
