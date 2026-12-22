@@ -164,18 +164,8 @@
 .ig > * { min-width:0; }
 @media (max-width: 860px) { .ig { grid-template-columns: minmax(0,1fr); } .ig-sheet { position:static; padding:20px; overflow-x:auto; } }
 @media (max-width: 560px) { .ig-form { padding:16px; } .ig-item { grid-template-columns: minmax(0,1fr) 54px 76px 36px; gap:6px; } .ig-sheet { padding:16px; font-size:12px; } .inv-top { flex-direction:column; } .inv-title { text-align:left; } .inv-meta td { text-align:left; padding:1px 12px 1px 0; } .inv-totals { min-width:0; width:100%; } }
-@media print {
-  body * { visibility:hidden; }
-  .ig-sheet, .ig-sheet * { visibility:visible; }
-  .ig-sheet { position:absolute; left:0; top:0; width:100%; box-shadow:none; border-radius:0; padding:0; }
-  /* Drop everything but the sheet, so the PDF is not padded with blank pages. */
-  body > :not(main), .skip, .guide > :not(.ig), .ig > form, .ig > div > p { display:none !important; }
-  html, body { background:#fff; }
-  body::before, body::after { display:none; }
-  .guide, .ig { margin:0; padding:0; }
-  @page { margin:36px 40px; }
-}
 </style>
+<link rel="stylesheet" href="../invoice-generator/print.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

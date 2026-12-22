@@ -1,0 +1,13 @@
+/* Print and Download PDF for every generator: only the sheet, on as many pages as it
+   needs. Checked by tools/invoice/print.test.mjs. */
+@media print {
+  /* Removed, not hidden, so nothing pads the PDF with blank pages. */
+  body > :not(main), .skip, .guide > :not(.ig), .ig > form, .ig > div > p { display:none !important; }
+  html, body { background:#fff; }
+  body::before, body::after { display:none; }
+  .guide, .ig { display:block; margin:0; padding:0; max-width:none; }
+  .ig-sheet { position:static; overflow:visible; box-shadow:none; border-radius:0; padding:0; }
+  /* A long document runs onto the next page between rows, never through one. */
+  .inv-items tr, .inv-totals, .inv-block, .inv-sign { break-inside:avoid; }
+  @page { margin:36px 40px; }
+}
