@@ -1,0 +1,9 @@
+// Cloudflare Workers Free plan: 100,000 requests a day, then errors, never a bill.
+// Deployed by Ramsey (README.md). Nothing here holds a secret.
+{
+  "name": "holidays",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": false }
+}
