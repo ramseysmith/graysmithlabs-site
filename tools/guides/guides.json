@@ -1025,7 +1025,8 @@
         {
           "h2": "Working out the amounts",
           "paras": [
-            "A log tells you what is off; it does not tell you how much to add. The free <a href=\"../hot-tub-calculator/\">hot tub calculator</a> takes your tub size and readings and gives the amounts in order: alkalinity, pH, calcium, then sanitizer. Running a salt system? The <a href=\"../hot-tub-salt-calculator/\">hot tub salt calculator</a> gives the salt to add or the water to drain."
+            "A log tells you what is off; it does not tell you how much to add. The free <a href=\"../hot-tub-calculator/\">hot tub calculator</a> takes your tub size and readings and gives the amounts in order: alkalinity, pH, calcium, then sanitizer. Running a salt system? The <a href=\"../hot-tub-salt-calculator/\">hot tub salt calculator</a> gives the salt to add or the water to drain.",
+     "Looking after other people's tubs? The <a href=\"../hot-tub-service/\">hot tub service sheet</a> works out doses for several tubs at once and prints a customer report."
           ]
         },
         {
@@ -1156,7 +1157,8 @@
           "h2": "Have a hot tub too?",
           "paras": [
             "Hot tub targets are different from pool targets: higher sanitizer, a much smaller volume and no stabilizer for most tubs. Use the free <a href=\"hot-tub-log-sheet.html\">hot tub log sheet</a> for the spa, and the <a href=\"../hot-tub-calculator/\">hot tub calculator</a> for amounts.",
-            "TubTender for iPhone keeps the hot tub log for you: tap the colors on your test strip, and it saves the test, lists what to add for your tub size and reminds you when the next test is due. It is made for hot tubs and swim spas, not for pools."
+            "TubTender for iPhone keeps the hot tub log for you: tap the colors on your test strip, and it saves the test, lists what to add for your tub size and reminds you when the next test is due. It is made for hot tubs and swim spas, not for pools.",
+     "Servicing several hot tubs? The <a href=\"../hot-tub-service/\">hot tub service sheet</a> works out doses for all of them and prints a customer report."
           ]
         }
       ],

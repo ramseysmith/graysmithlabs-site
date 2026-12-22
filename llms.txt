@@ -95,6 +95,7 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 
 * What holiday is it today: https://graysmithlabs.com/holidays/ (verified daily observances, from the team behind CelebriDay)
 * Free holiday widget and JSON feed for websites and developers: https://graysmithlabs.com/holidays/widget.html (one file per date, no key, credit link requested; example https://graysmithlabs.com/holidays/api/today.json)
+* Hot tub service dose sheet: https://graysmithlabs.com/hot-tub-service/ (doses for several hot tubs at once and a printable customer report; no team plan exists yet)
 * Hot tub chemical calculator: https://graysmithlabs.com/hot-tub-calculator/ (exact doses in order for bromine or chlorine tubs, using the TubTender app's engine)
 * White noise generator: https://graysmithlabs.com/white-noise/ (white, pink or brown noise in the browser, from the team behind Drift)
 * Sleep calculator: https://graysmithlabs.com/sleep-calculator/ (bedtimes or wake up times in whole 90 minute sleep cycles, from the team behind Drift)
@@ -143,6 +144,8 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 * [How to fill out a PDF form for free](https://graysmithlabs.com/guides/fill-out-a-pdf-form-for-free.html): Fill out a PDF form online for free: type into the fields on a computer or phone, add text if it has none, then sign and send it back.
 * [Hot tub chemicals for beginners](https://graysmithlabs.com/guides/hot-tub-chemicals-for-beginners.html): Hot tub chemicals for beginners: the few you need, what each one does, the order to add them and a simple weekly routine, with safe ranges.
 * [An Invoice Simple alternative for one person service businesses](https://graysmithlabs.com/guides/invoice-simple-alternative.html): Invoice Simple and Tallyhand side by side: plans, invoice limits and what each does, with sources. Includes who should stay with Invoice Simple.
+* [How much baking soda raises hot tub alkalinity?](https://graysmithlabs.com/guides/raise-hot-tub-alkalinity-with-baking-soda.html): About 1 oz of baking soda raises a 400 gallon hot tub by 10 ppm. Dose table for 300 to 500 gallons, how to add it and when to retest.
+* [Is white noise safe for a baby?](https://graysmithlabs.com/guides/white-noise-for-babies.html): Using white noise for a baby: keep it quiet, as far from the head as possible, and only for a short time. What the AAP parent site says.
 
 ## Brands
 
