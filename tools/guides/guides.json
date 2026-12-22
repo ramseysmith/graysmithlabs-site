@@ -4215,6 +4215,318 @@
           "No. TubTender is on the App Store for iPhone only."
         ]
       ]
-    }
-  ]
+    },
+   {
+    "slug": "affirmation-app-without-a-long-quiz",
+    "app": "saybright",
+    "title": "Is There an Affirmation App Without a Long Quiz First?",
+    "description": "SayBright asks one question before your first affirmation, with Skip on setup and Not now on the plan screen. What is free, what is Premium, where ads are.",
+    "h1": "Is there an affirmation app without a long quiz first?",
+    "answer": "Yes. SayBright on iPhone asks one question, then shows your first affirmation for you to say out loud. Setup screens have Skip, and the plan screen at the end has Not now. The free plan gives five affirmations a day, widgets and reminders, and shows ads.",
+    "updated": "2026-12-22",
+    "sections": [
+     {
+      "h2": "What setup asks before you start",
+      "steps": [
+       "One question, so your first line fits what you picked.",
+       "A face to say it with you. Tap one of six, or skip.",
+       "Hold and say your first line out loud.",
+       "Hear it in your own voice if you like, and choose a reminder time.",
+       "A plan screen for Premium. Tap Not now to keep the free plan."
+      ]
+     },
+     {
+      "h2": "What is free and what is Premium",
+      "table": {
+       "head": [
+        "",
+        "Free",
+        "Premium"
+       ],
+       "rows": [
+        [
+         "Affirmations a day",
+         "Five, from the topics you pick",
+         "No daily limit"
+        ],
+        [
+         "Categories",
+         "Confidence in full, short previews of the rest",
+         "All twenty"
+        ],
+        [
+         "Widgets and Lock Screen sunrise",
+         "Included",
+         "Included, and widgets change all day"
+        ],
+        [
+         "Reminders and streaks",
+         "Included",
+         "Included, plus a weekly streak save"
+        ],
+        [
+         "Your own recordings",
+         "Try it once in setup",
+         "Included"
+        ],
+        [
+         "Ads",
+         "Yes",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "h2": "Where the free plan shows ads",
+      "paras": [
+       "There is a banner ad in the app. A full screen ad can appear at most once each time you open SayBright, never in the first two minutes and only after you have said an affirmation before."
+      ]
+     }
+    ],
+    "faq": [
+     [
+      "Do I have to take a quiz to use SayBright?",
+      "No. Setup asks one question about your first line, and you can skip it."
+     ],
+     [
+      "Can I use SayBright without subscribing?",
+      "Yes. Tap Not now on the plan screen. You get five affirmations a day, the Confidence category, widgets, reminders and streaks, with ads."
+     ],
+     [
+      "Does SayBright work on Android?",
+      "No. SayBright is an iPhone app."
+     ]
+    ]
+   },
+   {
+    "slug": "sign-pdf-without-paying-at-the-end",
+    "app": "penvelo",
+    "title": "Can I Save a Signed PDF Without Paying at the End?",
+    "description": "With Penvelo your first 2 signed documents are free, with no account. If none are left it says so before you start, not after you have signed.",
+    "h1": "Can I save a signed PDF without paying at the end?",
+    "answer": "Yes, for your first 2 documents in Penvelo on iPhone or iPad: scan or import, sign and share the PDF with no account and no payment. When free signings run out, Penvelo tells you when you start a new one, before you do the work.",
+    "updated": "2026-12-22",
+    "sections": [
+     {
+      "h2": "What is free and what is Premium",
+      "table": {
+       "head": [
+        "",
+        "Free",
+        "Premium"
+       ],
+       "rows": [
+        [
+         "Signed documents",
+         "2, then one rewarded ad unlocks one more",
+         "No limit"
+        ],
+        [
+         "Account",
+         "None needed",
+         "None needed"
+        ],
+        [
+         "Scan, import, sign, date and share",
+         "Included",
+         "Included"
+        ],
+        [
+         "Ads",
+         "Yes",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "h2": "Sign and send one",
+      "steps": [
+       "Open Penvelo and import the PDF, or scan the paper with the camera.",
+       "Draw or type your signature.",
+       "Drag it onto the line, size it and add the date if you want it.",
+       "Tap Share signed PDF and send it by Mail, Messages or AirDrop."
+      ]
+     },
+     {
+      "h2": "Where the free version shows ads",
+      "paras": [
+       "There is a banner ad on the home screen. A full screen ad can appear when you tap Done after sharing, from your second signed document, at most once each time you open the app. It never comes between signing and sharing. The rewarded ad plays only if you choose it."
+      ]
+     }
+    ],
+    "faq": [
+     [
+      "Is Penvelo completely free?",
+      "Your first 2 signed documents are free. After that you can watch a short ad for one more, or buy Premium or Lifetime."
+     ],
+     [
+      "Will Penvelo ask me to pay after I have already signed?",
+      "The free limit is checked when you start a new signing from the home screen, so you see the choice before you do the work."
+     ],
+     [
+      "Do I need an account or an email address?",
+      "No. Documents stay on your iPhone or iPad."
+     ]
+    ]
+   },
+   {
+    "slug": "invoice-app-unlimited-no-weekly-plan",
+    "app": "tallyhand",
+    "title": "Invoice App With Unlimited Invoices and No Weekly Plan?",
+    "description": "Tallyhand Premium has no cap on invoices and no weekly plan: $5.99 a month or $29.99 a year in the US. The first 3 documents are free.",
+    "h1": "Is there an invoice app with unlimited invoices and no weekly plan?",
+    "answer": "Yes. Tallyhand on iPhone and iPad has no weekly plan, and Premium has no cap on invoices, estimates or work orders: $5.99 a month or $29.99 a year in the US. The first 3 documents are free with no account.",
+    "updated": "2026-12-22",
+    "sections": [
+     {
+      "h2": "What is free and what is Premium",
+      "table": {
+       "head": [
+        "",
+        "Free",
+        "Premium"
+       ],
+       "rows": [
+        [
+         "Invoices, estimates and work orders",
+         "3, then one rewarded ad adds one more",
+         "No limit"
+        ],
+        [
+         "Your logo on PDFs",
+         "No",
+         "Included"
+        ],
+        [
+         "Money insights and CSV export",
+         "No",
+         "Included"
+        ],
+        [
+         "Account",
+         "None needed",
+         "None needed"
+        ],
+        [
+         "Ads",
+         "Only if you choose to watch one for another document",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "h2": "Price and renewal",
+      "paras": [
+       "US prices are $5.99 a month or $29.99 a year, with a free week to try it for eligible new subscribers. If the price ever changes, existing subscribers keep the price they signed up at for as long as they stay subscribed. You cancel in your Apple account subscriptions."
+      ]
+     },
+     {
+      "h2": "Make your first invoice",
+      "steps": [
+       "Type or dictate the job in one sentence.",
+       "Check the line items and total, and add the client.",
+       "Share the PDF by text, email or AirDrop.",
+       "Mark it paid when the money arrives and send a receipt."
+      ],
+      "after": "Only need one invoice from a computer? The free <a href=\"../invoice-generator/\">invoice generator</a> makes a PDF in your browser."
+     }
+    ],
+    "faq": [
+     [
+      "Does Tallyhand limit how many invoices Premium can make?",
+      "No. Premium has no cap on invoices, estimates or work orders."
+     ],
+     [
+      "Is there a weekly subscription?",
+      "No. There is no weekly plan."
+     ],
+     [
+      "What happens after the 3 free documents?",
+      "You can watch a rewarded ad for one more, or start Premium. Documents you already made stay on your phone."
+     ]
+    ]
+   },
+   {
+    "slug": "national-day-app-without-a-paywall",
+    "app": "celebriday",
+    "title": "Which National Day App Shows Today Without Paying?",
+    "description": "CelebriDay shows today and tomorrow's holidays free, with art, a fun fact and no review or account needed. What is Premium and where ads appear.",
+    "h1": "Which national day app shows today without paying?",
+    "answer": "CelebriDay shows today and tomorrow free on iPhone and iPad, with each holiday's own illustration and fun fact and a picture to share. You need no account and never have to leave a review to read. Other days are Premium, and the free version shows ads.",
+    "updated": "2026-12-22",
+    "sections": [
+     {
+      "h2": "What is free and what is Premium",
+      "table": {
+       "head": [
+        "",
+        "Free",
+        "Premium"
+       ],
+       "rows": [
+        [
+         "Holidays you can open",
+         "Today and tomorrow",
+         "Every day of the year"
+        ],
+        [
+         "Art, fun fact and share pictures",
+         "Included",
+         "Included"
+        ],
+        [
+         "Morning note with the day's picture",
+         "Included",
+         "Included"
+        ],
+        [
+         "People and birthdays",
+         "One person",
+         "Unlimited, with a note the day before"
+        ],
+        [
+         "Saved holidays",
+         "Up to three",
+         "Unlimited"
+        ],
+        [
+         "Ads",
+         "Yes",
+         "None"
+        ]
+       ]
+      }
+     },
+     {
+      "h2": "Where the free version shows ads",
+      "paras": [
+       "There is a banner ad in the app. A full screen ad can appear from your second day of use, after you close a share sheet or a calendar day, at most once each time you open CelebriDay and never in the first two minutes."
+      ]
+     },
+     {
+      "h2": "Just want to look something up?",
+      "paras": [
+       "The <a href=\"../holidays/\">national holiday calendar</a> on the web lists national days by date for free."
+      ]
+     }
+    ],
+    "faq": [
+     [
+      "Do I have to leave a review to read about a holiday?",
+      "No. Today's and tomorrow's holidays open with no review and no account."
+     ],
+     [
+      "Which days are free in CelebriDay?",
+      "Today and tomorrow. Premium opens every other day of the calendar."
+     ],
+     [
+      "Is there a free web version?",
+      "Yes. graysmithlabs.com/holidays/ lists national days by date."
+     ]
+    ]
+   }
+]
 }

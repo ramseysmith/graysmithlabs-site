@@ -81,7 +81,7 @@ TubTender is a hot tub water care and chemical calculator app for iPhone, for br
 
 Tallyhand is an iPhone and iPad invoice, estimate and receipt maker for one person service businesses such as lawn care, house cleaning and handyman work: you type or dictate the job in one sentence, it builds the line items and total, shares a professional PDF, and reminds you on the due date and when a client is late. It also makes work orders with a scheduled day, a checklist and photos, which the customer signs on the iPhone and which turn into an invoice in one tap. The first 3 documents are free with no account, and it is on the App Store.
 
-* Pricing: First 3 invoices, estimates or work orders free with every feature. Premium is $5.99 a month or $29.99 a year in the US, with a free week to try it, and adds unlimited documents, your logo on every PDF, Money insights and income reports with a CSV export. If the price ever changes, existing subscribers keep the price they signed up at for as long as they stay subscribed.
+* Pricing: First 3 invoices, estimates or work orders free with no account. Premium is $5.99 a month or $29.99 a year in the US, with a free week to try it, and adds unlimited documents, your logo on every PDF, Money insights and income reports with a CSV export. If the price ever changes, existing subscribers keep the price they signed up at for as long as they stay subscribed.
 * Platforms: iPhone and iPad
 * Best for: lawn care and landscaping invoices; house cleaning invoices; handyman and contractor estimates; turning a paid invoice into a receipt; work orders the customer signs on the phone; knowing which clients still owe you
 * Page: https://graysmithlabs.com/apps/tallyhand.html
@@ -149,6 +149,10 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 * [Is there a reaction game without an ad after every round?](https://graysmithlabs.com/guides/reaction-game-without-ads-between-rounds.html): BlitzTap's Reaction Test has no ad between its five tries. In its games a full screen ad waits at least three rounds. Free on iPhone, iPad and Android.
 * [Which white noise app can I use before paying?](https://graysmithlabs.com/guides/white-noise-app-free-before-paying.html): Drift plays white noise, brown noise, rain, fan and more all night with no account and no payment. What is free, what is Premium and where ads appear.
 * [Is there a hot tub chemical calculator app that takes my gallons?](https://graysmithlabs.com/guides/hot-tub-chemical-calculator-app-gallons.html): TubTender asks for your gallons once, saves them and sizes every dose to your tub. Free test and dose plan on iPhone, no account. What is paid.
+* [Is there an affirmation app without a long quiz first?](https://graysmithlabs.com/guides/affirmation-app-without-a-long-quiz.html): SayBright asks one question before your first affirmation, with Skip on setup and Not now on the plan screen. What is free, what is Premium, where ads are.
+* [Can I save a signed PDF without paying at the end?](https://graysmithlabs.com/guides/sign-pdf-without-paying-at-the-end.html): With Penvelo your first 2 signed documents are free, with no account. If none are left it says so before you start, not after you have signed.
+* [Is there an invoice app with unlimited invoices and no weekly plan?](https://graysmithlabs.com/guides/invoice-app-unlimited-no-weekly-plan.html): Tallyhand Premium has no cap on invoices and no weekly plan: $5.99 a month or $29.99 a year in the US. The first 3 documents are free.
+* [Which national day app shows today without paying?](https://graysmithlabs.com/guides/national-day-app-without-a-paywall.html): CelebriDay shows today and tomorrow's holidays free, with art, a fun fact and no review or account needed. What is Premium and where ads appear.
 
 ## Comparisons
 
