@@ -139,7 +139,13 @@
     html += '</div>';
 
     if (plan.allGood) {
-      html += '<p class="htc-good">Nothing to add. Your readings are in range.</p>';
+      // The engine has no steps both when readings are fine and when it could not use them
+      // (alkalinity is dosed together with pH), so only call water in range when it was judged.
+      const given = ['sanitizerPpm', 'ph', 'taPpm', 'chPpm', 'cyaPpm'].filter((k) => reading[k] !== undefined);
+      if (!given.length) html += '<p>Pick at least one reading from your strip to get a plan.</p>';
+      else if (reading.taPpm !== undefined && reading.ph === undefined) html += '<p>Add your pH reading too. Alkalinity and pH move together, so the alkalinity dose needs both.</p>';
+      else if (reading.sanitizerPpm === undefined || reading.ph === undefined || reading.taPpm === undefined) html += '<p class="htc-good">Nothing to add for the readings you entered.</p>';
+      else html += '<p class="htc-good">Nothing to add. Your readings are in range.</p>';
     } else {
       html += `<h2>Your plan for ${tub.gallons} gallons</h2><ol class="htc-steps">`;
       plan.steps.forEach((st) => {
