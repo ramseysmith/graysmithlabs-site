@@ -30,9 +30,28 @@
 <script src="../main.js?v=43cadaf9" defer></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8327362355420246" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://graysmithlabs.com/holidays/","url":"https://graysmithlabs.com/holidays/","name":"What Day Is It Today? Today's National Day, Date and Week","description":"Today's national day: Winter Solstice and National Flashlight Day. It is Monday, December 21, 2026, day 355 of the year and week 52.","isPartOf":{"@type":"WebSite","name":"Graysmith Labs","url":"https://graysmithlabs.com/"},"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Graysmith Labs","item":"https://graysmithlabs.com/"},{"@type":"ListItem","position":2,"name":"Holidays","item":"https://graysmithlabs.com/holidays/"}]}]}</script>
+<style>.hd-amz{margin:20px 0 34px;font-size:15px}.hd-amz a{text-decoration:underline;text-underline-offset:3px;margin-right:6px}.hd-amz small{color:var(--muted);font-size:13px;display:inline-block}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What day is it today?","acceptedAnswer":{"@type":"Answer","text":"Today is Monday, December 21, 2026 in the United States. It is day 355 of 365 in 2026, in week 52 of the year, with 10 days left. This page is rebuilt every night and corrects itself to the date on your device."}},{"@type":"Question","name":"What week of the year is it?","acceptedAnswer":{"@type":"Answer","text":"It is week 52, counted the ISO way: weeks start on Monday, and week 1 is the week that holds the year's first Thursday. Some calendars that start weeks on Sunday can show a number one higher or lower."}},{"@type":"Question","name":"What national day is it today?","acceptedAnswer":{"@type":"Answer","text":"Today, Monday, December 21, 2026, is Winter Solstice and National Flashlight Day. Tomorrow is National Date Nut Bread Day; the CelebriDay app names each day's holiday every morning."}},{"@type":"Question","name":"Are national days official?","acceptedAnswer":{"@type":"Answer","text":"Most are not. In the United States only Congress and the president create federal holidays, and there are eleven of them. The rest are proclaimed by presidents, governors or mayors, adopted by the United Nations, or started by a club, a company or one stubborn person who kept at it."}},{"@type":"Question","name":"What is the difference between a holiday and an observance?","acceptedAnswer":{"@type":"Answer","text":"A holiday usually means time off: federal offices and many businesses close. An observance is a date people mark without closing anything, such as World Oceans Day or National Pickle Day."}},{"@type":"Question","name":"Who decides when a national day falls?","acceptedAnswer":{"@type":"Answer","text":"Whoever starts it. Some pick a birthday, as World Diabetes Day did with Frederick Banting's. Some pick a joke: Mad Hatter Day is October 6 because the Hatter's price tag reads 10/6. Others float, such as Thanksgiving on the fourth Thursday in November."}},{"@type":"Question","name":"How do you check these dates?","acceptedAnswer":{"@type":"Answer","text":"We publish a day only after finding its date at a source we can name, and each page links to it. Days that failed the check are left off, even when other lists carry them. If you spot a mistake, write to us and we will fix it."}}]}</script>
 <script>
+/* A tap on the Amazon link: the holiday's name and the page under a new random number. No cookie, nothing about the person. */
 (function () {
+  if (!/(^|\.)graysmithlabs\.com$/.test(location.hostname)) return;
+  function tap(e) {
+    var a = e.target.closest && e.target.closest("a[data-amz]");
+    if (!a || (e.type === "auxclick" && e.button !== 1)) return;
+    try {
+      fetch("https://us.i.posthog.com/i/v0/e/", { method: "POST", keepalive: true, body: JSON.stringify({
+        api_key: "phc_vMLLD6ip4tqbFEKexKPgbqgaG45ScfsZcBfvfULsNC8L", event: "web_affiliate_tap",
+        distinct_id: "web-tap-" + Math.random().toString(36).slice(2, 12),
+        properties: { holiday: a.getAttribute("data-amz"), page: location.pathname, $process_person_profile: false }
+      }) }).catch(function () {});
+    } catch (err) {}
+  }
+  document.addEventListener("click", tap, true);
+  document.addEventListener("auxclick", tap, true);
+})();
+(function () {
+  var AMZ = {"2026-12-19":{"h":"National Hard Candy Day","t":"Hard Candy finds on Amazon","u":"https://www.amazon.com/s?k=hard%20candy&tag=graysmithlabs-20"},"2026-12-22":{"h":"National Date Nut Bread Day","t":"Date Nut Bread finds on Amazon","u":"https://www.amazon.com/s?k=date%20nut%20bread&tag=graysmithlabs-20"},"2026-12-23":{"h":"National Pfeffernusse Day","t":"Pfeffernusse finds on Amazon","u":"https://www.amazon.com/s?k=pfeffernusse&tag=graysmithlabs-20"}}, SAID = "As an Amazon Associate we earn from qualifying purchases.";
   var M = ["January","February","March","April","May","June","July","August","September","October","November","December"], W = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   var now = new Date(), y = now.getFullYear(), m = now.getMonth() + 1, d = now.getDate();
   var built = "2026-12-21";
@@ -48,8 +67,19 @@
     set("td-date", M[m - 1] + " " + d + ", " + y);
     set("td-doy", doy); set("td-len", len); set("td-week", week); set("td-left", len - doy); set("td-year", y);
   }
+  function amazon() {
+    var el = document.getElementById("td-amz"), l = AMZ[local];
+    if (!el) return;
+    el.textContent = "";
+    el.hidden = !l;
+    if (!l) return;
+    var a = document.createElement("a"); a.href = l.u; a.rel = "sponsored nofollow noopener"; a.setAttribute("data-amz", l.h); a.textContent = l.t;
+    var s = document.createElement("small"); s.textContent = SAID;
+    el.appendChild(a); el.appendChild(document.createTextNode(" ")); el.appendChild(s);
+  }
   function go() {
     facts();
+    amazon();
     document.querySelectorAll("[data-at]").forEach(function (el) {
       var n = Math.round((Date.parse(el.dataset.at) - Date.UTC(y, m - 1, d)) / 864e5);
       if (n >= 0) el.textContent = n === 0 ? "Today" : n === 1 ? "Tomorrow" : "In " + n + " days";
@@ -173,6 +203,7 @@
         </article>
     </div>
     <p class="hd-more"><a class="link" id="today-link" href="december-21.html">The page for today &rarr;</a></p>
+    <p class="hd-amz" id="td-amz" hidden></p>
     <h2 class="hd-h2">Coming up this week</h2>
     <ul class="hd-tiles">
       <li id="d12-22"><a class="hd-tile" href="december-22.html"><span class="hd-stage cat-food"><img src="../assets/holidays/datenutbread.svg" alt="Drawing for National Date Nut Bread Day" width="400" height="200" loading="lazy" decoding="async"></span><b>Tuesday, December 22</b><span>National Date Nut Bread Day, Forefathers' Day</span></a></li>
