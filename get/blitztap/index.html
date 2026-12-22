@@ -15,7 +15,7 @@
 </head>
 <body>
 <main class="wrap get-page">
-  <img class="get-icon" src="../../assets/apps/blitztap/icon.png?v=1.8.1.1216" alt="BlitzTap app icon" width="96" height="96">
+  <img class="get-icon" src="../../assets/apps/blitztap/icon.png" alt="BlitzTap app icon" width="96" height="96">
   <h1>BlitzTap</h1>
   <p class="get-sub">Opening your phone's app store&hellip;</p>
         <div class="store-get">
@@ -32,6 +32,12 @@
 <script>
 (function () {
   var ua = navigator.userAgent, to = null;
+  // A share link's ?ct=<tag> names the campaign in both stores; anything else stays "qr".
+  var ct = new URLSearchParams(location.search).get("ct");
+  if (ct && /^[a-z0-9_-]{1,40}$/.test(ct)) {
+    document.querySelectorAll(".sb-apple").forEach(function (a) { a.href = a.href.replace(/([?&]ct=)qr(?=&|$)/, "$1" + ct); });
+    document.querySelectorAll(".sb-google").forEach(function (a) { a.href = a.href.replace(/(utm_campaign%3D)qr(?=%26|&|$)/, "$1" + ct); });
+  }
   if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) to = document.querySelector(".sb-apple");
   else if (/Android/.test(ua)) to = document.querySelector(".sb-google");
   if (to) location.replace(to.href);

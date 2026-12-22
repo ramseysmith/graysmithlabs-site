@@ -2,7 +2,8 @@
 // QR codes for the store badge cards (tools/links/badges.mjs). Desktop search visitors cannot
 // install from a badge, so the card shows one QR per app. It opens graysmithlabs.com/get/<app>/,
 // which sends an iPhone or iPad to the App Store and an Android phone to Google Play (campaign qr
-// on both, set by tag.mjs), and shows both badges to anything else.
+// on both, set by tag.mjs), and shows both badges to anything else. get/<app>/?ct=<tag> passes
+// that tag to both stores instead (the apps' share links, e.g. BlitzTap utils/friendLink.ts).
 //
 //   node tools/qr/build.mjs      writes assets/qr/<app>-get.svg and get/<app>/index.html
 //
@@ -65,6 +66,12 @@ function page(app) {
 <script>
 (function () {
   var ua = navigator.userAgent, to = null;
+  // A share link's ?ct=<tag> names the campaign in both stores; anything else stays "qr".
+  var ct = new URLSearchParams(location.search).get("ct");
+  if (ct && /^[a-z0-9_-]{1,40}$/.test(ct)) {
+    document.querySelectorAll(".sb-apple").forEach(function (a) { a.href = a.href.replace(/([?&]ct=)qr(?=&|$)/, "$1" + ct); });
+    document.querySelectorAll(".sb-google").forEach(function (a) { a.href = a.href.replace(/(utm_campaign%3D)qr(?=%26|&|$)/, "$1" + ct); });
+  }
   if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) to = document.querySelector(".sb-apple");
   else if (/Android/.test(ua)) to = document.querySelector(".sb-google");
   if (to) location.replace(to.href);
