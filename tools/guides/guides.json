@@ -3077,7 +3077,7 @@
         {
           "h2": "Never miss one",
           "paras": [
-            "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/january.html\">January</a>. Last month's guide is <a href=\"weird-holidays-december.html\">weird holidays in December</a>.",
+            "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/january.html\">January</a>. Last month's guide is <a href=\"weird-holidays-december.html\">weird holidays in December</a>. Next month's guide is <a href=\"weird-holidays-february.html\">weird holidays in February</a>.",
             "On iPhone, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free.",
             "Celebrating Festival of Sleep Day on January 3? Our guide to <a href=\"sleep-sounds-offline-on-a-plane.html\">sleep sounds that work offline on a plane</a> covers sounds that play with no signal, and the <a href=\"../invoice-generator/\">free invoice generator</a> is there for the work week after."
           ]
@@ -3095,6 +3095,161 @@
         [
           "When is Martin Luther King Jr. Day in 2027?",
           "Martin Luther King Jr. Day 2027 is Monday, January 18, the third Monday of January."
+        ],
+        [
+          "Is there an app that tells you what holiday it is every day?",
+          "Yes. CelebriDay for iPhone and iPad names today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
+        ]
+      ]
+    },
+    {
+      "slug": "weird-holidays-february",
+      "art": "february",
+      "app": "celebriday",
+      "title": "Weird Holidays in February 2027, With Dates",
+      "description": "Weird and fun holidays in February 2027, from Lame Duck Day to Do a Grouch a Favor Day, every date checked, with ideas for work and Valentine's week.",
+      "h1": "Weird holidays in February 2027",
+      "answer": "The weirdest holidays in February 2027 include Lame Duck Day (Saturday, February 6), Wave All Your Fingers at Your Neighbors Day (February 7), Toothache Day (February 9), Do Not Cry Over Spilled Milk Day (February 11), Singles Awareness Day (February 15), Do a Grouch a Favor Day (February 16) and National Tooth Fairy Day (February 28). Every date on this page was checked against a public source; the full day by day list is on the <a href=\"../holidays/february.html\">February holidays page</a>.",
+      "updated": "2026-12-23",
+      "sections": [
+        {
+          "h2": "The weirdest days, in order",
+          "table": {
+            "head": [
+              "Day",
+              "Date",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "Serpent Day",
+                "Monday, February 1",
+                "Learn one snake that lives near you, from a distance."
+              ],
+              [
+                "Groundhog Day",
+                "Tuesday, February 2",
+                "A groundhog in Pennsylvania gives the weather forecast. Then do it all again."
+              ],
+              [
+                "Lame Duck Day",
+                "Saturday, February 6",
+                "Named for the 20th Amendment, which shortened the wait between an election and the new term."
+              ],
+              [
+                "Wave All Your Fingers at Your Neighbors Day",
+                "Sunday, February 7",
+                "All of them. That is the point."
+              ],
+              [
+                "Toothache Day",
+                "Tuesday, February 9",
+                "It shares the date with National Pizza Day. Book the checkup, then order."
+              ],
+              [
+                "Umbrella Day",
+                "Wednesday, February 10",
+                "Return the one you borrowed."
+              ],
+              [
+                "Do Not Cry Over Spilled Milk Day",
+                "Thursday, February 11",
+                "Let one small thing go."
+              ],
+              [
+                "National Plum Pudding Day",
+                "Friday, February 12",
+                "A Christmas dessert, seven weeks late."
+              ],
+              [
+                "Singles Awareness Day",
+                "Monday, February 15",
+                "The day after Valentine's Day, when the chocolate goes on sale."
+              ],
+              [
+                "Do a Grouch a Favor Day",
+                "Tuesday, February 16",
+                "Pick the grumpiest person you know and bring them a coffee."
+              ],
+              [
+                "Battery Day",
+                "Thursday, February 18",
+                "Change the ones in the smoke alarm."
+              ],
+              [
+                "Tell a Fairy Tale Day",
+                "Friday, February 26",
+                "Once upon a time, somebody read one out loud."
+              ],
+              [
+                "National Polar Bear Day",
+                "Saturday, February 27",
+                "Turn the heat down a notch and wear the thick sweater."
+              ],
+              [
+                "National Tooth Fairy Day",
+                "Sunday, February 28",
+                "Check the going rate with a six year old."
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "The days around Valentine's Day",
+          "intro": "Valentine's Day 2027 is a Sunday, and it has company on both sides.",
+          "list": [
+            "<b>Galentine's Day</b>, Saturday, February 13. A day for friends, borrowed from the TV show Parks and Recreation.",
+            "<b>Valentine's Day</b>, Sunday, February 14. The first one to share its date with the Super Bowl. The <a href=\"../days-until-valentines-day/\">Valentine's Day countdown</a> has the days left.",
+            "<b>Singles Awareness Day</b>, Monday, February 15. Buy yourself the flowers.",
+            "<b>National Random Acts of Kindness Day</b>, Wednesday, February 17. Leave a kind note where someone will find it."
+          ]
+        },
+        {
+          "h2": "Fun February national days to celebrate at work",
+          "intro": "Most of these cost a few dollars or nothing.",
+          "list": [
+            "<b>National Carrot Cake Day</b>, Wednesday, February 3. One cake, one knife, ten minutes.",
+            "<b>World Nutella Day</b>, Friday, February 5. A jar, a loaf of bread and a toaster; check for nut allergies first.",
+            "<b>National Pizza Day</b>, Tuesday, February 9. The easiest team lunch of the year.",
+            "<b>National Inventors' Day</b>, Thursday, February 11. Everyone pitches one bad invention.",
+            "<b>National Tortilla Chip Day</b>, Wednesday, February 24. A salsa contest with a paper ballot."
+          ]
+        },
+        {
+          "h2": "The big February dates",
+          "list": [
+            "Groundhog Day, Tuesday, February 2.",
+            "Lunar New Year, Saturday, February 6.",
+            "Mardi Gras, Tuesday, February 9, and Ash Wednesday, February 10.",
+            "Super Bowl Sunday and Valentine's Day, both Sunday, February 14.",
+            "Presidents' Day, Monday, February 15 (the third Monday of February).",
+            "No Leap Day: 2027 has 28 days in February, and the next February 29 is in 2028."
+          ]
+        },
+        {
+          "h2": "Never miss one",
+          "paras": [
+            "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/february.html\">February</a>. Last month's guide is <a href=\"weird-holidays-january.html\">weird holidays in January</a>.",
+            "On iPhone, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "What weird holidays are in February?",
+          "Weird February holidays include Lame Duck Day (February 6), Wave All Your Fingers at Your Neighbors Day (February 7), Toothache Day (February 9), Do Not Cry Over Spilled Milk Day (February 11), Singles Awareness Day (February 15), Do a Grouch a Favor Day (February 16) and National Tooth Fairy Day (February 28)."
+        ],
+        [
+          "What national days in February can we celebrate at work?",
+          "Easy ones are National Carrot Cake Day (Wednesday, February 3), World Nutella Day (Friday, February 5), National Pizza Day (Tuesday, February 9) and National Tortilla Chip Day (Wednesday, February 24)."
+        ],
+        [
+          "What day of the week is Valentine's Day in 2027?",
+          "Valentine's Day 2027 is Sunday, February 14. Presidents' Day is the next day, Monday, February 15."
+        ],
+        [
+          "Is 2027 a leap year?",
+          "No. February 2027 has 28 days. The next Leap Day is February 29, 2028."
         ],
         [
           "Is there an app that tells you what holiday it is every day?",
