@@ -124,7 +124,8 @@ function guidePage(g) {
   // A guide for an app still in App Review sets cta, so it never offers a download that does not exist yet
   const banner = g.cta ? '' : `<meta name="apple-itunes-app" content="app-id=${app.appStoreId}">\n`;
   const extra = `${banner}<script type="application/ld+json">\n${JSON.stringify(ld, null, 2)}\n</script>\n`;
-  const others = data.guides.filter((o) => o.slug !== g.slug && o.app === g.app);
+  // holdLinksFrom: guides with an open experiment row stay as they are until it is read (HQ experiments.md)
+  const others = data.guides.filter((o) => o.slug !== g.slug && o.app === g.app && !o.holdLinksFrom?.includes(g.slug));
   return (
     head({ title: g.title, description: g.description, url, image, extra }) +
     `  <article class="wrap guide">

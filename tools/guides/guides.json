@@ -4158,6 +4158,120 @@
       ]
     },
     {
+      "slug": "tinnitus-sounds-for-sleep",
+      "app": "drift",
+      "art": "sleep",
+      "holdLinksFrom": [
+        "brown-noise-for-sleep",
+        "rain-sounds-for-sleep",
+        "sleep-sounds-offline-on-a-plane"
+      ],
+      "title": "Tinnitus Sounds for Sleep: What to Play at Night",
+      "description": "Steady sounds that can mask ringing in the ears at night, how loud to play them, how to keep them on until morning, and when to see a doctor.",
+      "h1": "Tinnitus sounds for sleep: what to play when your ears ring at night",
+      "answer": "Steady sound with plenty of high tones, such as white noise, pink noise or running water, is the usual first thing to try when ringing keeps you awake, because it can mask the ringing so it stands out less in a quiet room. Play it from a speaker near the bed, at a low volume, and leave it on all night. It covers the sound for a while and does not change the cause, so see a doctor or audiologist about ringing that is new, sudden or getting worse.",
+      "updated": "2026-12-22",
+      "sections": [
+        {
+          "h2": "See someone first if the ringing is new or sudden",
+          "intro": "A sound app is not medical care. Based on the advice of the <a href=\"https://www.nhs.uk/conditions/tinnitus/\" rel=\"noopener\">NHS</a>:",
+          "list": [
+            "Get emergency care for ringing after a head injury, or ringing with sudden hearing loss, a weak face or a spinning feeling.",
+            "Ask for an urgent appointment if the sound beats in time with your pulse.",
+            "See your doctor if you have it often or all the time, if it is getting worse, or if it is hurting your sleep, focus or mood. They can check for simple causes such as earwax and send you to an audiologist."
+          ]
+        },
+        {
+          "h2": "Why ringing seems louder at night",
+          "paras": [
+            "During the day, voices, traffic and appliances fill the background. In a silent bedroom there is nothing left to compete, so the same ringing stands out more.",
+            "Adding a quiet, steady sound gives your ears something else to hear. The <a href=\"https://www.nidcd.nih.gov/health/tinnitus\" rel=\"noopener\">US National Institute on Deafness and Other Communication Disorders</a> says bedside or smartphone sound generators are typically used as an aid for relaxation or sleep, and that some sound works by masking the ringing. The NHS also suggests avoiding total silence."
+          ]
+        },
+        {
+          "h2": "Which sounds to try, and in what order",
+          "intro": "Many people hear a high ringing, and a sound covers best when it has energy in the same range. That is why a bright hiss often covers ringing that a deep rumble leaves alone. If yours is a low hum or roar, start at the other end of the table.",
+          "table": {
+            "head": [
+              "",
+              "Sounds like",
+              "Try it when"
+            ],
+            "rows": [
+              [
+                "White noise",
+                "A bright, even hiss",
+                "The ringing is high and you want the most cover"
+              ],
+              [
+                "Pink noise",
+                "A softer, fuller static",
+                "White noise covers it but feels too sharp"
+              ],
+              [
+                "Stream",
+                "Running water with a steady, bright splash",
+                "You dislike static and want something natural"
+              ],
+              [
+                "Rain",
+                "Light, high patter that rises and falls a little",
+                "The ringing is faint and you want a softer sound"
+              ],
+              [
+                "Brown noise",
+                "A deep rumble with few high tones",
+                "Your sound is a low hum or roar"
+              ]
+            ]
+          },
+          "after": "Hear white, pink, brown and green noise one after another in the free <a href=\"../white-noise/\">white noise generator</a>. Give each one a minute and notice when the ringing stands out least. Sounds that swell and fade, such as ocean waves, let the ringing back in between the waves."
+        },
+        {
+          "h2": "How to set it up for the night",
+          "steps": [
+            "Use a speaker on the nightstand, or the phone itself a little away from your head, so nothing sits in your ears for hours.",
+            "Start silent and turn the sound up slowly. Stop when the ringing blends in. You do not have to bury it.",
+            "If you would need to raise your voice over it, turn it down. Loud sound can harm your hearing and make ringing worse.",
+            "Leave the timer off if you wake in the night and notice the ringing. Use a timer with a fade out if you only need help falling asleep.",
+            "Keep the same sound for a few nights before you judge it. If any sound makes the ringing seem worse, stop and try another, or go without."
+          ]
+        },
+        {
+          "h2": "Drift: white noise that stays on until morning",
+          "intro": "Drift is a white noise and sleep sounds app for iPhone, iPad and Android from Graysmith Labs. White Noise, Stream, Rain and Brown Noise are free with no time limit. They loop without a gap, keep playing with the screen locked and work offline.",
+          "steps": [
+            "Open Drift and tap White Noise, then set the volume as above.",
+            "If it feels sharp, tap Stream or Rain. Switching keeps the sound playing.",
+            "Leave the timer off to play all night, then lock your phone."
+          ],
+          "note": "Pink Noise is a Premium sound with a 30 second preview each day. Premium is $1.99 a month. Drift plays sounds for sleep. It does not test hearing or match the pitch of your ringing."
+        }
+      ],
+      "faq": [
+        [
+          "What is the best sound for tinnitus at night?",
+          "There is no single best sound. White noise is a sensible first try for a high ringing because it is steady and has plenty of high tones. If it feels sharp, try pink noise or running water, and keep the one that makes the ringing stand out least at a low volume."
+        ],
+        [
+          "Does white noise help with tinnitus?",
+          "It can mask the ringing while it plays, which some people find makes it easier to fall asleep. It does not change what causes the ringing, and it does not suit everyone. Ask a doctor or audiologist about ringing that lasts or bothers you."
+        ],
+        [
+          "Should the sound be louder than the ringing?",
+          "It does not need to be. Turn it up only until the ringing blends into the background, and keep it below the level where you would raise your voice to talk over it."
+        ],
+        [
+          "Can I leave a masking sound on all night?",
+          "Many people do, at a low volume from a speaker near the bed. A timer with a fade out works too if you only need help falling asleep. Ask your audiologist about volume if you have hearing loss or wear hearing aids."
+        ],
+        [
+          "Is there a free app with sounds to cover ringing?",
+          "Drift plays White Noise, Stream, Rain and Brown Noise free with no time limit on iPhone, iPad and Android, with the screen locked and without a connection. iPhone also has free Background Sounds in Settings, Accessibility, Audio and Visual."
+        ]
+      ]
+    },
+    {
       "slug": "hot-tub-chemical-calculator-app-gallons",
       "app": "tubtender",
       "title": "Is There a Hot Tub App That Doses for My Gallons?",
