@@ -58,9 +58,9 @@ SayBright is a daily affirmations app for iPhone that helps you start and keep a
 
 ### BlitzTap
 
-BlitzTap is a free reaction time game for iPhone, iPad and Android for anyone who wants to test and train their reflexes and hand eye coordination in rounds of a minute or two. A Reaction Test gives your average reaction time in seconds next to the typical range, and Home shows your reaction time from every game you play with your best today and a 7 day trend. The games: a target shape appears and you tap its match in a grid before the timer runs out, in Classic, Time Attack (60 seconds), Zen or a Daily Challenge. It is free with ads, with no energy timers, no wait timers and nothing pay to win; a one time purchase removes ads.
+BlitzTap is a free reaction time game for iPhone, iPad and Android for anyone who wants to test and train their reflexes and hand eye coordination in rounds of a minute or two. A Reaction Test gives your average reaction time in seconds next to the typical range, and Home shows your reaction time from every game you play with your best today and a 7 day trend. The games: a target shape appears and you tap its match in a grid before the timer runs out, in Classic, Time Attack (60 seconds), Zen or a Daily Challenge, plus Rush on iPhone and iPad, where every correct tap buys more time. It is free with ads, with no energy timers, no wait timers and nothing pay to win; a one time purchase removes ads.
 
-* Pricing: Free with ads. A one time purchase removes ads. No subscription.
+* Pricing: Free with ads. A one time purchase removes ads. Optional coin packs (600, 2,200 or 6,000 coins) on iPhone and iPad buy shop looks sooner. No subscription.
 * Platforms: iPhone, iPad and Android
 * Best for: testing and training reaction time; hand eye coordination practice; quick games to play in one minute; a free reflex game with no energy timers or pay to win; focus and visual search practice; a daily challenge to compare with friends
 * Page: https://graysmithlabs.com/apps/blitztap.html
