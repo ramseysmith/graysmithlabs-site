@@ -304,7 +304,7 @@ ${MONTHS.map((n, i) => `          <li><a href="${monthSlug(i + 1)}.html">${n}</a
           <li><a href="../estimate-generator/">Estimate generator</a></li>
           <li><a href="../work-order-generator/">Work order generator</a></li>
           <li><a href="../receipt-generator/">Receipt generator</a></li>
-          <li><a href="../signature-maker/">Signature maker</a></li>
+          <li><a href="../sign-pdf/">Sign a PDF</a></li><li><a href="../signature-maker/">Signature maker</a></li>
           <li><a href="../white-noise/">White noise generator</a></li>
           <li><a href="../sleep-calculator/">Sleep calculator</a></li>
           <li><a href="../hot-tub-calculator/">Hot tub calculator</a></li>

@@ -99,6 +99,7 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 * Hot tub chemical calculator: https://graysmithlabs.com/hot-tub-calculator/ (exact doses in order for bromine or chlorine tubs, using the TubTender app's engine)
 * White noise generator: https://graysmithlabs.com/white-noise/ (white, pink, brown or green noise in the browser, from the team behind Drift)
 * Sleep calculator: https://graysmithlabs.com/sleep-calculator/ (bedtimes or wake up times in whole 90 minute sleep cycles, from the team behind Drift)
+* Sign a PDF online: https://graysmithlabs.com/sign-pdf/ (open a PDF, draw or type a signature, place it on any page and download the signed file; free, no account, runs in the browser with nothing uploaded, from the team behind Penvelo)
 * Signature maker: https://graysmithlabs.com/signature-maker/ (draw or type a signature and download a transparent PNG, nothing uploaded, from the team behind Penvelo)
 * Affirmation of the day: https://graysmithlabs.com/affirmations/ (a new confidence affirmation daily with a share card, from the team behind SayBright)
 * Invoice generator: https://graysmithlabs.com/invoice-generator/ (fill in your business, client and items and download a PDF invoice, no sign up, nothing uploaded, from the team behind Tallyhand)
