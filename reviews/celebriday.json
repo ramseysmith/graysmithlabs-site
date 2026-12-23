@@ -3,7 +3,7 @@
   "slug": "celebriday",
   "sheet": {
     "ios": true,
-    "android": true
+    "android": false
   },
   "mode": "single",
   "label": "A few favorites",
