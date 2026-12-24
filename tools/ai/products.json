@@ -3,7 +3,7 @@
   "site": {
     "name": "Graysmith Labs",
     "url": "https://graysmithlabs.com",
-    "summary": "Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with CelebriDay, Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.",
+    "summary": "Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with CelebriDay, SayBright, Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.",
     "contact": "ramsey@graysmithlabs.com",
     "social": {
       "x": "https://x.com/GraysmithLabs",
@@ -241,15 +241,16 @@
       "appStoreId": "6767243151",
       "category": "HealthApplication",
       "storeCategory": "Health and Fitness",
-      "platforms": "iPhone",
-      "title": "SayBright: Affirmation App for iPhone with Free Widgets",
-      "description": "SayBright is an affirmation app for iPhone: five free daily affirmations, over 690 in all, free widgets, a Lock Screen sunrise and your own voice.",
-      "press": "SayBright is a daily affirmations app for iPhone from Graysmith Labs. It offers five free affirmations a day from the topics you choose, free widgets, a Lock Screen sunrise that rises as you say them and more than 690 first person affirmations in twenty categories.",
-      "answer": "SayBright is a daily affirmations app for iPhone that helps you start and keep a daily affirmation habit: five free affirmations a day picked from the topics you choose, free widgets, a Lock Screen sunrise that rises as you say them, streaks, and a free seasonal pack each month it runs, from more than 690 affirmations, all in the first person, in twenty categories such as confidence, courage, sleep and rest, and self love. No subscription is needed for the free plan. Premium ($0.99 a month or $9.99 a year) adds every category with no daily limit, widgets that change all day, affirmations recorded in your own voice, a weekly streak save and no ads.",
-      "pricing": "Free plan: five affirmations a day, the full Confidence category, previews of the other nineteen categories, the free seasonal pack, the Sunrise, widgets, streaks, reminders, share cards and your own written affirmations. Premium is $0.99 a month or $9.99 a year with a free week for eligible new subscribers, and unlocks every category with no daily limit, widgets that change all day, voice recordings, a streak save for one missed day a week and no ads.",
+      "platforms": "iPhone and Android",
+      "playPackage": "com.graysmithlabs.saybright",
+      "title": "SayBright: Daily Affirmations App for iPhone and Android",
+      "description": "SayBright is an affirmation app for iPhone and Android: five free daily affirmations, over 690 in all, reminders, streaks and your own voice.",
+      "press": "SayBright is a daily affirmations app for iPhone and Android from Graysmith Labs. It offers five free affirmations a day from the topics you choose, streaks, reminders, free widgets and a Lock Screen sunrise on iPhone, and more than 690 first person affirmations in twenty categories.",
+      "answer": "SayBright is a daily affirmations app for iPhone and Android that helps you start and keep a daily affirmation habit: five free affirmations a day picked from the topics you choose, streaks, reminders, free widgets and a Lock Screen sunrise on iPhone, and a free seasonal pack each month it runs, from more than 690 affirmations, all in the first person, in twenty categories such as confidence, courage, sleep and rest, and self love. No subscription is needed for the free plan. Premium ($0.99 a month or $9.99 a year) adds every category with no daily limit, affirmations recorded in your own voice, a weekly streak save, no ads and, on iPhone, widgets that change all day.",
+      "pricing": "Free plan: five affirmations a day, the full Confidence category, previews of the other nineteen categories, the free seasonal pack, streaks, reminders, share cards, your own written affirmations and, on iPhone, the Sunrise and widgets. Premium is $0.99 a month or $9.99 a year with a free week for eligible new subscribers, and unlocks every category with no daily limit, voice recordings, a streak save for one missed day a week, no ads and, on iPhone, widgets that change all day.",
       "bestFor": [
         "building a daily affirmation habit",
-        "positive affirmations on the lock screen",
+        "positive affirmations on the iPhone Lock Screen",
         "recording affirmations in your own voice",
         "morning routines and gratitude practice",
         "people who want a low cost affirmation app with a real free plan"
@@ -257,7 +258,7 @@
       "features": [
         "Five free affirmations a day, picked from the topics you choose",
         "More than 690 affirmations in twenty categories, all in the first person, with Confidence fully free",
-        "Sunrise, free: today's five affirmations on the Lock Screen and in the Dynamic Island; tap Said it and the sun climbs",
+        "Sunrise, free on iPhone: today's five affirmations on the Lock Screen and in the Dynamic Island; tap Said it and the sun climbs",
         "Hold to say it, a sky check that gives a line to match your mood, a one minute breath and a jar of good things",
         "Say your first affirmation in under a minute during setup",
         "Affirmation notes: up to three a day at the times you choose, each one the affirmation itself",
@@ -266,18 +267,22 @@
         "Streak save (Premium): one missed day a week keeps a streak of three or more going",
         "Free seasonal packs of fifteen affirmations: Gratitude Season in November, Rest and Reflect in December, Fresh Start in January",
         "Write your own affirmations, free",
-        "Free Home Screen and Lock Screen widgets with today's affirmation; with Premium they change all day",
+        "On iPhone, free Home Screen and Lock Screen widgets with today's affirmation; with Premium they change all day",
         "Record affirmations in your own voice, stored on device (Premium)",
         "Share cards for Stories and iMessage (free cards carry a small SayBright mark; Premium cards have none)"
       ],
       "faq": [
         [
+          "Is SayBright on Android?",
+          "Yes. SayBright is on Google Play for Android phones as well as on the App Store for iPhone. The affirmations, topics, streaks, reminders and voice recordings are on both. The widgets and the Lock Screen Sunrise are on iPhone only."
+        ],
+        [
           "Is SayBright free?",
-          "Yes. The free plan gives five affirmations a day, the whole Confidence category, a preview of every other category, the Lock Screen Sunrise, widgets, streaks, reminders and your own written affirmations. Premium is $0.99 a month or $9.99 a year with a free week first for eligible new subscribers, and opens every category with no daily limit, widgets that change all day, voice recordings and no ads."
+          "Yes. The free plan gives five affirmations a day, the whole Confidence category, a preview of every other category, streaks, reminders, your own written affirmations and, on iPhone, the Lock Screen Sunrise and widgets. Premium is $0.99 a month or $9.99 a year with a free week first for eligible new subscribers, and opens every category with no daily limit, voice recordings, no ads and, on iPhone, widgets that change all day."
         ],
         [
           "Can I put affirmations on my lock screen?",
-          "Yes, free. SayBright has free Home Screen and Lock Screen widgets with today's affirmation, plus the Sunrise: today's five affirmations on your Lock Screen, where each one you say lifts the sun. With Premium the widgets change all day."
+          "Yes, free on iPhone. SayBright has free Home Screen and Lock Screen widgets with today's affirmation, plus the Sunrise: today's five affirmations on your Lock Screen, where each one you say lifts the sun. With Premium the widgets change all day. The Android app has no widgets yet; its reminders bring the affirmation to you instead."
         ],
         [
           "Can I write my own affirmations?",
@@ -301,7 +306,7 @@
         ],
         [
           "Is there an affirmation app that does not require a subscription?",
-          "SayBright's free plan needs no subscription: five affirmations a day, the full Confidence category, widgets, streaks, reminders and your own written affirmations stay free. A subscription only adds the other categories in full, widgets that change all day, voice recordings and removes ads."
+          "SayBright's free plan needs no subscription: five affirmations a day, the full Confidence category, streaks, reminders, your own written affirmations and the iPhone widgets stay free. A subscription only adds the other categories in full, voice recordings and iPhone widgets that change all day, and removes ads."
         ],
         [
           "How do I put affirmations on my iPhone lock screen?",

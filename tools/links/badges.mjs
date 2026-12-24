@@ -56,6 +56,7 @@ ${pad}  </div>${qr}
 ${pad}</div>`;
 };
 const appOf = (play) => byPackage[/id=([\w.]+)/.exec(play)?.[1]];
+const playHref = (app, rel) => `https://play.google.com/store/apps/details?id=${app.playPackage}&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3D${rel.startsWith("press") ? "press" : "app-page"}`;
 const appOfApple = (href) => byAppleId[/\/id(\d+)/.exec(href)?.[1]];
 
 // Home page: the official badge pair in the hero (the two developer pages) and a Play button beside
@@ -110,7 +111,10 @@ export function badgeHtml(html, rel) {
       const app = hrefs.google ? appOf(hrefs.google) : isAppPage(rel) && hrefs.apple && appOfApple(hrefs.apple);
       if (!hrefs.apple || !app) return all;
       const moreP = /<p class="store-more">([\s\S]*?)<\/p>/.exec(inner)?.[1] || "";
-      return render(pad, extra, up, rel, app, hrefs.apple, hrefs.google || "", [...moreP.matchAll(MORE)].map((m) => [m[1], m[2]]));
+      // An app page gains its Play badge as soon as products.json has the playPackage (SayBright, Dec 24
+      // 2026: its page kept the lone App Store badge on launch day).
+      const play = hrefs.google || (isAppPage(rel) && app.playPackage ? playHref(app, rel) : "");
+      return render(pad, extra, up, rel, app, hrefs.apple, play, [...moreP.matchAll(MORE)].map((m) => [m[1], m[2]]));
     });
   return withMarks(out);
 }

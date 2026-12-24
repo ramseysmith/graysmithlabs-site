@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get SayBright on iPhone or Android</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://graysmithlabs.com/apps/saybright.html">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Spline+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css?v=09b4540f">
+<script src="../../main.js?v=43cadaf9" defer></script>
+</head>
+<body>
+<main class="wrap get-page">
+  <img class="get-icon" src="../../assets/apps/saybright/icon.png" alt="SayBright app icon" width="96" height="96">
+  <h1>SayBright</h1>
+  <p class="get-sub">Opening your phone's app store&hellip;</p>
+        <div class="store-get">
+          <div class="store-main">
+            <p class="store-plat">Free on iPhone and Android</p>
+            <div class="store-badges">
+              <a class="sb sb-apple" href="https://apps.apple.com/us/app/id6767243151?pt=128481288&amp;ct=qr&amp;mt=8" rel="noopener"><img src="../../assets/badges/app-store-badge-black.svg" alt="Download SayBright on the App Store" width="120" height="40" loading="lazy"></a>
+              <a class="sb sb-google" href="https://play.google.com/store/apps/details?id=com.graysmithlabs.saybright&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Dqr" rel="noopener"><img src="../../assets/badges/google-play-badge.png" alt="Get SayBright on Google Play" width="155" height="60" loading="lazy"></a>
+            </div>
+            <p class="store-more"><a href="../../apps/saybright.html">About SayBright</a></p>
+          </div>
+        </div>
+</main>
+<script>
+(function () {
+  var ua = navigator.userAgent, to = null;
+  // A share link's ?ct=<tag> names the campaign in both stores; anything else stays "qr".
+  var ct = new URLSearchParams(location.search).get("ct");
+  if (ct && /^[a-z0-9_-]{1,40}$/.test(ct)) {
+    document.querySelectorAll(".sb-apple").forEach(function (a) { a.href = a.href.replace(/([?&]ct=)qr(?=&|$)/, "$1" + ct); });
+    document.querySelectorAll(".sb-google").forEach(function (a) { a.href = a.href.replace(/(utm_campaign%3D)qr(?=%26|&|$)/, "$1" + ct); });
+  }
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) to = document.querySelector(".sb-apple");
+  else if (/Android/.test(ua)) to = document.querySelector(".sb-google");
+  if (to) location.replace(to.href);
+  else document.querySelector(".get-sub").textContent = "Free on iPhone, iPad and Android. Pick your store.";
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="tm">Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    <div class="foot-base">
+      <span>&copy; 2026 Graysmith Labs LLC</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Graysmith Labs
 
-> Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with CelebriDay, Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.
+> Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with CelebriDay, SayBright, Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.
 
 Contact: ramsey@graysmithlabs.com
 
@@ -49,13 +49,14 @@ CelebriDay is an iPhone, iPad and Android app that tells you what holiday and na
 
 ### SayBright
 
-SayBright is a daily affirmations app for iPhone that helps you start and keep a daily affirmation habit: five free affirmations a day picked from the topics you choose, free widgets, a Lock Screen sunrise that rises as you say them, streaks, and a free seasonal pack each month it runs, from more than 690 affirmations, all in the first person, in twenty categories such as confidence, courage, sleep and rest, and self love. No subscription is needed for the free plan. Premium ($0.99 a month or $9.99 a year) adds every category with no daily limit, widgets that change all day, affirmations recorded in your own voice, a weekly streak save and no ads.
+SayBright is a daily affirmations app for iPhone and Android that helps you start and keep a daily affirmation habit: five free affirmations a day picked from the topics you choose, streaks, reminders, free widgets and a Lock Screen sunrise on iPhone, and a free seasonal pack each month it runs, from more than 690 affirmations, all in the first person, in twenty categories such as confidence, courage, sleep and rest, and self love. No subscription is needed for the free plan. Premium ($0.99 a month or $9.99 a year) adds every category with no daily limit, affirmations recorded in your own voice, a weekly streak save, no ads and, on iPhone, widgets that change all day.
 
-* Pricing: Free plan: five affirmations a day, the full Confidence category, previews of the other nineteen categories, the free seasonal pack, the Sunrise, widgets, streaks, reminders, share cards and your own written affirmations. Premium is $0.99 a month or $9.99 a year with a free week for eligible new subscribers, and unlocks every category with no daily limit, widgets that change all day, voice recordings, a streak save for one missed day a week and no ads.
-* Platforms: iPhone
-* Best for: building a daily affirmation habit; positive affirmations on the lock screen; recording affirmations in your own voice; morning routines and gratitude practice; people who want a low cost affirmation app with a real free plan
+* Pricing: Free plan: five affirmations a day, the full Confidence category, previews of the other nineteen categories, the free seasonal pack, streaks, reminders, share cards, your own written affirmations and, on iPhone, the Sunrise and widgets. Premium is $0.99 a month or $9.99 a year with a free week for eligible new subscribers, and unlocks every category with no daily limit, voice recordings, a streak save for one missed day a week, no ads and, on iPhone, widgets that change all day.
+* Platforms: iPhone and Android
+* Best for: building a daily affirmation habit; positive affirmations on the iPhone Lock Screen; recording affirmations in your own voice; morning routines and gratitude practice; people who want a low cost affirmation app with a real free plan
 * Page: https://graysmithlabs.com/apps/saybright.html
 * App Store: https://apps.apple.com/app/id6767243151
+* Google Play: https://play.google.com/store/apps/details?id=com.graysmithlabs.saybright
 
 ### BlitzTap
 
