@@ -63,3 +63,8 @@
 @media (max-width: 560px) { .bx-pick { padding: 18px; } .bx-pick h3 { font-size: 24px; } .bx-top { flex-wrap: wrap; } .bx-top .btn { width: 100%; justify-content: center; text-align: center; } }
 
 .bx-note { margin: 18px 0 8px; padding: 16px 20px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); font-size: 15px; }
+
+/* Which tool fits which kind of business: a term and its answer, ruled rows. */
+.bx-fits { margin: 18px 0 0; }
+.bx-fits dt { font-weight: 600; padding-top: 16px; border-top: 1px solid var(--line, rgba(0,0,0,.12)); }
+.bx-fits dd { margin: 6px 0 16px; }

@@ -173,7 +173,15 @@ ${l.picks.map(pick).join('\n')}
       </ol>
     </section>
 
-    <aside class="guide-app">
+${l.fits ? `    <section class="guide-sec" id="fits">
+      <h2>${esc(l.fits.title)}</h2>
+      <p>${html(l.fits.intro)}</p>
+      <dl class="bx-fits">
+${l.fits.items.map(([k, v]) => `        <dt>${esc(k)}</dt>\n        <dd>${html(v)}</dd>`).join('\n')}
+      </dl>
+    </section>
+
+` : ''}    <aside class="guide-app">
       <img src="../assets/apps/${app.slug}/icon.png${stamp('icon.png')}" alt="${esc(app.name)} app icon" width="64" height="64">
       <div>
         <h2>About ${esc(app.name)}, our app</h2>

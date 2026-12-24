@@ -715,12 +715,12 @@
     {
       "slug": "invoice-apps",
       "app": "tallyhand",
-      "title": "Best Invoice App for Small Business: 6 Compared (2026)",
-      "description": "Six invoice apps compared: Invoice Maker by Tofu for card payments, Invoice Simple for read receipts, Joist for crews, Tallyhand for quick invoices.",
+      "title": "Best Invoice Generator or App by Business Type (2026)",
+      "description": "Which invoice generator fits a shop, a food business, a mobile service or a rental, plus six invoice apps compared for payments, reminders and speed.",
       "h1": "Invoice apps for small service businesses, compared",
       "topic": "Invoices",
       "answer": "Pick Invoice Maker by Tofu for card payments, Invoice Simple for read receipts, Joist for contractors with crews, Easy Invoice Maker to start simply, and Tallyhand if you work alone and want to describe the job in a sentence.",
-      "updated": "2026-12-10",
+      "updated": "2026-12-24",
       "how": [
         "<strong>Speed on the job.</strong> An invoice sent from the driveway, not at night at the kitchen table.",
         "<strong>Getting paid.</strong> Due date reminders and a clear way to pay.",
@@ -828,10 +828,40 @@
           "Simple start"
         ]
       },
+      "fits": {
+        "title": "The best invoice generator for your kind of business",
+        "intro": "What you need depends on how often you bill someone later instead of at the counter.",
+        "items": [
+          [
+            "Shops: coffee shop, bakery, ice cream shop, thrift store, jewelry store, pharmacy, hardware or pet supply store",
+            "Counter sales need a register and a receipt, not an invoice. You only invoice the orders paid later: a wholesale order, a custom piece, a repair, a business account. For a few of those a month, the free <a href=\"../invoice-generator/\">invoice generator</a> in your browser is enough, and the free <a href=\"../receipt-generator/\">receipt generator</a> makes the paid receipt. If clients should pay the invoice by card, look at Invoice Maker by Tofu."
+          ],
+          [
+            "Food: small restaurant, food truck, farm stand",
+            "Invoices here are for catering, events and standing orders from other businesses. Put the event date, the head count or quantity and the deposit on the invoice, and send an estimate first so the price is agreed. The free <a href=\"../estimate-generator/\">estimate generator</a> covers the quote, then any app in the table turns it into an invoice."
+          ],
+          [
+            "Mobile services: dog walking, pet sitting, cleaning, lawn care",
+            "You bill the same clients again and again, often from the driveway. Pick an app that is fast on a phone and reminds clients when an invoice is due. Tallyhand, our app, was made for this: describe the visit in a sentence and send. Start from a filled in template for <a href=\"../invoice-generator/pet-sitting/\">pet sitting</a>, <a href=\"../invoice-generator/cleaning/\">cleaning</a> or <a href=\"../invoice-generator/lawn-care/\">lawn care</a>."
+          ],
+          [
+            "Stays and space: bed and breakfast, coworking space",
+            "Guests on business and member companies ask for an invoice with the dates, the nightly or monthly rate and tax on its own line. Memberships repeat every month, so choose an app that lets you reuse the last invoice instead of typing it again."
+          ],
+          [
+            "Custom work: sign company, family workshop, contractors",
+            "Quote first, take a deposit, invoice the balance when the job is done. Joist suits contractors with crews. If you work alone, Tallyhand turns the estimate into the invoice in one tap."
+          ]
+        ]
+      },
       "faq": [
         [
           "What is the best invoice app for a small business?",
           "It depends on how you work. Invoice Maker by Tofu is best for taking card payments, Invoice Simple for knowing when a client opened the invoice, Joist for contractors with crews, and Tallyhand, our app, for one person businesses that want to describe the job in a sentence and send the invoice before leaving."
+        ],
+        [
+          "What is the best invoice generator for a shop or a food business?",
+          "Most shops and food businesses only invoice a few orders a month: wholesale, catering, custom work or a business account. For that, a free browser tool is enough. Our <a href=\"../invoice-generator/\">invoice generator</a> makes a PDF with no account, and the <a href=\"../receipt-generator/\">receipt generator</a> makes the paid receipt. Move to an app once you invoice every week or want reminders and card payments."
         ],
         [
           "What is the easiest invoice app for iPhone?",
