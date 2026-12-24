@@ -3385,12 +3385,25 @@
     {
       "slug": "affirmations-for-anxiety",
       "app": "saybright",
-      "title": "Affirmations for Anxiety: 36 Calming Lines to Say",
-      "description": "36 affirmations for anxiety to say out loud, for racing thoughts, worry, panic moments, work and bedtime, plus a one minute way to use them.",
-      "h1": "Affirmations for anxiety: 36 calming lines and how to say them",
-      "answer": "Affirmations for anxiety are short, believable lines such as \"I am safe in this moment\" that you say slowly, out loud, to steady your mind when worry spikes. Pick one that feels true, pair it with a slow breath out, and repeat it three times; they work best as a daily habit, not only in a bad moment.",
-      "updated": "2026-12-14",
+      "title": "Affirmations for Anxiety: 42 Calming Thoughts and Phrases",
+      "description": "42 affirmations for anxiety: calming thoughts and short phrases to say out loud for racing thoughts, worry, panic moments, work and bedtime.",
+      "h1": "Affirmations for anxiety: 42 calming thoughts and phrases",
+      "answer": "Affirmations for anxiety are short, believable calming thoughts such as \"I am safe in this moment\" that you say slowly, out loud, to steady your mind when worry spikes. Pick one that feels true, pair it with a slow breath out, and repeat it three times. When a full sentence is too much, use a three word phrase such as \"I am here\". They work best as a daily habit, not only in a bad moment.",
+      "updated": "2026-12-24",
       "sections": [
+        {
+          "h2": "Calming words and short phrases for the worst minute",
+          "intro": "When anxiety is loud, a long sentence is hard to hold. These are short enough to say on one breath out. Pick one and stay with it.",
+          "list": [
+            "I am safe.",
+            "I am here.",
+            "I can breathe.",
+            "I can wait.",
+            "I am okay right now.",
+            "I have time."
+          ],
+          "note": "Once the wave eases, move to a fuller line from the lists below."
+        },
         {
           "h2": "When your thoughts are racing",
           "list": [
@@ -3434,7 +3447,8 @@
             "I can pause before I answer.",
             "My worth is not set by one conversation.",
             "I can do this nervous and still do it well."
-          ]
+          ],
+          "note": "For meetings, reviews and interviews, see our <a href=\"affirmations-for-confidence-at-work.html\">affirmations for confidence at work</a>."
         },
         {
           "h2": "For bedtime and 3 a.m. thoughts",
@@ -3499,6 +3513,10 @@
         [
           "What is a good affirmation for anxiety right now?",
           "\"I am safe in this moment.\" Breathe in for four counts, say it out loud while you breathe out for six, and repeat it three times."
+        ],
+        [
+          "What are calming words to say for anxiety?",
+          "Short first person phrases you can say on one breath out, such as \"I am safe\", \"I am here\" and \"I can wait\". Say one slowly three times, then move to a longer line once you feel steadier."
         ],
         [
           "How many times a day should I say them?",
@@ -3851,11 +3869,11 @@
     {
       "slug": "fill-out-a-pdf-form-for-free",
       "app": "penvelo",
-      "title": "How to Fill Out a PDF Form for Free (Phone and Computer)",
-      "description": "Fill out a PDF form online for free: type into the fields on a computer or phone, add text if it has none, then sign and send it back.",
-      "h1": "How to fill out a PDF form for free",
+      "title": "Fill Out a PDF Form Online for Free and Email It Back",
+      "description": "Fill out a PDF form online for free on a computer or phone: type into the fields, add text if it has none, sign it, then email the filled copy back.",
+      "h1": "How to fill out a PDF form for free and send it back",
       "answer": "Open the PDF in a free viewer, click or tap each blank and type. On a computer, a browser or Preview on Mac does it with nothing to install. On an iPhone, the Files app has Markup with an Add Text tool. If the form has no fillable fields, add text boxes over the blanks, then sign it and send it back. Penvelo handles the signing step on iPhone.",
-      "updated": "2026-12-14",
+      "updated": "2026-12-24",
       "sections": [
         {
           "h2": "Step 1: Check whether the form has fillable fields",
@@ -3889,7 +3907,7 @@
         },
         {
           "h2": "Sign the form after you fill it",
-          "intro": "Most forms that need filling in also need a signature and a date.",
+          "intro": "Most forms that need filling in also need a signature and a date. On a computer, the free <a href=\"../sign-pdf/\">sign PDF tool</a> adds a signature in the browser; on a phone, see <a href=\"sign-pdf-on-iphone.html\">how to sign a PDF on iPhone</a>.",
           "steps": [
             "Fill in every blank first, so the signature is the last mark on the page.",
             "On iPhone, Markup in Files can add a drawn signature. Penvelo is a free app from Graysmith Labs made only for signing: draw or type your signature once, place it on the line and tap Date to stamp today's date.",
@@ -3897,6 +3915,17 @@
             "Share the signed PDF to Mail, Messages, AirDrop or Files."
           ],
           "note": "No account is needed and documents stay on your iPhone. The first 2 signed documents are free; after that Premium is weekly, monthly or yearly, and new subscribers get a free week."
+        },
+        {
+          "h2": "Email the filled form back",
+          "intro": "The step people miss is sending the filled copy, not the blank one.",
+          "steps": [
+            "Save the filled form under a new name, such as the form name plus your last name, so you can tell it from the blank original.",
+            "Open the saved copy once before you send it. If the blanks are empty, the viewer saved the original; go back and use its download or print to PDF option instead.",
+            "On a computer, start a reply to the person who sent the form and attach the saved copy. On iPhone, open it in Files, tap the share button and choose Mail.",
+            "Say in one line what is attached and whether it is signed, then send. Keep your copy until they confirm they have it."
+          ],
+          "note": "Sending a form with a Social Security number or bank details? Ask whether they have a secure upload page before you use email. Our guide on <a href=\"fill-and-sign-w9-on-iphone.html\">filling and signing a W-9 on iPhone</a> covers that case."
         },
         {
           "h2": "Common problems",
@@ -3924,6 +3953,10 @@
         [
           "How do I fill out a PDF form online without printing?",
           "Fill it in on screen with a viewer or Markup, save a copy, sign it digitally and send the PDF back. No printer or scanner is needed unless you only have paper."
+        ],
+        [
+          "How do I fill out a PDF form and email it back?",
+          "Fill it in a free viewer, save the filled copy under a new name, open that copy once to check your answers are there, then attach it to a reply. On iPhone, share it from the Files app to Mail."
         ],
         [
           "Why can I not type into my PDF?",
@@ -3954,11 +3987,11 @@
     {
       "slug": "hot-tub-chemicals-for-beginners",
       "app": "tubtender",
-      "title": "Hot Tub Chemicals for Beginners: What to Buy and How to Use",
-      "description": "Hot tub chemicals for beginners: the few you need, what each one does, the order to add them and a simple weekly routine, with safe ranges.",
-      "h1": "Hot tub chemicals for beginners",
+      "title": "What Chemicals Do I Need for a Hot Tub? A Beginner List",
+      "description": "What chemicals you need for a hot tub: the short list for beginners, what each one does, what to add on your first fill and a simple weekly routine.",
+      "h1": "What chemicals do I need for a hot tub? A beginner guide",
       "answer": "A home hot tub needs only a few chemicals: a sanitizer (chlorine or bromine), something to raise or lower pH, an alkalinity adjuster and sometimes a calcium hardness product. Test first, add one chemical at a time in this order: alkalinity, pH, calcium, then sanitizer. Run the jets with the cover open, wait about 20 minutes between additions and always follow the label.",
-      "updated": "2026-12-21",
+      "updated": "2026-12-24",
       "sections": [
         {
           "h2": "The chemicals you actually need",
@@ -3998,6 +4031,19 @@
             ]
           },
           "after": "Not sure which sanitizer to pick? See <a href=\"bromine-vs-chlorine-hot-tub.html\">bromine vs chlorine for a hot tub</a>. Running a salt system? The <a href=\"../hot-tub-salt-calculator/\">hot tub salt calculator</a> says how much salt to add for your tub size."
+        },
+        {
+          "h2": "Your first fill: what to add on day one",
+          "intro": "Fresh water has no sanitizer in it at all, so the first day is the one time you will add almost everything on the list.",
+          "steps": [
+            "Fill the tub to the line in your manual, start the jets and let the water circulate before you test.",
+            "Test the fresh water. Tap water varies a lot by town, so do not guess.",
+            "Bring total alkalinity into 80 to 120 ppm first.",
+            "Bring pH into 7.2 to 7.8.",
+            "Add calcium hardness increaser only if calcium reads under 150 ppm.",
+            "Add your sanitizer as the label directs, wait about 20 minutes with the jets on and retest. Get in only once the sanitizer and pH read in range."
+          ],
+          "note": "After day one most weeks need only sanitizer and a small pH correction. How often to check is in <a href=\"how-often-to-test-hot-tub-water.html\">how often to test hot tub water</a>, and a cloudy start is covered in <a href=\"cloudy-hot-tub-water.html\">cloudy hot tub water</a>."
         },
         {
           "h2": "How to add hot tub chemicals, step by step",
@@ -4094,6 +4140,10 @@
         [
           "What chemicals do I need for a hot tub?",
           "A sanitizer (chlorine or bromine), pH up or down, an alkalinity increaser and a test kit. Add calcium hardness increaser only if your water reads low."
+        ],
+        [
+          "What chemicals do I add when I first fill a hot tub?",
+          "Test the fresh water, then balance alkalinity, then pH, add calcium only if it reads low, and add sanitizer last as the label directs. Wait and retest before the first soak."
         ],
         [
           "How do I use hot tub chemicals?",
@@ -4383,8 +4433,8 @@
       ],
       "faq": [
         [
-         "How often does BlitzTap show a full screen ad?",
-         "In the games, at most once every three finished rounds and at least two minutes apart, never during your first session and never over a round that set a new best. The Reaction Test shows none between its tries."
+          "How often does BlitzTap show a full screen ad?",
+          "In the games, at most once every three finished rounds and at least two minutes apart, never during your first session and never over a round that set a new best. The Reaction Test shows none between its tries."
         ],
         [
           "Does the BlitzTap Reaction Test have ads between rounds?",
@@ -4660,1301 +4710,1303 @@
         ]
       ]
     },
-   {
-    "slug": "affirmation-app-without-a-long-quiz",
-    "app": "saybright",
-    "title": "Is There an Affirmation App Without a Long Quiz First?",
-    "description": "SayBright asks one question before your first affirmation, with Skip on setup and Not now on the plan screen. What is free, what is Premium, where ads are.",
-    "h1": "Is there an affirmation app without a long quiz first?",
-    "answer": "Yes. SayBright on iPhone and Android asks one question, offers a face you can skip, then shows your first affirmation to say out loud. Setup screens have Skip, and the plan screen at the end has Not now. The free plan gives five affirmations a day, widgets and reminders, and shows ads.",
-    "updated": "2026-12-22",
-    "sections": [
-     {
-      "h2": "What setup asks before you start",
-      "steps": [
-       "One question, so your first line fits what you picked.",
-       "A face to say it with you. Tap one of six, or skip.",
-       "Hold and say your first line out loud.",
-       "Hear it in your own voice if you like, and choose a reminder time.",
-       "A plan screen for Premium. Tap Not now to keep the free plan."
-      ]
-     },
-     {
-      "h2": "What is free and what is Premium",
-      "table": {
-       "head": [
-        "",
-        "Free",
-        "Premium"
-       ],
-       "rows": [
-        [
-         "Affirmations a day",
-         "Five, from the topics you pick",
-         "No daily limit"
-        ],
-        [
-         "Categories",
-         "Confidence in full, short previews of the rest",
-         "All twenty"
-        ],
-        [
-         "Widgets and Lock Screen sunrise",
-         "Included",
-         "Included, and widgets change all day"
-        ],
-        [
-         "Reminders and streaks",
-         "Included",
-         "Included, plus a weekly streak save"
-        ],
-        [
-         "Your own recordings",
-         "Try it once in setup",
-         "Included"
-        ],
-        [
-         "Ads",
-         "Yes",
-         "None"
-        ]
-       ]
-      }
-     },
-     {
-      "h2": "Where the free plan shows ads",
-      "paras": [
-       "There is a banner ad in the app. A full screen ad can appear at most once each time you open SayBright, never in the first two minutes and only after you have finished a full set of five daily affirmations before."
-      ]
-     }
-    ],
-    "faq": [
-     [
-      "Do I have to take a quiz to use SayBright?",
-      "No. Setup asks one question about your first line, and you can skip it."
-     ],
-     [
-      "Can I use SayBright without subscribing?",
-      "Yes. Tap Not now on the plan screen. You get five affirmations a day, the Confidence category, widgets, reminders and streaks, with ads."
-     ],
-     [
-      "Does SayBright work on Android?",
-      "Yes. SayBright is on Google Play as well as the App Store. The widgets and the Lock Screen Sunrise are on iPhone only."
-     ]
-    ]
-   },
-   {
-    "slug": "sign-pdf-without-paying-at-the-end",
-    "app": "penvelo",
-    "title": "Can I Save a Signed PDF Without Paying at the End?",
-    "description": "With Penvelo your first 2 signed documents are free, with no account. If none are left it says so before you start, not after you have signed.",
-    "h1": "Can I save a signed PDF without paying at the end?",
-    "answer": "Yes, for your first 2 documents in Penvelo on iPhone or iPad: scan or import, sign and share the PDF with no account and no payment. When free signings run out, Penvelo tells you when you start a new one, before you do the work.",
-    "updated": "2026-12-22",
-    "sections": [
-     {
-      "h2": "What is free and what is Premium",
-      "table": {
-       "head": [
-        "",
-        "Free",
-        "Premium"
-       ],
-       "rows": [
-        [
-         "Signed documents",
-         "2, then one rewarded ad unlocks one more",
-         "No limit"
-        ],
-        [
-         "Account",
-         "None needed",
-         "None needed"
-        ],
-        [
-         "Scan, import, sign, date and share",
-         "Included",
-         "Included"
-        ],
-        [
-         "Ads",
-         "Yes",
-         "None"
-        ]
-       ]
-      }
-     },
-     {
-      "h2": "Sign and send one",
-      "steps": [
-       "Open Penvelo and import the PDF, or scan the paper with the camera.",
-       "Draw or type your signature.",
-       "Drag it onto the line, size it and add the date if you want it.",
-       "Tap Share signed PDF and send it by Mail, Messages or AirDrop."
-      ]
-     },
-     {
-      "h2": "Where the free version shows ads",
-      "paras": [
-       "There is a banner ad on the home screen. A full screen ad can appear when you tap Done after sharing, from your second signed document, at most once each time you open the app. It never comes between signing and sharing. The rewarded ad plays only if you choose it."
-      ]
-     }
-    ],
-    "faq": [
-     [
-      "Is Penvelo completely free?",
-      "Your first 2 signed documents are free. After that you can watch a short ad for one more, or buy Premium or Lifetime."
-     ],
-     [
-      "Will Penvelo ask me to pay after I have already signed?",
-      "The free limit is checked when you start a new signing from the home screen, so you see the choice before you do the work."
-     ],
-     [
-      "Do I need an account or an email address?",
-      "No. Documents stay on your iPhone or iPad."
-     ]
-    ]
-   },
-   {
-    "slug": "invoice-app-unlimited-no-weekly-plan",
-    "app": "tallyhand",
-    "title": "Invoice App With Unlimited Invoices and No Weekly Plan?",
-    "description": "Tallyhand Premium has no cap on invoices and no weekly plan: $5.99 a month or $29.99 a year in the US. The first 3 documents are free.",
-    "h1": "Is there an invoice app with unlimited invoices and no weekly plan?",
-    "answer": "Yes. Tallyhand on iPhone and iPad has no weekly plan, and Premium has no cap on invoices, estimates or work orders: $5.99 a month or $29.99 a year in the US. The first 3 documents are free with no account.",
-    "updated": "2026-12-22",
-    "sections": [
-     {
-      "h2": "What is free and what is Premium",
-      "table": {
-       "head": [
-        "",
-        "Free",
-        "Premium"
-       ],
-       "rows": [
-        [
-         "Invoices, estimates and work orders",
-         "3, then one rewarded ad adds one more",
-         "No limit"
-        ],
-        [
-         "Your logo on PDFs",
-         "No",
-         "Included"
-        ],
-        [
-         "Money insights and CSV export",
-         "No",
-         "Included"
-        ],
-        [
-         "Account",
-         "None needed",
-         "None needed"
-        ],
-        [
-         "Ads",
-         "Only if you choose to watch one for another document",
-         "None"
-        ]
-       ]
-      }
-     },
-     {
-      "h2": "Price and renewal",
-      "paras": [
-       "US prices are $5.99 a month or $29.99 a year, with a free week to try it for eligible new subscribers. If the price ever changes, existing subscribers keep the price they signed up at for as long as they stay subscribed. You cancel in your Apple account subscriptions."
-      ]
-     },
-     {
-      "h2": "Make your first invoice",
-      "steps": [
-       "Type or dictate the job in one sentence.",
-       "Check the line items and total, and add the client.",
-       "Share the PDF by text, email or AirDrop.",
-       "Mark it paid when the money arrives and send a receipt."
+    {
+      "slug": "affirmation-app-without-a-long-quiz",
+      "app": "saybright",
+      "title": "Is There an Affirmation App Without a Long Quiz First?",
+      "description": "SayBright asks one question before your first affirmation, with Skip on setup and Not now on the plan screen. What is free, what is Premium, where ads are.",
+      "h1": "Is there an affirmation app without a long quiz first?",
+      "answer": "Yes. SayBright on iPhone and Android asks one question, offers a face you can skip, then shows your first affirmation to say out loud. Setup screens have Skip, and the plan screen at the end has Not now. The free plan gives five affirmations a day, widgets and reminders, and shows ads.",
+      "updated": "2026-12-22",
+      "sections": [
+        {
+          "h2": "What setup asks before you start",
+          "steps": [
+            "One question, so your first line fits what you picked.",
+            "A face to say it with you. Tap one of six, or skip.",
+            "Hold and say your first line out loud.",
+            "Hear it in your own voice if you like, and choose a reminder time.",
+            "A plan screen for Premium. Tap Not now to keep the free plan."
+          ]
+        },
+        {
+          "h2": "What is free and what is Premium",
+          "table": {
+            "head": [
+              "",
+              "Free",
+              "Premium"
+            ],
+            "rows": [
+              [
+                "Affirmations a day",
+                "Five, from the topics you pick",
+                "No daily limit"
+              ],
+              [
+                "Categories",
+                "Confidence in full, short previews of the rest",
+                "All twenty"
+              ],
+              [
+                "Widgets and Lock Screen sunrise",
+                "Included",
+                "Included, and widgets change all day"
+              ],
+              [
+                "Reminders and streaks",
+                "Included",
+                "Included, plus a weekly streak save"
+              ],
+              [
+                "Your own recordings",
+                "Try it once in setup",
+                "Included"
+              ],
+              [
+                "Ads",
+                "Yes",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Where the free plan shows ads",
+          "paras": [
+            "There is a banner ad in the app. A full screen ad can appear at most once each time you open SayBright, never in the first two minutes and only after you have finished a full set of five daily affirmations before."
+          ]
+        }
       ],
-      "after": "Only need one invoice from a computer? The free <a href=\"../invoice-generator/\">invoice generator</a> makes a PDF in your browser."
-     }
-    ],
-    "faq": [
-     [
-      "Does Tallyhand limit how many invoices Premium can make?",
-      "No. Premium has no cap on invoices, estimates or work orders."
-     ],
-     [
-      "Is there a weekly subscription?",
-      "No. There is no weekly plan."
-     ],
-     [
-      "What happens after the 3 free documents?",
-      "You can watch a rewarded ad for one more, or start Premium. Documents you already made stay on your phone."
-     ]
-    ]
-   },
-   {
-    "slug": "national-day-app-without-a-paywall",
-    "app": "celebriday",
-    "title": "Which National Day App Shows Today Without Paying?",
-    "description": "CelebriDay shows today and tomorrow's holidays free, with art, a fun fact and no review or account needed. What is Premium and where ads appear.",
-    "h1": "Which national day app shows today without paying?",
-    "answer": "CelebriDay shows today and tomorrow free on iPhone, iPad and Android, with each holiday's own illustration and fun fact and a picture to share. You need no account and never have to leave a review to read. Other days are Premium, and the free version shows ads.",
-    "updated": "2026-12-22",
-    "sections": [
-     {
-      "h2": "What is free and what is Premium",
-      "table": {
-       "head": [
-        "",
-        "Free",
-        "Premium"
-       ],
-       "rows": [
+      "faq": [
         [
-         "Holidays you can open",
-         "Today and tomorrow",
-         "Every day of the year"
+          "Do I have to take a quiz to use SayBright?",
+          "No. Setup asks one question about your first line, and you can skip it."
         ],
         [
-         "Art, fun fact and share pictures",
-         "Included",
-         "Included"
+          "Can I use SayBright without subscribing?",
+          "Yes. Tap Not now on the plan screen. You get five affirmations a day, the Confidence category, widgets, reminders and streaks, with ads."
         ],
         [
-         "Morning note with the day's picture",
-         "Included",
-         "Included"
-        ],
-        [
-         "People and birthdays",
-         "One person",
-         "Unlimited, with a note the day before"
-        ],
-        [
-         "Saved holidays",
-         "Up to three",
-         "Unlimited"
-        ],
-        [
-         "Ads",
-         "Yes",
-         "None"
+          "Does SayBright work on Android?",
+          "Yes. SayBright is on Google Play as well as the App Store. The widgets and the Lock Screen Sunrise are on iPhone only."
         ]
-       ]
-      }
-     },
-     {
-      "h2": "Where the free version shows ads",
-      "paras": [
-       "There is a banner ad in the app. A full screen ad can appear from your second day of use, after you close a share sheet or a calendar day, at most once each time you open CelebriDay and never in the first two minutes."
       ]
-     },
-     {
-      "h2": "Just want to look something up?",
-      "paras": [
-       "The <a href=\"../holidays/\">national holiday calendar</a> on the web lists national days by date for free."
-      ]
-     }
-    ],
-    "faq": [
-     [
-      "Do I have to leave a review to read about a holiday?",
-      "No. Today's and tomorrow's holidays open with no review and no account."
-     ],
-     [
-      "Which days are free in CelebriDay?",
-      "Today and tomorrow. Premium opens every other day of the calendar."
-     ],
-     [
-      "Is there a free web version?",
-      "Yes. graysmithlabs.com/holidays/ lists national days by date."
-     ]
-    ]
-   },
-   {
-    "slug": "awareness-months-2027",
-    "app": "celebriday",
-    "title": "Awareness Months 2027: Full List by Month, With Weeks",
-    "description": "Awareness and heritage months for 2027, January to November, each linked to its source, plus the exact 2027 dates of 32 awareness weeks.",
-    "h1": "Awareness months in 2027, month by month",
-    "answer": "The best known awareness months in 2027 are Black History Month and American Heart Month (February), Women's History Month (March), Autism Acceptance Month (April), Mental Health Awareness Month (May), Pride Month (June), Suicide Prevention Month (September), Breast Cancer Awareness Month (October) and Native American Heritage Month (November). This page lists 81 of them, and each name links to the page we took it from.",
-    "updated": "2026-12-23",
-    "sections": [
-     {
-      "h2": "Every awareness month, by month",
-      "intro": "Most of these run for the whole calendar month and keep the same month each year. July is short, and December has none here because we did not find one with a source we were happy to link.",
-      "list": [
-       "<b>January:</b> <a href=\"https://www.nccc-online.org/cervical-health-awareness-month/\" rel=\"noopener\">Cervical Health Awareness Month</a>, <a href=\"https://www.aao.org/newsroom/observances\" rel=\"noopener\">Glaucoma Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Birth Defects Awareness Month</a>, <a href=\"https://www.blooddonormonth.org/\" rel=\"noopener\">National Blood Donor Month</a>, <a href=\"https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants/radon/radon-action-month\" rel=\"noopener\">Radon Action Month</a>.",
-       "<b>February:</b> <a href=\"https://www.heart.org/en/american-heart-month\" rel=\"noopener\">American Heart Month</a>, <a href=\"https://www.ada.org/resources/community-initiatives/national-childrens-dental-health-month\" rel=\"noopener\">National Children's Dental Health Month</a>, <a href=\"https://www.blackhistorymonth.gov/\" rel=\"noopener\">Black History Month</a>.",
-       "<b>March:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Brain Injury Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Colorectal Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Developmental Disabilities Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Kidney Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Multiple Sclerosis Awareness Month</a>, <a href=\"https://www.eatright.org/nnm\" rel=\"noopener\">National Nutrition Month</a>, <a href=\"https://www.womenshistorymonth.gov/\" rel=\"noopener\">Women's History Month</a>.",
-       "<b>April:</b> <a href=\"https://autismsociety.org/autism-acceptance-month/\" rel=\"noopener\">Autism Acceptance Month</a>, <a href=\"https://donatelife.net/how-you-can-help/national-observances-celebrations/ndlm/\" rel=\"noopener\">National Donate Life Month</a>, <a href=\"https://nationalminorityhealthmonth.org/\" rel=\"noopener\">National Minority Health Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Occupational Therapy Month</a>, <a href=\"https://www.parkinson.org/parkinsons-awareness-month\" rel=\"noopener\">Parkinson's Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Testicular Cancer Awareness Month</a>, <a href=\"https://poets.org/national-poetry-month\" rel=\"noopener\">National Poetry Month</a>, <a href=\"https://www.nsvrc.org/saam\" rel=\"noopener\">Sexual Assault Awareness Month</a>, <a href=\"https://www.childwelfare.gov/preventionmonth/\" rel=\"noopener\">National Child Abuse Prevention Month</a>, <a href=\"https://www.militaryonesource.mil/military-life-cycle/friends-extended-family/month-of-the-military-child/\" rel=\"noopener\">Month of the Military Child</a>.",
-       "<b>May:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">American Stroke Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Arthritis Awareness Month</a>, <a href=\"https://www.lung.org/asthma-awareness\" rel=\"noopener\">Asthma Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Better Hearing and Speech Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Lupus Awareness Month</a>, <a href=\"https://mhanational.org/may\" rel=\"noopener\">Mental Health Awareness Month</a>, <a href=\"https://www.nhlbi.nih.gov/education/heart-truth/resources/high-blood-pressure\" rel=\"noopener\">High Blood Pressure Education Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Osteoporosis Awareness Month</a>, <a href=\"https://www.aad.org/public/public-health/awareness-campaigns/skin-cancer-awareness-month\" rel=\"noopener\">Skin Cancer Awareness Month</a>, <a href=\"https://www.asianpacificheritage.gov/\" rel=\"noopener\">Asian American and Pacific Islander Heritage Month</a>, <a href=\"https://www.jewishheritagemonth.gov/\" rel=\"noopener\">Jewish American Heritage Month</a>, <a href=\"https://acl.gov/oam\" rel=\"noopener\">Older Americans Month</a>, <a href=\"https://en.wikipedia.org/wiki/Military_Appreciation_Month\" rel=\"noopener\">National Military Appreciation Month</a>.",
-       "<b>June:</b> <a href=\"https://www.alz.org/abam\" rel=\"noopener\">Alzheimer's and Brain Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Men's Health Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Migraine and Headache Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">PTSD Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Aphasia Awareness Month</a>, <a href=\"https://www.loc.gov/lgbt-pride-month/about/\" rel=\"noopener\">Pride Month</a>, <a href=\"https://en.wikipedia.org/wiki/National_Safety_Month\" rel=\"noopener\">National Safety Month</a>, <a href=\"https://cancercontrol.cancer.gov/ocs/about/survivorship-month\" rel=\"noopener\">National Cancer Survivors Month</a>, <a href=\"https://www.census.gov/programs-surveys/sis/resources/monthly-highlights/june.html\" rel=\"noopener\">Caribbean American Heritage Month</a>.",
-       "<b>July:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">UV Safety Month</a>.",
-       "<b>August:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Immunization Awareness Month</a>, <a href=\"https://www.psoriasis.org/psoriasis-action-month/\" rel=\"noopener\">Psoriasis Action Month</a>.",
-       "<b>September:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Childhood Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Blood Cancer Awareness Month</a>, <a href=\"https://foundationforwomenscancer.org/gcam/\" rel=\"noopener\">Gynecologic Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Prostate Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Suicide Prevention Month</a>, <a href=\"https://fightbac.org/\" rel=\"noopener\">National Food Safety Education Month</a>, <a href=\"https://sepsis.org\" rel=\"noopener\">Sepsis Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Thyroid Cancer Awareness Month</a>, <a href=\"https://www.ready.gov/september\" rel=\"noopener\">National Preparedness Month</a>.",
-       "<b>September 15 to October 15:</b> <a href=\"https://www.hispanicheritagemonth.gov/\" rel=\"noopener\">National Hispanic Heritage Month</a>.",
-       "<b>October:</b> <a href=\"https://www.adhdawarenessmonth.org/\" rel=\"noopener\">ADHD Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Breast Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Domestic Violence Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Health Literacy Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">American Pharmacists Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Physical Therapy Month</a>, <a href=\"https://adha.org/ndhm\" rel=\"noopener\">National Dental Hygiene Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">SIDS Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Pregnancy and Infant Loss Awareness Month</a>, <a href=\"https://www.cisa.gov/cybersecurity-awareness-month\" rel=\"noopener\">Cybersecurity Awareness Month</a>, <a href=\"https://www.eeoc.gov/national-disability-employment-awareness-month\" rel=\"noopener\">National Disability Employment Awareness Month</a>, <a href=\"https://www.pacer.org/bullying/nbpm/\" rel=\"noopener\">National Bullying Prevention Month</a>, <a href=\"https://en.wikipedia.org/wiki/Filipino_American_History_Month\" rel=\"noopener\">Filipino American History Month</a>.",
-       "<b>November:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">American Diabetes Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">COPD Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Lung Cancer Awareness Month</a>, <a href=\"https://alzfdn.org/alzawarenessmonth/\" rel=\"noopener\">National Alzheimer's Disease Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Pancreatic Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Prematurity Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Stomach Cancer Awareness Month</a>, <a href=\"https://www.nativeamericanheritagemonth.gov/\" rel=\"noopener\">Native American Heritage Month</a>."
-      ]
-     },
-     {
-      "h2": "Awareness weeks in 2027, with exact dates",
-      "intro": "Weeks move every year, so these are the 2027 dates as published in the <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">2027 health observances calendar</a> from the Society for Health Care Strategy and Market Development.",
-      "table": {
-       "head": [
-        "Week",
-        "2027 dates"
-       ],
-       "rows": [
+    },
+    {
+      "slug": "sign-pdf-without-paying-at-the-end",
+      "app": "penvelo",
+      "title": "Can I Save a Signed PDF Without Paying at the End?",
+      "description": "With Penvelo your first 2 signed documents are free, with no account. If none are left it says so before you start, not after you have signed.",
+      "h1": "Can I save a signed PDF without paying at the end?",
+      "answer": "Yes, for your first 2 documents in Penvelo on iPhone or iPad: scan or import, sign and share the PDF with no account and no payment. When free signings run out, Penvelo tells you when you start a new one, before you do the work.",
+      "updated": "2026-12-22",
+      "sections": [
+        {
+          "h2": "What is free and what is Premium",
+          "table": {
+            "head": [
+              "",
+              "Free",
+              "Premium"
+            ],
+            "rows": [
+              [
+                "Signed documents",
+                "2, then one rewarded ad unlocks one more",
+                "No limit"
+              ],
+              [
+                "Account",
+                "None needed",
+                "None needed"
+              ],
+              [
+                "Scan, import, sign, date and share",
+                "Included",
+                "Included"
+              ],
+              [
+                "Ads",
+                "Yes",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Sign and send one",
+          "steps": [
+            "Open Penvelo and import the PDF, or scan the paper with the camera.",
+            "Draw or type your signature.",
+            "Drag it onto the line, size it and add the date if you want it.",
+            "Tap Share signed PDF and send it by Mail, Messages or AirDrop."
+          ]
+        },
+        {
+          "h2": "Where the free version shows ads",
+          "paras": [
+            "There is a banner ad on the home screen. A full screen ad can appear when you tap Done after sharing, from your second signed document, at most once each time you open the app. It never comes between signing and sharing. The rewarded ad plays only if you choose it."
+          ]
+        }
+      ],
+      "faq": [
         [
-         "Burn Awareness Week",
-         "February 7 to 13"
+          "Is Penvelo completely free?",
+          "Your first 2 signed documents are free. After that you can watch a short ad for one more, or buy Premium or Lifetime."
         ],
         [
-         "Cardiovascular Professionals Week",
-         "February 14 to 20"
+          "Will Penvelo ask me to pay after I have already signed?",
+          "The free limit is checked when you start a new signing from the home screen, so you see the choice before you do the work."
         ],
         [
-         "Dental Assistants Recognition Week",
-         "March 7 to 13"
-        ],
-        [
-         "Healthcare HR Week",
-         "March 15 to 19"
-        ],
-        [
-         "National Public Health Week",
-         "April 5 to 11"
-        ],
-        [
-         "Black Maternal Health Week",
-         "April 11 to 17"
-        ],
-        [
-         "Medical Laboratory Professionals Week",
-         "April 18 to 24"
-        ],
-        [
-         "National Infant Immunization Week",
-         "April 19 to 26"
-        ],
-        [
-         "Patient Experience Week",
-         "April 26 to 30"
-        ],
-        [
-         "National Nurses Week",
-         "May 6 to 12"
-        ],
-        [
-         "National Hospital Week",
-         "May 9 to 15"
-        ],
-        [
-         "National Women's Health Week",
-         "May 9 to 15"
-        ],
-        [
-         "National Prevention Week",
-         "May 9 to 15"
-        ],
-        [
-         "CPR and AED Awareness Week",
-         "June 1 to 7"
-        ],
-        [
-         "National Certified Nursing Assistant Week",
-         "June 10 to 16"
-        ],
-        [
-         "Health Care Risk Management Week",
-         "June 21 to 25"
-        ],
-        [
-         "National Health Center Week",
-         "August 1 to 7"
-        ],
-        [
-         "Vascular Nurses Week",
-         "September 5 to 11"
-        ],
-        [
-         "Environmental Services Week",
-         "September 12 to 18"
-        ],
-        [
-         "Surgical Technologist Week",
-         "September 19 to 25"
-        ],
-        [
-         "Mental Illness Awareness Week",
-         "October 3 to 9"
-        ],
-        [
-         "National Midwifery Week",
-         "October 4 to 10"
-        ],
-        [
-         "National PA Week",
-         "October 6 to 12"
-        ],
-        [
-         "Sterile Processing Week",
-         "October 10 to 16"
-        ],
-        [
-         "Healthcare Security and Safety Week",
-         "October 10 to 16"
-        ],
-        [
-         "International Infection Prevention Week",
-         "October 17 to 23"
-        ],
-        [
-         "Medical Assistants Recognition Week",
-         "October 18 to 22"
-        ],
-        [
-         "Red Ribbon Week",
-         "October 23 to 31"
-        ],
-        [
-         "Respiratory Care Week",
-         "October 24 to 30"
-        ],
-        [
-         "Allied Health Professions Week",
-         "November 1 to 7"
-        ],
-        [
-         "National Nurse Practitioner Week",
-         "November 7 to 13"
-        ],
-        [
-         "National Radiologic Technology Week",
-         "November 7 to 13"
+          "Do I need an account or an email address?",
+          "No. Documents stay on your iPhone or iPad."
         ]
-       ]
-      },
-      "note": "A sponsor can still move its week. Check its own site before you print anything."
-     },
-     {
-      "h2": "How to use the list at work or school",
-      "list": [
-       "<b>Pick one or two a quarter.</b> A calendar with every month on it tends to get ignored.",
-       "<b>Start from the sponsor's own page.</b> Many publish free posters, posts and fact sheets, so you do not have to write the health facts yourself.",
-       "<b>Plan about a month ahead</b> for anything that needs a speaker, a room or a print run.",
-       "<b>Add a light day next to it.</b> The <a href=\"../holidays/\">daily holidays list</a> has something small for almost any date."
       ]
-     },
-     {
-      "h2": "Single days are a different list",
-      "paras": [
-       "This page covers months and weeks. For one day holidays, from food days to United Nations days, open a month: <a href=\"../holidays/january.html\">January</a>, <a href=\"../holidays/february.html\">February</a> or <a href=\"../holidays/march.html\">March</a>. CelebriDay puts the day's holiday on your iPhone each morning; it covers single days, so keep this page for the months."
-      ]
-     }
-    ],
-    "faq": [
-     [
-      "What awareness month is January?",
-      "January 2027 is Cervical Health Awareness Month, Glaucoma Awareness Month, National Birth Defects Awareness Month, National Blood Donor Month and Radon Action Month."
-     ],
-     [
-      "What month is autism awareness?",
-      "April. The Autism Society calls it Autism Acceptance Month."
-     ],
-     [
-      "What month is mental health awareness?",
-      "May is Mental Health Awareness Month. Mental Illness Awareness Week is separate and runs October 3 to 9 in 2027."
-     ],
-     [
-      "When is Hispanic Heritage Month in 2027?",
-      "September 15 to October 15, across two calendar months."
-     ],
-     [
-      "When is Nurses Week in 2027?",
-      "National Nurses Week is May 6 to 12, the same dates every year. Thursday, May 6 is the first day in 2027."
-     ],
-     [
-      "Do awareness months change every year?",
-      "The months on this list stay in the same calendar month. Weeks usually move, because most start on a certain Sunday or Monday."
-     ]
-    ]
-   },
-   {
-    "slug": "how-to-fill-out-a-w9",
-    "holdLinksFrom": ["bill-of-sale-template"],
-    "art": "signpdf",
-    "app": "penvelo",
-    "title": "How to Fill Out a W-9: Individual, LLC and Nonprofit",
-    "description": "What goes on each line of Form W-9 if you are an individual, sole proprietor, single member LLC, S corp, partnership or nonprofit, with filled examples.",
-    "h1": "How to fill out a W-9, line by line for who you are",
-    "answer": "On a W-9, line 1 is the name on your tax return, line 2 is a business name if you use one, line 3a is one tick for your tax type, and Part I is the tax number that goes with line 1. The usual mistake is a one owner LLC: unless it chose to be taxed as a corporation, your own name goes on line 1, the LLC goes on line 2, and you tick Individual/sole proprietor, not LLC.",
-    "updated": "2026-12-23",
-    "sections": [
-     {
-      "h2": "Find your row",
-      "intro": "Taken from the current IRS <a href=\"https://www.irs.gov/pub/irs-pdf/fw9.pdf\" rel=\"noopener\">Form W-9 and its instructions</a> (revision March 2024, still current when we checked in December 2026).",
-      "table": {
-       "head": [
-        "You are",
-        "Line 1",
-        "Part I number"
-       ],
-       "rows": [
+    },
+    {
+      "slug": "invoice-app-unlimited-no-weekly-plan",
+      "app": "tallyhand",
+      "title": "Invoice App With Unlimited Invoices and No Weekly Plan?",
+      "description": "Tallyhand Premium has no cap on invoices and no weekly plan: $5.99 a month or $29.99 a year in the US. The first 3 documents are free.",
+      "h1": "Is there an invoice app with unlimited invoices and no weekly plan?",
+      "answer": "Yes. Tallyhand on iPhone and iPad has no weekly plan, and Premium has no cap on invoices, estimates or work orders: $5.99 a month or $29.99 a year in the US. The first 3 documents are free with no account.",
+      "updated": "2026-12-22",
+      "sections": [
+        {
+          "h2": "What is free and what is Premium",
+          "table": {
+            "head": [
+              "",
+              "Free",
+              "Premium"
+            ],
+            "rows": [
+              [
+                "Invoices, estimates and work orders",
+                "3, then one rewarded ad adds one more",
+                "No limit"
+              ],
+              [
+                "Your logo on PDFs",
+                "No",
+                "Included"
+              ],
+              [
+                "Money insights and CSV export",
+                "No",
+                "Included"
+              ],
+              [
+                "Account",
+                "None needed",
+                "None needed"
+              ],
+              [
+                "Ads",
+                "Only if you choose to watch one for another document",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Price and renewal",
+          "paras": [
+            "US prices are $5.99 a month or $29.99 a year, with a free week to try it for eligible new subscribers. If the price ever changes, existing subscribers keep the price they signed up at for as long as they stay subscribed. You cancel in your Apple account subscriptions."
+          ]
+        },
+        {
+          "h2": "Make your first invoice",
+          "steps": [
+            "Type or dictate the job in one sentence.",
+            "Check the line items and total, and add the client.",
+            "Share the PDF by text, email or AirDrop.",
+            "Mark it paid when the money arrives and send a receipt."
+          ],
+          "after": "Only need one invoice from a computer? The free <a href=\"../invoice-generator/\">invoice generator</a> makes a PDF in your browser."
+        }
+      ],
+      "faq": [
         [
-         "Individual, no business name",
-         "Your name as on your tax return",
-         "SSN"
+          "Does Tallyhand limit how many invoices Premium can make?",
+          "No. Premium has no cap on invoices, estimates or work orders."
         ],
         [
-         "Sole proprietor with a business name",
-         "Your own name",
-         "SSN or EIN"
+          "Is there a weekly subscription?",
+          "No. There is no weekly plan."
         ],
         [
-         "LLC with one owner, a person, no corporate election",
-         "The owner's name",
-         "The owner's SSN, or the owner's EIN"
-        ],
-        [
-         "LLC taxed as an S or C corporation",
-         "The LLC name as on its tax return",
-         "The LLC's EIN"
-        ],
-        [
-         "LLC with two or more owners, taxed as a partnership",
-         "The LLC name as on its tax return",
-         "The LLC's EIN"
-        ],
-        [
-         "Corporation",
-         "The corporation name as on its tax return",
-         "The corporation's EIN"
-        ],
-        [
-         "Nonprofit",
-         "The legal name on its charter",
-         "The organization's EIN"
+          "What happens after the 3 free documents?",
+          "You can watch a rewarded ad for one more, or start Premium. Documents you already made stay on your phone."
         ]
-       ]
-      }
-     },
-     {
-      "h2": "Lines 2 and 3a for the same rows",
-      "intro": "Line 2 is only for a second name. Line 3a is the box you check.",
-      "table": {
-       "head": [
-        "You are",
-        "Line 2",
-        "Line 3a"
-       ],
-       "rows": [
+      ]
+    },
+    {
+      "slug": "national-day-app-without-a-paywall",
+      "app": "celebriday",
+      "title": "Which National Day App Shows Today Without Paying?",
+      "description": "CelebriDay shows today and tomorrow's holidays free, with art, a fun fact and no review or account needed. What is Premium and where ads appear.",
+      "h1": "Which national day app shows today without paying?",
+      "answer": "CelebriDay shows today and tomorrow free on iPhone, iPad and Android, with each holiday's own illustration and fun fact and a picture to share. You need no account and never have to leave a review to read. Other days are Premium, and the free version shows ads.",
+      "updated": "2026-12-22",
+      "sections": [
+        {
+          "h2": "What is free and what is Premium",
+          "table": {
+            "head": [
+              "",
+              "Free",
+              "Premium"
+            ],
+            "rows": [
+              [
+                "Holidays you can open",
+                "Today and tomorrow",
+                "Every day of the year"
+              ],
+              [
+                "Art, fun fact and share pictures",
+                "Included",
+                "Included"
+              ],
+              [
+                "Morning note with the day's picture",
+                "Included",
+                "Included"
+              ],
+              [
+                "People and birthdays",
+                "One person",
+                "Unlimited, with a note the day before"
+              ],
+              [
+                "Saved holidays",
+                "Up to three",
+                "Unlimited"
+              ],
+              [
+                "Ads",
+                "Yes",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Where the free version shows ads",
+          "paras": [
+            "There is a banner ad in the app. A full screen ad can appear from your second day of use, after you close a share sheet or a calendar day, at most once each time you open CelebriDay and never in the first two minutes."
+          ]
+        },
+        {
+          "h2": "Just want to look something up?",
+          "paras": [
+            "The <a href=\"../holidays/\">national holiday calendar</a> on the web lists national days by date for free."
+          ]
+        }
+      ],
+      "faq": [
         [
-         "Individual, no business name",
-         "Leave blank",
-         "Individual/sole proprietor"
+          "Do I have to leave a review to read about a holiday?",
+          "No. Today's and tomorrow's holidays open with no review and no account."
         ],
         [
-         "Sole proprietor with a business name",
-         "The business or DBA name",
-         "Individual/sole proprietor"
+          "Which days are free in CelebriDay?",
+          "Today and tomorrow. Premium opens every other day of the calendar."
         ],
         [
-         "LLC with one owner, a person, no corporate election",
-         "The LLC name",
-         "Individual/sole proprietor"
-        ],
-        [
-         "LLC taxed as an S or C corporation",
-         "Any DBA name",
-         "LLC, then write S or C"
-        ],
-        [
-         "LLC with two or more owners, taxed as a partnership",
-         "Any DBA name",
-         "LLC, then write P"
-        ],
-        [
-         "Corporation",
-         "Any DBA name",
-         "C corporation or S corporation"
-        ],
-        [
-         "Nonprofit",
-         "Any other name it uses",
-         "See the nonprofit section"
+          "Is there a free web version?",
+          "Yes. graysmithlabs.com/holidays/ lists national days by date."
         ]
-       ]
-      }
-     },
-     {
-      "h2": "Three filled examples",
-      "intro": "These people and businesses are made up.",
-      "list": [
-       "<b>A freelance designer with no business name.</b> Line 1: Dana Example. Line 2: blank. Line 3a: Individual/sole proprietor. Part I: Dana's SSN.",
-       "<b>The same designer with a one owner LLC.</b> Line 1: Dana Example. Line 2: Example Design LLC. Line 3a: Individual/sole proprietor. Part I: Dana's SSN, or Dana's EIN. Dana signs.",
-       "<b>The same LLC after it elects to be taxed as an S corporation.</b> Line 1: Example Design LLC. Line 2: blank. Line 3a: LLC, with S written in the space. Part I: the LLC's EIN."
       ]
-     },
-     {
-      "h2": "The lines most people can leave alone",
-      "list": [
-       "<b>Line 3b</b> is only for partnerships, trusts and estates with foreign partners, owners or beneficiaries, and only when the form goes to another partnership, trust or estate they own part of.",
-       "<b>Line 4</b> holds exemption codes. The IRS says individuals, including sole proprietors, are generally not exempt, so they leave it blank.",
-       "<b>Line 7</b>, the account number, is optional."
-      ]
-     },
-     {
-      "h2": "If you are a nonprofit",
-      "paras": [
-       "Use the organization's legal name on line 1 and its own EIN in Part I, never the treasurer's SSN. An organization exempt under section 501(a), which covers 501(c)(3) charities, can enter exempt payee code 1 on line 4.",
-       "Line 3a has no nonprofit box, and the IRS instructions do not name one to use. Look at the last W-9 your organization sent and keep it the same, or ask your accountant which box fits how it was set up."
-      ]
-     },
-     {
-      "h2": "If you do not have a number yet",
-      "paras": [
-       "Apply first, then write Applied For in the number space, sign, date and hand the form over. Until the number arrives the payer may have to hold back part of what it pays you. An EIN is free at <a href=\"https://www.irs.gov/EIN\" rel=\"noopener\">irs.gov/EIN</a>."
-      ]
-     },
-     {
-      "h2": "Sign it and send it back",
-      "steps": [
-       "Sign and date Part II. For a one owner LLC, the person named on line 1 signs.",
-       "Give the form to whoever asked for it. It never goes to the IRS.",
-       "It carries your tax number, so use an upload portal or encrypted email when there is one."
+    },
+    {
+      "slug": "awareness-months-2027",
+      "app": "celebriday",
+      "title": "Awareness Months 2027: Full List by Month, With Weeks",
+      "description": "Awareness and heritage months for 2027, January to November, each linked to its source, plus the exact 2027 dates of 32 awareness weeks.",
+      "h1": "Awareness months in 2027, month by month",
+      "answer": "The best known awareness months in 2027 are Black History Month and American Heart Month (February), Women's History Month (March), Autism Acceptance Month (April), Mental Health Awareness Month (May), Pride Month (June), Suicide Prevention Month (September), Breast Cancer Awareness Month (October) and Native American Heritage Month (November). This page lists 81 of them, and each name links to the page we took it from.",
+      "updated": "2026-12-23",
+      "sections": [
+        {
+          "h2": "Every awareness month, by month",
+          "intro": "Most of these run for the whole calendar month and keep the same month each year. July is short, and December has none here because we did not find one with a source we were happy to link.",
+          "list": [
+            "<b>January:</b> <a href=\"https://www.nccc-online.org/cervical-health-awareness-month/\" rel=\"noopener\">Cervical Health Awareness Month</a>, <a href=\"https://www.aao.org/newsroom/observances\" rel=\"noopener\">Glaucoma Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Birth Defects Awareness Month</a>, <a href=\"https://www.blooddonormonth.org/\" rel=\"noopener\">National Blood Donor Month</a>, <a href=\"https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants/radon/radon-action-month\" rel=\"noopener\">Radon Action Month</a>.",
+            "<b>February:</b> <a href=\"https://www.heart.org/en/american-heart-month\" rel=\"noopener\">American Heart Month</a>, <a href=\"https://www.ada.org/resources/community-initiatives/national-childrens-dental-health-month\" rel=\"noopener\">National Children's Dental Health Month</a>, <a href=\"https://www.blackhistorymonth.gov/\" rel=\"noopener\">Black History Month</a>.",
+            "<b>March:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Brain Injury Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Colorectal Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Developmental Disabilities Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Kidney Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Multiple Sclerosis Awareness Month</a>, <a href=\"https://www.eatright.org/nnm\" rel=\"noopener\">National Nutrition Month</a>, <a href=\"https://www.womenshistorymonth.gov/\" rel=\"noopener\">Women's History Month</a>.",
+            "<b>April:</b> <a href=\"https://autismsociety.org/autism-acceptance-month/\" rel=\"noopener\">Autism Acceptance Month</a>, <a href=\"https://donatelife.net/how-you-can-help/national-observances-celebrations/ndlm/\" rel=\"noopener\">National Donate Life Month</a>, <a href=\"https://nationalminorityhealthmonth.org/\" rel=\"noopener\">National Minority Health Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Occupational Therapy Month</a>, <a href=\"https://www.parkinson.org/parkinsons-awareness-month\" rel=\"noopener\">Parkinson's Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Testicular Cancer Awareness Month</a>, <a href=\"https://poets.org/national-poetry-month\" rel=\"noopener\">National Poetry Month</a>, <a href=\"https://www.nsvrc.org/saam\" rel=\"noopener\">Sexual Assault Awareness Month</a>, <a href=\"https://www.childwelfare.gov/preventionmonth/\" rel=\"noopener\">National Child Abuse Prevention Month</a>, <a href=\"https://www.militaryonesource.mil/military-life-cycle/friends-extended-family/month-of-the-military-child/\" rel=\"noopener\">Month of the Military Child</a>.",
+            "<b>May:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">American Stroke Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Arthritis Awareness Month</a>, <a href=\"https://www.lung.org/asthma-awareness\" rel=\"noopener\">Asthma Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Better Hearing and Speech Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Lupus Awareness Month</a>, <a href=\"https://mhanational.org/may\" rel=\"noopener\">Mental Health Awareness Month</a>, <a href=\"https://www.nhlbi.nih.gov/education/heart-truth/resources/high-blood-pressure\" rel=\"noopener\">High Blood Pressure Education Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Osteoporosis Awareness Month</a>, <a href=\"https://www.aad.org/public/public-health/awareness-campaigns/skin-cancer-awareness-month\" rel=\"noopener\">Skin Cancer Awareness Month</a>, <a href=\"https://www.asianpacificheritage.gov/\" rel=\"noopener\">Asian American and Pacific Islander Heritage Month</a>, <a href=\"https://www.jewishheritagemonth.gov/\" rel=\"noopener\">Jewish American Heritage Month</a>, <a href=\"https://acl.gov/oam\" rel=\"noopener\">Older Americans Month</a>, <a href=\"https://en.wikipedia.org/wiki/Military_Appreciation_Month\" rel=\"noopener\">National Military Appreciation Month</a>.",
+            "<b>June:</b> <a href=\"https://www.alz.org/abam\" rel=\"noopener\">Alzheimer's and Brain Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Men's Health Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Migraine and Headache Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">PTSD Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Aphasia Awareness Month</a>, <a href=\"https://www.loc.gov/lgbt-pride-month/about/\" rel=\"noopener\">Pride Month</a>, <a href=\"https://en.wikipedia.org/wiki/National_Safety_Month\" rel=\"noopener\">National Safety Month</a>, <a href=\"https://cancercontrol.cancer.gov/ocs/about/survivorship-month\" rel=\"noopener\">National Cancer Survivors Month</a>, <a href=\"https://www.census.gov/programs-surveys/sis/resources/monthly-highlights/june.html\" rel=\"noopener\">Caribbean American Heritage Month</a>.",
+            "<b>July:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">UV Safety Month</a>.",
+            "<b>August:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Immunization Awareness Month</a>, <a href=\"https://www.psoriasis.org/psoriasis-action-month/\" rel=\"noopener\">Psoriasis Action Month</a>.",
+            "<b>September:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Childhood Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Blood Cancer Awareness Month</a>, <a href=\"https://foundationforwomenscancer.org/gcam/\" rel=\"noopener\">Gynecologic Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Prostate Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Suicide Prevention Month</a>, <a href=\"https://fightbac.org/\" rel=\"noopener\">National Food Safety Education Month</a>, <a href=\"https://sepsis.org\" rel=\"noopener\">Sepsis Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Thyroid Cancer Awareness Month</a>, <a href=\"https://www.ready.gov/september\" rel=\"noopener\">National Preparedness Month</a>.",
+            "<b>September 15 to October 15:</b> <a href=\"https://www.hispanicheritagemonth.gov/\" rel=\"noopener\">National Hispanic Heritage Month</a>.",
+            "<b>October:</b> <a href=\"https://www.adhdawarenessmonth.org/\" rel=\"noopener\">ADHD Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Breast Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Domestic Violence Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Health Literacy Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">American Pharmacists Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">National Physical Therapy Month</a>, <a href=\"https://adha.org/ndhm\" rel=\"noopener\">National Dental Hygiene Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">SIDS Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Pregnancy and Infant Loss Awareness Month</a>, <a href=\"https://www.cisa.gov/cybersecurity-awareness-month\" rel=\"noopener\">Cybersecurity Awareness Month</a>, <a href=\"https://www.eeoc.gov/national-disability-employment-awareness-month\" rel=\"noopener\">National Disability Employment Awareness Month</a>, <a href=\"https://www.pacer.org/bullying/nbpm/\" rel=\"noopener\">National Bullying Prevention Month</a>, <a href=\"https://en.wikipedia.org/wiki/Filipino_American_History_Month\" rel=\"noopener\">Filipino American History Month</a>.",
+            "<b>November:</b> <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">American Diabetes Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">COPD Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Lung Cancer Awareness Month</a>, <a href=\"https://alzfdn.org/alzawarenessmonth/\" rel=\"noopener\">National Alzheimer's Disease Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Pancreatic Cancer Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Prematurity Awareness Month</a>, <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">Stomach Cancer Awareness Month</a>, <a href=\"https://www.nativeamericanheritagemonth.gov/\" rel=\"noopener\">Native American Heritage Month</a>."
+          ]
+        },
+        {
+          "h2": "Awareness weeks in 2027, with exact dates",
+          "intro": "Weeks move every year, so these are the 2027 dates as published in the <a href=\"https://www.shsmd.org/2027-health-observances-calendar-dev\" rel=\"noopener\">2027 health observances calendar</a> from the Society for Health Care Strategy and Market Development.",
+          "table": {
+            "head": [
+              "Week",
+              "2027 dates"
+            ],
+            "rows": [
+              [
+                "Burn Awareness Week",
+                "February 7 to 13"
+              ],
+              [
+                "Cardiovascular Professionals Week",
+                "February 14 to 20"
+              ],
+              [
+                "Dental Assistants Recognition Week",
+                "March 7 to 13"
+              ],
+              [
+                "Healthcare HR Week",
+                "March 15 to 19"
+              ],
+              [
+                "National Public Health Week",
+                "April 5 to 11"
+              ],
+              [
+                "Black Maternal Health Week",
+                "April 11 to 17"
+              ],
+              [
+                "Medical Laboratory Professionals Week",
+                "April 18 to 24"
+              ],
+              [
+                "National Infant Immunization Week",
+                "April 19 to 26"
+              ],
+              [
+                "Patient Experience Week",
+                "April 26 to 30"
+              ],
+              [
+                "National Nurses Week",
+                "May 6 to 12"
+              ],
+              [
+                "National Hospital Week",
+                "May 9 to 15"
+              ],
+              [
+                "National Women's Health Week",
+                "May 9 to 15"
+              ],
+              [
+                "National Prevention Week",
+                "May 9 to 15"
+              ],
+              [
+                "CPR and AED Awareness Week",
+                "June 1 to 7"
+              ],
+              [
+                "National Certified Nursing Assistant Week",
+                "June 10 to 16"
+              ],
+              [
+                "Health Care Risk Management Week",
+                "June 21 to 25"
+              ],
+              [
+                "National Health Center Week",
+                "August 1 to 7"
+              ],
+              [
+                "Vascular Nurses Week",
+                "September 5 to 11"
+              ],
+              [
+                "Environmental Services Week",
+                "September 12 to 18"
+              ],
+              [
+                "Surgical Technologist Week",
+                "September 19 to 25"
+              ],
+              [
+                "Mental Illness Awareness Week",
+                "October 3 to 9"
+              ],
+              [
+                "National Midwifery Week",
+                "October 4 to 10"
+              ],
+              [
+                "National PA Week",
+                "October 6 to 12"
+              ],
+              [
+                "Sterile Processing Week",
+                "October 10 to 16"
+              ],
+              [
+                "Healthcare Security and Safety Week",
+                "October 10 to 16"
+              ],
+              [
+                "International Infection Prevention Week",
+                "October 17 to 23"
+              ],
+              [
+                "Medical Assistants Recognition Week",
+                "October 18 to 22"
+              ],
+              [
+                "Red Ribbon Week",
+                "October 23 to 31"
+              ],
+              [
+                "Respiratory Care Week",
+                "October 24 to 30"
+              ],
+              [
+                "Allied Health Professions Week",
+                "November 1 to 7"
+              ],
+              [
+                "National Nurse Practitioner Week",
+                "November 7 to 13"
+              ],
+              [
+                "National Radiologic Technology Week",
+                "November 7 to 13"
+              ]
+            ]
+          },
+          "note": "A sponsor can still move its week. Check its own site before you print anything."
+        },
+        {
+          "h2": "How to use the list at work or school",
+          "list": [
+            "<b>Pick one or two a quarter.</b> A calendar with every month on it tends to get ignored.",
+            "<b>Start from the sponsor's own page.</b> Many publish free posters, posts and fact sheets, so you do not have to write the health facts yourself.",
+            "<b>Plan about a month ahead</b> for anything that needs a speaker, a room or a print run.",
+            "<b>Add a light day next to it.</b> The <a href=\"../holidays/\">daily holidays list</a> has something small for almost any date."
+          ]
+        },
+        {
+          "h2": "Single days are a different list",
+          "paras": [
+            "This page covers months and weeks. For one day holidays, from food days to United Nations days, open a month: <a href=\"../holidays/january.html\">January</a>, <a href=\"../holidays/february.html\">February</a> or <a href=\"../holidays/march.html\">March</a>. CelebriDay puts the day's holiday on your iPhone each morning; it covers single days, so keep this page for the months."
+          ]
+        }
       ],
-      "after": "On a phone, follow <a href=\"fill-and-sign-w9-on-iphone.html\">how to fill out and sign a W-9 on your iPhone</a>. On a computer, fill in the fields in your PDF reader, then add the signature with our free <a href=\"../sign-pdf/\">PDF signing page</a>, which works in the browser and uploads nothing.",
-      "note": "This is general information from the IRS form, not tax advice. If your LLC has a foreign owner, stop here: the form you need may be a W-8."
-     }
-    ],
-    "faq": [
-     [
-      "How do I fill out a W-9 for a single member LLC?",
-      "Put the owner's name on line 1, the LLC name on line 2 and tick Individual/sole proprietor on line 3a. Use the owner's SSN or EIN. This applies when one person owns the LLC and it has not elected to be taxed as a corporation."
-     ],
-     [
-      "Do I tick LLC on a W-9 if I have an LLC?",
-      "Only if it is taxed as a partnership, C corporation or S corporation. Then tick LLC and write P, C or S. A one owner LLC with no election ticks the box for its owner."
-     ],
-     [
-      "Do I use my SSN or EIN on a W-9?",
-      "An individual uses an SSN. A sole proprietor with an EIN may use either. A corporation, partnership or LLC taxed as one uses its own EIN."
-     ],
-     [
-      "How does a nonprofit fill out a W-9?",
-      "With its legal name on line 1 and its own EIN in Part I. If it is exempt under section 501(a), it can enter exempt payee code 1 on line 4."
-     ],
-     [
-      "What is the current version of Form W-9?",
-      "The March 2024 revision, checked on irs.gov on December 23, 2026."
-     ],
-     [
-      "Can a W-9 be signed electronically?",
-      "Yes, when the requester's system meets the IRS rules for electronic forms. Ask the person who wants it whether a signed PDF is fine."
-     ]
-    ]
-   },
-   {
-    "slug": "new-year-affirmations",
-    "holdLinksFrom": [
-     "gratitude-affirmations",
-     "affirmations-for-men"
-    ],
-    "app": "saybright",
-    "title": "New Year Affirmations 2027: 22 Lines, One a Day to Start",
-    "description": "22 New Year affirmations for 2027 about small steps and starting again: one a day for January 1 to 7, then 15 more to pick from through January.",
-    "h1": "New Year affirmations for 2027",
-    "answer": "Good New Year affirmations are small enough to believe on an ordinary day. Three to start with: \"I can pick one thing to care about this year.\" \"My year can feel steady, not rushed.\" \"I am not behind. I am just beginning.\" Below is one line a day for January 1 to 7, then fifteen more for the rest of the month, all in the first person so you can say them out loud.",
-    "updated": "2026-12-23",
-    "sections": [
-     {
-      "h2": "One line a day for the first week",
-      "intro": "Say the line of the day out loud in the morning, three times, before you look at anything else.",
-      "table": {
-       "head": [
-        "Day",
-        "Affirmation"
-       ],
-       "rows": [
+      "faq": [
         [
-         "Friday, January 1",
-         "I can pick one thing to care about this year."
+          "What awareness month is January?",
+          "January 2027 is Cervical Health Awareness Month, Glaucoma Awareness Month, National Birth Defects Awareness Month, National Blood Donor Month and Radon Action Month."
         ],
         [
-         "Saturday, January 2",
-         "My year can feel steady, not rushed."
+          "What month is autism awareness?",
+          "April. The Autism Society calls it Autism Acceptance Month."
         ],
         [
-         "Sunday, January 3",
-         "I keep one small promise to myself today."
+          "What month is mental health awareness?",
+          "May is Mental Health Awareness Month. Mental Illness Awareness Week is separate and runs October 3 to 9 in 2027."
         ],
         [
-         "Monday, January 4",
-         "My own voice gets to speak first."
+          "When is Hispanic Heritage Month in 2027?",
+          "September 15 to October 15, across two calendar months."
         ],
         [
-         "Tuesday, January 5",
-         "I am proving I can count on myself."
+          "When is Nurses Week in 2027?",
+          "National Nurses Week is May 6 to 12, the same dates every year. Thursday, May 6 is the first day in 2027."
         ],
         [
-         "Wednesday, January 6",
-         "I can start over and keep what I learned."
-        ],
-        [
-         "Thursday, January 7",
-         "I am not behind. I am just beginning."
+          "Do awareness months change every year?",
+          "The months on this list stay in the same calendar month. Weeks usually move, because most start on a certain Sunday or Monday."
         ]
-       ]
-      }
-     },
-     {
-      "h2": "For letting last year go",
-      "list": [
-       "I am beginning again, and beginning again is a strength.",
-       "I am in need of a kind plan, not a new me.",
-       "I am letting go of last year and keeping what it taught me.",
-       "I am celebrating the start as much as the finish."
       ]
-     },
-     {
-      "h2": "For goals and new habits",
-      "list": [
-       "I am going further with small daily steps than with big promises.",
-       "I am choosing one thing today and giving it my full attention.",
-       "I am building habits that fit the life I actually live.",
-       "I am keeping the promises I make to myself this year.",
-       "I am ready with everything I need for the next step."
-      ]
-     },
-     {
-      "h2": "For the week it gets hard",
-      "intro": "Most plans wobble at some point. Save these for that day.",
-      "list": [
-       "I am patient with slow progress.",
-       "I am pausing when I miss a day, never ending.",
-       "I am measuring myself only against who I was.",
-       "I am showing up today, even if I show up small.",
-       "I am allowed to change my goals as I learn.",
-       "I am steady this year."
-      ]
-     },
-     {
-      "h2": "How to make one stick past January",
-      "steps": [
-       "Choose one line, not ten. It should feel at least a little true today.",
-       "Tie it to something you already do each morning, such as making coffee or brushing your teeth.",
-       "Say it out loud, then name one small thing you will do today that fits it.",
-       "Put it where you will see it. Our guide to <a href=\"affirmations-on-iphone-lock-screen.html\">affirmations on the iPhone Lock Screen</a> shows how.",
-       "If you miss a day, say it the next day. Nothing resets."
+    },
+    {
+      "slug": "how-to-fill-out-a-w9",
+      "holdLinksFrom": [
+        "bill-of-sale-template"
       ],
-      "note": "For the longer version, see <a href=\"start-daily-affirmation-habit.html\">how to start a daily affirmation habit</a>. Affirmations are a self care habit, not a replacement for therapy or medical care."
-     },
-     {
-      "h2": "Get these in SayBright",
-      "paras": [
-       "The seven lines lead the Today screen in SayBright on January 1 to 7, one a day, free for everyone. The other fifteen are the Fresh Start pack, also free in January. You can save the ones you like and put one on your Lock Screen or Home Screen with a free widget."
+      "art": "signpdf",
+      "app": "penvelo",
+      "title": "How to Fill Out a W-9: Individual, LLC and Nonprofit",
+      "description": "What goes on each line of Form W-9 if you are an individual, sole proprietor, single member LLC, S corp, partnership or nonprofit, with filled examples.",
+      "h1": "How to fill out a W-9, line by line for who you are",
+      "answer": "On a W-9, line 1 is the name on your tax return, line 2 is a business name if you use one, line 3a is one tick for your tax type, and Part I is the tax number that goes with line 1. The usual mistake is a one owner LLC: unless it chose to be taxed as a corporation, your own name goes on line 1, the LLC goes on line 2, and you tick Individual/sole proprietor, not LLC.",
+      "updated": "2026-12-23",
+      "sections": [
+        {
+          "h2": "Find your row",
+          "intro": "Taken from the current IRS <a href=\"https://www.irs.gov/pub/irs-pdf/fw9.pdf\" rel=\"noopener\">Form W-9 and its instructions</a> (revision March 2024, still current when we checked in December 2026).",
+          "table": {
+            "head": [
+              "You are",
+              "Line 1",
+              "Part I number"
+            ],
+            "rows": [
+              [
+                "Individual, no business name",
+                "Your name as on your tax return",
+                "SSN"
+              ],
+              [
+                "Sole proprietor with a business name",
+                "Your own name",
+                "SSN or EIN"
+              ],
+              [
+                "LLC with one owner, a person, no corporate election",
+                "The owner's name",
+                "The owner's SSN, or the owner's EIN"
+              ],
+              [
+                "LLC taxed as an S or C corporation",
+                "The LLC name as on its tax return",
+                "The LLC's EIN"
+              ],
+              [
+                "LLC with two or more owners, taxed as a partnership",
+                "The LLC name as on its tax return",
+                "The LLC's EIN"
+              ],
+              [
+                "Corporation",
+                "The corporation name as on its tax return",
+                "The corporation's EIN"
+              ],
+              [
+                "Nonprofit",
+                "The legal name on its charter",
+                "The organization's EIN"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Lines 2 and 3a for the same rows",
+          "intro": "Line 2 is only for a second name. Line 3a is the box you check.",
+          "table": {
+            "head": [
+              "You are",
+              "Line 2",
+              "Line 3a"
+            ],
+            "rows": [
+              [
+                "Individual, no business name",
+                "Leave blank",
+                "Individual/sole proprietor"
+              ],
+              [
+                "Sole proprietor with a business name",
+                "The business or DBA name",
+                "Individual/sole proprietor"
+              ],
+              [
+                "LLC with one owner, a person, no corporate election",
+                "The LLC name",
+                "Individual/sole proprietor"
+              ],
+              [
+                "LLC taxed as an S or C corporation",
+                "Any DBA name",
+                "LLC, then write S or C"
+              ],
+              [
+                "LLC with two or more owners, taxed as a partnership",
+                "Any DBA name",
+                "LLC, then write P"
+              ],
+              [
+                "Corporation",
+                "Any DBA name",
+                "C corporation or S corporation"
+              ],
+              [
+                "Nonprofit",
+                "Any other name it uses",
+                "See the nonprofit section"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Three filled examples",
+          "intro": "These people and businesses are made up.",
+          "list": [
+            "<b>A freelance designer with no business name.</b> Line 1: Dana Example. Line 2: blank. Line 3a: Individual/sole proprietor. Part I: Dana's SSN.",
+            "<b>The same designer with a one owner LLC.</b> Line 1: Dana Example. Line 2: Example Design LLC. Line 3a: Individual/sole proprietor. Part I: Dana's SSN, or Dana's EIN. Dana signs.",
+            "<b>The same LLC after it elects to be taxed as an S corporation.</b> Line 1: Example Design LLC. Line 2: blank. Line 3a: LLC, with S written in the space. Part I: the LLC's EIN."
+          ]
+        },
+        {
+          "h2": "The lines most people can leave alone",
+          "list": [
+            "<b>Line 3b</b> is only for partnerships, trusts and estates with foreign partners, owners or beneficiaries, and only when the form goes to another partnership, trust or estate they own part of.",
+            "<b>Line 4</b> holds exemption codes. The IRS says individuals, including sole proprietors, are generally not exempt, so they leave it blank.",
+            "<b>Line 7</b>, the account number, is optional."
+          ]
+        },
+        {
+          "h2": "If you are a nonprofit",
+          "paras": [
+            "Use the organization's legal name on line 1 and its own EIN in Part I, never the treasurer's SSN. An organization exempt under section 501(a), which covers 501(c)(3) charities, can enter exempt payee code 1 on line 4.",
+            "Line 3a has no nonprofit box, and the IRS instructions do not name one to use. Look at the last W-9 your organization sent and keep it the same, or ask your accountant which box fits how it was set up."
+          ]
+        },
+        {
+          "h2": "If you do not have a number yet",
+          "paras": [
+            "Apply first, then write Applied For in the number space, sign, date and hand the form over. Until the number arrives the payer may have to hold back part of what it pays you. An EIN is free at <a href=\"https://www.irs.gov/EIN\" rel=\"noopener\">irs.gov/EIN</a>."
+          ]
+        },
+        {
+          "h2": "Sign it and send it back",
+          "steps": [
+            "Sign and date Part II. For a one owner LLC, the person named on line 1 signs.",
+            "Give the form to whoever asked for it. It never goes to the IRS.",
+            "It carries your tax number, so use an upload portal or encrypted email when there is one."
+          ],
+          "after": "On a phone, follow <a href=\"fill-and-sign-w9-on-iphone.html\">how to fill out and sign a W-9 on your iPhone</a>. On a computer, fill in the fields in your PDF reader, then add the signature with our free <a href=\"../sign-pdf/\">PDF signing page</a>, which works in the browser and uploads nothing.",
+          "note": "This is general information from the IRS form, not tax advice. If your LLC has a foreign owner, stop here: the form you need may be a W-8."
+        }
+      ],
+      "faq": [
+        [
+          "How do I fill out a W-9 for a single member LLC?",
+          "Put the owner's name on line 1, the LLC name on line 2 and tick Individual/sole proprietor on line 3a. Use the owner's SSN or EIN. This applies when one person owns the LLC and it has not elected to be taxed as a corporation."
+        ],
+        [
+          "Do I tick LLC on a W-9 if I have an LLC?",
+          "Only if it is taxed as a partnership, C corporation or S corporation. Then tick LLC and write P, C or S. A one owner LLC with no election ticks the box for its owner."
+        ],
+        [
+          "Do I use my SSN or EIN on a W-9?",
+          "An individual uses an SSN. A sole proprietor with an EIN may use either. A corporation, partnership or LLC taxed as one uses its own EIN."
+        ],
+        [
+          "How does a nonprofit fill out a W-9?",
+          "With its legal name on line 1 and its own EIN in Part I. If it is exempt under section 501(a), it can enter exempt payee code 1 on line 4."
+        ],
+        [
+          "What is the current version of Form W-9?",
+          "The March 2024 revision, checked on irs.gov on December 23, 2026."
+        ],
+        [
+          "Can a W-9 be signed electronically?",
+          "Yes, when the requester's system meets the IRS rules for electronic forms. Ask the person who wants it whether a signed PDF is fine."
+        ]
       ]
-     }
-    ],
-    "faq": [
-     [
-      "What is a good affirmation for the new year?",
-      "One you can believe on a normal day. For example: I can pick one thing to care about this year."
-     ],
-     [
-      "How many New Year affirmations should I use?",
-      "One at a time is enough. Keep it for a week, then swap it if it has gone flat."
-     ],
-     [
-      "When should I say them?",
-      "At a fixed moment each morning, out loud if you can, so the habit has something to hold on to."
-     ],
-     [
-      "What if I miss a day in January?",
-      "Pick it up the next day. A line for that: I am pausing when I miss a day, never ending."
-     ],
-     [
-      "Is there a free app with New Year affirmations?",
-      "Yes. SayBright for iPhone and Android shows one New Year line a day from January 1 to 7 and has fifteen more in its Fresh Start pack, all free in January."
-     ]
-    ]
-   },
- {
-  "slug": "fireplace-sounds-for-sleep",
-  "holdLinksFrom": [
-   "rain-sounds-for-sleep",
-   "brown-noise-for-sleep"
-  ],
-  "app": "drift",
-  "art": "sleep",
-  "title": "Fireplace Sounds for Sleep: No Ads, All Night, on Your Phone",
-  "description": "Play fireplace sounds for sleep with no ads and the screen off: the free Fire sound built into iPhone, options for Android, and how to set a timer.",
-  "h1": "Fireplace sounds for sleep, with no ads and the screen off",
-  "answer": "The quickest free way to play fireplace sounds on an iPhone is built in: open Settings, Accessibility, Audio and Visual, Background Sounds, and choose Fire. It has no ads. On Android, use a sleep sounds app that keeps playing with the screen locked. A long video works too, but it keeps the screen busy and an ad can wake you. Keep the volume low, and use a timer if you only need help falling asleep.",
-  "updated": "2026-12-23",
-  "sections": [
-   {
-    "h2": "Four ways to play a crackling fire at night",
-    "table": {
-     "head": [
-      "Way",
-      "Cost",
-      "Watch out for"
-     ],
-     "rows": [
-      [
-       "iPhone Background Sounds, Fire",
-       "Free, no ads",
-       "Needs iOS 18 or later; the timer needs iOS 26"
+    },
+    {
+      "slug": "new-year-affirmations",
+      "holdLinksFrom": [
+        "gratitude-affirmations",
+        "affirmations-for-men"
       ],
-      [
-       "A long fireplace video",
-       "Free with ads",
-       "Ads can be louder than the fire, and the screen may need to stay on"
+      "app": "saybright",
+      "title": "New Year Affirmations 2027: 22 Lines, One a Day to Start",
+      "description": "22 New Year affirmations for 2027 about small steps and starting again: one a day for January 1 to 7, then 15 more to pick from through January.",
+      "h1": "New Year affirmations for 2027",
+      "answer": "Good New Year affirmations are small enough to believe on an ordinary day. Three to start with: \"I can pick one thing to care about this year.\" \"My year can feel steady, not rushed.\" \"I am not behind. I am just beginning.\" Below is one line a day for January 1 to 7, then fifteen more for the rest of the month, all in the first person so you can say them out loud.",
+      "updated": "2026-12-23",
+      "sections": [
+        {
+          "h2": "One line a day for the first week",
+          "intro": "Say the line of the day out loud in the morning, three times, before you look at anything else.",
+          "table": {
+            "head": [
+              "Day",
+              "Affirmation"
+            ],
+            "rows": [
+              [
+                "Friday, January 1",
+                "I can pick one thing to care about this year."
+              ],
+              [
+                "Saturday, January 2",
+                "My year can feel steady, not rushed."
+              ],
+              [
+                "Sunday, January 3",
+                "I keep one small promise to myself today."
+              ],
+              [
+                "Monday, January 4",
+                "My own voice gets to speak first."
+              ],
+              [
+                "Tuesday, January 5",
+                "I am proving I can count on myself."
+              ],
+              [
+                "Wednesday, January 6",
+                "I can start over and keep what I learned."
+              ],
+              [
+                "Thursday, January 7",
+                "I am not behind. I am just beginning."
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "For letting last year go",
+          "list": [
+            "I am beginning again, and beginning again is a strength.",
+            "I am in need of a kind plan, not a new me.",
+            "I am letting go of last year and keeping what it taught me.",
+            "I am celebrating the start as much as the finish."
+          ]
+        },
+        {
+          "h2": "For goals and new habits",
+          "list": [
+            "I am going further with small daily steps than with big promises.",
+            "I am choosing one thing today and giving it my full attention.",
+            "I am building habits that fit the life I actually live.",
+            "I am keeping the promises I make to myself this year.",
+            "I am ready with everything I need for the next step."
+          ]
+        },
+        {
+          "h2": "For the week it gets hard",
+          "intro": "Most plans wobble at some point. Save these for that day.",
+          "list": [
+            "I am patient with slow progress.",
+            "I am pausing when I miss a day, never ending.",
+            "I am measuring myself only against who I was.",
+            "I am showing up today, even if I show up small.",
+            "I am allowed to change my goals as I learn.",
+            "I am steady this year."
+          ]
+        },
+        {
+          "h2": "How to make one stick past January",
+          "steps": [
+            "Choose one line, not ten. It should feel at least a little true today.",
+            "Tie it to something you already do each morning, such as making coffee or brushing your teeth.",
+            "Say it out loud, then name one small thing you will do today that fits it.",
+            "Put it where you will see it. Our guide to <a href=\"affirmations-on-iphone-lock-screen.html\">affirmations on the iPhone Lock Screen</a> shows how.",
+            "If you miss a day, say it the next day. Nothing resets."
+          ],
+          "note": "For the longer version, see <a href=\"start-daily-affirmation-habit.html\">how to start a daily affirmation habit</a>. Affirmations are a self care habit, not a replacement for therapy or medical care."
+        },
+        {
+          "h2": "Get these in SayBright",
+          "paras": [
+            "The seven lines lead the Today screen in SayBright on January 1 to 7, one a day, free for everyone. The other fifteen are the Fresh Start pack, also free in January. You can save the ones you like and put one on your Lock Screen or Home Screen with a free widget."
+          ]
+        }
       ],
-      [
-       "A sleep sounds app",
-       "Often a paid sound",
-       "Check that it plays offline and with the screen locked"
-      ],
-      [
-       "A smart speaker",
-       "Free on many speakers",
-       "Usually needs Wi-Fi, and the sounds on offer differ by speaker"
+      "faq": [
+        [
+          "What is a good affirmation for the new year?",
+          "One you can believe on a normal day. For example: I can pick one thing to care about this year."
+        ],
+        [
+          "How many New Year affirmations should I use?",
+          "One at a time is enough. Keep it for a week, then swap it if it has gone flat."
+        ],
+        [
+          "When should I say them?",
+          "At a fixed moment each morning, out loud if you can, so the habit has something to hold on to."
+        ],
+        [
+          "What if I miss a day in January?",
+          "Pick it up the next day. A line for that: I am pausing when I miss a day, never ending."
+        ],
+        [
+          "Is there a free app with New Year affirmations?",
+          "Yes. SayBright for iPhone and Android shows one New Year line a day from January 1 to 7 and has fifteen more in its Fresh Start pack, all free in January."
+        ]
       ]
-     ]
+    },
+    {
+      "slug": "fireplace-sounds-for-sleep",
+      "holdLinksFrom": [
+        "rain-sounds-for-sleep",
+        "brown-noise-for-sleep"
+      ],
+      "app": "drift",
+      "art": "sleep",
+      "title": "Fireplace Sounds for Sleep: No Ads, All Night, on Your Phone",
+      "description": "Play fireplace sounds for sleep with no ads and the screen off: the free Fire sound built into iPhone, options for Android, and how to set a timer.",
+      "h1": "Fireplace sounds for sleep, with no ads and the screen off",
+      "answer": "The quickest free way to play fireplace sounds on an iPhone is built in: open Settings, Accessibility, Audio and Visual, Background Sounds, and choose Fire. It has no ads. On Android, use a sleep sounds app that keeps playing with the screen locked. A long video works too, but it keeps the screen busy and an ad can wake you. Keep the volume low, and use a timer if you only need help falling asleep.",
+      "updated": "2026-12-23",
+      "sections": [
+        {
+          "h2": "Four ways to play a crackling fire at night",
+          "table": {
+            "head": [
+              "Way",
+              "Cost",
+              "Watch out for"
+            ],
+            "rows": [
+              [
+                "iPhone Background Sounds, Fire",
+                "Free, no ads",
+                "Needs iOS 18 or later; the timer needs iOS 26"
+              ],
+              [
+                "A long fireplace video",
+                "Free with ads",
+                "Ads can be louder than the fire, and the screen may need to stay on"
+              ],
+              [
+                "A sleep sounds app",
+                "Often a paid sound",
+                "Check that it plays offline and with the screen locked"
+              ],
+              [
+                "A smart speaker",
+                "Free on many speakers",
+                "Usually needs Wi-Fi, and the sounds on offer differ by speaker"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Turn on the free Fire sound on iPhone",
+          "steps": [
+            "Open Settings, then Accessibility, then Audio and Visual, then Background Sounds.",
+            "Tap Sound and choose Fire. The first time, it may need a moment to download.",
+            "Turn Background Sounds on and set its volume.",
+            "On iOS 26 or later, tap Stop Sounds with a Timer to end it at a set time or after a while."
+          ],
+          "after": "Apple explains the feature in <a href=\"https://support.apple.com/en-us/109346\" rel=\"noopener\">Use Background Sounds to help with sleep, focus, and more</a>. You can also add a Background Sounds button to Control Center, so starting the fire takes one tap."
+        },
+        {
+          "h2": "Is a crackling fire a good sleep sound?",
+          "paras": [
+            "It depends on what keeps you awake. A fire is a low, soft roar with small pops on top. Many people find it cozy, and it suits a quiet room and a busy mind.",
+            "It is weaker at covering noise. The pops come and go, so a snore or a passing truck can still get through, and a few light sleepers notice the pops themselves. If you need to cover something, try <a href=\"brown-noise-for-sleep.html\">brown noise</a> or <a href=\"rain-sounds-for-sleep.html\">steady rain</a>. No sound treats insomnia, so give it a few nights and keep what works."
+          ]
+        },
+        {
+          "h2": "Set it up so it does not wake you",
+          "list": [
+            "Keep it quiet. You should be able to talk over it without raising your voice.",
+            "Put the phone across the nightstand, not under the pillow, where it can get warm.",
+            "Use a timer with a fade if silence after the fire does not bother you. Play it all night if you wake when sound stops.",
+            "Turn on a Sleep focus, or Do Not Disturb on Android, so a message does not cut in.",
+            "Play the sound, not a real fire. Put out a real fireplace and any candles before you go to sleep."
+          ]
+        },
+        {
+          "h2": "Fire in Drift, on iPhone and Android",
+          "intro": "Drift is a sleep sounds app from Graysmith Labs. Its Fire sound is crackling wood, ships inside the app so it works offline, and keeps playing with the screen locked.",
+          "steps": [
+            "Open Drift and tap Fire to hear it. It is a Premium sound, and you can preview Premium sounds for 30 seconds a day first.",
+            "Pick a timer of 15 minutes, 30 minutes, 1 hour or 2 hours, and turn on wind down to fade the fire out as it ends.",
+            "Lock the phone and let it play."
+          ],
+          "note": "White noise, brown noise, rain, ocean, stream, fan and the 432 Hz tone are free in Drift with ads on the screen. Fire and twelve more sounds come with Premium at $1.99 a month or $14.99 a year, with no ads, and eligible new subscribers get a free week. If Fire is the only sound you want and you have an iPhone, the built in one costs nothing."
+        }
+      ],
+      "faq": [
+        [
+          "How can I play fireplace sounds with no ads?",
+          "On an iPhone with iOS 18 or later, use Fire in Background Sounds, under Settings, Accessibility, Audio and Visual. It is free and has no ads. On Android, use an app whose fire sound is stored on the phone; in Drift, Fire is part of Premium, which has no ads."
+        ],
+        [
+          "Does the iPhone have a fireplace sound?",
+          "Yes. Apple added Fire to Background Sounds in iOS 18. In iOS 26 you can also set a timer for it."
+        ],
+        [
+          "Is it safe to fall asleep to fireplace sounds?",
+          "The sound is fine for most adults at a low volume. A real fire is different: put it out before you sleep."
+        ],
+        [
+          "Is a fire sound better than white noise for sleep?",
+          "Not for covering noise. White and brown noise are steadier, so they hide voices and traffic better. A fire is more of a cozy background for a room that is already quiet."
+        ],
+        [
+          "Can I play fireplace sounds without Wi-Fi?",
+          "Yes. Every sound in Drift ships inside the app, so it plays in airplane mode."
+        ]
+      ]
+    },
+    {
+      "slug": "overdue-invoice-messages",
+      "holdLinksFrom": [
+        "fill-and-sign-w9-on-iphone"
+      ],
+      "app": "tallyhand",
+      "art": "audit",
+      "title": "Overdue Invoice Messages: Friendly Reminder to Final Notice",
+      "description": "Five short messages for an unpaid invoice, from a friendly text to a final notice, with when to send each one and simple payment terms for next time.",
+      "h1": "Overdue invoice messages, from friendly reminder to final notice",
+      "answer": "Send a short, friendly reminder the day after an invoice is due, and make it easy to pay: \"Hi Dana, invoice 1042 for $240 was due yesterday. Here it is again in case it got buried. Thank you!\" If nothing happens, follow up after a week with a question, call after two weeks, and send a final notice in writing after about 30 days with the amount, the due date and what happens next.",
+      "updated": "2026-12-23",
+      "sections": [
+        {
+          "h2": "When to send what",
+          "table": {
+            "head": [
+              "When",
+              "Send",
+              "Tone"
+            ],
+            "rows": [
+              [
+                "Two days before it is due",
+                "A heads up by text",
+                "Helpful"
+              ],
+              [
+                "1 day late",
+                "A friendly reminder with the invoice",
+                "Assume they forgot"
+              ],
+              [
+                "7 days late",
+                "A question that needs an answer",
+                "Polite and direct"
+              ],
+              [
+                "14 days late",
+                "A phone call, then a written recap",
+                "Calm"
+              ],
+              [
+                "30 days late",
+                "A final notice in writing",
+                "Firm, facts only"
+              ]
+            ]
+          },
+          "after": "These gaps suit small jobs for people you know. A company that pays on a schedule may need the invoice sent to its accounts payable contact first, so ask who that is before you push."
+        },
+        {
+          "h2": "Messages you can copy",
+          "intro": "Dana, Sam and the numbers are made up. Swap in your own.",
+          "list": [
+            "<strong>Before it is due.</strong> Hi Dana, a quick heads up that invoice 1042 for $240 is due Friday. Let me know if you need anything from me. Thanks, Sam",
+            "<strong>1 day late.</strong> Hi Dana, invoice 1042 for $240 was due yesterday. Here it is again in case it got buried. Thank you! Sam",
+            "<strong>7 days late.</strong> Hi Dana, I have not seen payment for invoice 1042 ($240, due March 5). Is there a problem with it, or can you tell me what day to expect it? Thanks, Sam",
+            "<strong>14 days late, after a call.</strong> Hi Dana, thanks for talking today. As we agreed, you will pay the $240 for invoice 1042 by March 22. I have attached it again. Sam",
+            "<strong>30 days late, final notice.</strong> Dana, invoice 1042 for $240 was due March 5 and is still unpaid after my messages on March 6, 12 and 19. Please pay in full by April 12. If I do not hear from you by then, I will stop scheduled work and look at my other options for collecting it. If you have already paid, please send me the date so I can match it. Sam"
+          ]
+        },
+        {
+          "h2": "What makes a reminder work",
+          "list": [
+            "Put the invoice number, the amount and the due date in every message, so nobody has to look them up.",
+            "Attach the invoice or its pay link each time. A client who has to search for it will put it off.",
+            "Ask one question with a date in the answer. \"What day should I expect it?\" gets more than \"just checking in\".",
+            "Offer to split a bill someone cannot pay at once, and put the dates in writing.",
+            "Keep every message. If it goes further, dates and copies matter more than a sharp tone."
+          ]
+        },
+        {
+          "h2": "Payment terms that prevent it next time",
+          "intro": "Put one plain line on the estimate and again on the invoice, before the work starts.",
+          "list": [
+            "<strong>Due on receipt.</strong> Payment is due the day you receive this invoice.",
+            "<strong>Net 7.</strong> Payment is due within 7 days of the invoice date.",
+            "<strong>Deposit first.</strong> Half is due to book the job, and the rest is due the day it is finished."
+          ],
+          "after": "Only charge a late fee if the client agreed to it in writing before the job. The rules and limits differ by state and country, so check yours first. This page is general information, not legal advice."
+        },
+        {
+          "h2": "If a final notice does not work",
+          "paras": [
+            "For a small unpaid bill in the United States, small claims court is the usual next step, and many people go without a lawyer. The limits, fees and deadlines are set by each state, so start at your state court's own website.",
+            "Before that, weigh the amount against your time. Stopping work for a client who does not pay is often the cheapest answer."
+          ]
+        },
+        {
+          "h2": "Tallyhand: it tells you who is late",
+          "intro": "Tallyhand is an invoice app for iPhone and iPad from Graysmith Labs, made for one person service businesses.",
+          "steps": [
+            "Send the invoice from the app as a PDF by text or email, with your payment instructions on it.",
+            "Tallyhand reminds you on the due date and again when the client is late.",
+            "Tap Nudge, look over the friendly message it wrote, and send it with or without the PDF.",
+            "Mark the invoice paid when the money arrives and send a receipt."
+          ],
+          "note": "The first 3 invoices, estimates or work orders are free with no account. Premium is $5.99 a month or $29.99 a year in the US, with a free week to try it. On a computer, the free <a href=\"../invoice-generator/\">invoice generator</a> makes a PDF in your browser."
+        }
+      ],
+      "faq": [
+        [
+          "How do you politely ask for an overdue payment?",
+          "Name the invoice, the amount and the due date, attach the invoice, and assume they forgot. For example: Hi Dana, invoice 1042 for $240 was due yesterday. Here it is again in case it got buried. Thank you!"
+        ],
+        [
+          "How long should I wait before I send a reminder?",
+          "One day after the due date is fine for a friendly reminder. Assume it was missed. An early, kind message is easier to send than a stern one a month later."
+        ],
+        [
+          "What should a final notice for an unpaid invoice say?",
+          "The invoice number, the amount, the original due date, when you wrote before, a new date to pay by, and what you will do if it passes. Leave out anger, and never threaten something you will not do."
+        ],
+        [
+          "Can I add a late fee to an unpaid invoice?",
+          "Usually only if the client agreed to it in writing before the work. Rules and limits vary by state and country, so check yours before you add one."
+        ],
+        [
+          "What does due on receipt mean?",
+          "Payment is expected the day the client gets the invoice. If you want to allow time, write net 7 or net 14, which means 7 or 14 days from the invoice date."
+        ]
+      ]
+    },
+    {
+      "slug": "hot-tub-foam",
+      "holdLinksFrom": [
+        "lower-hot-tub-alkalinity",
+        "how-often-to-test-hot-tub-water",
+        "bromine-vs-chlorine-hot-tub",
+        "hot-tub-log-sheet",
+        "pool-chemical-log-sheet",
+        "hot-tub-test-strips-vs-drop-kit"
+      ],
+      "app": "tubtender",
+      "art": "cloudy",
+      "title": "Hot Tub Foam: Why It Happens and How to Get Rid of It",
+      "description": "Foam on top of a hot tub is usually soap, lotion or detergent in the water. How to clear it, when to use a defoamer, and when to drain and refill.",
+      "h1": "Hot tub foam: why it happens and how to get rid of it",
+      "answer": "Foam on top of a hot tub almost always comes from soap, lotion, hair products or laundry detergent in the water, and soft water with low calcium makes it worse. Test and balance the water, rinse the filter, shock with the cover open and run the jets. A defoamer clears the surface in minutes but does not remove the cause. If foam keeps coming back, drain, wipe down and refill.",
+      "updated": "2026-12-23",
+      "sections": [
+        {
+          "h2": "Find the cause first",
+          "table": {
+            "head": [
+              "What you see",
+              "Likely cause",
+              "Do this"
+            ],
+            "rows": [
+              [
+                "Foam after a busy weekend",
+                "Lotion, sweat and hair products",
+                "Rinse the filter, then shock"
+              ],
+              [
+                "Foam after new swimsuits",
+                "Laundry detergent in the fabric",
+                "Rinse suits in plain water, no soap"
+              ],
+              [
+                "Foam soon after a refill",
+                "Low calcium or cleaner left in the tub",
+                "Test calcium; refill again if it is cleaner"
+              ],
+              [
+                "Foam and a strong smell",
+                "Sanitizer used up",
+                "Test, then shock"
+              ],
+              [
+                "Foam that returns in days",
+                "Old water",
+                "Drain and refill"
+              ]
+            ]
+          },
+          "after": "A few bubbles that vanish when the jets stop are only air. Foam that stays on the surface with the jets off needs a fix."
+        },
+        {
+          "h2": "How to get rid of it, in order",
+          "steps": [
+            "Test the water: sanitizer, pH, alkalinity and calcium if your strip has it.",
+            "Balance it. Alkalinity comes first (80 to 120 ppm), then pH (7.2 to 7.8). If calcium is under 150 ppm, raise it with a calcium increaser, following its label.",
+            "Take out the filter and rinse it with a garden hose, pleat by pleat. Soak it in filter cleaner if it feels greasy, and rinse it well, since cleaner left behind can foam too.",
+            "Shock with the product that matches your sanitizer, at the dose on its label, with the cover open and the jets running.",
+            "Test again before anyone gets in. Wait until chlorine is 3 to 10 ppm or bromine is 4 to 8 ppm, and pH is in range."
+          ],
+          "after": "The free <a href=\"../hot-tub-calculator/\">hot tub chemical calculator</a> turns your readings, tub size and bottle strengths into amounts, in this same order."
+        },
+        {
+          "h2": "Should you use a defoamer?",
+          "paras": [
+            "Use one when guests are on the way. It knocks the foam down quickly, and the label tells you how little to add.",
+            "Do not use it as the fix. The soap or lotion is still in the water, so the foam returns, and too much defoamer can leave the water cloudy. If you reach for it every week, the water is asking to be changed."
+          ]
+        },
+        {
+          "h2": "When to drain and refill",
+          "list": [
+            "Foam is back within a few days of balancing and a shock.",
+            "Someone poured in bubble bath, dish soap or a cleaner. Balancing will not take it out.",
+            "The water is three to four months old. New water is quicker than fighting old water."
+          ],
+          "after": "Turn the power off first and follow your tub's manual. Wipe the shell with a cleaner made for spas, rinse it until no suds are left, and rinse the filter before you fill."
+        },
+        {
+          "h2": "Keep it from coming back",
+          "list": [
+            "Shower without lotion or hair products before you soak.",
+            "Rinse swimsuits in plain water and skip the detergent and softener.",
+            "Tie long hair up and out of the water.",
+            "Shock about once a week, and rinse the filter every couple of weeks in a busy tub.",
+            "Test calcium after each refill, above all if your home has a water softener."
+          ]
+        },
+        {
+          "h2": "TubTender: test, fix, soak",
+          "intro": "TubTender is a hot tub care app from Graysmith Labs. Tap the colors on your test strip and it lists what to add for your tub size, in the right order, with a countdown until the water is safe to soak.",
+          "steps": [
+            "Log a test. If calcium is low, the plan raises it.",
+            "Open the foamy water guide and follow it step by step. It is free.",
+            "Set a test reminder, so the water is caught before it foams."
+          ],
+          "note": "Free: testing, the dose plan, test reminders, the refill, cloudy and foamy water guides and your last 5 tests."
+        }
+      ],
+      "faq": [
+        [
+          "Why is my hot tub foaming with the jets on?",
+          "Jets mix air into the water, and soap, lotion or detergent holds the bubbles together. Clean, balanced water makes bubbles that vanish as soon as the jets stop."
+        ],
+        [
+          "Is it safe to get in a foamy hot tub?",
+          "Test first. Foam itself is mostly soap and body oils, but it can come with low sanitizer, and that is the real risk. Stay out until sanitizer and pH are in range."
+        ],
+        [
+          "Will shocking a hot tub get rid of foam?",
+          "Often, when the foam comes from body oils. Shock breaks those down. It does little against detergent or bubble bath, which need fresh water."
+        ],
+        [
+          "Why does a hot tub foam after a refill?",
+          "Common reasons are soft water with low calcium, cleaner left on the shell or in the filter, and residue in the pipes. Test calcium first, since it is the easiest to correct."
+        ],
+        [
+          "Can I use vinegar or fabric softener on hot tub foam?",
+          "It is better not to. Both add something new to the water that you then have to balance or remove. Use a defoamer made for spas."
+        ]
+      ]
+    },
+    {
+      "slug": "sign-a-contract-on-your-phone",
+      "holdLinksFrom": [
+        "bill-of-sale-template"
+      ],
+      "art": "signpdf",
+      "app": "penvelo",
+      "ppid": "9fb5be43-dc0b-4fdd-8827-30bda109c402",
+      "title": "How to Sign a Contract on Your Phone (iPhone or Android)",
+      "description": "Sign a contract on your phone whether it came as an email, a link, a Word file or paper, then get the copy signed by both sides. What to check first.",
+      "h1": "How to sign a contract on your phone",
+      "answer": "Save the contract as a PDF, read it to the end, add your signature and the date on your line, and send it back. On an iPhone, Markup in the Files app does this for free. On Android or any other phone, our free signing page works in the browser. If the other side sent a signing link, just follow it. You are not finished until you hold a copy signed by both of you.",
+      "updated": "2026-12-23",
+      "sections": [
+        {
+          "h2": "Start with how the contract reached you",
+          "table": {
+            "head": [
+              "It came as",
+              "Do this first"
+            ],
+            "rows": [
+              [
+                "A PDF by email or text",
+                "Save it to Files, then sign the PDF"
+              ],
+              [
+                "A link from a signing service",
+                "Open the link and follow the prompts"
+              ],
+              [
+                "A Word or Google Docs file",
+                "Ask for the final version as a PDF"
+              ],
+              [
+                "Paper",
+                "Scan every page into one PDF, then sign that"
+              ]
+            ]
+          },
+          "after": "A document you can still edit is a draft. Signing a PDF means both sides are looking at the same words."
+        },
+        {
+          "h2": "Check these before you sign",
+          "list": [
+            "<b>The names.</b> Yours and theirs, spelled as they should be, with the company name if a company is the one agreeing.",
+            "<b>What each side must do,</b> by what date, and for how much.",
+            "<b>How it ends:</b> notice, renewal and any fee for leaving early.",
+            "<b>Anything promised out loud.</b> If it matters to you, ask for it in writing before you sign.",
+            "<b>Blanks.</b> Fill them or cross them out with the other side's agreement. Do not sign with a gap someone could fill later."
+          ]
+        },
+        {
+          "h2": "Sign a PDF contract on an iPhone",
+          "steps": [
+            "In the email or message, open the attachment, tap the share button and choose Save to Files.",
+            "Open the PDF in the Files app and tap the Markup button, a pen tip inside a circle.",
+            "Tap the plus button, choose Add Signature, sign with your finger and drag it onto your line.",
+            "Tap the plus button again, choose Add Text and type the date.",
+            "Tap Done, read the last page once more, then share the PDF back to the other person."
+          ],
+          "after": "Penvelo does the same job in its own screen: import the PDF, draw or type your signature, place it on the line and tap Date. It needs no account and the contract is not uploaded. The first two signed documents are free. It places one signature per signing, so for a contract with initials on every page, Markup is quicker."
+        },
+        {
+          "h2": "Sign on Android or a borrowed computer",
+          "paras": [
+            "Open our free <a href=\"../sign-pdf/\">PDF signing page</a> in the browser, choose the contract, place your signature and save the signed PDF. The file stays on your device."
+          ]
+        },
+        {
+          "h2": "If you sign for a business",
+          "paras": [
+            "When the company is the one agreeing, sign as the company. Under your signature the block usually reads: company name, By: your signature, your printed name, your title. If the block shows only your own name, ask for it to be changed before you sign, because it can look as if you agreed personally."
+          ]
+        },
+        {
+          "h2": "Get the copy signed by both sides",
+          "steps": [
+            "Send your signed PDF with a short note: \"Signed copy attached. Please sign and send me the final version.\"",
+            "When it comes back, check that every page is there and nothing else changed.",
+            "Save it in a Files folder with the date and the other party's name in the file name."
+          ],
+          "after": "For a rental, see <a href=\"fill-and-sign-lease-on-phone.html\">how to fill and sign a lease on your phone</a>, which covers initials and the clauses to read."
+        },
+        {
+          "h2": "Does a signature made on a phone count?",
+          "paras": [
+            "In the United States, generally yes. The federal <a href=\"https://www.law.cornell.edu/uscode/text/15/7001\" rel=\"noopener\">ESIGN Act</a> says a contract cannot be refused legal effect only because the signature is electronic. It has <a href=\"https://www.law.cornell.edu/uscode/text/15/7003\" rel=\"noopener\">exceptions</a>, such as wills and some family law and court papers, and some documents need a notary or witnesses."
+          ],
+          "note": "This is general information, not legal advice. For a contract with a lot at stake, have a lawyer read it before you sign."
+        }
+      ],
+      "faq": [
+        [
+          "How do I sign a contract on my phone?",
+          "Save it as a PDF, read it, add your signature and the date, and send it back. On an iPhone use Markup in the Files app. On Android, use a signing page that works in the browser."
+        ],
+        [
+          "How do I sign a contract that was emailed to me on my iPhone?",
+          "Open the attachment, tap share and choose Save to Files. Open it in Files, tap Markup, tap the plus button and choose Add Signature. Tap Done, then share the signed PDF back in your reply."
+        ],
+        [
+          "Can I sign a Word document contract on my phone?",
+          "It is better to ask for a PDF. A Word file can still be edited after you sign, so the two of you could end up with different versions."
+        ],
+        [
+          "Do both people have to sign the same copy?",
+          "Often not. Many contracts let each side sign its own copy, which is called signing in counterparts. Check what yours says, and keep a copy that shows both signatures or both signed copies together."
+        ],
+        [
+          "Is a contract signed on a phone legally binding?",
+          "In the United States an electronic signature is generally as good as ink for a contract under the ESIGN Act. Wills and some family law and court papers are among the exceptions."
+        ]
+      ]
     }
-   },
-   {
-    "h2": "Turn on the free Fire sound on iPhone",
-    "steps": [
-     "Open Settings, then Accessibility, then Audio and Visual, then Background Sounds.",
-     "Tap Sound and choose Fire. The first time, it may need a moment to download.",
-     "Turn Background Sounds on and set its volume.",
-     "On iOS 26 or later, tap Stop Sounds with a Timer to end it at a set time or after a while."
-    ],
-    "after": "Apple explains the feature in <a href=\"https://support.apple.com/en-us/109346\" rel=\"noopener\">Use Background Sounds to help with sleep, focus, and more</a>. You can also add a Background Sounds button to Control Center, so starting the fire takes one tap."
-   },
-   {
-    "h2": "Is a crackling fire a good sleep sound?",
-    "paras": [
-     "It depends on what keeps you awake. A fire is a low, soft roar with small pops on top. Many people find it cozy, and it suits a quiet room and a busy mind.",
-     "It is weaker at covering noise. The pops come and go, so a snore or a passing truck can still get through, and a few light sleepers notice the pops themselves. If you need to cover something, try <a href=\"brown-noise-for-sleep.html\">brown noise</a> or <a href=\"rain-sounds-for-sleep.html\">steady rain</a>. No sound treats insomnia, so give it a few nights and keep what works."
-    ]
-   },
-   {
-    "h2": "Set it up so it does not wake you",
-    "list": [
-     "Keep it quiet. You should be able to talk over it without raising your voice.",
-     "Put the phone across the nightstand, not under the pillow, where it can get warm.",
-     "Use a timer with a fade if silence after the fire does not bother you. Play it all night if you wake when sound stops.",
-     "Turn on a Sleep focus, or Do Not Disturb on Android, so a message does not cut in.",
-     "Play the sound, not a real fire. Put out a real fireplace and any candles before you go to sleep."
-    ]
-   },
-   {
-    "h2": "Fire in Drift, on iPhone and Android",
-    "intro": "Drift is a sleep sounds app from Graysmith Labs. Its Fire sound is crackling wood, ships inside the app so it works offline, and keeps playing with the screen locked.",
-    "steps": [
-     "Open Drift and tap Fire to hear it. It is a Premium sound, and you can preview Premium sounds for 30 seconds a day first.",
-     "Pick a timer of 15 minutes, 30 minutes, 1 hour or 2 hours, and turn on wind down to fade the fire out as it ends.",
-     "Lock the phone and let it play."
-    ],
-    "note": "White noise, brown noise, rain, ocean, stream, fan and the 432 Hz tone are free in Drift with ads on the screen. Fire and twelve more sounds come with Premium at $1.99 a month or $14.99 a year, with no ads, and eligible new subscribers get a free week. If Fire is the only sound you want and you have an iPhone, the built in one costs nothing."
-   }
-  ],
-  "faq": [
-   [
-    "How can I play fireplace sounds with no ads?",
-    "On an iPhone with iOS 18 or later, use Fire in Background Sounds, under Settings, Accessibility, Audio and Visual. It is free and has no ads. On Android, use an app whose fire sound is stored on the phone; in Drift, Fire is part of Premium, which has no ads."
-   ],
-   [
-    "Does the iPhone have a fireplace sound?",
-    "Yes. Apple added Fire to Background Sounds in iOS 18. In iOS 26 you can also set a timer for it."
-   ],
-   [
-    "Is it safe to fall asleep to fireplace sounds?",
-    "The sound is fine for most adults at a low volume. A real fire is different: put it out before you sleep."
-   ],
-   [
-    "Is a fire sound better than white noise for sleep?",
-    "Not for covering noise. White and brown noise are steadier, so they hide voices and traffic better. A fire is more of a cozy background for a room that is already quiet."
-   ],
-   [
-    "Can I play fireplace sounds without Wi-Fi?",
-    "Yes. Every sound in Drift ships inside the app, so it plays in airplane mode."
-   ]
   ]
- },
- {
-  "slug": "overdue-invoice-messages",
-  "holdLinksFrom": [
-   "fill-and-sign-w9-on-iphone"
-  ],
-  "app": "tallyhand",
-  "art": "audit",
-  "title": "Overdue Invoice Messages: Friendly Reminder to Final Notice",
-  "description": "Five short messages for an unpaid invoice, from a friendly text to a final notice, with when to send each one and simple payment terms for next time.",
-  "h1": "Overdue invoice messages, from friendly reminder to final notice",
-  "answer": "Send a short, friendly reminder the day after an invoice is due, and make it easy to pay: \"Hi Dana, invoice 1042 for $240 was due yesterday. Here it is again in case it got buried. Thank you!\" If nothing happens, follow up after a week with a question, call after two weeks, and send a final notice in writing after about 30 days with the amount, the due date and what happens next.",
-  "updated": "2026-12-23",
-  "sections": [
-   {
-    "h2": "When to send what",
-    "table": {
-     "head": [
-      "When",
-      "Send",
-      "Tone"
-     ],
-     "rows": [
-      [
-       "Two days before it is due",
-       "A heads up by text",
-       "Helpful"
-      ],
-      [
-       "1 day late",
-       "A friendly reminder with the invoice",
-       "Assume they forgot"
-      ],
-      [
-       "7 days late",
-       "A question that needs an answer",
-       "Polite and direct"
-      ],
-      [
-       "14 days late",
-       "A phone call, then a written recap",
-       "Calm"
-      ],
-      [
-       "30 days late",
-       "A final notice in writing",
-       "Firm, facts only"
-      ]
-     ]
-    },
-    "after": "These gaps suit small jobs for people you know. A company that pays on a schedule may need the invoice sent to its accounts payable contact first, so ask who that is before you push."
-   },
-   {
-    "h2": "Messages you can copy",
-    "intro": "Dana, Sam and the numbers are made up. Swap in your own.",
-    "list": [
-     "<strong>Before it is due.</strong> Hi Dana, a quick heads up that invoice 1042 for $240 is due Friday. Let me know if you need anything from me. Thanks, Sam",
-     "<strong>1 day late.</strong> Hi Dana, invoice 1042 for $240 was due yesterday. Here it is again in case it got buried. Thank you! Sam",
-     "<strong>7 days late.</strong> Hi Dana, I have not seen payment for invoice 1042 ($240, due March 5). Is there a problem with it, or can you tell me what day to expect it? Thanks, Sam",
-     "<strong>14 days late, after a call.</strong> Hi Dana, thanks for talking today. As we agreed, you will pay the $240 for invoice 1042 by March 22. I have attached it again. Sam",
-     "<strong>30 days late, final notice.</strong> Dana, invoice 1042 for $240 was due March 5 and is still unpaid after my messages on March 6, 12 and 19. Please pay in full by April 12. If I do not hear from you by then, I will stop scheduled work and look at my other options for collecting it. If you have already paid, please send me the date so I can match it. Sam"
-    ]
-   },
-   {
-    "h2": "What makes a reminder work",
-    "list": [
-     "Put the invoice number, the amount and the due date in every message, so nobody has to look them up.",
-     "Attach the invoice or its pay link each time. A client who has to search for it will put it off.",
-     "Ask one question with a date in the answer. \"What day should I expect it?\" gets more than \"just checking in\".",
-     "Offer to split a bill someone cannot pay at once, and put the dates in writing.",
-     "Keep every message. If it goes further, dates and copies matter more than a sharp tone."
-    ]
-   },
-   {
-    "h2": "Payment terms that prevent it next time",
-    "intro": "Put one plain line on the estimate and again on the invoice, before the work starts.",
-    "list": [
-     "<strong>Due on receipt.</strong> Payment is due the day you receive this invoice.",
-     "<strong>Net 7.</strong> Payment is due within 7 days of the invoice date.",
-     "<strong>Deposit first.</strong> Half is due to book the job, and the rest is due the day it is finished."
-    ],
-    "after": "Only charge a late fee if the client agreed to it in writing before the job. The rules and limits differ by state and country, so check yours first. This page is general information, not legal advice."
-   },
-   {
-    "h2": "If a final notice does not work",
-    "paras": [
-     "For a small unpaid bill in the United States, small claims court is the usual next step, and many people go without a lawyer. The limits, fees and deadlines are set by each state, so start at your state court's own website.",
-     "Before that, weigh the amount against your time. Stopping work for a client who does not pay is often the cheapest answer."
-    ]
-   },
-   {
-    "h2": "Tallyhand: it tells you who is late",
-    "intro": "Tallyhand is an invoice app for iPhone and iPad from Graysmith Labs, made for one person service businesses.",
-    "steps": [
-     "Send the invoice from the app as a PDF by text or email, with your payment instructions on it.",
-     "Tallyhand reminds you on the due date and again when the client is late.",
-     "Tap Nudge, look over the friendly message it wrote, and send it with or without the PDF.",
-     "Mark the invoice paid when the money arrives and send a receipt."
-    ],
-    "note": "The first 3 invoices, estimates or work orders are free with no account. Premium is $5.99 a month or $29.99 a year in the US, with a free week to try it. On a computer, the free <a href=\"../invoice-generator/\">invoice generator</a> makes a PDF in your browser."
-   }
-  ],
-  "faq": [
-   [
-    "How do you politely ask for an overdue payment?",
-    "Name the invoice, the amount and the due date, attach the invoice, and assume they forgot. For example: Hi Dana, invoice 1042 for $240 was due yesterday. Here it is again in case it got buried. Thank you!"
-   ],
-   [
-    "How long should I wait before I send a reminder?",
-    "One day after the due date is fine for a friendly reminder. Assume it was missed. An early, kind message is easier to send than a stern one a month later."
-   ],
-   [
-    "What should a final notice for an unpaid invoice say?",
-    "The invoice number, the amount, the original due date, when you wrote before, a new date to pay by, and what you will do if it passes. Leave out anger, and never threaten something you will not do."
-   ],
-   [
-    "Can I add a late fee to an unpaid invoice?",
-    "Usually only if the client agreed to it in writing before the work. Rules and limits vary by state and country, so check yours before you add one."
-   ],
-   [
-    "What does due on receipt mean?",
-    "Payment is expected the day the client gets the invoice. If you want to allow time, write net 7 or net 14, which means 7 or 14 days from the invoice date."
-   ]
-  ]
- },
- {
-  "slug": "hot-tub-foam",
-  "holdLinksFrom": [
-   "lower-hot-tub-alkalinity",
-   "how-often-to-test-hot-tub-water",
-   "bromine-vs-chlorine-hot-tub",
-   "hot-tub-log-sheet",
-   "pool-chemical-log-sheet",
-   "hot-tub-test-strips-vs-drop-kit"
-  ],
-  "app": "tubtender",
-  "art": "cloudy",
-  "title": "Hot Tub Foam: Why It Happens and How to Get Rid of It",
-  "description": "Foam on top of a hot tub is usually soap, lotion or detergent in the water. How to clear it, when to use a defoamer, and when to drain and refill.",
-  "h1": "Hot tub foam: why it happens and how to get rid of it",
-  "answer": "Foam on top of a hot tub almost always comes from soap, lotion, hair products or laundry detergent in the water, and soft water with low calcium makes it worse. Test and balance the water, rinse the filter, shock with the cover open and run the jets. A defoamer clears the surface in minutes but does not remove the cause. If foam keeps coming back, drain, wipe down and refill.",
-  "updated": "2026-12-23",
-  "sections": [
-   {
-    "h2": "Find the cause first",
-    "table": {
-     "head": [
-      "What you see",
-      "Likely cause",
-      "Do this"
-     ],
-     "rows": [
-      [
-       "Foam after a busy weekend",
-       "Lotion, sweat and hair products",
-       "Rinse the filter, then shock"
-      ],
-      [
-       "Foam after new swimsuits",
-       "Laundry detergent in the fabric",
-       "Rinse suits in plain water, no soap"
-      ],
-      [
-       "Foam soon after a refill",
-       "Low calcium or cleaner left in the tub",
-       "Test calcium; refill again if it is cleaner"
-      ],
-      [
-       "Foam and a strong smell",
-       "Sanitizer used up",
-       "Test, then shock"
-      ],
-      [
-       "Foam that returns in days",
-       "Old water",
-       "Drain and refill"
-      ]
-     ]
-    },
-    "after": "A few bubbles that vanish when the jets stop are only air. Foam that stays on the surface with the jets off needs a fix."
-   },
-   {
-    "h2": "How to get rid of it, in order",
-    "steps": [
-     "Test the water: sanitizer, pH, alkalinity and calcium if your strip has it.",
-     "Balance it. Alkalinity comes first (80 to 120 ppm), then pH (7.2 to 7.8). If calcium is under 150 ppm, raise it with a calcium increaser, following its label.",
-     "Take out the filter and rinse it with a garden hose, pleat by pleat. Soak it in filter cleaner if it feels greasy, and rinse it well, since cleaner left behind can foam too.",
-     "Shock with the product that matches your sanitizer, at the dose on its label, with the cover open and the jets running.",
-     "Test again before anyone gets in. Wait until chlorine is 3 to 10 ppm or bromine is 4 to 8 ppm, and pH is in range."
-    ],
-    "after": "The free <a href=\"../hot-tub-calculator/\">hot tub chemical calculator</a> turns your readings, tub size and bottle strengths into amounts, in this same order."
-   },
-   {
-    "h2": "Should you use a defoamer?",
-    "paras": [
-     "Use one when guests are on the way. It knocks the foam down quickly, and the label tells you how little to add.",
-     "Do not use it as the fix. The soap or lotion is still in the water, so the foam returns, and too much defoamer can leave the water cloudy. If you reach for it every week, the water is asking to be changed."
-    ]
-   },
-   {
-    "h2": "When to drain and refill",
-    "list": [
-     "Foam is back within a few days of balancing and a shock.",
-     "Someone poured in bubble bath, dish soap or a cleaner. Balancing will not take it out.",
-     "The water is three to four months old. New water is quicker than fighting old water."
-    ],
-    "after": "Turn the power off first and follow your tub's manual. Wipe the shell with a cleaner made for spas, rinse it until no suds are left, and rinse the filter before you fill."
-   },
-   {
-    "h2": "Keep it from coming back",
-    "list": [
-     "Shower without lotion or hair products before you soak.",
-     "Rinse swimsuits in plain water and skip the detergent and softener.",
-     "Tie long hair up and out of the water.",
-     "Shock about once a week, and rinse the filter every couple of weeks in a busy tub.",
-     "Test calcium after each refill, above all if your home has a water softener."
-    ]
-   },
-   {
-    "h2": "TubTender: test, fix, soak",
-    "intro": "TubTender is a hot tub care app from Graysmith Labs. Tap the colors on your test strip and it lists what to add for your tub size, in the right order, with a countdown until the water is safe to soak.",
-    "steps": [
-     "Log a test. If calcium is low, the plan raises it.",
-     "Open the foamy water guide and follow it step by step. It is free.",
-     "Set a test reminder, so the water is caught before it foams."
-    ],
-    "note": "Free: testing, the dose plan, test reminders, the refill, cloudy and foamy water guides and your last 5 tests."
-   }
-  ],
-  "faq": [
-   [
-    "Why is my hot tub foaming with the jets on?",
-    "Jets mix air into the water, and soap, lotion or detergent holds the bubbles together. Clean, balanced water makes bubbles that vanish as soon as the jets stop."
-   ],
-   [
-    "Is it safe to get in a foamy hot tub?",
-    "Test first. Foam itself is mostly soap and body oils, but it can come with low sanitizer, and that is the real risk. Stay out until sanitizer and pH are in range."
-   ],
-   [
-    "Will shocking a hot tub get rid of foam?",
-    "Often, when the foam comes from body oils. Shock breaks those down. It does little against detergent or bubble bath, which need fresh water."
-   ],
-   [
-    "Why does a hot tub foam after a refill?",
-    "Common reasons are soft water with low calcium, cleaner left on the shell or in the filter, and residue in the pipes. Test calcium first, since it is the easiest to correct."
-   ],
-   [
-    "Can I use vinegar or fabric softener on hot tub foam?",
-    "It is better not to. Both add something new to the water that you then have to balance or remove. Use a defoamer made for spas."
-   ]
-  ]
- },
- {
-  "slug": "sign-a-contract-on-your-phone",
-  "holdLinksFrom": [
-   "bill-of-sale-template"
-  ],
-  "art": "signpdf",
-  "app": "penvelo",
-  "ppid": "9fb5be43-dc0b-4fdd-8827-30bda109c402",
-  "title": "How to Sign a Contract on Your Phone (iPhone or Android)",
-  "description": "Sign a contract on your phone whether it came as an email, a link, a Word file or paper, then get the copy signed by both sides. What to check first.",
-  "h1": "How to sign a contract on your phone",
-  "answer": "Save the contract as a PDF, read it to the end, add your signature and the date on your line, and send it back. On an iPhone, Markup in the Files app does this for free. On Android or any other phone, our free signing page works in the browser. If the other side sent a signing link, just follow it. You are not finished until you hold a copy signed by both of you.",
-  "updated": "2026-12-23",
-  "sections": [
-   {
-    "h2": "Start with how the contract reached you",
-    "table": {
-     "head": [
-      "It came as",
-      "Do this first"
-     ],
-     "rows": [
-      [
-       "A PDF by email or text",
-       "Save it to Files, then sign the PDF"
-      ],
-      [
-       "A link from a signing service",
-       "Open the link and follow the prompts"
-      ],
-      [
-       "A Word or Google Docs file",
-       "Ask for the final version as a PDF"
-      ],
-      [
-       "Paper",
-       "Scan every page into one PDF, then sign that"
-      ]
-     ]
-    },
-    "after": "A document you can still edit is a draft. Signing a PDF means both sides are looking at the same words."
-   },
-   {
-    "h2": "Check these before you sign",
-    "list": [
-     "<b>The names.</b> Yours and theirs, spelled as they should be, with the company name if a company is the one agreeing.",
-     "<b>What each side must do,</b> by what date, and for how much.",
-     "<b>How it ends:</b> notice, renewal and any fee for leaving early.",
-     "<b>Anything promised out loud.</b> If it matters to you, ask for it in writing before you sign.",
-     "<b>Blanks.</b> Fill them or cross them out with the other side's agreement. Do not sign with a gap someone could fill later."
-    ]
-   },
-   {
-    "h2": "Sign a PDF contract on an iPhone",
-    "steps": [
-     "In the email or message, open the attachment, tap the share button and choose Save to Files.",
-     "Open the PDF in the Files app and tap the Markup button, a pen tip inside a circle.",
-     "Tap the plus button, choose Add Signature, sign with your finger and drag it onto your line.",
-     "Tap the plus button again, choose Add Text and type the date.",
-     "Tap Done, read the last page once more, then share the PDF back to the other person."
-    ],
-    "after": "Penvelo does the same job in its own screen: import the PDF, draw or type your signature, place it on the line and tap Date. It needs no account and the contract is not uploaded. The first two signed documents are free. It places one signature per signing, so for a contract with initials on every page, Markup is quicker."
-   },
-   {
-    "h2": "Sign on Android or a borrowed computer",
-    "paras": [
-     "Open our free <a href=\"../sign-pdf/\">PDF signing page</a> in the browser, choose the contract, place your signature and save the signed PDF. The file stays on your device."
-    ]
-   },
-   {
-    "h2": "If you sign for a business",
-    "paras": [
-     "When the company is the one agreeing, sign as the company. Under your signature the block usually reads: company name, By: your signature, your printed name, your title. If the block shows only your own name, ask for it to be changed before you sign, because it can look as if you agreed personally."
-    ]
-   },
-   {
-    "h2": "Get the copy signed by both sides",
-    "steps": [
-     "Send your signed PDF with a short note: \"Signed copy attached. Please sign and send me the final version.\"",
-     "When it comes back, check that every page is there and nothing else changed.",
-     "Save it in a Files folder with the date and the other party's name in the file name."
-    ],
-    "after": "For a rental, see <a href=\"fill-and-sign-lease-on-phone.html\">how to fill and sign a lease on your phone</a>, which covers initials and the clauses to read."
-   },
-   {
-    "h2": "Does a signature made on a phone count?",
-    "paras": [
-     "In the United States, generally yes. The federal <a href=\"https://www.law.cornell.edu/uscode/text/15/7001\" rel=\"noopener\">ESIGN Act</a> says a contract cannot be refused legal effect only because the signature is electronic. It has <a href=\"https://www.law.cornell.edu/uscode/text/15/7003\" rel=\"noopener\">exceptions</a>, such as wills and some family law and court papers, and some documents need a notary or witnesses."
-    ],
-    "note": "This is general information, not legal advice. For a contract with a lot at stake, have a lawyer read it before you sign."
-   }
-  ],
-  "faq": [
-   [
-    "How do I sign a contract on my phone?",
-    "Save it as a PDF, read it, add your signature and the date, and send it back. On an iPhone use Markup in the Files app. On Android, use a signing page that works in the browser."
-   ],
-   [
-    "How do I sign a contract that was emailed to me on my iPhone?",
-    "Open the attachment, tap share and choose Save to Files. Open it in Files, tap Markup, tap the plus button and choose Add Signature. Tap Done, then share the signed PDF back in your reply."
-   ],
-   [
-    "Can I sign a Word document contract on my phone?",
-    "It is better to ask for a PDF. A Word file can still be edited after you sign, so the two of you could end up with different versions."
-   ],
-   [
-    "Do both people have to sign the same copy?",
-    "Often not. Many contracts let each side sign its own copy, which is called signing in counterparts. Check what yours says, and keep a copy that shows both signatures or both signed copies together."
-   ],
-   [
-    "Is a contract signed on a phone legally binding?",
-    "In the United States an electronic signature is generally as good as ink for a contract under the ESIGN Act. Wills and some family law and court papers are among the exceptions."
-   ]
-  ]
- }
-]
 }
