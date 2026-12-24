@@ -127,8 +127,8 @@ const weirdGuide = (m) => fs.existsSync(path.join(SITE, "guides", `weird-holiday
 const weirdLink = (m) => { const g = weirdGuide(m); return g ? `<p class="hd-guide"><a href="${g}">More weird holidays in ${MONTHS[m - 1]}, the strangest days of the month</a></p>` : ""; };
 // Month pages only: a whole month cause belongs next to a month, and a day page would repeat it 366 times.
 const AWARENESS = "awareness-months-2027.html";
-const awarenessLink = (m) => fs.existsSync(path.join(SITE, "guides", AWARENESS))
-  ? `\n    <p class="hd-guide"><a href="../guides/${AWARENESS}">Awareness months and weeks in 2027, ${MONTHS[m - 1]} included</a></p>` : "";
+const awarenessLink = () => fs.existsSync(path.join(SITE, "guides", AWARENESS))
+  ? `\n    <p class="hd-guide"><a href="../guides/${AWARENESS}">Awareness months and weeks in 2027, with sources</a></p>` : "";
 const label = (m, d) => `${MONTHS[m - 1]} ${d}`;
 const isLeap = (y) => new Date(Date.UTC(y, 1, 29)).getUTCMonth() === 1;
 
@@ -559,7 +559,7 @@ function monthPage(data, m, years, daysWithContent) {
     <ul class="hd-tiles">
 ${tiles.join("\n")}
     </ul>
-    ${weirdLink(m)}${awarenessLink(m)}${seasonLinks(m, m === 1 ? 2 : 1, "\n    ")}
+    ${weirdLink(m)}${awarenessLink()}${seasonLinks(m, m === 1 ? 2 : 1, "\n    ")}
 ${adSlot("month")}${appPitch("a new holiday")}
     <nav class="pager" aria-label="Other months">
       <a href="${monthSlug(m === 1 ? 12 : m - 1)}.html"><span><span class="label">Previous month</span><b>${MONTHS[(m + 10) % 12]}</b></span></a>

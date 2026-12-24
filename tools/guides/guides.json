@@ -5201,59 +5201,91 @@
        "head": [
         "You are",
         "Line 1",
-        "Line 2",
-        "Line 3a",
         "Part I number"
        ],
        "rows": [
         [
          "Individual, no business name",
          "Your name as on your tax return",
-         "Leave blank",
-         "Individual/sole proprietor",
          "SSN"
         ],
         [
          "Sole proprietor with a business name",
          "Your own name",
-         "The business or DBA name",
-         "Individual/sole proprietor",
          "SSN or EIN"
         ],
         [
          "LLC with one owner, a person, no corporate election",
          "The owner's name",
-         "The LLC name",
-         "Individual/sole proprietor",
          "The owner's SSN, or the owner's EIN"
         ],
         [
          "LLC taxed as an S or C corporation",
          "The LLC name as on its tax return",
-         "Any DBA name",
-         "LLC, then write S or C",
          "The LLC's EIN"
         ],
         [
          "LLC with two or more owners, taxed as a partnership",
          "The LLC name as on its tax return",
-         "Any DBA name",
-         "LLC, then write P",
          "The LLC's EIN"
         ],
         [
          "Corporation",
          "The corporation name as on its tax return",
-         "Any DBA name",
-         "C corporation or S corporation",
          "The corporation's EIN"
         ],
         [
          "Nonprofit",
          "The legal name on its charter",
-         "Any other name it uses",
-         "See the nonprofit section",
          "The organization's EIN"
+        ]
+       ]
+      }
+     },
+     {
+      "h2": "Lines 2 and 3a for the same rows",
+      "intro": "Line 2 is only for a second name. Line 3a is the box you check.",
+      "table": {
+       "head": [
+        "You are",
+        "Line 2",
+        "Line 3a"
+       ],
+       "rows": [
+        [
+         "Individual, no business name",
+         "Leave blank",
+         "Individual/sole proprietor"
+        ],
+        [
+         "Sole proprietor with a business name",
+         "The business or DBA name",
+         "Individual/sole proprietor"
+        ],
+        [
+         "LLC with one owner, a person, no corporate election",
+         "The LLC name",
+         "Individual/sole proprietor"
+        ],
+        [
+         "LLC taxed as an S or C corporation",
+         "Any DBA name",
+         "LLC, then write S or C"
+        ],
+        [
+         "LLC with two or more owners, taxed as a partnership",
+         "Any DBA name",
+         "LLC, then write P"
+        ],
+        [
+         "Corporation",
+         "Any DBA name",
+         "C corporation or S corporation"
+        ],
+        [
+         "Nonprofit",
+         "Any other name it uses",
+         "See the nonprofit section"
         ]
        ]
       }
