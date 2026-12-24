@@ -79,7 +79,7 @@ const faqHtml = faq.map(([q, a]) => `        <details><summary>${esc(q)}</summar
 // countdown so search results show today's number; the script corrects it live.
 const LEFT = Math.round((Date.UTC(YEAR, 0, 1) - Date.UTC(dy, dm - 1, dd)) / 864e5);
 const title = LEFT > 1 ? `How Many Days Until New Year's? ${LEFT} Days (${wdOf(YEAR).slice(0, 3)}, Jan 1)` : `How Many Days Until New Year's ${YEAR}? Countdown`;
-const desc = `${LEFT > 1 ? `${LEFT} days until New Year's Day, ${wdOf(YEAR)}, January 1, ${YEAR}. ` : ""}Live countdown in days, hours, minutes and seconds in your time zone, plus the next five years and a national day for every day until then.`;
+const desc = `${LEFT > 1 ? `${LEFT} days until New Year's Day, ${wdOf(YEAR)}, January 1, ${YEAR}. ` : ""}Live countdown to midnight in your time zone, the next five years and a national day for every day until then.`;
 const URL = "https://graysmithlabs.com/days-until-new-year/";
 
 const template = fs.readFileSync(path.join(SITE, "reaction-time-test/index.html"), "utf8");

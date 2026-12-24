@@ -1,0 +1,18 @@
+# Site doctor: every push is held to the page bar (titles, descriptions, canonicals, one h1,
+# sitemap, orphans, broken links, retired pages, store link tokens, alt text).
+# Fix the page or its builder; findings print with the page. One rule in full:
+#   node tools/doctor/site.mjs --rule <name>
+name: Site doctor
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  doctor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/doctor/site.mjs --check
