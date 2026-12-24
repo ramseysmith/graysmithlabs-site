@@ -16,3 +16,11 @@ jobs:
         with:
           node-version: 22
       - run: node tools/doctor/site.mjs --check
+      # A page a builder owns must match its builder, or the next daily build rewrites it
+      # (llms.txt sat stale for hours on Dec 24 2026 after a hand edited title).
+      - run: node tools/ai/build.mjs --check
+      - run: node tools/app-features/build.mjs --check
+      - run: node tools/apps-index/build.mjs --check
+      - run: node tools/guides/build.mjs --check
+      - run: node tools/best/build.mjs --check
+      - run: node tools/links/tag.mjs --check

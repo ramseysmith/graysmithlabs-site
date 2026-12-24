@@ -78,6 +78,7 @@ const inSitemap = new Set(sitemap);
 
 // Inbound internal links, by target file.
 const inbound = new Map();
+const edges = new Map();
 const broken = [];
 for (const p of pages) {
   for (const href of p.links) {
@@ -91,6 +92,7 @@ for (const p of pages) {
     const f = fileOf(target);
     if (!f) { if (!/\.(zip|pdf|png|jpg|svg|ics|json|xml|txt|mp4|webp)$/i.test(target.split("?")[0]) || !fs.existsSync(path.join(ROOT, decodeURIComponent(target.split("?")[0].split("#")[0])))) broken.push(`${p.url} -> ${href}`); continue; }
     if (f !== p.file) inbound.set(f, (inbound.get(f) || 0) + 1);
+    if (f !== p.file) (edges.get(p.file) || edges.set(p.file, new Set()).get(p.file)).add(f);
   }
 }
 
@@ -115,8 +117,29 @@ const RULES = {
   "play-link": ["FAIL", "a page that links an app's App Store page also links its Google Play page when the app is on Play (tools/ai/products.json playPackage)"],
   "img-alt": ["FAIL", "every img has an alt attribute"],
   "img-size": ["WARN", "every img has width and height (no layout shift)"],
+  "folder-index": ["FAIL", "a folder holding three or more indexable pages has an index page (graysmithlabs.com/apps/ was a 404 until Dec 24 2026)"],
+  depth: ["FAIL", "every app page, tool page, guide hub and comparison hub is within two clicks of the home page"],
   dashes: ["WARN", "no en or em dashes in page text (house writing rule)"],
 };
+
+// Folders that hold pages but answer 404 themselves.
+const rel = (f) => path.relative(ROOT, path.resolve(ROOT, f));
+{
+  const perDir = new Map();
+  for (const p of indexable) { const d = path.dirname(rel(p.file)); if (d !== ".") perDir.set(d, (perDir.get(d) || 0) + 1); }
+  for (const [d, n] of perDir) if (n >= 3 && !fs.existsSync(path.join(ROOT, d, "index.html"))) add("folder-index", `/${d}/ holds ${n} indexable pages and has no index.html`);
+}
+// Clicks from the home page, breadth first. App pages and every top level folder page must be 2 or fewer.
+{
+  const depth = new Map([["index.html", 0]]);
+  const out = new Map([...edges].map(([f, set]) => [rel(f), [...set].map(rel)]));
+  for (let q = ["index.html"]; q.length; ) { const f = q.shift(); for (const t of out.get(f) || []) if (!depth.has(t)) { depth.set(t, depth.get(f) + 1); q.push(t); } }
+  for (const p of indexable) {
+    const f = rel(p.file);
+    const money = /^apps\/[a-z0-9]+\.html$/.test(f) || /^[^/]+\/index\.html$/.test(f);
+    if (money && !/(privacy|terms)/.test(f) && !((depth.get(f) ?? 99) <= 2)) add("depth", `${p.url} is ${depth.get(f) ?? "not reachable"} clicks from home`);
+  }
+}
 
 const products = JSON.parse(fs.readFileSync(path.join(ROOT, "tools/ai/products.json"), "utf8"));
 const onPlay = (products.products || products.apps || Object.values(products).find(Array.isArray) || []).filter((a) => a.playPackage && a.appStoreId);

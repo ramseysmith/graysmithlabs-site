@@ -13,10 +13,11 @@ import http.server, socketserver, sys, threading, os, functools
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
-KEY = ["/", "/apps/", "/apps/drift.html", "/apps/tubtender.html", "/apps/tallyhand.html", "/guides/",
+KEY = ["/", "/apps/", "/apps/drift.html", "/apps/celebriday.html", "/apps/blitztap.html", "/apps/penvelo.html",
+       "/apps/saybright.html", "/apps/tubtender.html", "/apps/tallyhand.html", "/guides/",
        "/best/", "/best/invoice-apps.html", "/holidays/", "/invoice-generator/", "/hot-tub-calculator/",
        "/days-until-new-year/", "/about.html", "/press/"]
-WIDTHS = [375, 1280]
+WIDTHS = [375, 440, 1032, 1280]
 
 JS = """() => {
   const out = [];
@@ -38,6 +39,14 @@ JS = """() => {
       if (x > 6 && y > 6 && getComputedStyle(a).overflow === 'visible') out.push(`${name(a)} is drawn ${Math.round(x)} px over ${name(b)} in ${name(box)}`);
     }
   }
+  // Phones: an app page shows its store button and a real screen in the first 812 px (HQ docs/design/refs/site.md).
+  const hero = document.querySelector('.app-hero');
+  if (hero && innerWidth <= 440) {
+    const badge = hero.querySelector('.store-badges a'), shot = hero.querySelector('.phones img');
+    if (!badge || badge.getBoundingClientRect().bottom + scrollY > 812) out.push('the store button is below the first 812 px');
+    if (!shot || shot.getBoundingClientRect().top + scrollY > 760) out.push('no real screen in the first 812 px');
+  }
+  if (/^Directory listing/.test(document.title)) out.push('a folder with no index page (a 404 on the live site)');
   const side = document.documentElement.scrollWidth - document.documentElement.clientWidth;
   if (side > 1) out.push(`page scrolls sideways by ${side} px`);
   return [...new Set(out)];
