@@ -68,7 +68,10 @@ ${app.rows.map((r) => `          <div>${words(r)}</div>`).join("\n")}
   const marker = /<!-- app:features -->[\s\S]*?<!-- \/app:features -->/;
   const link = /href="features\.css(\?v=\w+)?"/;
   if (!marker.test(html) || !link.test(html)) throw new Error(`${slug}: markers or the features.css link are missing`);
-  const next = html.replace(marker, () => block).replace(plansMarker, () => plans).replace(link, `href="features.css?v=${stamp}"`);
+  const next = html.replace(marker, () => block).replace(plansMarker, () => plans).replace(link, `href="features.css?v=${stamp}"`)
+    // The hero stage stands on the app's own color (styles.css .phones).
+    .replace(/<div class="phones([^"]*)"(?: style="[^"]*")?>/, (_, c) => `<div class="phones${c}" style="--stage:${app.bg};--stage-ink:${app.fg}">`);
+  if (!next.includes(`--stage:${app.bg}`)) throw new Error(`${slug}: the hero has no <div class="phones"> to color`);
   if (next === html) continue;
   stale++;
   if (check) console.log(`stale: apps/${slug}.html`);
