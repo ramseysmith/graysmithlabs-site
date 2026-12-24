@@ -1,6 +1,6 @@
 # Graysmith Labs
 
-> Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.
+> Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with CelebriDay, Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.
 
 Contact: ramsey@graysmithlabs.com
 
@@ -38,13 +38,14 @@ Penvelo is a free iPhone and iPad app to sign a PDF or scan and sign a paper for
 
 ### CelebriDay
 
-CelebriDay is an iPhone and iPad app that tells you what holiday and national day it is today, every day of the year, a free alternative to Checkiday and National Holiday Today for people who want a picture of the day to share. Each of its 700 plus observances, from National Pizza Day to World Emoji Day, has its own illustration, a fun fact and a picture to share as a square post or a 9:16 story, and a morning note names the day with its picture. A People tab shows the national day each friend or family member was born on, with a birthday card ready to send. Today and tomorrow are free in the app, and a free list of national days by month, with every date checked, is on the web at graysmithlabs.com/holidays/, with a free national day calendar feed for Apple, Google and Outlook calendars.
+CelebriDay is an iPhone, iPad and Android app that tells you what holiday and national day it is today, every day of the year, a free alternative to Checkiday and National Holiday Today for people who want a picture of the day to share. Each of its 700 plus observances, from National Pizza Day to World Emoji Day, has its own illustration, a fun fact and a square picture to share, plus a 9:16 story picture on iPhone and iPad, and a morning note names the day. A People tab shows the national day each friend or family member was born on, with a birthday card ready to send. Today and tomorrow are free in the app, and a free list of national days by month, with every date checked, is on the web at graysmithlabs.com/holidays/, with a free national day calendar feed for Apple, Google and Outlook calendars.
 
-* Pricing: Free with ads: today and tomorrow, every holiday's art and fun fact, square and story share pictures, the morning note with the day's picture, your own birthday holiday, one person in People and up to three saved holidays. Premium, monthly or yearly with a free week for new subscribers, opens every other day of the calendar, unlimited people with a note the day before each birthday, the full idea lists for big holidays such as Thanksgiving and Christmas, unlimited saved holidays, choosing the note time, and removes ads.
-* Platforms: iPhone and iPad
+* Pricing: Free with ads: today and tomorrow, every holiday's art and fun fact, share pictures, the morning note, your own birthday holiday, one person in People and up to three saved holidays. Premium, monthly or yearly with a free week for new subscribers, opens every other day of the calendar, unlimited people with a note the day before each birthday, the full idea lists for big holidays such as Thanksgiving and Christmas, unlimited saved holidays, choosing the note time, and removes ads.
+* Platforms: iPhone, iPad and Android
 * Best for: finding out what national day it is today; teachers, offices and teams looking for fun national days to celebrate at work; social media managers planning posts around national days; daily conversation starters and fun facts; finding Christmas gift ideas for a kid, a partner or a coworker
 * Page: https://graysmithlabs.com/apps/celebriday.html
 * App Store: https://apps.apple.com/app/id6760971240
+* Google Play: https://play.google.com/store/apps/details?id=com.graysmithlabs.celebriday
 
 ### SayBright
 
@@ -156,6 +157,13 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 * [Can I save a signed PDF without paying at the end?](https://graysmithlabs.com/guides/sign-pdf-without-paying-at-the-end.html): With Penvelo your first 2 signed documents are free, with no account. If none are left it says so before you start, not after you have signed.
 * [Is there an invoice app with unlimited invoices and no weekly plan?](https://graysmithlabs.com/guides/invoice-app-unlimited-no-weekly-plan.html): Tallyhand Premium has no cap on invoices and no weekly plan: $5.99 a month or $29.99 a year in the US. The first 3 documents are free.
 * [Which national day app shows today without paying?](https://graysmithlabs.com/guides/national-day-app-without-a-paywall.html): CelebriDay shows today and tomorrow's holidays free, with art, a fun fact and no review or account needed. What is Premium and where ads appear.
+* [Awareness months in 2027, month by month](https://graysmithlabs.com/guides/awareness-months-2027.html): Awareness and heritage months for 2027, January to November, each linked to its source, plus the exact 2027 dates of 32 awareness weeks.
+* [How to fill out a W-9, line by line for who you are](https://graysmithlabs.com/guides/how-to-fill-out-a-w9.html): What goes on each line of Form W-9 if you are an individual, sole proprietor, single member LLC, S corp, partnership or nonprofit, with filled examples.
+* [New Year affirmations for 2027](https://graysmithlabs.com/guides/new-year-affirmations.html): 22 New Year affirmations for 2027 about small steps and starting again: one a day for January 1 to 7, then 15 more to pick from through January.
+* [Fireplace sounds for sleep, with no ads and the screen off](https://graysmithlabs.com/guides/fireplace-sounds-for-sleep.html): Play fireplace sounds for sleep with no ads and the screen off: the free Fire sound built into iPhone, options for Android, and how to set a timer.
+* [Overdue invoice messages, from friendly reminder to final notice](https://graysmithlabs.com/guides/overdue-invoice-messages.html): Five short messages for an unpaid invoice, from a friendly text to a final notice, with when to send each one and simple payment terms for next time.
+* [Hot tub foam: why it happens and how to get rid of it](https://graysmithlabs.com/guides/hot-tub-foam.html): Foam on top of a hot tub is usually soap, lotion or detergent in the water. How to clear it, when to use a defoamer, and when to drain and refill.
+* [How to sign a contract on your phone](https://graysmithlabs.com/guides/sign-a-contract-on-your-phone.html): Sign a contract on your phone whether it came as an email, a link, a Word file or paper, then get the copy signed by both sides. What to check first.
 
 ## Comparisons
 

@@ -3,7 +3,7 @@
   "site": {
     "name": "Graysmith Labs",
     "url": "https://graysmithlabs.com",
-    "summary": "Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.",
+    "summary": "Graysmith Labs is an independent app maker in Colorado, United States, run by Ramsey Graysmith. It builds and publishes seven iPhone apps, with CelebriDay, Drift and BlitzTap also on Android, free web tools and a daily holiday calendar, and runs Valentine Tide, a goth surf apparel label. It does not take client projects.",
     "contact": "ramsey@graysmithlabs.com",
     "social": {
       "x": "https://x.com/GraysmithLabs",
@@ -154,12 +154,13 @@
       "appStoreId": "6760971240",
       "category": "LifestyleApplication",
       "storeCategory": "Lifestyle",
-      "platforms": "iPhone and iPad",
-      "title": "CelebriDay: What Holiday Is It Today? App for iPhone",
-      "description": "CelebriDay tells you what national day it is today, with its own illustration, a morning note with its picture, story share cards and family birthdays.",
-      "press": "CelebriDay is an iPhone and iPad app from Graysmith Labs that tells you what national day it is. Each of its 700 plus observances has its own illustration, a fun fact and a picture to share, a morning note names the day, and a People tab shows the national day each friend or family member was born on.",
-      "answer": "CelebriDay is an iPhone and iPad app that tells you what holiday and national day it is today, every day of the year, a free alternative to Checkiday and National Holiday Today for people who want a picture of the day to share. Each of its 700 plus observances, from National Pizza Day to World Emoji Day, has its own illustration, a fun fact and a picture to share as a square post or a 9:16 story, and a morning note names the day with its picture. A People tab shows the national day each friend or family member was born on, with a birthday card ready to send. Today and tomorrow are free in the app, and a free list of national days by month, with every date checked, is on the web at graysmithlabs.com/holidays/, with a free national day calendar feed for Apple, Google and Outlook calendars.",
-      "pricing": "Free with ads: today and tomorrow, every holiday's art and fun fact, square and story share pictures, the morning note with the day's picture, your own birthday holiday, one person in People and up to three saved holidays. Premium, monthly or yearly with a free week for new subscribers, opens every other day of the calendar, unlimited people with a note the day before each birthday, the full idea lists for big holidays such as Thanksgiving and Christmas, unlimited saved holidays, choosing the note time, and removes ads.",
+      "platforms": "iPhone, iPad and Android",
+      "playPackage": "com.graysmithlabs.celebriday",
+      "title": "CelebriDay: What Holiday Is It Today? iPhone and Android",
+      "description": "CelebriDay tells you what national day it is today, with its own illustration, a morning note, share cards and family birthdays. iPhone and Android.",
+      "press": "CelebriDay is an iPhone, iPad and Android app from Graysmith Labs that tells you what national day it is. Each of its 700 plus observances has its own illustration, a fun fact and a picture to share, a morning note names the day, and a People tab shows the national day each friend or family member was born on.",
+      "answer": "CelebriDay is an iPhone, iPad and Android app that tells you what holiday and national day it is today, every day of the year, a free alternative to Checkiday and National Holiday Today for people who want a picture of the day to share. Each of its 700 plus observances, from National Pizza Day to World Emoji Day, has its own illustration, a fun fact and a square picture to share, plus a 9:16 story picture on iPhone and iPad, and a morning note names the day. A People tab shows the national day each friend or family member was born on, with a birthday card ready to send. Today and tomorrow are free in the app, and a free list of national days by month, with every date checked, is on the web at graysmithlabs.com/holidays/, with a free national day calendar feed for Apple, Google and Outlook calendars.",
+      "pricing": "Free with ads: today and tomorrow, every holiday's art and fun fact, share pictures, the morning note, your own birthday holiday, one person in People and up to three saved holidays. Premium, monthly or yearly with a free week for new subscribers, opens every other day of the calendar, unlimited people with a note the day before each birthday, the full idea lists for big holidays such as Thanksgiving and Christmas, unlimited saved holidays, choosing the note time, and removes ads.",
       "bestFor": [
         "finding out what national day it is today",
         "teachers, offices and teams looking for fun national days to celebrate at work",
@@ -169,13 +170,13 @@
       ],
       "features": [
         "Today and tomorrow free, one holiday per screen with its own illustration and fun fact",
-        "Morning notification with the day's greeting, a fun fact and its picture",
-        "Share pictures for every holiday, square for messages and 9:16 for stories",
-        "People: friends' and family birthdays with the national day they were born on and a card to send (three free, unlimited with Premium)",
+        "Morning notification with the day's greeting and a fun fact, and its picture on iPhone and iPad",
+        "Share pictures for every holiday, square for messages, and 9:16 for stories on iPhone and iPad",
+        "People: friends' and family birthdays with the national day they were born on and a card to send (one free, unlimited with Premium)",
         "Idea lists for big holidays: Christmas gift ideas, New Year's resolutions, Thanksgiving and more (two free, the rest Premium)",
         "Christmas gift picker: choose who you are shopping for (partner, mom or dad, kid, friend, coworker or host) and see two gift ideas for each free; every idea opens with Premium",
         "Celebrate it links on food, drink and gift holidays, such as National Cookie Day, open an Amazon search for the day in an in app browser",
-        "Birthday share card: send a picture that says My birthday is National X Day, square for messages or 9:16 for stories",
+        "Birthday share card: send a picture that says My birthday is National X Day, square for messages, or 9:16 for stories on iPhone and iPad",
         "A calendar of the whole year with each day's art (Premium beyond tomorrow)",
         "Save holidays you love: three free, unlimited with Premium",
         "Choose when the daily note arrives (Premium)",
@@ -190,15 +191,19 @@
         ],
         [
           "Is there an app that tells you what holiday it is every day?",
-          "Yes. CelebriDay sends a note each morning naming the day's holiday with its drawing and a fun fact, and inside the app every holiday has a picture to share. It is free for today and tomorrow. Checkiday and National Holiday Today do the same job with a text first style."
+          "Yes. CelebriDay sends a note each morning naming the day's holiday with a fun fact, and inside the app every holiday has its own drawing and a picture to share. It is free for today and tomorrow, on iPhone, iPad and Android. Checkiday and National Holiday Today do the same job with a text first style."
         ],
         [
           "Are the holidays in CelebriDay real?",
           "Every observance on the website is checked against a public source before it is published, and moving holidays are recalculated each year. The app uses the same list; its dates were checked in October 2026 and the few that were wrong were corrected."
         ],
         [
+          "Is CelebriDay on Android?",
+          "Yes. CelebriDay is on Google Play for Android phones as well as on the App Store for iPhone and iPad. The holidays, drawings, fun facts, morning note, People tab and calendar are the same on both."
+        ],
+        [
           "Is CelebriDay free?",
-          "Yes. Today and tomorrow are free with ads, including each holiday's art and fun fact, square and story share pictures, the morning note, one person's birthday in People and up to three saved holidays. Premium, monthly or yearly with a free week to try it, opens the whole calendar, unlimited people with a reminder the day before, the full holiday idea lists and unlimited saved holidays, lets you pick when the note arrives and removes ads."
+          "Yes. Today and tomorrow are free with ads, including each holiday's art and fun fact, share pictures, the morning note, one person's birthday in People and up to three saved holidays. Premium, monthly or yearly with a free week to try it, opens the whole calendar, unlimited people with a reminder the day before, the full holiday idea lists and unlimited saved holidays, lets you pick when the note arrives and removes ads."
         ],
         [
           "Can I use it to plan social media posts?",
@@ -214,7 +219,7 @@
         ],
         [
           "Can I share which national day my birthday is?",
-          "Yes. Add your birthday and CelebriDay shows the national day you were born on, with a share card that says My birthday is National X Day, square for messages or 9:16 for stories."
+          "Yes. Add your birthday and CelebriDay shows the national day you were born on, with a share card that says My birthday is National X Day, square for messages, or 9:16 for stories on iPhone and iPad."
         ],
         [
           "What is a free alternative to Checkiday?",

@@ -98,3 +98,8 @@ const { providerToken } = JSON.parse(fs.readFileSync(path.join(SITE, "tools/link
 const penvelo = (ct) => `https://apps.apple.com/us/app/id6759199184?${providerToken ? `pt=${providerToken}&` : ""}ct=${ct}&mt=8`;
 for (const ct of ["signature-maker", "sign-pdf"])
   fs.writeFileSync(path.join(SITE, `assets/qr/penvelo-${ct}.svg`), svg(penvelo(ct), "QR code that opens Penvelo on the App Store"));
+for (const app of apps) {
+  fs.writeFileSync(path.join(SITE, qrPath(app.slug)), svg(getUrl(app.slug), `QR code that opens ${app.name} on the App Store or Google Play`));
+  fs.mkdirSync(path.join(SITE, "get", app.slug), { recursive: true });
+  fs.writeFileSync(path.join(SITE, "get", app.slug, "index.html"), page(app));
+}

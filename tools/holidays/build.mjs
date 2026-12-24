@@ -400,23 +400,23 @@ function tile(data, m, d, line) {
 }
 
 // Search Console, Nov 2026: 98% of the today page's impressions and most clicks are on
-// desktop, where an App Store button cannot install anything. Desktop visitors get a QR
-// code to open CelebriDay on their iPhone (campaign holiday-qr, pooled across holiday
-// pages). Made once from that URL (assets/qr/celebriday-holiday.svg); phones never see it.
-const QR = `        <div class="hd-qr">
-          <img src="../assets/qr/celebriday-holiday.svg" alt="QR code that opens CelebriDay on the App Store" width="132" height="132" loading="lazy">
-          <span>Point your iPhone camera here</span>
-        </div>`;
+// desktop, where a store button cannot install anything. The badge card (tools/links/badges.mjs,
+// written from the btn-row with both store links) shows desktop visitors a QR code to
+// get/celebriday/, which opens the right store for their phone; phones never see it.
+const PLAY_URL = "https://play.google.com/store/apps/details?id=com.graysmithlabs.celebriday";
+const STORE_BTNS = `<a class="btn" href="${APP_URL}" rel="noopener">Download on the App Store</a>
+          <a class="btn ghost" href="${PLAY_URL}" rel="noopener">Get it on Google Play</a>`;
 
 function appPitch(context) {
   return `      <aside class="hd-app">
         <img src="../assets/apps/celebriday/icon.png?v=1.9.0.1216" alt="CelebriDay app icon" width="64" height="64">
         <div>
           <h2>Get ${context} every morning</h2>
-          <p>The drawings on this page come from CelebriDay, our iPhone app. It names the day's holiday each morning, with a fun fact and a card made for sharing. Today and tomorrow are free; Premium opens the whole year.</p>
-          <a class="btn" href="${APP_URL}" rel="noopener">Download CelebriDay on the App Store</a>
+          <p>The drawings on this page come from CelebriDay, our app for iPhone and Android. It names the day's holiday each morning, with a fun fact and a card made for sharing. Today and tomorrow are free; Premium opens the whole year.</p>
+          <div class="btn-row">
+          ${STORE_BTNS}
+          </div>
         </div>
-${QR}
       </aside>`;
 }
 
@@ -600,22 +600,21 @@ const GCAL = `https://calendar.google.com/calendar/render?cid=${encodeURICompone
 function todayAppCard(nb, tomorrow) {
   const xmas = nb && nb.name === "Christmas Day";
   const heading = tomorrow
-    ? `Tomorrow is <span id="td-tomorrow">${esc(tomorrow)}</span>. Your iPhone can tell you first.`
-    : `Get today's holiday on your iPhone every morning`;
+    ? `Tomorrow is <span id="td-tomorrow">${esc(tomorrow)}</span>. Your phone can tell you first.`
+    : `Get today's holiday on your phone every morning`;
   const cdLinks = nb && (nb.name === "Christmas Day" || nb.name === "New Year's Day") ? `        <p>Counting down? See <a href="../days-until-christmas/">how many days until Christmas</a> and <a href="../days-until-new-year/">how many days until New Year's</a>.</p>` : "";
   const lead = `You looked up the date. CelebriDay brings the day to you: each morning a note names the holiday, with a fun fact and a card made for sharing${xmas ? `, and its Coming up tab counts down to Christmas` : ""}.`;
   return `    <aside class="hd-app td-app">
       <img src="../assets/apps/celebriday/icon.png?v=1.9.0.1216" alt="CelebriDay app icon" width="64" height="64">
       <div>
         <h2>${heading}</h2>
-        <p>${lead} Free to download for iPhone; today and tomorrow are free.</p>
+        <p>${lead} Free to download for iPhone and Android; today and tomorrow are free.</p>
 ${cdLinks}
-        <p class="btn-row">
-          <a class="btn" href="${APP_URL}" rel="noopener">Get CelebriDay on the App Store</a>
+        <div class="btn-row">
+          ${STORE_BTNS}
           <a class="btn ghost" href="${esc(GCAL)}" rel="noopener">Add to Google Calendar</a>
-        </p>
+        </div>
       </div>
-${QR}
     </aside>`;
 }
 

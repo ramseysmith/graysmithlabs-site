@@ -207,16 +207,13 @@ ${datesHtml}
     <aside class="guide-app">
       <img src="../assets/apps/celebriday/icon.png?v=1.9.0.1216" alt="CelebriDay app icon" width="64" height="64">
       <div>
-        <h2>Get the countdown on your iPhone</h2>
+        <h2>Get the countdown on your phone</h2>
         <p>CelebriDay names the national day each morning, from Fruitcake Day to First Foot Day, with a fun fact and a card to share for every one of its 700 plus holidays, and counts down to the big ones in its Coming up tab. Today and tomorrow are free.</p>
         <div class="btn-row">
           <a class="btn" href="https://apps.apple.com/us/app/id6760971240" rel="noopener">Download on the App Store</a>
+          <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.graysmithlabs.celebriday" rel="noopener">Get it on Google Play</a>
           <a class="btn ghost" href="../apps/celebriday.html">About CelebriDay</a>
         </div>
-      </div>
-      <div class="app-qr">
-        <img src="../assets/qr/celebriday-holiday.svg" alt="QR code that opens CelebriDay on the App Store" width="132" height="132" loading="lazy">
-        <span>Point your iPhone camera here</span>
       </div>
     </aside>
 

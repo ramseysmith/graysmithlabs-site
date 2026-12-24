@@ -2622,7 +2622,7 @@
           "h2": "Never miss one",
           "paras": [
             "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, starting with <a href=\"../holidays/november.html\">November</a> and <a href=\"../holidays/december.html\">December</a>. Next month's guide is <a href=\"weird-holidays-december.html\">weird holidays in December</a>.",
-            "On iPhone, CelebriDay names today's holiday in a notification each morning, with a fun fact and a card you can share; today and tomorrow are free."
+            "On iPhone and Android, CelebriDay names today's holiday in a notification each morning, with a fun fact and a card you can share; today and tomorrow are free."
           ]
         }
       ],
@@ -2641,7 +2641,7 @@
         ],
         [
           "Is there an app that tells you what holiday it is every day?",
-          "Yes. CelebriDay for iPhone and iPad sends today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
+          "Yes. CelebriDay for iPhone, iPad and Android sends today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
         ]
       ]
     },
@@ -3045,7 +3045,7 @@
           "h2": "Never miss one",
           "paras": [
             "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/december.html\">December</a> and <a href=\"../holidays/january.html\">January</a>. Last month's guide is <a href=\"weird-holidays-november.html\">weird holidays in November</a>, and next month's is <a href=\"weird-holidays-january.html\">weird holidays in January</a>.",
-            "On iPhone, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free."
+            "On iPhone and Android, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free."
           ]
         }
       ],
@@ -3064,7 +3064,7 @@
         ],
         [
           "Is there an app that tells you what holiday it is every day?",
-          "Yes. CelebriDay for iPhone and iPad names today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
+          "Yes. CelebriDay for iPhone, iPad and Android names today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
         ]
       ]
     },
@@ -3203,7 +3203,7 @@
           "h2": "Never miss one",
           "paras": [
             "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/january.html\">January</a>. Last month's guide is <a href=\"weird-holidays-december.html\">weird holidays in December</a>. Next month's guide is <a href=\"weird-holidays-february.html\">weird holidays in February</a>.",
-            "On iPhone, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free.",
+            "On iPhone and Android, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free.",
             "Celebrating Festival of Sleep Day on January 3? Our guide to <a href=\"sleep-sounds-offline-on-a-plane.html\">sleep sounds that work offline on a plane</a> covers sounds that play with no signal, and the <a href=\"../invoice-generator/\">free invoice generator</a> is there for the work week after."
           ]
         }
@@ -3223,7 +3223,7 @@
         ],
         [
           "Is there an app that tells you what holiday it is every day?",
-          "Yes. CelebriDay for iPhone and iPad names today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
+          "Yes. CelebriDay for iPhone, iPad and Android names today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
         ]
       ]
     },
@@ -3355,7 +3355,7 @@
           "h2": "Never miss one",
           "paras": [
             "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/february.html\">February</a>. Last month's guide is <a href=\"weird-holidays-january.html\">weird holidays in January</a>.",
-            "On iPhone, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free."
+            "On iPhone and Android, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free."
           ]
         }
       ],
@@ -3378,7 +3378,7 @@
         ],
         [
           "Is there an app that tells you what holiday it is every day?",
-          "Yes. CelebriDay for iPhone and iPad names today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
+          "Yes. CelebriDay for iPhone, iPad and Android names today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
         ]
       ]
     },
@@ -4899,7 +4899,7 @@
     "title": "Which National Day App Shows Today Without Paying?",
     "description": "CelebriDay shows today and tomorrow's holidays free, with art, a fun fact and no review or account needed. What is Premium and where ads appear.",
     "h1": "Which national day app shows today without paying?",
-    "answer": "CelebriDay shows today and tomorrow free on iPhone and iPad, with each holiday's own illustration and fun fact and a picture to share. You need no account and never have to leave a review to read. Other days are Premium, and the free version shows ads.",
+    "answer": "CelebriDay shows today and tomorrow free on iPhone, iPad and Android, with each holiday's own illustration and fun fact and a picture to share. You need no account and never have to leave a review to read. Other days are Premium, and the free version shows ads.",
     "updated": "2026-12-22",
     "sections": [
      {

@@ -68,7 +68,7 @@ const HERO = /(\n([ \t]*))(?:<div class="store-badges hh-stores">[\s\S]*?<\/div>
 
 function homeHtml(html) {
   const onPlay = all.filter((a) => a.playPackage);
-  const names = onPlay.map((a) => a.name).join(" and ");
+  const names = new Intl.ListFormat("en-US").format(onPlay.map((a) => a.name));
   return html
     .replace(CARD_STORES, (m0, apple, slug) => {
       const app = onPlay.find((a) => a.slug === slug);
