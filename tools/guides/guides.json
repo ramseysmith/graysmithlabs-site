@@ -1739,7 +1739,7 @@
         ],
         [
           "Can I play brown noise on my phone for free?",
-          "Yes. Drift plays Brown Noise free with no time limit, keeps playing with the screen locked and works offline, on iPhone and Android. iPhone also has a built in Background Sounds setting under Accessibility, Audio and Visual, though it has fewer choices and no sleep timer."
+          "Yes. Drift plays Brown Noise free with no time limit, keeps playing with the screen locked and works offline, on iPhone and Android. iPhone also has a built in Background Sounds setting under Accessibility, Audio and Visual, though it has fewer choices; on iOS 26 or later it has a timer too."
         ],
         [
           "Why is it called brown noise?",
@@ -1845,7 +1845,7 @@
         ],
         [
           "How do I play rain sounds on my phone for free?",
-          "Drift plays Rain free with no time limit, keeps playing with the screen locked and works offline, on iPhone and Android. iPhone also has Background Sounds under Settings, Accessibility, Audio and Visual, with a rain option but fewer choices and no sleep timer."
+          "Drift plays Rain free with no time limit, keeps playing with the screen locked and works offline, on iPhone and Android. iPhone also has Background Sounds under Settings, Accessibility, Audio and Visual, with a rain option but fewer choices; on iOS 26 or later it has a timer too."
         ],
         [
           "Why does rain make me sleepy?",
@@ -5482,6 +5482,113 @@
       "Yes. SayBright for iPhone shows one New Year line a day from January 1 to 7 and has fifteen more in its Fresh Start pack, all free in January."
      ]
     ]
+   },
+ {
+  "slug": "fireplace-sounds-for-sleep",
+  "holdLinksFrom": [
+   "rain-sounds-for-sleep",
+   "brown-noise-for-sleep"
+  ],
+  "app": "drift",
+  "art": "sleep",
+  "title": "Fireplace Sounds for Sleep: No Ads, All Night, on Your Phone",
+  "description": "Play fireplace sounds for sleep with no ads and the screen off: the free Fire sound built into iPhone, options for Android, and how to set a timer.",
+  "h1": "Fireplace sounds for sleep, with no ads and the screen off",
+  "answer": "The quickest free way to play fireplace sounds on an iPhone is built in: open Settings, Accessibility, Audio and Visual, Background Sounds, and choose Fire. It has no ads. On Android, use a sleep sounds app that keeps playing with the screen locked. A long video works too, but it keeps the screen busy and an ad can wake you. Keep the volume low, and use a timer if you only need help falling asleep.",
+  "updated": "2026-12-23",
+  "sections": [
+   {
+    "h2": "Four ways to play a crackling fire at night",
+    "table": {
+     "head": [
+      "Way",
+      "Cost",
+      "Watch out for"
+     ],
+     "rows": [
+      [
+       "iPhone Background Sounds, Fire",
+       "Free, no ads",
+       "Needs iOS 18 or later; the timer needs iOS 26"
+      ],
+      [
+       "A long fireplace video",
+       "Free with ads",
+       "Ads can be louder than the fire, and the screen may need to stay on"
+      ],
+      [
+       "A sleep sounds app",
+       "Often a paid sound",
+       "Check that it plays offline and with the screen locked"
+      ],
+      [
+       "A smart speaker",
+       "Free on many speakers",
+       "Usually needs Wi-Fi, and the sounds on offer differ by speaker"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Turn on the free Fire sound on iPhone",
+    "steps": [
+     "Open Settings, then Accessibility, then Audio and Visual, then Background Sounds.",
+     "Tap Sound and choose Fire. The first time, it may need a moment to download.",
+     "Turn Background Sounds on and set its volume.",
+     "On iOS 26 or later, tap Stop Sounds with a Timer to end it at a set time or after a while."
+    ],
+    "after": "Apple explains the feature in <a href=\"https://support.apple.com/en-us/109346\" rel=\"noopener\">Use Background Sounds to help with sleep, focus, and more</a>. You can also add a Background Sounds button to Control Center, so starting the fire takes one tap."
+   },
+   {
+    "h2": "Is a crackling fire a good sleep sound?",
+    "paras": [
+     "It depends on what keeps you awake. A fire is a low, soft roar with small pops on top. Many people find it cozy, and it suits a quiet room and a busy mind.",
+     "It is weaker at covering noise. The pops come and go, so a snore or a passing truck can still get through, and a few light sleepers notice the pops themselves. If you need to cover something, try <a href=\"brown-noise-for-sleep.html\">brown noise</a> or <a href=\"rain-sounds-for-sleep.html\">steady rain</a>. No sound treats insomnia, so give it a few nights and keep what works."
+    ]
+   },
+   {
+    "h2": "Set it up so it does not wake you",
+    "list": [
+     "Keep it quiet. You should be able to talk over it without raising your voice.",
+     "Put the phone across the nightstand, not under the pillow, where it can get warm.",
+     "Use a timer with a fade if silence after the fire does not bother you. Play it all night if you wake when sound stops.",
+     "Turn on a Sleep focus, or Do Not Disturb on Android, so a message does not cut in.",
+     "Play the sound, not a real fire. Put out a real fireplace and any candles before you go to sleep."
+    ]
+   },
+   {
+    "h2": "Fire in Drift, on iPhone and Android",
+    "intro": "Drift is a sleep sounds app from Graysmith Labs. Its Fire sound is crackling wood, ships inside the app so it works offline, and keeps playing with the screen locked.",
+    "steps": [
+     "Open Drift and tap Fire to hear it. It is a Premium sound, and you can preview Premium sounds for 30 seconds a day first.",
+     "Pick a timer of 15 minutes, 30 minutes, 1 hour or 2 hours, and turn on wind down to fade the fire out as it ends.",
+     "Lock the phone and let it play."
+    ],
+    "note": "White noise, brown noise, rain, ocean, stream, fan and the 432 Hz tone are free in Drift with ads on the screen. Fire and twelve more sounds come with Premium at $1.99 a month or $14.99 a year, with no ads, and eligible new subscribers get a free week. If Fire is the only sound you want and you have an iPhone, the built in one costs nothing."
    }
+  ],
+  "faq": [
+   [
+    "How can I play fireplace sounds with no ads?",
+    "On an iPhone with iOS 18 or later, use Fire in Background Sounds, under Settings, Accessibility, Audio and Visual. It is free and has no ads. On Android, use an app whose fire sound is stored on the phone; in Drift, Fire is part of Premium, which has no ads."
+   ],
+   [
+    "Does the iPhone have a fireplace sound?",
+    "Yes. Apple added Fire to Background Sounds in iOS 18. In iOS 26 you can also set a timer for it."
+   ],
+   [
+    "Is it safe to fall asleep to fireplace sounds?",
+    "The sound is fine for most adults at a low volume. A real fire is different: put it out before you sleep."
+   ],
+   [
+    "Is a fire sound better than white noise for sleep?",
+    "Not for covering noise. White and brown noise are steadier, so they hide voices and traffic better. A fire is more of a cozy background for a room that is already quiet."
+   ],
+   [
+    "Can I play fireplace sounds without Wi-Fi?",
+    "Yes. Every sound in Drift ships inside the app, so it plays in airplane mode."
+   ]
+  ]
+ }
 ]
 }
