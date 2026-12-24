@@ -1,0 +1,46 @@
+/* Features section of the app pages, written by tools/app-features/build.mjs */
+.fx { display: grid; gap: 20px; }
+.fx h3 { margin: 0; }
+.fx p { color: var(--muted); font-size: 15px; margin-top: 10px; }
+.fx img { display: block; width: 100%; height: auto; object-fit: cover; }
+
+.fx-lead {
+  background: var(--fx-bg); color: var(--fx-fg); border-radius: 28px; overflow: hidden;
+  display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; padding: 56px 64px 0;
+}
+.fx-lead > div { padding-bottom: 56px; }
+.fx-lead h3 { font-size: clamp(32px, 4.6vw, 54px); line-height: 1.08; }
+.fx-lead p { color: inherit; opacity: 0.86; font-size: 17px; margin-top: 18px; max-width: 44ch; }
+.fx-lead img {
+  max-width: 380px; justify-self: end; align-self: end; border-radius: 30px 30px 0 0;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--fx-fg) 22%, transparent);
+}
+
+.fx-mid { display: grid; grid-template-columns: 1fr 1.25fr; grid-template-rows: 1.7fr 1fr; gap: 20px; }
+.fx-pic, .fx-card { border: 1px solid var(--line); border-radius: 20px; background: var(--card); }
+.fx-pic { grid-row: 1 / span 2; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; padding: 30px 30px 0; }
+.fx-pic h3 { font-size: 24px; }
+.fx-pic img { border-radius: 20px 20px 0 0; box-shadow: 0 0 0 1px var(--line); }
+.fx-card { padding: 30px; display: flex; flex-direction: column; justify-content: flex-end; }
+.fx-card h3 { font-size: 21px; }
+.fx-pic + .fx-card { padding: 40px; }
+.fx-pic + .fx-card h3 { font-size: clamp(26px, 3.4vw, 42px); line-height: 1.12; }
+.fx-pic + .fx-card p { font-size: 17px; max-width: 42ch; }
+
+.fx-rows { margin-top: 16px; }
+.fx-rows > div { display: grid; grid-template-columns: 1fr 1.9fr; gap: 24px; padding: 20px 0; border-top: 1px solid var(--line); }
+.fx-rows h3 { font-size: 19px; }
+.fx-rows p { margin-top: 0; }
+
+@media (max-width: 860px) {
+  .fx-lead { padding: 40px 36px 0; gap: 28px; }
+}
+@media (max-width: 640px) {
+  .fx-lead { grid-template-columns: 1fr; padding: 32px 24px 0; gap: 28px; }
+  .fx-lead > div { padding-bottom: 0; }
+  .fx-lead img { max-width: 300px; justify-self: center; }
+  .fx-mid { grid-template-columns: 1fr; grid-template-rows: none; gap: 14px; }
+  .fx-pic { grid-row: auto; padding: 26px 24px 0; }
+  .fx-card, .fx-pic + .fx-card { padding: 26px 24px; }
+  .fx-rows > div { grid-template-columns: 1fr; gap: 6px; }
+}

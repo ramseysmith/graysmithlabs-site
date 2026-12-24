@@ -1,0 +1,296 @@
+{
+  "drift": {
+    "bg": "#0b1030",
+    "fg": "#eceefc",
+    "lead": {
+      "title": "Twenty sleep sounds",
+      "text": "White noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone for everyone, plus pink noise, green noise, thunder, forest, night, fire, wind, cafe, 174 Hz, 528 Hz and Alpha, Theta and Delta binaural beats with Premium.",
+      "shot": 1,
+      "top": 250,
+      "height": 930
+    },
+    "picture": {
+      "title": "Built for the dark",
+      "text": "A deep night sky design, plus a sleep mode that dims the screen so it will not light up the room or wake a partner.",
+      "shot": 3,
+      "top": 130,
+      "height": 640
+    },
+    "cards": [
+      {
+        "title": "Plays with the screen locked",
+        "text": "Background audio keeps going when the phone sleeps, all night if you want it to."
+      },
+      {
+        "title": "Sleep timer",
+        "text": "Fade out after 15 minutes, 30 minutes, 1 hour, or 2 hours, so audio does not run all night."
+      }
+    ],
+    "rows": [
+      {
+        "title": "Works offline",
+        "text": "Every sound ships inside the app. No streaming, no buffering, no signal needed."
+      },
+      {
+        "title": "Premium",
+        "text": "Unlocks all twenty sounds and removes ads. New subscribers get a free week, and any locked sound can be previewed first."
+      }
+    ]
+  },
+  "celebriday": {
+    "bg": "#1b3041",
+    "fg": "#f3f6f8",
+    "lead": {
+      "title": "Today and tomorrow, free",
+      "text": "Every holiday for today and tomorrow, with its fun fact and Share button, at no cost.",
+      "shot": 1,
+      "top": 60,
+      "height": 960
+    },
+    "picture": {
+      "title": "700 plus fun facts",
+      "text": "A hand picked fact for every holiday, ready for dinner conversation.",
+      "shot": 2,
+      "top": 300,
+      "height": 600
+    },
+    "cards": [
+      {
+        "title": "Morning notifications",
+        "text": "A cheerful alert with today's holiday before you are out of bed, and its fun fact one tap away."
+      },
+      {
+        "title": "The whole year",
+        "text": "With Premium, a full calendar with category dots and a pull up sheet for any day you tap."
+      }
+    ],
+    "rows": [
+      {
+        "title": "Color coded cards",
+        "text": "Each holiday gets a vibrant card with a description, a fun fact, and a Share button."
+      },
+      {
+        "title": "Favorites",
+        "text": "With Premium, heart the holidays you love to keep your own collection."
+      },
+      {
+        "title": "Your schedule",
+        "text": "The daily note comes at 8 AM. Premium lets you choose exactly when it arrives, with no ads."
+      }
+    ]
+  },
+  "blitztap": {
+    "bg": "#191a2e",
+    "fg": "#eef0fb",
+    "lead": {
+      "title": "Your reaction time, in seconds",
+      "text": "The Reaction Test takes five tries and gives your average next to the typical range. Home then shows your reaction time from every game you play, with your best today and a 7 day trend.",
+      "shot": 1,
+      "top": 380,
+      "height": 560
+    },
+    "picture": {
+      "title": "Four difficulty tiers",
+      "text": "The grid grows, distractors multiply, and the timer shrinks until Tier 4 gives you about a second.",
+      "shot": 3,
+      "top": 128,
+      "height": 640
+    },
+    "cards": [
+      {
+        "title": "Streak multipliers",
+        "text": "Five in a row for 2x, ten for 3x, twenty for 5x. One miss resets it all."
+      },
+      {
+        "title": "Fair and free",
+        "text": "No energy systems, no wait timers, no pay to win. One purchase removes ads."
+      }
+    ],
+    "rows": [
+      {
+        "title": "Feedback you can feel",
+        "text": "A punchy pop and haptic on every hit, a screen shake and a hint on every miss."
+      },
+      {
+        "title": "Personal bests",
+        "text": "High score, longest streak, top tier reached, and games played, all tracked."
+      },
+      {
+        "title": "Plays your way",
+        "text": "Separate sound and haptic toggles, silent switch aware, and Reduce Motion support."
+      }
+    ]
+  },
+  "penvelo": {
+    "bg": "#221d4d",
+    "fg": "#f1effd",
+    "lead": {
+      "title": "Your signature, two ways",
+      "text": "Draw it with a finger or Apple Pencil, or type it in a script font.",
+      "shot": 1,
+      "top": 390,
+      "height": 900
+    },
+    "picture": {
+      "title": "Scan with the camera",
+      "text": "The built in scanner finds document edges automatically and cleans up the page.",
+      "shot": 2,
+      "top": 0,
+      "height": 640
+    },
+    "cards": [
+      {
+        "title": "Precise placement",
+        "text": "Drag the signature onto the line, pinch to resize it, and tap Date to stamp the date beside it."
+      },
+      {
+        "title": "Private by design",
+        "text": "No account and no cloud uploads. Documents stay on the device."
+      }
+    ],
+    "rows": [
+      {
+        "title": "Import any PDF",
+        "text": "Open PDFs from the Files app or Photos. Save an email attachment to Files first."
+      },
+      {
+        "title": "Share instantly",
+        "text": "Export a high quality PDF to Mail, Messages, AirDrop, or anywhere else."
+      }
+    ]
+  },
+  "saybright": {
+    "bg": "#ffd9b8",
+    "fg": "#3b1d14",
+    "lead": {
+      "title": "Five free a day",
+      "text": "Five fresh affirmations every morning from the topics you pick, plus the full Confidence category, free.",
+      "shot": 1,
+      "top": 105,
+      "height": 1010
+    },
+    "picture": {
+      "title": "Over 690 affirmations",
+      "text": "Every line is in the first person, ready to say out loud. Twenty categories including confidence, courage, sleep and rest, and self love. Every one has a preview you can read before Premium.",
+      "shot": 3,
+      "top": 20,
+      "height": 640
+    },
+    "cards": [
+      {
+        "title": "Sunrise",
+        "text": "Today's five on your Lock Screen and in the Dynamic Island. Say one, tap Said it, and the sun climbs. Free."
+      },
+      {
+        "title": "Widgets",
+        "text": "Free Home Screen and Lock Screen widgets with today's affirmation. With Premium they change all day."
+      }
+    ],
+    "rows": [
+      {
+        "title": "Streak milestones",
+        "text": "Celebrations at 7, 14, 30, 60, 90, 180, and 365 days to keep the habit going."
+      },
+      {
+        "title": "A slow minute",
+        "text": "Check your sky for a line that fits your mood, breathe with the sun and drop good things in a jar."
+      },
+      {
+        "title": "Your own voice",
+        "text": "With Premium, record an affirmation and hear it played back during your practice. Recordings stay on the phone."
+      },
+      {
+        "title": "Share cards",
+        "text": "Turn any affirmation into a polished card for Instagram Stories or iMessage."
+      },
+      {
+        "title": "Daily reminders",
+        "text": "Pick a time and get up to three notes a day, each one the affirmation itself."
+      }
+    ]
+  },
+  "tubtender": {
+    "bg": "#cfe6e1",
+    "fg": "#17302c",
+    "lead": {
+      "title": "Tap the colors",
+      "text": "Match each strip pad to its color. No typing numbers and no squinting at the bottle.",
+      "shot": 1,
+      "top": 265,
+      "height": 800
+    },
+    "picture": {
+      "title": "Exact amounts",
+      "text": "Ounces and spoonfuls worked out for your tub size and the strength of the products on your shelf.",
+      "shot": 2,
+      "top": 480,
+      "height": 640
+    },
+    "cards": [
+      {
+        "title": "The right order",
+        "text": "Alkalinity, pH, calcium, then sanitizer, with the wait between each step built in."
+      },
+      {
+        "title": "Safe to soak",
+        "text": "A clear verdict after every test and a countdown while the chemicals mix in."
+      }
+    ],
+    "rows": [
+      {
+        "title": "Scan your bottles",
+        "text": "Point the camera at a label and TubTender fills in the product and strength, so every amount matches what you pour."
+      },
+      {
+        "title": "Reminders that help",
+        "text": "Gentle nudges to test, rinse the filter and drain, scheduled on your phone."
+      },
+      {
+        "title": "Private by design",
+        "text": "No account. Your tub, tests and history stay on your iPhone."
+      }
+    ]
+  },
+  "tallyhand": {
+    "bg": "#1e4a38",
+    "fg": "#f7f4eb",
+    "lead": {
+      "title": "One sentence, one invoice",
+      "text": "Describe the job the way you would say it. Tallyhand finds the client, the quantities and the prices, and adds them up to the cent.",
+      "shot": 2,
+      "top": 425,
+      "height": 740
+    },
+    "picture": {
+      "title": "Know who owes you",
+      "text": "Home shows what is owed, what is overdue and what came in this month, at a glance.",
+      "shot": 3,
+      "top": 88,
+      "height": 560
+    },
+    "cards": [
+      {
+        "title": "PDF in one tap",
+        "text": "Send a clean, professional invoice by text, email or AirDrop from the driveway, with your payment details and a Pay online button."
+      },
+      {
+        "title": "Friendly reminders",
+        "text": "An alert on the due date and the day after, with a polite reminder message ready to send."
+      }
+    ],
+    "rows": [
+      {
+        "title": "Estimates to invoices",
+        "text": "Send an estimate, follow up after three days, and turn it into an invoice in one tap when the client says yes."
+      },
+      {
+        "title": "Receipts",
+        "text": "Mark an invoice paid by cash, check, card or app and send a Paid receipt for their records."
+      },
+      {
+        "title": "Private by design",
+        "text": "No account. Your clients and invoices stay on your iPhone unless you share them."
+      }
+    ]
+  }
+}

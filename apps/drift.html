@@ -26,6 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css?v=09b4540f">
+<link rel="stylesheet" href="features.css?v=9dc3e32d">
 <script src="../main.js?v=43cadaf9" defer></script>
 <!-- ai:head -->
 <meta name="apple-itunes-app" content="app-id=6758258891">
@@ -230,14 +231,20 @@
     <div class="wrap">
       <img src="../assets/apps/drift/creative/header.jpg?v=1.21.0.1216" srcset="../assets/apps/drift/creative/header-960.jpg?v=1.21.0.1216 960w, ../assets/apps/drift/creative/header.jpg?v=1.21.0.1216 1920w" sizes="(max-width: 1240px) 100vw, 1200px" alt="Drift: fall asleep faster every night" width="1920" height="823" loading="lazy" style="display:block;width:100%;height:auto;border-radius:20px;margin:0 0 56px">
       <div class="sec-head"><div><p class="eyebrow">What it does</p><h2>Features</h2></div></div>
-      <div class="features">
-        <div class="service"><h3>Twenty sleep sounds</h3><p>White noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone for everyone, plus pink noise, green noise, thunder, forest, night, fire, wind, cafe, 174 Hz, 528 Hz and Alpha, Theta and Delta binaural beats with Premium.</p></div>
-        <div class="service"><h3>Sleep timer</h3><p>Fade out after 15 minutes, 30 minutes, 1 hour, or 2 hours, so audio does not run all night.</p></div>
-        <div class="service"><h3>Plays with the screen locked</h3><p>Background audio keeps going when the phone sleeps, all night if you want it to.</p></div>
-        <div class="service"><h3>Works offline</h3><p>Every sound ships inside the app. No streaming, no buffering, no signal needed.</p></div>
-        <div class="service"><h3>Built for the dark</h3><p>A deep night sky design, plus a sleep mode that dims the screen so it will not light up the room or wake a partner.</p></div>
-        <div class="service"><h3>Premium</h3><p>Unlocks all twenty sounds and removes ads. New subscribers get a free week, and any locked sound can be previewed first.</p></div>
+<!-- app:features -->
+      <div class="fx" style="--fx-bg:#0b1030;--fx-fg:#eceefc">
+        <div class="fx-lead"><div><h3>Twenty sleep sounds</h3><p>White noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone for everyone, plus pink noise, green noise, thunder, forest, night, fire, wind, cafe, 174 Hz, 528 Hz and Alpha, Theta and Delta binaural beats with Premium.</p></div><img src="../assets/apps/drift/shot1.jpg?v=1.21.0.1216" alt="Drift playing brown noise with the sleep timer" width="600" height="1300" loading="lazy" style="aspect-ratio:600/930;object-position:50% 66.8%"></div>
+        <div class="fx-mid">
+          <div class="fx-pic"><div><h3>Built for the dark</h3><p>A deep night sky design, plus a sleep mode that dims the screen so it will not light up the room or wake a partner.</p></div><img src="../assets/apps/drift/shot3.jpg?v=1.21.0.1216" alt="Drift sleep mode, dimmed for the night with rain playing" width="600" height="1300" loading="lazy" style="aspect-ratio:600/640;object-position:50% 19.6%"></div>
+          <div class="fx-card"><h3>Plays with the screen locked</h3><p>Background audio keeps going when the phone sleeps, all night if you want it to.</p></div>
+          <div class="fx-card"><h3>Sleep timer</h3><p>Fade out after 15 minutes, 30 minutes, 1 hour, or 2 hours, so audio does not run all night.</p></div>
+        </div>
+        <div class="fx-rows">
+          <div><h3>Works offline</h3><p>Every sound ships inside the app. No streaming, no buffering, no signal needed.</p></div>
+          <div><h3>Premium</h3><p>Unlocks all twenty sounds and removes ads. New subscribers get a free week, and any locked sound can be previewed first.</p></div>
+        </div>
       </div>
+<!-- /app:features -->
     </div>
   </section>
 
@@ -249,7 +256,7 @@
         <p class="muted" style="margin-top:18px;max-width:40ch">Designed, drawn and built in Colorado by Graysmith Labs, a small independent app maker. <a class="link" href="../#apps">Meet the other apps</a>.</p>
       </div>
       <ul class="checks">
-          <li><strong>Seamless background audio.</strong> Background audio on iPhone and Android, with loops tuned so there is no audible gap or click at the seam.</li>
+          <li><strong>No gap in the loop.</strong> Background audio on iPhone and Android, with loops tuned so there is no audible gap or click at the seam.</li>
           <li><strong>Expo and React Native.</strong> Expo SDK 54, React Native 0.81, and Reanimated 4, written in strict TypeScript.</li>
           <li><strong>Subscriptions and ads.</strong> RevenueCat for the Premium subscription and Google AdMob for the free tier.</li>
           <li><strong>Shipped and iterated.</strong> Released in February 2026 and updated steadily since, and on Google Play since November 2026.</li>
