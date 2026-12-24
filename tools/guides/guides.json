@@ -275,7 +275,7 @@
           "h2": "Cloudy or foamy?",
           "paras": [
             "Cloudy water is hazy all the way through and usually means a chemistry or filtration problem. Foam sits on the surface and is usually soap, lotion or hair product, often with soft water (low calcium).",
-            "Foam often follows the same fix: test, balance, shock and rinse the filter. A spa defoamer knocks it down for the moment, but it comes back until the cause is gone."
+            "Foam often follows the same fix: test, balance, shock and rinse the filter. A spa defoamer knocks it down for the moment, but it comes back until the cause is gone. See the full guide to <a href=\"hot-tub-foam.html\">hot tub foam</a>."
           ]
         },
         {
@@ -5711,6 +5711,133 @@
    [
     "What does due on receipt mean?",
     "Payment is expected the day the client gets the invoice. If you want to allow time, write net 7 or net 14, which means 7 or 14 days from the invoice date."
+   ]
+  ]
+ },
+ {
+  "slug": "hot-tub-foam",
+  "holdLinksFrom": [
+   "lower-hot-tub-alkalinity",
+   "how-often-to-test-hot-tub-water",
+   "bromine-vs-chlorine-hot-tub",
+   "hot-tub-log-sheet",
+   "pool-chemical-log-sheet",
+   "hot-tub-test-strips-vs-drop-kit"
+  ],
+  "app": "tubtender",
+  "art": "cloudy",
+  "title": "Hot Tub Foam: Why It Happens and How to Get Rid of It",
+  "description": "Foam on top of a hot tub is usually soap, lotion or detergent in the water. How to clear it, when to use a defoamer, and when to drain and refill.",
+  "h1": "Hot tub foam: why it happens and how to get rid of it",
+  "answer": "Foam on top of a hot tub almost always comes from soap, lotion, hair products or laundry detergent in the water, and soft water with low calcium makes it worse. Test and balance the water, rinse the filter, shock with the cover open and run the jets. A defoamer clears the surface in minutes but does not remove the cause. If foam keeps coming back, drain, wipe down and refill.",
+  "updated": "2026-12-23",
+  "sections": [
+   {
+    "h2": "Find the cause first",
+    "table": {
+     "head": [
+      "What you see",
+      "Likely cause",
+      "Do this"
+     ],
+     "rows": [
+      [
+       "Foam after a busy weekend",
+       "Lotion, sweat and hair products",
+       "Rinse the filter, then shock"
+      ],
+      [
+       "Foam after new swimsuits",
+       "Laundry detergent in the fabric",
+       "Rinse suits in plain water, no soap"
+      ],
+      [
+       "Foam soon after a refill",
+       "Low calcium or cleaner left in the tub",
+       "Test calcium; refill again if it is cleaner"
+      ],
+      [
+       "Foam and a strong smell",
+       "Sanitizer used up",
+       "Test, then shock"
+      ],
+      [
+       "Foam that returns in days",
+       "Old water",
+       "Drain and refill"
+      ]
+     ]
+    },
+    "after": "A few bubbles that vanish when the jets stop are only air. Foam that stays on the surface with the jets off needs a fix."
+   },
+   {
+    "h2": "How to get rid of it, in order",
+    "steps": [
+     "Test the water: sanitizer, pH, alkalinity and calcium if your strip has it.",
+     "Balance it. Alkalinity comes first (80 to 120 ppm), then pH (7.2 to 7.8). If calcium is under 150 ppm, raise it with a calcium increaser, following its label.",
+     "Take out the filter and rinse it with a garden hose, pleat by pleat. Soak it in filter cleaner if it feels greasy, and rinse it well, since cleaner left behind can foam too.",
+     "Shock with the product that matches your sanitizer, at the dose on its label, with the cover open and the jets running.",
+     "Test again before anyone gets in. Wait until chlorine is 3 to 10 ppm or bromine is 4 to 8 ppm, and pH is in range."
+    ],
+    "after": "The free <a href=\"../hot-tub-calculator/\">hot tub chemical calculator</a> turns your readings, tub size and bottle strengths into amounts, in this same order."
+   },
+   {
+    "h2": "Should you use a defoamer?",
+    "paras": [
+     "Use one when guests are on the way. It knocks the foam down quickly, and the label tells you how little to add.",
+     "Do not use it as the fix. The soap or lotion is still in the water, so the foam returns, and too much defoamer can leave the water cloudy. If you reach for it every week, the water is asking to be changed."
+    ]
+   },
+   {
+    "h2": "When to drain and refill",
+    "list": [
+     "Foam is back within a few days of balancing and a shock.",
+     "Someone poured in bubble bath, dish soap or a cleaner. Balancing will not take it out.",
+     "The water is three to four months old. New water is quicker than fighting old water."
+    ],
+    "after": "Turn the power off first and follow your tub's manual. Wipe the shell with a cleaner made for spas, rinse it until no suds are left, and rinse the filter before you fill."
+   },
+   {
+    "h2": "Keep it from coming back",
+    "list": [
+     "Shower without lotion or hair products before you soak.",
+     "Rinse swimsuits in plain water and skip the detergent and softener.",
+     "Tie long hair up and out of the water.",
+     "Shock about once a week, and rinse the filter every couple of weeks in a busy tub.",
+     "Test calcium after each refill, above all if your home has a water softener."
+    ]
+   },
+   {
+    "h2": "TubTender: test, fix, soak",
+    "intro": "TubTender is a hot tub care app from Graysmith Labs. Tap the colors on your test strip and it lists what to add for your tub size, in the right order, with a countdown until the water is safe to soak.",
+    "steps": [
+     "Log a test. If calcium is low, the plan raises it.",
+     "Open the foamy water guide and follow it step by step. It is free.",
+     "Set a test reminder, so the water is caught before it foams."
+    ],
+    "note": "Free: testing, the dose plan, test reminders, the refill, cloudy and foamy water guides and your last 5 tests."
+   }
+  ],
+  "faq": [
+   [
+    "Why is my hot tub foaming with the jets on?",
+    "Jets mix air into the water, and soap, lotion or detergent holds the bubbles together. Clean, balanced water makes bubbles that vanish as soon as the jets stop."
+   ],
+   [
+    "Is it safe to get in a foamy hot tub?",
+    "Test first. Foam itself is mostly soap and body oils, but it can come with low sanitizer, and that is the real risk. Stay out until sanitizer and pH are in range."
+   ],
+   [
+    "Will shocking a hot tub get rid of foam?",
+    "Often, when the foam comes from body oils. Shock breaks those down. It does little against detergent or bubble bath, which need fresh water."
+   ],
+   [
+    "Why does a hot tub foam after a refill?",
+    "Common reasons are soft water with low calcium, cleaner left on the shell or in the filter, and residue in the pipes. Test calcium first, since it is the easiest to correct."
+   ],
+   [
+    "Can I use vinegar or fabric softener on hot tub foam?",
+    "It is better not to. Both add something new to the water that you then have to balance or remove. Use a defoamer made for spas."
    ]
   ]
  }
