@@ -2081,7 +2081,7 @@
     },
     {
       "slug": "fill-and-sign-w9-on-iphone",
-      "art": "contract",
+      "art": "signpdf",
       "app": "penvelo",
       "title": "How to Fill Out and Sign a W-9 on Your iPhone",
       "description": "Fill out IRS Form W-9 on iPhone: get the PDF, type your name, tax classification and TIN, sign and date Part II, and send it back securely.",
@@ -2106,7 +2106,7 @@
         },
         {
           "h2": "Step 2: Fill in the lines",
-          "intro": "Open the PDF in the Files app. The IRS form has fillable fields, so tap a field and type. For a scanned copy, tap Markup, then the plus button and Add Text.",
+          "intro": "Open the PDF in the Files app. The IRS form has fillable fields, so tap a field and type. For a scanned copy, tap Markup, then the plus button and Add Text. Not sure which name or box is yours? See <a href=\"how-to-fill-out-a-w9.html\">what goes on each line for an individual, an LLC or a nonprofit</a>.",
           "list": [
             "Line 1: your name exactly as it appears on your income tax return",
             "Line 2: your business name or disregarded entity name, only if it differs from line 1",
@@ -5180,6 +5180,149 @@
      [
       "Do awareness months change every year?",
       "The months on this list stay in the same calendar month. Weeks usually move, because most start on a certain Sunday or Monday."
+     ]
+    ]
+   },
+   {
+    "slug": "how-to-fill-out-a-w9",
+    "holdLinksFrom": ["bill-of-sale-template"],
+    "art": "signpdf",
+    "app": "penvelo",
+    "title": "How to Fill Out a W-9: Individual, LLC and Nonprofit",
+    "description": "What goes on each line of Form W-9 if you are an individual, sole proprietor, single member LLC, S corp, partnership or nonprofit, with filled examples.",
+    "h1": "How to fill out a W-9, line by line for who you are",
+    "answer": "On a W-9, line 1 is the name on your tax return, line 2 is a business name if you use one, line 3a is one tick for your tax type, and Part I is the tax number that goes with line 1. The usual mistake is a one owner LLC: unless it chose to be taxed as a corporation, your own name goes on line 1, the LLC goes on line 2, and you tick Individual/sole proprietor, not LLC.",
+    "updated": "2026-12-23",
+    "sections": [
+     {
+      "h2": "Find your row",
+      "intro": "Taken from the current IRS <a href=\"https://www.irs.gov/pub/irs-pdf/fw9.pdf\" rel=\"noopener\">Form W-9 and its instructions</a> (revision March 2024, still current when we checked in December 2026).",
+      "table": {
+       "head": [
+        "You are",
+        "Line 1",
+        "Line 2",
+        "Line 3a",
+        "Part I number"
+       ],
+       "rows": [
+        [
+         "Individual, no business name",
+         "Your name as on your tax return",
+         "Leave blank",
+         "Individual/sole proprietor",
+         "SSN"
+        ],
+        [
+         "Sole proprietor with a business name",
+         "Your own name",
+         "The business or DBA name",
+         "Individual/sole proprietor",
+         "SSN or EIN"
+        ],
+        [
+         "LLC with one owner, a person, no corporate election",
+         "The owner's name",
+         "The LLC name",
+         "Individual/sole proprietor",
+         "The owner's SSN, or the owner's EIN"
+        ],
+        [
+         "LLC taxed as an S or C corporation",
+         "The LLC name as on its tax return",
+         "Any DBA name",
+         "LLC, then write S or C",
+         "The LLC's EIN"
+        ],
+        [
+         "LLC with two or more owners, taxed as a partnership",
+         "The LLC name as on its tax return",
+         "Any DBA name",
+         "LLC, then write P",
+         "The LLC's EIN"
+        ],
+        [
+         "Corporation",
+         "The corporation name as on its tax return",
+         "Any DBA name",
+         "C corporation or S corporation",
+         "The corporation's EIN"
+        ],
+        [
+         "Nonprofit",
+         "The legal name on its charter",
+         "Any other name it uses",
+         "See the nonprofit section",
+         "The organization's EIN"
+        ]
+       ]
+      }
+     },
+     {
+      "h2": "Three filled examples",
+      "intro": "These people and businesses are made up.",
+      "list": [
+       "<b>A freelance designer with no business name.</b> Line 1: Dana Example. Line 2: blank. Line 3a: Individual/sole proprietor. Part I: Dana's SSN.",
+       "<b>The same designer with a one owner LLC.</b> Line 1: Dana Example. Line 2: Example Design LLC. Line 3a: Individual/sole proprietor. Part I: Dana's SSN, or Dana's EIN. Dana signs.",
+       "<b>The same LLC after it elects to be taxed as an S corporation.</b> Line 1: Example Design LLC. Line 2: blank. Line 3a: LLC, with S written in the space. Part I: the LLC's EIN."
+      ]
+     },
+     {
+      "h2": "The lines most people can leave alone",
+      "list": [
+       "<b>Line 3b</b> is only for partnerships, trusts and estates with foreign partners, owners or beneficiaries, and only when the form goes to another partnership, trust or estate they own part of.",
+       "<b>Line 4</b> holds exemption codes. The IRS says individuals, including sole proprietors, are generally not exempt, so they leave it blank.",
+       "<b>Line 7</b>, the account number, is optional."
+      ]
+     },
+     {
+      "h2": "If you are a nonprofit",
+      "paras": [
+       "Use the organization's legal name on line 1 and its own EIN in Part I, never the treasurer's SSN. An organization exempt under section 501(a), which covers 501(c)(3) charities, can enter exempt payee code 1 on line 4.",
+       "Line 3a has no nonprofit box, and the IRS instructions do not name one to use. Look at the last W-9 your organization sent and keep it the same, or ask your accountant which box fits how it was set up."
+      ]
+     },
+     {
+      "h2": "If you do not have a number yet",
+      "paras": [
+       "Apply first, then write Applied For in the number space, sign, date and hand the form over. Until the number arrives the payer may have to hold back part of what it pays you. An EIN is free at <a href=\"https://www.irs.gov/EIN\" rel=\"noopener\">irs.gov/EIN</a>."
+      ]
+     },
+     {
+      "h2": "Sign it and send it back",
+      "steps": [
+       "Sign and date Part II. For a one owner LLC, the person named on line 1 signs.",
+       "Give the form to whoever asked for it. It never goes to the IRS.",
+       "It carries your tax number, so use an upload portal or encrypted email when there is one."
+      ],
+      "after": "On a phone, follow <a href=\"fill-and-sign-w9-on-iphone.html\">how to fill out and sign a W-9 on your iPhone</a>. On a computer, fill in the fields in your PDF reader, then add the signature with our free <a href=\"../sign-pdf/\">PDF signing page</a>, which works in the browser and uploads nothing.",
+      "note": "This is general information from the IRS form, not tax advice. If your LLC has a foreign owner, stop here: the form you need may be a W-8."
+     }
+    ],
+    "faq": [
+     [
+      "How do I fill out a W-9 for a single member LLC?",
+      "Put the owner's name on line 1, the LLC name on line 2 and tick Individual/sole proprietor on line 3a. Use the owner's SSN or EIN. This applies when one person owns the LLC and it has not elected to be taxed as a corporation."
+     ],
+     [
+      "Do I tick LLC on a W-9 if I have an LLC?",
+      "Only if it is taxed as a partnership, C corporation or S corporation. Then tick LLC and write P, C or S. A one owner LLC with no election ticks the box for its owner."
+     ],
+     [
+      "Do I use my SSN or EIN on a W-9?",
+      "An individual uses an SSN. A sole proprietor with an EIN may use either. A corporation, partnership or LLC taxed as one uses its own EIN."
+     ],
+     [
+      "How does a nonprofit fill out a W-9?",
+      "With its legal name on line 1 and its own EIN in Part I. If it is exempt under section 501(a), it can enter exempt payee code 1 on line 4."
+     ],
+     [
+      "What is the current version of Form W-9?",
+      "The March 2024 revision, checked on irs.gov on December 23, 2026."
+     ],
+     [
+      "Can a W-9 be signed electronically?",
+      "Yes, when the requester's system meets the IRS rules for electronic forms. Ask the person who wants it whether a signed PDF is fine."
      ]
     ]
    }
