@@ -112,17 +112,25 @@ const RULES = {
   broken: ["FAIL", "every internal link opens a real file"],
   retired: ["FAIL", "no page outside /services/ and /kit/ links to them (retired Dec 13 2026), and those pages are noindex"],
   "store-token": ["FAIL", "every App Store app link carries ct and pt (tools/links/tag.mjs)"],
+  "play-link": ["FAIL", "a page that links an app's App Store page also links its Google Play page when the app is on Play (tools/ai/products.json playPackage)"],
   "img-alt": ["FAIL", "every img has an alt attribute"],
   "img-size": ["WARN", "every img has width and height (no layout shift)"],
   dashes: ["WARN", "no en or em dashes in page text (house writing rule)"],
 };
 
+const products = JSON.parse(fs.readFileSync(path.join(ROOT, "tools/ai/products.json"), "utf8"));
+const onPlay = (products.products || products.apps || Object.values(products).find(Array.isArray) || []).filter((a) => a.playPackage && a.appStoreId);
 const seenTitle = new Map(), seenDesc = new Map();
 for (const p of pages) {
   if (!p.viewport && !p.refresh) add("viewport", p.url);
   for (const t of p.imgs) {
     if (attr(t, "alt") === null) add("img-alt", `${p.url} ${attr(t, "src")}`);
     if ((attr(t, "width") === null || attr(t, "height") === null) && !/\.svg(\?|$)/.test(attr(t, "src") || "")) add("img-size", `${p.url} ${attr(t, "src")}`);
+  }
+  for (const a of onPlay) {
+    if (noindex(p)) break;
+    const apple = p.links.some((h) => h.includes("apps.apple.com") && h.includes("id" + a.appStoreId));
+    if (apple && !p.links.some((h) => h.includes("play.google.com") && h.includes(a.playPackage))) add("play-link", `${p.url} links ${a.name} on the App Store only`);
   }
   for (const href of p.links) {
     if (/apps\.apple\.com\/[^"]*\/app\//.test(href) || /apps\.apple\.com\/app\//.test(href)) {
