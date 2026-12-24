@@ -35,7 +35,23 @@
         "title": "Premium",
         "text": "Unlocks all twenty sounds and removes ads. New subscribers get a free week, and any locked sound can be previewed first."
       }
-    ]
+    ],
+    "plans": {
+      "free": [
+        "Seven sounds: white noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone",
+        "A sleep timer with an optional fade",
+        "Offline playback, and sound that keeps going with the screen locked",
+        "30 seconds a day of previews of the Premium sounds",
+        "Your first Sleep insight"
+      ],
+      "paidName": "Premium",
+      "paid": [
+        "All twenty sounds",
+        "No ads",
+        "Every Sleep insight from your own nights"
+      ],
+      "price": "$1.99 a month, $14.99 a year or $39.99 once. Eligible new subscribers get a free week."
+    }
   },
   "celebriday": {
     "bg": "#1b3041",
@@ -77,7 +93,26 @@
         "title": "Your schedule",
         "text": "The daily note comes at 8 AM. Premium lets you choose exactly when it arrives, with no ads."
       }
-    ]
+    ],
+    "plans": {
+      "free": [
+        "Today and tomorrow, each with its own drawing and fun fact",
+        "The morning note",
+        "Share pictures for every holiday",
+        "Your own birthday holiday and one person in People",
+        "Up to three saved holidays"
+      ],
+      "paidName": "Premium",
+      "paid": [
+        "Every other day of the calendar",
+        "Unlimited people, with a note the day before each birthday",
+        "The full idea lists for big holidays",
+        "Unlimited saved holidays",
+        "Your choice of note time",
+        "No ads"
+      ],
+      "price": "Monthly or yearly, with a free week for new subscribers."
+    }
   },
   "blitztap": {
     "bg": "#191a2e",
@@ -119,7 +154,23 @@
         "title": "Plays your way",
         "text": "Separate sound and haptic toggles, silent switch aware, and Reduce Motion support."
       }
-    ]
+    ],
+    "plans": {
+      "free": [
+        "The Reaction Test and every game",
+        "The Daily Challenge",
+        "Coins earned every round to spend in the shop",
+        "More than 50 achievements",
+        "No energy systems and no wait timers"
+      ],
+      "paidName": "One purchase",
+      "paid": [
+        "One purchase removes ads",
+        "No subscription"
+      ],
+      "price": "Optional coin packs on iPhone and iPad buy shop looks sooner.",
+      "paidTitle": "Remove the ads"
+    }
   },
   "penvelo": {
     "bg": "#221d4d",
@@ -157,7 +208,21 @@
         "title": "Share instantly",
         "text": "Export a high quality PDF to Mail, Messages, AirDrop, or anywhere else."
       }
-    ]
+    ],
+    "plans": {
+      "free": [
+        "Your first 2 signed documents",
+        "One more signing for each rewarded ad after that",
+        "The scanner, PDF import and a saved signature and initials",
+        "No account and no cloud uploads"
+      ],
+      "paidName": "Premium",
+      "paid": [
+        "No limit on signed documents",
+        "No ads"
+      ],
+      "price": "Weekly, monthly or yearly with a free week for new subscribers, or Lifetime once."
+    }
   },
   "saybright": {
     "bg": "#ffd9b8",
@@ -207,7 +272,26 @@
         "title": "Daily reminders",
         "text": "Pick a time and get up to three notes a day, each one the affirmation itself."
       }
-    ]
+    ],
+    "plans": {
+      "free": [
+        "Five affirmations a day",
+        "The full Confidence category",
+        "Streaks, reminders and share cards",
+        "Your own written affirmations",
+        "The free seasonal pack",
+        "On iPhone, the Sunrise and widgets"
+      ],
+      "paidName": "Premium",
+      "paid": [
+        "Every category with no daily limit",
+        "Recordings in your own voice",
+        "A streak save for one missed day a week",
+        "No ads",
+        "On iPhone, widgets that change all day"
+      ],
+      "price": "$0.99 a month or $9.99 a year, with a free week for eligible new subscribers."
+    }
   },
   "tubtender": {
     "bg": "#cfe6e1",
@@ -249,7 +333,23 @@
         "title": "Private by design",
         "text": "No account. Your tub, tests and history stay on your iPhone."
       }
-    ]
+    ],
+    "plans": {
+      "free": [
+        "The test and the dose plan",
+        "Test reminders",
+        "The refill, cloudy water and foamy water guides",
+        "Your last 5 tests"
+      ],
+      "paidName": "Premium",
+      "paid": [
+        "Trend charts and full history",
+        "Every fix it guide",
+        "Filter, cover and water care reminders",
+        "More than one tub"
+      ],
+      "price": "Monthly or yearly, with a free week to try it."
+    }
   },
   "tallyhand": {
     "bg": "#1e4a38",
@@ -291,6 +391,21 @@
         "title": "Private by design",
         "text": "No account. Your clients and invoices stay on your iPhone unless you share them."
       }
-    ]
+    ],
+    "plans": {
+      "free": [
+        "Your first 3 invoices, estimates or work orders",
+        "Line items built from one sentence",
+        "No account"
+      ],
+      "paidName": "Premium",
+      "paid": [
+        "Unlimited documents",
+        "Your logo on every PDF",
+        "Money insights",
+        "Income reports with a CSV export"
+      ],
+      "price": "$5.99 a month or $29.99 a year in the US, with a free week to try it. Subscribers keep the price they signed up at."
+    }
   }
 }

@@ -167,6 +167,12 @@ const SPOT = {"drift": "noise", "celebriday": "calendar", "penvelo": "signature"
 const TINT = {"drift": "#dbe6f8", "celebriday": "#fde1d6", "penvelo": "#e5e5fb", "blitztap": "#fdf0c4", "saybright": "#ffe6cf", "tubtender": "#d5eeec", "tallyhand": "#dff0e4"};
 const spot = (g) => `<span class="tc-art" style="--tint:${TINT[g.app]}"><img src="../assets/art/spots/${g.art ?? SPOT[g.app]}.svg" alt="" width="320" height="200"></span>`;
 
+// The index is grouped by subject, most guides first: one wide lead guide, then compact rows.
+// Never one long grid of equal cards (HQ docs/design/slop.md tells 1 and 2; 23,000 px tall on a phone before Dec 24 2026).
+const GROUP_NAMES = { tubtender: 'Hot tub care', penvelo: 'Signing and forms', saybright: 'Affirmations', drift: 'Sleep and sound', celebriday: 'Holidays and national days', tallyhand: 'Invoices and getting paid', blitztap: 'Reaction time' };
+const GROUPS = Object.entries(GROUP_NAMES).filter(([app]) => data.guides.some((g) => g.app === app));
+for (const g of data.guides) if (!GROUP_NAMES[g.app]) throw new Error(`guides index: no subject name for app ${g.app}`);
+
 function indexPage() {
   const url = `${BASE}/guides/`;
   const title = 'Guides: Phone How Tos from Graysmith Labs';
@@ -176,9 +182,19 @@ function indexPage() {
     `  <div class="wrap guide">
     <h1>Guides</h1>
     <p class="guide-answer">Short how to guides for everyday tasks on your phone. Each one shows the free built in way first, then where one of our apps saves time.</p>
-    <ul class="guide-index art">
-${data.guides.map((g) => `      <li><a href="${g.slug}.html">${spot(g)}<b>${esc(g.h1)}</b><span>${esc(g.description)}</span></a></li>`).join('\n')}
-    </ul>
+    <nav class="gi-jump" aria-label="Subjects">${GROUPS.map(([app, name]) => `<a href="#${app}">${name}</a>`).join('')}</nav>
+${GROUPS.map(([app, name]) => {
+  const list = data.guides.filter((g) => g.app === app);
+  const fact = facts.apps.find((a) => a.slug === app);
+  const row = (g) => `<a href="${g.slug}.html">${spot(g)}<b>${esc(g.h1)}</b><span>${esc(g.description)}</span></a>`;
+  return `    <section class="gi-group" id="${app}">
+      <div class="gi-head"><h2>${name}</h2><p>${list.length} guides. The app for this is <a href="../apps/${app}.html">${esc(fact.name)}</a>.</p></div>
+      <div class="gi-lead">${row(list[0])}</div>
+      <ul class="gi-rows">
+${list.slice(1).map((g) => `        <li>${row(g)}</li>`).join('\n')}
+      </ul>
+    </section>`;
+}).join('\n')}
   </div>
 </main>
 ${footer}

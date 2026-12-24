@@ -291,6 +291,21 @@ section.first { border-top: 0; }
 .app-hero .id img { width: 88px; height: 88px; border-radius: 20px; box-shadow: var(--shadow); }
 .app-hero h1 { font-size: clamp(40px, 5.6vw, 64px); margin-bottom: 20px; }
 .app-hero .btn-row { margin-top: 32px; }
+.app-tag { font-family: var(--serif); font-size: 22px; color: var(--ink); line-height: 1.4; }
+.app-lead { margin-top: 18px; }
+/* Phones: the store buttons and the real screens come before the long paragraph (tools/doctor/render.py checks it). */
+@media (max-width: 720px) {
+  .app-hero { padding: 20px 0 48px; gap: 0; }
+  .app-hero > div:first-child { display: contents; }
+  .app-hero .id { order: 1; margin-bottom: 14px; }
+  .app-hero .id img { width: 64px; height: 64px; border-radius: 15px; }
+  .app-hero h1 { order: 2; margin-bottom: 8px; }
+  .app-hero .app-tag { order: 3; font-size: 20px; }
+  .app-hero .store-get { order: 4; margin-top: 16px; }
+  .app-hero .phones { order: 5; margin: 44px 0 4px; }
+  .app-hero .app-lead { order: 6; margin-top: 24px; }
+  .app-hero .app-social { order: 7; }
+}
 .phones { display: flex; gap: 14px; justify-content: center; }
 .phones img {
   width: 31%; height: auto; min-width: 0; border-radius: 22px; border: 1px solid var(--line); box-shadow: var(--shadow);
@@ -1221,3 +1236,35 @@ a:hover > .tc-art img { transform: scale(1.07) rotate(-1.5deg); }
 .home-social { list-style: none; padding: 0; margin: 26px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px 28px; }
 .home-social li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
 .home-social .hs-app { font-family: var(--serif); font-weight: 600; text-decoration: none; }
+
+/* Guides index, grouped by subject (tools/guides/build.mjs) */
+.gi-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 8px; }
+.gi-jump a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; color: var(--ink); text-decoration: none; background: var(--card); }
+.gi-jump a:hover { border-color: var(--ink); }
+.gi-group { padding: 44px 0 0; scroll-margin-top: 80px; }
+.gi-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.gi-head h2 { font-size: clamp(26px, 3.2vw, 34px); margin: 0; }
+.gi-head p { color: var(--muted); font-size: 14px; margin: 0; }
+.gi-head a { color: var(--accent); }
+.gi-group a { text-decoration: none; color: var(--ink); }
+.gi-group b { display: block; font-family: var(--serif); font-weight: 500; }
+.gi-group span:not(.tc-art) { display: block; color: var(--muted); font-size: 14px; line-height: 1.5; margin-top: 6px; }
+.gi-group .tc-art { margin: 0; }
+.gi-lead a { display: grid; grid-template-columns: minmax(0, 300px) 1fr; column-gap: 28px; align-content: center; align-items: center; padding: 22px 0; }
+.gi-lead .tc-art { grid-row: 1 / span 2; }
+.gi-lead b { font-size: clamp(22px, 2.6vw, 28px); line-height: 1.2; align-self: end; }
+.gi-lead span:not(.tc-art) { align-self: start; font-size: 15px; max-width: 52ch; }
+.gi-rows { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; }
+.gi-rows li { margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.gi-rows a { display: grid; grid-template-columns: 76px 1fr; column-gap: 16px; padding: 14px 0; height: 100%; align-content: start; }
+.gi-rows .tc-art { grid-row: 1 / span 2; padding: 6px; border-radius: 12px; align-self: start; }
+.gi-rows b { font-size: 17px; line-height: 1.3; }
+.gi-rows span:not(.tc-art) { font-size: 13.5px; margin-top: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.gi-group a:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+@media (max-width: 720px) {
+  .gi-group { padding-top: 36px; }
+  .gi-lead a { grid-template-columns: 1fr; row-gap: 10px; padding: 18px 0; }
+  .gi-lead .tc-art { grid-row: auto; }
+  .gi-rows { grid-template-columns: 1fr; }
+  .gi-rows a { grid-template-columns: 60px 1fr; column-gap: 14px; padding: 12px 0; }
+}

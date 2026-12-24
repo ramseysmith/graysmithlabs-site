@@ -49,10 +49,26 @@ ${app.rows.map((r) => `          <div>${words(r)}</div>`).join("\n")}
         </div>
       </div>
 <!-- /app:features -->`;
+  // Free and paid, side by side, from the same facts as tools/ai/products.json:
+  // every dollar amount here must be in that product's pricing line.
+  const pl = app.plans;
+  if (!pl) throw new Error(`${slug} has no plans in tools/app-features/features.json`);
+  const pricing = products.apps.find((a) => a.slug === slug).pricing;
+  for (const amount of pl.price.match(/\$[\d.,]*\d/g) ?? []) if (!pricing.includes(amount)) throw new Error(`${slug}: plans price ${amount} is not in products.json pricing`);
+  const list = (items) => `<ul>${items.map((i) => `<li>${i}</li>`).join("")}</ul>`;
+  const plans = `<!-- app:plans -->
+      <div class="px" id="free">
+        <div class="px-free"><p class="px-k">Free</p><h3>What you get without paying</h3>${list(pl.free)}</div>
+        <div class="px-paid"><p class="px-k">${pl.paidName}</p><h3>${pl.paidTitle ?? `What ${pl.paidName} adds`}</h3>${list(pl.paid)}<p class="px-price">${pl.price}</p></div>
+      </div>
+<!-- /app:plans -->`;
+  const plansMarker = /<!-- app:plans -->[\s\S]*?<!-- \/app:plans -->/;
+  if (!plansMarker.test(html)) throw new Error(`${slug}: the app:plans markers are missing`);
+  if (!/class="app-tag/.test(html) || !/class="lede app-lead/.test(html)) throw new Error(`${slug}: the hero needs its app-tag line and app-lead paragraph`);
   const marker = /<!-- app:features -->[\s\S]*?<!-- \/app:features -->/;
   const link = /href="features\.css(\?v=\w+)?"/;
   if (!marker.test(html) || !link.test(html)) throw new Error(`${slug}: markers or the features.css link are missing`);
-  const next = html.replace(marker, () => block).replace(link, `href="features.css?v=${stamp}"`);
+  const next = html.replace(marker, () => block).replace(plansMarker, () => plans).replace(link, `href="features.css?v=${stamp}"`);
   if (next === html) continue;
   stale++;
   if (check) console.log(`stale: apps/${slug}.html`);

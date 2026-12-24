@@ -25,8 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=aa4b6714">
-<link rel="stylesheet" href="features.css?v=9dc3e32d">
+<link rel="stylesheet" href="../styles.css?v=a206d3b1">
+<link rel="stylesheet" href="features.css?v=f75aa292">
 <script src="../main.js?v=43cadaf9" defer></script>
 <!-- ai:head -->
 <meta name="apple-itunes-app" content="app-id=6759199184">
@@ -158,7 +158,7 @@
 </header>
 <main id="main">
   <div class="wrap">
-    <p class="crumbs"><a href="../#apps">Apps</a> &nbsp;/&nbsp; Penvelo</p>
+    <p class="crumbs"><a href="./">Apps</a> &nbsp;/&nbsp; Penvelo</p>
     <div class="app-hero">
       <div>
         <div class="id rise d1">
@@ -166,15 +166,15 @@
           <div><b style="display:block;font-size:20px">Penvelo</b><span class="tag">Business</span></div>
         </div>
         <h1 class="rise d2">Sign a PDF or paper document on your iPhone</h1>
-        <p class="lede rise d2" style="font-family:var(--serif);font-size:22px;color:var(--ink);line-height:1.4">Scan, sign and send, with your signature saved and no account.</p>
-        <p class="lede rise d3" style="margin-top:18px">Penvelo replaces the print, sign, and scan routine. Scan a paper document or import a PDF, place a saved signature, and send a clean PDF without making an account or uploading anything.</p>
+        <p class="app-tag rise d2">Scan, sign and send, with your signature saved and no account.</p>
+        <p class="lede app-lead rise d3">Penvelo replaces the print, sign and scan routine. Scan a paper document or import a PDF, place a saved signature, and send a clean PDF without making an account or uploading anything. Your first 2 signed documents are free.</p>
         <div class="store-get rise d3">
           <div class="store-main">
             <p class="store-plat">Free on iPhone and iPad</p>
             <div class="store-badges">
               <a class="sb sb-apple" href="https://apps.apple.com/us/app/penvelo/id6759199184?pt=128481288&amp;ct=app-page&amp;mt=8" rel="noopener"><img src="../assets/badges/app-store-badge-black.svg" alt="Download Penvelo on the App Store" width="120" height="40" loading="lazy"></a>
             </div>
-            <p class="store-more"><a href="../#apps">See all seven apps</a></p>
+            <p class="store-more"><a href="./">See all seven apps</a></p>
           </div>
         </div>
 <!-- ai:social -->
@@ -214,22 +214,12 @@
         </div>
       </div>
 <!-- /app:features -->
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap split">
-      <div>
-        <p class="eyebrow">Under the hood</p>
-        <h2>How we <em>built it.</em></h2>
-        <p class="muted" style="margin-top:18px;max-width:40ch">Designed, drawn and built in Colorado by Graysmith Labs, a small independent app maker. <a class="link" href="../#apps">Meet the other apps</a>.</p>
+<!-- app:plans -->
+      <div class="px" id="free">
+        <div class="px-free"><p class="px-k">Free</p><h3>What you get without paying</h3><ul><li>Your first 2 signed documents</li><li>One more signing for each rewarded ad after that</li><li>The scanner, PDF import and a saved signature and initials</li><li>No account and no cloud uploads</li></ul></div>
+        <div class="px-paid"><p class="px-k">Premium</p><h3>What Premium adds</h3><ul><li>No limit on signed documents</li><li>No ads</li></ul><p class="px-price">Weekly, monthly or yearly with a free week for new subscribers, or Lifetime once.</p></div>
       </div>
-      <ul class="checks">
-          <li><strong>On device PDF pipeline.</strong> pdf-lib writes signatures directly into the PDF locally, so nothing ever leaves the phone.</li>
-          <li><strong>Native document scanning.</strong> A native scanner module handles edge detection and perspective correction.</li>
-          <li><strong>Signature capture.</strong> A smooth drawing canvas that works equally well with a finger or Apple Pencil.</li>
-          <li><strong>Freemium that converts.</strong> Two free signings, then RevenueCat subscriptions with weekly, monthly, and yearly plans.</li>
-      </ul>
+<!-- /app:plans -->
     </div>
   </section>
 
@@ -300,6 +290,7 @@
     </div>
   </section>
 <!-- /ai:faq -->
+
   <section id="support">
     <div class="wrap split">
       <div>
@@ -313,6 +304,22 @@
           <li><strong>Out of free signings.</strong> Tap the banner on Home to watch a short ad for one more signing, or go Premium for unlimited signing.</li>
           <li><strong>A PDF will not open.</strong> Password protected or encrypted PDFs cannot be signed. Remove the password in the app that made it, then import it again.</li>
           <li><strong>Where are my signed documents?</strong> Tap My Documents on Home. Every signed PDF is kept on your phone until you delete it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Under the hood</p>
+        <h2>How we <em>built it.</em></h2>
+        <p class="muted" style="margin-top:18px;max-width:40ch">Designed, drawn and built in Colorado by Graysmith Labs, a small independent app maker. <a class="link" href="./">Meet the other apps</a>.</p>
+      </div>
+      <ul class="checks">
+          <li><strong>On device PDF pipeline.</strong> pdf-lib writes signatures directly into the PDF locally, so nothing ever leaves the phone.</li>
+          <li><strong>Native document scanning.</strong> A native scanner module handles edge detection and perspective correction.</li>
+          <li><strong>Signature capture.</strong> A smooth drawing canvas that works equally well with a finger or Apple Pencil.</li>
+          <li><strong>Freemium that converts.</strong> Two free signings, then RevenueCat subscriptions with weekly, monthly, and yearly plans.</li>
       </ul>
     </div>
   </section>

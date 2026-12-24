@@ -44,3 +44,21 @@
   .fx-card, .fx-pic + .fx-card { padding: 26px 24px; }
   .fx-rows > div { grid-template-columns: 1fr; gap: 6px; }
 }
+
+/* Free and paid, written by the same builder. Unequal on purpose: free is the wide, filled panel. */
+.px { display: grid; grid-template-columns: 1.35fr 1fr; gap: 20px; margin-top: 20px; scroll-margin-top: 90px; }
+.px > div { border-radius: 20px; padding: 36px 40px; }
+.px-free { background: var(--accent); color: var(--accent-ink); }
+.px-paid { border: 1px solid var(--line); background: var(--card); }
+.px-k { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.8; }
+.px h3 { font-size: clamp(24px, 2.8vw, 32px); line-height: 1.15; margin: 10px 0 18px; }
+.px-paid h3 { font-size: 22px; }
+.px ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.px li { padding-left: 26px; position: relative; font-size: 16px; line-height: 1.45; }
+.px li::before { content: ""; position: absolute; left: 2px; top: 0.42em; width: 11px; height: 6px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); opacity: 0.75; }
+.px-paid li { font-size: 15px; color: var(--muted); }
+.px-price { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+@media (max-width: 760px) {
+  .px { grid-template-columns: 1fr; gap: 14px; }
+  .px > div { padding: 28px 24px; }
+}
