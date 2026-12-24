@@ -170,7 +170,7 @@
           "h2": "Step 5: Send it back and keep a copy",
           "paras": [
             "Scroll through every page once more, then tap the share button and send the PDF back by Mail or Messages. Keep the signed copy in a Files folder you will find again, and ask for a copy signed by the landlord too, since that is the version that binds both of you.",
-            "In the United States, electronic signatures are generally valid for leases under the federal ESIGN Act and state laws based on UETA. If your landlord asks for ink, print, sign and scan instead. This is general information, not legal advice."
+            "In the United States, electronic signatures are generally valid for leases under the federal ESIGN Act and state laws based on UETA. If your landlord asks for ink, print, sign and scan instead. This is general information, not legal advice. For any other agreement, see <a href=\"sign-a-contract-on-your-phone.html\">how to sign a contract on your phone</a>."
           ]
         }
       ],
@@ -5838,6 +5838,121 @@
    [
     "Can I use vinegar or fabric softener on hot tub foam?",
     "It is better not to. Both add something new to the water that you then have to balance or remove. Use a defoamer made for spas."
+   ]
+  ]
+ },
+ {
+  "slug": "sign-a-contract-on-your-phone",
+  "holdLinksFrom": [
+   "bill-of-sale-template"
+  ],
+  "art": "signpdf",
+  "app": "penvelo",
+  "ppid": "9fb5be43-dc0b-4fdd-8827-30bda109c402",
+  "title": "How to Sign a Contract on Your Phone (iPhone or Android)",
+  "description": "Sign a contract on your phone whether it came as an email, a link, a Word file or paper, then get the copy signed by both sides. What to check first.",
+  "h1": "How to sign a contract on your phone",
+  "answer": "Save the contract as a PDF, read it to the end, add your signature and the date on your line, and send it back. On an iPhone, Markup in the Files app does this for free. On Android or any other phone, our free signing page works in the browser. If the other side sent a signing link, just follow it. You are not finished until you hold a copy signed by both of you.",
+  "updated": "2026-12-23",
+  "sections": [
+   {
+    "h2": "Start with how the contract reached you",
+    "table": {
+     "head": [
+      "It came as",
+      "Do this first"
+     ],
+     "rows": [
+      [
+       "A PDF by email or text",
+       "Save it to Files, then sign the PDF"
+      ],
+      [
+       "A link from a signing service",
+       "Open the link and follow the prompts"
+      ],
+      [
+       "A Word or Google Docs file",
+       "Ask for the final version as a PDF"
+      ],
+      [
+       "Paper",
+       "Scan every page into one PDF, then sign that"
+      ]
+     ]
+    },
+    "after": "A document you can still edit is a draft. Signing a PDF means both sides are looking at the same words."
+   },
+   {
+    "h2": "Check these before you sign",
+    "list": [
+     "<b>The names.</b> Yours and theirs, spelled as they should be, with the company name if a company is the one agreeing.",
+     "<b>What each side must do,</b> by what date, and for how much.",
+     "<b>How it ends:</b> notice, renewal and any fee for leaving early.",
+     "<b>Anything promised out loud.</b> If it matters to you, ask for it in writing before you sign.",
+     "<b>Blanks.</b> Fill them or cross them out with the other side's agreement. Do not sign with a gap someone could fill later."
+    ]
+   },
+   {
+    "h2": "Sign a PDF contract on an iPhone",
+    "steps": [
+     "In the email or message, open the attachment, tap the share button and choose Save to Files.",
+     "Open the PDF in the Files app and tap the Markup button, a pen tip inside a circle.",
+     "Tap the plus button, choose Add Signature, sign with your finger and drag it onto your line.",
+     "Tap the plus button again, choose Add Text and type the date.",
+     "Tap Done, read the last page once more, then share the PDF back to the other person."
+    ],
+    "after": "Penvelo does the same job in its own screen: import the PDF, draw or type your signature, place it on the line and tap Date. It needs no account and the contract is not uploaded. The first two signed documents are free. It places one signature per signing, so for a contract with initials on every page, Markup is quicker."
+   },
+   {
+    "h2": "Sign on Android or a borrowed computer",
+    "paras": [
+     "Open our free <a href=\"../sign-pdf/\">PDF signing page</a> in the browser, choose the contract, place your signature and save the signed PDF. The file stays on your device."
+    ]
+   },
+   {
+    "h2": "If you sign for a business",
+    "paras": [
+     "When the company is the one agreeing, sign as the company. Under your signature the block usually reads: company name, By: your signature, your printed name, your title. If the block shows only your own name, ask for it to be changed before you sign, because it can look as if you agreed personally."
+    ]
+   },
+   {
+    "h2": "Get the copy signed by both sides",
+    "steps": [
+     "Send your signed PDF with a short note: \"Signed copy attached. Please sign and send me the final version.\"",
+     "When it comes back, check that every page is there and nothing else changed.",
+     "Save it in a Files folder with the date and the other party's name in the file name."
+    ],
+    "after": "For a rental, see <a href=\"fill-and-sign-lease-on-phone.html\">how to fill and sign a lease on your phone</a>, which covers initials and the clauses to read."
+   },
+   {
+    "h2": "Does a signature made on a phone count?",
+    "paras": [
+     "In the United States, generally yes. The federal <a href=\"https://www.law.cornell.edu/uscode/text/15/7001\" rel=\"noopener\">ESIGN Act</a> says a contract cannot be refused legal effect only because the signature is electronic. It has <a href=\"https://www.law.cornell.edu/uscode/text/15/7003\" rel=\"noopener\">exceptions</a>, such as wills and some family law and court papers, and some documents need a notary or witnesses."
+    ],
+    "note": "This is general information, not legal advice. For a contract with a lot at stake, have a lawyer read it before you sign."
+   }
+  ],
+  "faq": [
+   [
+    "How do I sign a contract on my phone?",
+    "Save it as a PDF, read it, add your signature and the date, and send it back. On an iPhone use Markup in the Files app. On Android, use a signing page that works in the browser."
+   ],
+   [
+    "How do I sign a contract that was emailed to me on my iPhone?",
+    "Open the attachment, tap share and choose Save to Files. Open it in Files, tap Markup, tap the plus button and choose Add Signature. Tap Done, then share the signed PDF back in your reply."
+   ],
+   [
+    "Can I sign a Word document contract on my phone?",
+    "It is better to ask for a PDF. A Word file can still be edited after you sign, so the two of you could end up with different versions."
+   ],
+   [
+    "Do both people have to sign the same copy?",
+    "Often not. Many contracts let each side sign its own copy, which is called signing in counterparts. Check what yours says, and keep a copy that shows both signatures or both signed copies together."
+   ],
+   [
+    "Is a contract signed on a phone legally binding?",
+    "In the United States an electronic signature is generally as good as ink for a contract under the ESIGN Act. Wills and some family law and court papers are among the exceptions."
    ]
   ]
  }
