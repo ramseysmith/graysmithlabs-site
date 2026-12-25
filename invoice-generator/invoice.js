@@ -78,6 +78,12 @@
     var v = Number(c);
     return isFinite(v) ? Math.round(v * 100) : 0;
   }
+  // A rate typed with a minus sign is money off, such as a deposit already paid. It used to
+  // lose its sign and add to the total (Dec 24 2026).
+  function rateCents(text) {
+    var c = cents(text);
+    return /^[^0-9]*[-\u2212]/.test(String(text || '')) ? -c : c;
+  }
   function qty(text) {
     var v = Number(String(text || '').replace(',', '.'));
     return isFinite(v) && v > 0 ? Math.round(v * 100) / 100 : 0;
@@ -141,7 +147,7 @@
     var rows = '';
     var subtotal = 0;
     state.items.forEach(function (it) {
-      var q = qty(it.q), r = cents(it.r);
+      var q = qty(it.q), r = rateCents(it.r);
       if (!it.d && !r) return;
       var t = lineTotal(q || 1, r);
       subtotal += t;

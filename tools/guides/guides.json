@@ -6007,6 +6007,112 @@
           "In the United States an electronic signature is generally as good as ink for a contract under the ESIGN Act. Wills and some family law and court papers are among the exceptions."
         ]
       ]
+    },
+    {
+      "slug": "deposit-invoice",
+      "holdLinksFrom": [
+        "overdue-invoice-messages"
+      ],
+      "app": "tallyhand",
+      "art": "invoice",
+      "title": "How to Invoice for a Deposit: Format, Wording, Example",
+      "description": "How to write a deposit invoice for a job: what to put on it, wording to copy, a worked example, and how to show the deposit on the final invoice.",
+      "h1": "How to invoice for a deposit",
+      "answer": "Send a normal invoice with one line that says what the deposit is for and what the whole job costs, such as \"Deposit, 50% of $1,200 for painting the porch, estimate 118\", for $600. Make it due before you start. When the job is done, send a second invoice for the balance that names the deposit and the date it was paid.",
+      "updated": "2026-12-24",
+      "sections": [
+        {
+          "h2": "What to put on a deposit invoice",
+          "intro": "It is the same as any invoice, plus the words that tie it to the whole job.",
+          "list": [
+            "<strong>The word Deposit</strong> in the line itself, so nobody takes it for the full price.",
+            "<strong>The job and the full price,</strong> with the estimate number if you sent one.",
+            "<strong>How you got the amount:</strong> a percent of the total or a set sum.",
+            "<strong>A due date before the work starts,</strong> and how to pay.",
+            "<strong>What happens to the balance:</strong> how much is left and when it is due.",
+            "<strong>What happens if the job is called off.</strong> Say whether the deposit comes back, and agree it before the client pays."
+          ]
+        },
+        {
+          "h2": "Example: a $1,200 job with half up front",
+          "table": {
+            "head": [
+              "Document",
+              "Line",
+              "Amount"
+            ],
+            "rows": [
+              [
+                "Invoice 204, sent to book the job",
+                "Deposit, 50% of $1,200 for painting the porch, estimate 118",
+                "$600"
+              ],
+              [
+                "Invoice 211, sent the day it is done",
+                "Balance for painting the porch. Total $1,200, less $600 deposit paid March 3",
+                "$600"
+              ]
+            ]
+          },
+          "after": "The two invoices add up to the price on the estimate and no more. The names and numbers are made up, so swap in your own."
+        },
+        {
+          "h2": "Wording you can copy",
+          "list": [
+            "<strong>On the estimate.</strong> A 50% deposit books your date. The balance is due the day the job is finished.",
+            "<strong>On the deposit invoice.</strong> This deposit holds your date and pays for materials. The balance of $600 is due when the job is done.",
+            "<strong>In the text you send with it.</strong> Hi Dana, here is the invoice for the $600 deposit on your porch. Once it is paid, March 10 is yours. Thanks, Sam",
+            "<strong>On the final invoice.</strong> Total $1,200, less $600 deposit paid March 3. Balance due $600. Thank you!"
+          ]
+        },
+        {
+          "h2": "How to show the deposit on the final invoice",
+          "paras": [
+            "<strong>One line for the balance.</strong> Write the total and the deposit in the line, and charge only what is left, as in the example. It works in any invoice app and on paper.",
+            "<strong>Every line, then the deposit taken off.</strong> List the whole job at full price, then add a last line called \"Less deposit paid March 3\" with a minus amount. The client sees everything in one place. If you charge sales tax, make sure the tax is still worked out on the full price, because a minus line can lower it.",
+            "Using accounting software such as QuickBooks or Xero? Follow its own steps for deposits, so the same money is not counted as income twice."
+          ]
+        },
+        {
+          "h2": "How much to ask for",
+          "paras": [
+            "Enough to cover the materials you buy before you start and to hold the date. Some states limit it by law for home improvement work. Our <a href=\"../estimate-generator/#deposit\">estimate generator</a> has the California limit, and works out the deposit and the balance from a percent or an amount.",
+            "Tax rules for deposits differ by place and by how you keep your books, so ask your tax preparer. This page is general information, not legal or tax advice."
+          ]
+        },
+        {
+          "h2": "Make both invoices free",
+          "steps": [
+            "On a computer, open the free <a href=\"../invoice-generator/\">invoice generator</a> and type the deposit line and its amount.",
+            "Set the due date before the start date, add how to pay, and save the PDF.",
+            "When the job is done, change the line to the balance, use the next invoice number and send it.",
+            "When the money arrives, make a <a href=\"../receipt-generator/\">receipt</a> so the client has proof of the deposit."
+          ],
+          "note": "On iPhone and iPad, Tallyhand makes invoices, estimates and receipts for one person service businesses. It has no deposit field, so you type the deposit as a line, the same way as above. The first 3 invoices, estimates or work orders are free with no account. Premium is $5.99 a month or $29.99 a year in the US, with a free week to try it."
+        }
+      ],
+      "faq": [
+        [
+          "Do you invoice for a deposit?",
+          "Yes, it is a good habit even when the client pays on the spot. The invoice shows what the money was for, what the whole job costs and what is still owed, and it gives both of you a record."
+        ],
+        [
+          "What is a deposit invoice?",
+          "A bill for part of the price, sent before the work starts. It is also called a down payment or advance payment invoice. The rest is billed later on a final invoice."
+        ],
+        [
+          "Is a deposit invoice the same as a receipt?",
+          "No. The invoice asks for the deposit. A receipt says it was paid. Send the invoice first and the receipt once the money arrives."
+        ],
+        [
+          "Should the deposit invoice have its own number?",
+          "Yes. Give it the next number in your list and give the final invoice another one. Put the estimate number on both so they are easy to match."
+        ],
+        [
+          "Is a deposit refundable?",
+          "That depends on what you agreed and on local law. Write it on the estimate and the deposit invoice before the client pays, in plain words."
+        ]
+      ]
     }
   ]
 }

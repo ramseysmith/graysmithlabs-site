@@ -61,3 +61,11 @@ test('more than the total is capped, balance never negative, and the form says s
 test('only the estimate shows a deposit', () => {
   for (const kind of ['invoice', 'receipt', 'workorder']) assert.ok(!render({ deposit: '50' }, kind).html.includes('Deposit due'), kind);
 });
+test('a rate typed with a minus sign comes off the total (deposit already paid)', () => {
+  const total = (html) => (html.match(/<tr class="g"><td>[^<]*<\/td><td>([^<]*)<\/td>/) || [])[1];
+  for (const r of ['-600', '\u2212600', '-$600.00', '$-600']) {
+    const items = [{ d: 'Porch', q: '1', r: '1200' }, { d: 'Less deposit paid', q: '1', r }];
+    assert.equal(total(render({ items }, 'invoice').html), '$600.00', r);
+  }
+  assert.equal(total(render({ items: [{ d: 'Porch', q: '1', r: '1,200' }] }, 'invoice').html), '$1,200.00');
+});
