@@ -3404,7 +3404,7 @@
         {
           "h2": "Never miss one",
           "paras": [
-            "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/february.html\">February</a>. Last month's guide is <a href=\"weird-holidays-january.html\">weird holidays in January</a>.",
+            "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/february.html\">February</a>. Last month's guide is <a href=\"weird-holidays-january.html\">weird holidays in January</a>. Next month's guide is <a href=\"weird-holidays-march.html\">weird holidays in March</a>.",
             "On iPhone and Android, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free."
           ]
         }
@@ -3425,6 +3425,160 @@
         [
           "Is 2027 a leap year?",
           "No. February 2027 has 28 days. The next Leap Day is February 29, 2028."
+        ],
+        [
+          "Is there an app that tells you what holiday it is every day?",
+          "Yes. CelebriDay for iPhone, iPad and Android names today's holiday each morning, and graysmithlabs.com/holidays/ lists every day free on the web."
+        ]
+      ]
+    },
+    {
+      "slug": "weird-holidays-march",
+      "art": "march",
+      "app": "celebriday",
+      "title": "Weird Holidays in March 2027, With Dates",
+      "description": "Weird and fun holidays in March 2027, from Mario Day to Make Up Your Own Holiday Day, every date checked, with ideas for work and St. Patrick's week.",
+      "h1": "Weird holidays in March 2027",
+      "answer": "The weirdest holidays in March 2027 include Mario Day (Wednesday, March 10), Pi Day (March 14), National Awkward Moments Day (March 18), National Let's Laugh Day (March 19), National Goof Off Day (March 22), Make Up Your Own Holiday Day (March 26) and Weed Appreciation Day (March 28). Every date on this page was checked against a public source; the full day by day list is on the <a href=\"../holidays/march.html\">March holidays page</a>.",
+      "updated": "2026-12-24",
+      "sections": [
+        {
+          "h2": "The weirdest days, in order",
+          "table": {
+            "head": [
+              "Day",
+              "Date",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "National Peanut Butter Lovers Day",
+                "Monday, March 1",
+                "Spoon optional, jar not."
+              ],
+              [
+                "Dr. Seuss Day",
+                "Tuesday, March 2",
+                "Read one rhyming book out loud and try not to speed up."
+              ],
+              [
+                "National Crown Roast of Pork Day",
+                "Sunday, March 7",
+                "The most dramatic roast there is. A photo of one counts."
+              ],
+              [
+                "Barbie's Birthday",
+                "Tuesday, March 9",
+                "She first went on sale on March 9, 1959. Dress for the job you want."
+              ],
+              [
+                "Mario Day",
+                "Wednesday, March 10",
+                "Written short, March 10 is Mar 10. Play one level."
+              ],
+              [
+                "National Oatmeal Nut Waffles Day",
+                "Thursday, March 11",
+                "Breakfast for dinner is allowed."
+              ],
+              [
+                "Pi Day",
+                "Sunday, March 14",
+                "3.14. Eat a round dessert and recite what you remember."
+              ],
+              [
+                "National Awkward Moments Day",
+                "Thursday, March 18",
+                "Tell the story you have been holding since school."
+              ],
+              [
+                "National Let's Laugh Day",
+                "Friday, March 19",
+                "Send one friend the video that still gets you."
+              ],
+              [
+                "World Frog Day",
+                "Saturday, March 20",
+                "It shares the date with the first day of spring. Listen at a pond."
+              ],
+              [
+                "National Goof Off Day",
+                "Monday, March 22",
+                "Do one thing with no point at all."
+              ],
+              [
+                "Make Up Your Own Holiday Day",
+                "Friday, March 26",
+                "Name it, give it one rule and invite somebody."
+              ],
+              [
+                "Weed Appreciation Day",
+                "Sunday, March 28",
+                "Look closely at a dandelion before you pull it."
+              ],
+              [
+                "National Clams on the Half Shell Day",
+                "Wednesday, March 31",
+                "Order them somewhere that shucks to order."
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "The days around St. Patrick's Day",
+          "intro": "St. Patrick's Day 2027 is a Wednesday, so the party has a whole week to spread into.",
+          "list": [
+            "<b>Daylight Saving Time begins</b>, Sunday, March 14. Clocks in most of the United States move ahead an hour.",
+            "<b>The Ides of March</b>, Monday, March 15. Watch your back in the staff meeting.",
+            "<b>St. Patrick's Day</b>, Wednesday, March 17. Green is the whole dress code.",
+            "<b>National Corned Beef and Cabbage Day</b>, also March 17. Lunch is settled."
+          ]
+        },
+        {
+          "h2": "Fun March national days to celebrate at work",
+          "intro": "Most of these cost a few dollars or nothing.",
+          "list": [
+            "<b>National Oreo Cookie Day</b>, Saturday, March 6. Celebrate on Friday and vote on the best way to eat one.",
+            "<b>Pi Day</b>, Sunday, March 14. Bring the pies on Friday, March 12.",
+            "<b>National Puppy Day</b>, Tuesday, March 23. A shared photo album of everyone's dogs.",
+            "<b>International Waffle Day</b>, Thursday, March 25. One waffle iron and a table of toppings.",
+            "<b>Take a Walk in the Park Day</b>, Tuesday, March 30. Hold the one on one outside."
+          ]
+        },
+        {
+          "h2": "The big March dates",
+          "list": [
+            "International Women's Day, Monday, March 8.",
+            "Daylight Saving Time begins, Sunday, March 14.",
+            "St. Patrick's Day, Wednesday, March 17.",
+            "First day of spring, Saturday, March 20.",
+            "Palm Sunday, March 21, Good Friday, March 26, and Easter Sunday, March 28."
+          ]
+        },
+        {
+          "h2": "Never miss one",
+          "paras": [
+            "The <a href=\"../holidays/\">today page</a> shows every verified observance for today, and each month has its own list, including <a href=\"../holidays/march.html\">March</a>. Last month's guide is <a href=\"weird-holidays-february.html\">weird holidays in February</a>.",
+            "On iPhone and Android, CelebriDay names today's holiday in a notification each morning, and each observance has a fun fact and a card you can share; today and tomorrow are free."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "What weird holidays are in March?",
+          "Weird March holidays include Mario Day (March 10), Pi Day (March 14), National Awkward Moments Day (March 18), National Let's Laugh Day (March 19), National Goof Off Day (March 22), Make Up Your Own Holiday Day (March 26) and Weed Appreciation Day (March 28)."
+        ],
+        [
+          "What national days in March can we celebrate at work?",
+          "Easy ones are Pi Day (bring pies on Friday, March 12), National Puppy Day (Tuesday, March 23) and International Waffle Day (Thursday, March 25)."
+        ],
+        [
+          "When do the clocks change in March 2027?",
+          "Daylight Saving Time begins on Sunday, March 14, 2027, when clocks in most of the United States move ahead one hour."
+        ],
+        [
+          "When is Easter in 2027?",
+          "Easter Sunday is March 28, 2027. Good Friday is March 26."
         ],
         [
           "Is there an app that tells you what holiday it is every day?",
