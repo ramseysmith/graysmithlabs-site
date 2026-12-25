@@ -190,7 +190,15 @@ function indexPage() {
       itemListElement: listed.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.h1, url: `${url}${g.slug}.html` })),
     },
   };
-  const extra = `<script type="application/ld+json">\n${JSON.stringify(ld, null, 2)}\n</script>\n`;
+  const crumbs = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Graysmith Labs', item: `${BASE}/` },
+      { '@type': 'ListItem', position: 2, name: 'Guides', item: url },
+    ],
+  };
+  const extra = [ld, crumbs].map((o) => `<script type="application/ld+json">\n${JSON.stringify(o, null, 2)}\n</script>\n`).join('');
   return (
     head({ title, description, url, image: `${BASE}/assets/og.jpg`, extra }) +
     `  <div class="wrap guide">

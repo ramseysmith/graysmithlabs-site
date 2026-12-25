@@ -63,6 +63,7 @@ for (const t of trades) {
   let html = template;
 
   // Paths are one folder deeper.
+  html = html.replace(/<!-- ai:crumbs -->[\s\S]*?<!-- \/ai:crumbs -->\n?/, ""); // trade pages carry their own
   html = html.replace(/(href|src)="\.\.\//g, '$1="../../');
   html = must(html, '<script src="invoice.js" defer></script>', '<script src="../invoice.js" defer></script>', "invoice.js script");
 

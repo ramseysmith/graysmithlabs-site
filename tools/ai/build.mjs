@@ -102,6 +102,29 @@ function storeUrls(app) {
   return { downloadUrl: v, installUrl: v };
 }
 
+// Home, then each step down to this page
+function breadcrumbs(steps) {
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: [["Graysmith Labs", "/"], ...steps].map(([name, at], i) => ({ "@type": "ListItem", position: i + 1, name, item: `${data.site.url}${at}` })),
+  };
+}
+
+// Tool pages written by hand. The countdown and salt pages carry theirs in their own builders.
+const TOOL_PAGES = {
+  affirmations: "Affirmation of the day",
+  "estimate-generator": "Estimate generator",
+  "hot-tub-calculator": "Hot tub chemical calculator",
+  "hot-tub-service": "Hot tub service software",
+  "invoice-generator": "Invoice generator",
+  "reaction-time-test": "Reaction time test",
+  "receipt-generator": "Receipt generator",
+  "sign-pdf": "Sign a PDF",
+  "signature-maker": "Signature maker",
+  "sleep-calculator": "Sleep calculator",
+  "white-noise": "White noise",
+};
+
 function jsonLd(app, faq) {
   const url = `${data.site.url}/apps/${app.slug}.html`;
   const graph = [{
@@ -127,6 +150,7 @@ function jsonLd(app, faq) {
     "@id": `${url}#faq`,
     mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
   });
+  graph.push(breadcrumbs([["Apps", "/apps/"], [app.name, `/apps/${app.slug}.html`]]));
   return `<script type="application/ld+json">\n${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }, null, 2)}\n</script>`;
 }
 
@@ -199,6 +223,11 @@ for (const f of fs.readdirSync(path.join(site, "apps"))) {
 {
   const file = path.join(site, "index.html");
   write(file, between(fs.readFileSync(file, "utf8"), "social", homeSocial(), '<footer class="site-foot">'));
+}
+for (const [dir, name] of Object.entries(TOOL_PAGES)) {
+  const file = path.join(site, dir, "index.html");
+  const ld = { "@context": "https://schema.org", ...breadcrumbs([[name, `/${dir}/`]]) };
+  write(file, between(fs.readFileSync(file, "utf8"), "crumbs", `<script type="application/ld+json">\n${JSON.stringify(ld, null, 2)}\n</script>`, "</head>"));
 }
 write(path.join(site, "llms.txt"), llmsTxt());
 

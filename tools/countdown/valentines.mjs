@@ -109,6 +109,7 @@ const html = `<!DOCTYPE html>
 {
   "@context": "https://schema.org",
   "@graph": [
+    {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Graysmith Labs", "item": "https://graysmithlabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Days until Valentine's Day", "item": "https://graysmithlabs.com/days-until-valentines-day/"}]},
     {
       "@type": "WebApplication",
       "@id": "${URL}#tool",

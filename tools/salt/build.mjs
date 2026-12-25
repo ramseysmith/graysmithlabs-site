@@ -26,6 +26,11 @@ const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 const ld = {
   '@context': 'https://schema.org',
   '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [['Graysmith Labs', '/'], ['Hot tub chemical calculator', '/hot-tub-calculator/'], ['Salt calculator', '/hot-tub-salt-calculator/']]
+        .map(([name, at], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `https://graysmithlabs.com${at}` })),
+    },
     { '@type': 'WebApplication', '@id': URL + '#tool', name: 'Hot tub salt calculator', url: URL, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: 'Calculates the grams of salt to add to a hot tub, or the water to drain, from tub size, the current salt reading and the salt system, using the ranges in the makers\' owner\'s manuals.', publisher: { '@type': 'Organization', name: 'Graysmith Labs', url: 'https://graysmithlabs.com' }, isRelatedTo: { '@id': 'https://graysmithlabs.com/apps/tubtender.html#app' } },
     { '@type': 'FAQPage', '@id': URL + '#faq', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ],
