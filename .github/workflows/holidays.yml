@@ -1,17 +1,28 @@
-# Copy to graysmithlabs-site/.github/workflows/holidays.yml
-# Rebuilds the holiday pages every morning so /holidays/ shows today's date to crawlers
-# and moving holidays roll forward once they pass.
+# Rebuilds the holiday pages at midnight in New York so /holidays/ names today's national day
+# in its title, and moving holidays roll forward once they pass.
+# GitHub starts scheduled runs hours late (the 07:10 UTC run started 13:12 to 17:56 UTC in
+# December 2026), so runs start through the afternoon and evening and each one that has less
+# than five and a half hours to go waits for midnight before it builds.
 name: Holiday pages
 on:
   schedule:
-    - cron: "10 7 * * *" # 1:10 am in Denver (MDT), 12:10 am (MST)
+    - cron: "10 7 * * *"
+    - cron: "23 13,15,17,19,21,23 * * *"
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
+      # Before the checkout, so the build starts from the newest main.
+      - name: Wait for midnight in New York
+        if: github.event_name == 'schedule'
+        run: |
+          next=$(TZ=America/New_York date -d "$(TZ=America/New_York date -d tomorrow +%F) 00:00:20" +%s)
+          wait=$((next - $(date +%s)))
+          if [ "$wait" -le 19800 ]; then echo "waiting ${wait}s"; sleep "$wait"; else echo "midnight is ${wait}s away, building today"; fi
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0 # sitemap lastmod is each page's last commit date, so it needs the history
@@ -53,4 +64,4 @@ jobs:
           git config user.name "Ramsey Graysmith"
           git config user.email "smith.s.ramsey@gmail.com"
           git add -A -- '*.html' holidays sitemap.xml reviews press app-versions.json
-          git diff --cached --quiet || (git commit -m "Holiday pages for $(TZ=America/Denver date +'%B %-d')" && git push)
+          git diff --cached --quiet || (git commit -m "Holiday pages for $(TZ=America/New_York date +'%B %-d')" && { git push || { git pull --rebase -X theirs && git push; }; })

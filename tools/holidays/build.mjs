@@ -132,10 +132,23 @@ const awarenessLink = () => fs.existsSync(path.join(SITE, "guides", AWARENESS))
 const label = (m, d) => `${MONTHS[m - 1]} ${d}`;
 const isLeap = (y) => new Date(Date.UTC(y, 1, 29)).getUTCMonth() === 1;
 
-function todayInDenver() {
+function todayInNewYork() {
   if (typeof args.today === "string") return args.today;
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Denver", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 }
+
+// "Today's National Day: <name>, Dec 24", the longest form that fits 60 characters.
+function todayTitle(names, short) {
+  const lead = "Today's National Day";
+  if (!names.length) return `What Day Is It Today? ${lead}, Date and Week`;
+  const options = [
+    ...(names.length > 1 ? [`${lead}: ${names[0]} and ${names[1]}, ${short}`] : []),
+    `${lead}: ${names[0]}, ${short}`,
+    `${lead}: ${names[0]}`,
+  ];
+  return options.find((t) => t.length <= 60) ?? `${names[0]}, ${short}`;
+}
+const h1Names = (names) => (names.length < 3 && listNames(names).length <= 60 ? listNames(names) : `${names[0]} and more`);
 
 function listNames(names) {
   if (names.length <= 1) return names.join("");
@@ -680,8 +693,11 @@ function indexPage(data, today, years, daysWithContent) {
   // Dec 16 2026 (lesson L32): Google answers "what day is it" in its own box, so the snippet now
   // leads with the query it does not answer: "what is today's national day" (1,057 impressions,
   // position 9.2, 0 clicks in 28 days). The description opens with the day's national days.
-  const title = "What Day Is It Today? Today's National Day, Date and Week";
+  // Dec 24 2026: "what is today" (26,295 impressions, 13 clicks) and "what is today's national
+  // day" (1,066, none). The title, H1 and first sentence name the day, rebuilt at New York
+  // midnight (holidays.yml). The short date keeps a title Google cached honest.
   const names = all.map((h) => show(h.name));
+  const title = todayTitle(names, `${MONTHS[m - 1].slice(0, 3)} ${d}`);
   const faq = [
     ["What day is it today?", `Today is ${longDate} in the United States. It is day ${f.doy} of ${f.len} in ${y}, in week ${f.week} of the year, with ${f.len - f.doy} days left. This page is rebuilt every night and corrects itself to the date on your device.`],
     ["What week of the year is it?", `It is week ${f.week}, counted the ISO way: weeks start on Monday, and week 1 is the week that holds the year's first Thursday. Some calendars that start weeks on Sunday can show a number one higher or lower.`],
@@ -763,6 +779,11 @@ function indexPage(data, today, years, daysWithContent) {
       if (fd) fd.textContent = heading.textContent;
       if (link) link.href = M[m - 1].toLowerCase() + "-" + d + ".html";
       if (!list.length) return;
+      var first = list[0].name;
+      var h1 = document.getElementById("td-h1-name");
+      var both = list.length === 2 ? first + " and " + list[1].name : first;
+      if (h1) h1.textContent = list.length < 3 && both.length <= 60 ? both : first + " and more";
+      document.title = "Today's National Day: " + first + ", " + M[m - 1].slice(0, 3) + " " + d;
       var nEl = document.getElementById("today-names");
       if (nEl) { var ns = list.map(function (h) { return h.name; }); nEl.textContent = ns.length < 3 ? ns.join(" and ") : ns.slice(0, -1).join(", ") + " and " + ns[ns.length - 1]; var fn = document.getElementById("fun-names"); if (fn) fn.textContent = nEl.textContent; }
       grid.innerHTML = "";
@@ -784,9 +805,9 @@ function indexPage(data, today, years, daysWithContent) {
 </script>
 `;
   const body = `  <div class="wrap hd">
-    <p class="eyebrow">Today's date and holidays</p>
-    <h1 class="td-h1">What day is it today?</h1>
-${all.length ? `    <p class="lede">Fun holidays today, <span id="fun-date">${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}</span>: <span id="fun-names">${esc(listNames(names))}</span>. Each is on our checked list of national days, with what it celebrates and ways to join in below. Our CelebriDay app names the day each morning, and today and tomorrow are free.</p>\n` : ""}    <section class="td-now" aria-label="Today's date">
+    <p class="eyebrow">What is today? What day is it?</p>
+    <h1 class="td-h1">${names.length ? `Today's national day: <span id="td-h1-name">${esc(h1Names(names))}</span>` : "What day is it today?"}</h1>
+${all.length ? `    <p class="lede">Today, <span id="fun-date">${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}</span>, is <span id="fun-names">${esc(listNames(names))}</span>. Each is on our checked list of national days, with what it celebrates and ways to join in below. Our CelebriDay app names the day each morning, and today and tomorrow are free.</p>\n` : ""}    <section class="td-now" aria-label="Today's date">
       <p class="td-big"><span class="td-small">Today is</span> <b id="td-weekday">${WEEKDAYS[date.getUTCDay()]}</b><span id="td-date">${label(m, d)}, ${y}</span></p>
       <ul class="td-facts">
         <li><b>Day <span id="td-doy">${f.doy}</span></b><span>of <span id="td-len">${f.len}</span></span></li>
@@ -968,7 +989,7 @@ function linkFromAppPage() {
 
 const data = args.app ? await refreshData() : JSON.parse(fs.readFileSync(path.join(OUT, "data.json"), "utf8"));
 fs.copyFileSync(path.join(HERE, "holidays.css"), path.join(OUT, "holidays.css"));
-const today = todayInDenver();
+const today = todayInNewYork();
 const year = Number(today.slice(0, 4));
 const years = [year, year + 1];
 placeMoving(data, today);

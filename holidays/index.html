@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>What Day Is It Today? Today's National Day, Date and Week</title>
+<title>Today's National Day: Christmas Eve, Dec 24</title>
 <meta name="description" content="Today's national day: Christmas Eve and National Eggnog Day. It is Thursday, December 24, 2026, day 358 of the year and week 52. Christmas Day is tomorrow.">
 <link rel="canonical" href="https://graysmithlabs.com/holidays/">
 <meta name="apple-itunes-app" content="app-id=6760971240">
@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Graysmith Labs">
-<meta property="og:title" content="What Day Is It Today? Today's National Day, Date and Week">
+<meta property="og:title" content="Today's National Day: Christmas Eve, Dec 24">
 <meta property="og:description" content="Today's national day: Christmas Eve and National Eggnog Day. It is Thursday, December 24, 2026, day 358 of the year and week 52. Christmas Day is tomorrow.">
 <meta property="og:url" content="https://graysmithlabs.com/holidays/">
 <meta property="og:image" content="https://graysmithlabs.com/assets/apps/celebriday/og.jpg?v=1.9.0.1216">
@@ -29,7 +29,7 @@
 <link rel="stylesheet" href="holidays.css">
 <script src="../main.js?v=43cadaf9" defer></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8327362355420246" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://graysmithlabs.com/holidays/","url":"https://graysmithlabs.com/holidays/","name":"What Day Is It Today? Today's National Day, Date and Week","description":"Today's national day: Christmas Eve and National Eggnog Day. It is Thursday, December 24, 2026, day 358 of the year and week 52. Christmas Day is tomorrow.","isPartOf":{"@type":"WebSite","name":"Graysmith Labs","url":"https://graysmithlabs.com/"},"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Graysmith Labs","item":"https://graysmithlabs.com/"},{"@type":"ListItem","position":2,"name":"Holidays","item":"https://graysmithlabs.com/holidays/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://graysmithlabs.com/holidays/","url":"https://graysmithlabs.com/holidays/","name":"Today's National Day: Christmas Eve, Dec 24","description":"Today's national day: Christmas Eve and National Eggnog Day. It is Thursday, December 24, 2026, day 358 of the year and week 52. Christmas Day is tomorrow.","isPartOf":{"@type":"WebSite","name":"Graysmith Labs","url":"https://graysmithlabs.com/"},"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Graysmith Labs","item":"https://graysmithlabs.com/"},{"@type":"ListItem","position":2,"name":"Holidays","item":"https://graysmithlabs.com/holidays/"}]}]}</script>
 <style>.hd-amz{margin:20px 0 34px;font-size:15px}.hd-amz a{text-decoration:underline;text-underline-offset:3px;margin-right:6px}.hd-amz small{color:var(--muted);font-size:13px;display:inline-block}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What day is it today?","acceptedAnswer":{"@type":"Answer","text":"Today is Thursday, December 24, 2026 in the United States. It is day 358 of 365 in 2026, in week 52 of the year, with 7 days left. This page is rebuilt every night and corrects itself to the date on your device."}},{"@type":"Question","name":"What week of the year is it?","acceptedAnswer":{"@type":"Answer","text":"It is week 52, counted the ISO way: weeks start on Monday, and week 1 is the week that holds the year's first Thursday. Some calendars that start weeks on Sunday can show a number one higher or lower."}},{"@type":"Question","name":"What national day is it today?","acceptedAnswer":{"@type":"Answer","text":"Today, Thursday, December 24, 2026, is Christmas Eve and National Eggnog Day. Tomorrow is Christmas Day; the CelebriDay app names each day's holiday every morning."}},{"@type":"Question","name":"Are national days official?","acceptedAnswer":{"@type":"Answer","text":"Most are not. In the United States only Congress and the president create federal holidays, and there are eleven of them. The rest are proclaimed by presidents, governors or mayors, adopted by the United Nations, or started by a club, a company or one stubborn person who kept at it."}},{"@type":"Question","name":"What is the difference between a holiday and an observance?","acceptedAnswer":{"@type":"Answer","text":"A holiday usually means time off: federal offices and many businesses close. An observance is a date people mark without closing anything, such as World Oceans Day or National Pickle Day."}},{"@type":"Question","name":"Who decides when a national day falls?","acceptedAnswer":{"@type":"Answer","text":"Whoever starts it. Some pick a birthday, as World Diabetes Day did with Frederick Banting's. Some pick a joke: Mad Hatter Day is October 6 because the Hatter's price tag reads 10/6. Others float, such as Thanksgiving on the fourth Thursday in November."}},{"@type":"Question","name":"How do you check these dates?","acceptedAnswer":{"@type":"Answer","text":"We publish a day only after finding its date at a source we can name, and each page links to it. Days that failed the check are left off, even when other lists carry them. If you spot a mistake, write to us and we will fix it."}}]}</script>
 <script>
@@ -98,6 +98,11 @@
       if (fd) fd.textContent = heading.textContent;
       if (link) link.href = M[m - 1].toLowerCase() + "-" + d + ".html";
       if (!list.length) return;
+      var first = list[0].name;
+      var h1 = document.getElementById("td-h1-name");
+      var both = list.length === 2 ? first + " and " + list[1].name : first;
+      if (h1) h1.textContent = list.length < 3 && both.length <= 60 ? both : first + " and more";
+      document.title = "Today's National Day: " + first + ", " + M[m - 1].slice(0, 3) + " " + d;
       var nEl = document.getElementById("today-names");
       if (nEl) { var ns = list.map(function (h) { return h.name; }); nEl.textContent = ns.length < 3 ? ns.join(" and ") : ns.slice(0, -1).join(", ") + " and " + ns[ns.length - 1]; var fn = document.getElementById("fun-names"); if (fn) fn.textContent = nEl.textContent; }
       grid.innerHTML = "";
@@ -140,9 +145,9 @@
 </header>
 <main id="main">
   <div class="wrap hd">
-    <p class="eyebrow">Today's date and holidays</p>
-    <h1 class="td-h1">What day is it today?</h1>
-    <p class="lede">Fun holidays today, <span id="fun-date">Thursday, December 24</span>: <span id="fun-names">Christmas Eve and National Eggnog Day</span>. Each is on our checked list of national days, with what it celebrates and ways to join in below. Our CelebriDay app names the day each morning, and today and tomorrow are free.</p>
+    <p class="eyebrow">What is today? What day is it?</p>
+    <h1 class="td-h1">Today's national day: <span id="td-h1-name">Christmas Eve and National Eggnog Day</span></h1>
+    <p class="lede">Today, <span id="fun-date">Thursday, December 24</span>, is <span id="fun-names">Christmas Eve and National Eggnog Day</span>. Each is on our checked list of national days, with what it celebrates and ways to join in below. Our CelebriDay app names the day each morning, and today and tomorrow are free.</p>
     <section class="td-now" aria-label="Today's date">
       <p class="td-big"><span class="td-small">Today is</span> <b id="td-weekday">Thursday</b><span id="td-date">December 24, 2026</span></p>
       <ul class="td-facts">
