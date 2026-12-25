@@ -268,6 +268,22 @@
       <div><p class="muted" style="margin:0 0 10px;font-size:14px">Preview: this is exactly what the PDF looks like.</p><div class="ig-sheet" id="ig-sheet" aria-label="Estimate preview" aria-live="polite"></div></div>
     </div>
 
+    <style>.answer-app { display: grid; grid-template-columns: 112px 1fr; grid-template-areas: "shot text" "shot get"; column-gap: 22px; align-content: center; margin: 28px 0; padding: 22px; text-align: left; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--card); box-shadow: var(--shadow); } .answer-app .aa-shot { grid-area: shot; align-self: center; width: 112px; height: auto; border-radius: 16px; border: 1px solid var(--line); } .answer-app .aa-text { grid-area: text; align-self: end; min-width: 0; } .answer-app h2 { font-size: 22px; line-height: 1.2; margin: 0 0 6px; } .answer-app p { color: var(--body); line-height: 1.5; margin: 0; } .answer-app .aa-get { grid-area: get; min-width: 0; } .answer-app .store-badges { margin-top: 8px; } .answer-app .aa-more { font-size: 14px; margin-top: 4px; } .answer-app .aa-more a { text-decoration: underline; } @media (max-width: 520px) { .answer-app { grid-template-columns: 84px 1fr; grid-template-areas: "shot text" "get get"; column-gap: 14px; padding: 16px; } .answer-app .aa-shot { width: 84px; } .answer-app .aa-text { align-self: center; } .answer-app h2 { font-size: 19px; } .answer-app p { font-size: 15px; } .answer-app .aa-get { margin-top: 8px; } }</style>
+    <aside class="answer-app" aria-label="Tallyhand app">
+      <img class="aa-shot" src="../assets/apps/tallyhand/shot3.jpg?v=1.5.0.1216" alt="Tallyhand showing money owed and recent invoices" width="112" height="243">
+      <div class="aa-text">
+        <h2>Know who still owes you</h2>
+        <p>A page makes one document. Tallyhand keeps your clients and invoices, reminds you when one is overdue and turns an estimate into an invoice in one tap.</p>
+      </div>
+      <div class="aa-get">
+        <div class="store-badges">
+          <a class="sb sb-apple" href="https://apps.apple.com/us/app/id6827360818?pt=128481288&amp;ct=estimate-generator&amp;ppid=7edcdae5-3773-4dbf-b711-11424888c1ad&amp;mt=8" rel="noopener"><img src="../assets/badges/app-store-badge-black.svg" alt="Download Tallyhand on the App Store" width="120" height="40"></a>
+        </div>
+        <p class="aa-more"><a href="../apps/tallyhand.html">About Tallyhand</a></p>
+      </div>
+    </aside>
+    <script>if(!window.glTap&&/(^|\.)graysmithlabs\.com$/.test(location.hostname)&&!/utm_source=gltest/.test(location.search)){window.glTap=1;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var s=a.hostname==="apps.apple.com"?"apple":a.hostname==="play.google.com"?"play":null;if(!s)return;try{fetch("https://us.i.posthog.com/i/v0/e/",{method:"POST",keepalive:true,body:JSON.stringify({api_key:"phc_vMLLD6ip4tqbFEKexKPgbqgaG45ScfsZcBfvfULsNC8L",event:"web_store_click",distinct_id:"web-"+Date.now().toString(36)+Math.random().toString(36).slice(2,10),properties:{store:s,page:location.pathname,in_block:!!a.closest(".answer-app"),$process_person_profile:false}})}).catch(function(){})}catch(x){}},true)}</script>
+
     <section class="guide-sec">
       <h2>How to write an estimate</h2>
       <ol class="guide-steps">
@@ -306,18 +322,6 @@
       <h2>When the client says yes</h2>
       <p>Once they say yes, give the crew a <a href="../work-order-generator/">work order</a> with the site, the instructions and sign off lines. Do the work, then bill the same lines with the <a href="../invoice-generator/">free invoice generator</a>, or start from an invoice template for your trade: <a href="../invoice-generator/lawn-care/">lawn care</a>, <a href="../invoice-generator/cleaning/">house cleaning</a>, <a href="../invoice-generator/handyman/">handyman</a>, <a href="../invoice-generator/pet-sitting/">pet sitting</a>, <a href="../invoice-generator/detailing/">car detailing</a>, <a href="../invoice-generator/tutoring/">tutoring</a> or <a href="../invoice-generator/painting/">painting</a> (with a printable painting estimate). Once they pay, confirm it with the <a href="../receipt-generator/">free receipt generator</a>. To keep clients, estimates and invoices on your phone, see <a href="../best/invoice-apps.html">invoice apps for small service businesses, compared</a>.</p>
     </section>
-
-    <aside class="guide-app">
-      <img src="../assets/apps/tallyhand/icon.png?v=1.5.0.1216" alt="Tallyhand app icon" width="64" height="64">
-      <div>
-        <h2>Tallyhand for iPhone</h2>
-        <p>Estimates from your phone are faster still: tell Tallyhand the job in one sentence and it builds the estimate and sends the PDF. It reminds you to follow up after three days, and when the client says yes it turns the estimate into an invoice with one tap. Work orders too: a checklist, photos and the customer's signature on your phone before the job starts. Your first 3 documents are free.</p>
-        <div class="btn-row">
-          <a class="btn" href="https://apps.apple.com/us/app/id6827360818?pt=128481288&amp;ct=estimate-generator&amp;ppid=7edcdae5-3773-4dbf-b711-11424888c1ad&amp;mt=8" rel="noopener">Download on the App Store</a>
-          <a class="btn ghost" href="../apps/tallyhand.html">About Tallyhand</a>
-        </div>
-      </div>
-    </aside>
 
     <section class="guide-sec" id="faq">
       <h2>Questions</h2>
@@ -392,6 +396,7 @@
         </ul>
       </div>
     </div>
+    <p class="tm">Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
     <div class="foot-base">
       <span>&copy; <span data-year>2026</span> Graysmith Labs LLC &middot; A Colorado limited liability company</span>
       <span>Made in Colorado, United States</span>

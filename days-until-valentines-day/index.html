@@ -164,6 +164,23 @@
       <noscript><p class="guide-note">The live countdown needs JavaScript turned on. Valentine's Day 2027 is Sunday, February 14.</p></noscript>
     </section>
 
+    <style>.answer-app { display: grid; grid-template-columns: 112px 1fr; grid-template-areas: "shot text" "shot get"; column-gap: 22px; align-content: center; margin: 28px 0; padding: 22px; text-align: left; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--card); box-shadow: var(--shadow); } .answer-app .aa-shot { grid-area: shot; align-self: center; width: 112px; height: auto; border-radius: 16px; border: 1px solid var(--line); } .answer-app .aa-text { grid-area: text; align-self: end; min-width: 0; } .answer-app h2 { font-size: 22px; line-height: 1.2; margin: 0 0 6px; } .answer-app p { color: var(--body); line-height: 1.5; margin: 0; } .answer-app .aa-get { grid-area: get; min-width: 0; } .answer-app .store-badges { margin-top: 8px; } .answer-app .aa-more { font-size: 14px; margin-top: 4px; } .answer-app .aa-more a { text-decoration: underline; } @media (max-width: 520px) { .answer-app { grid-template-columns: 84px 1fr; grid-template-areas: "shot text" "get get"; column-gap: 14px; padding: 16px; } .answer-app .aa-shot { width: 84px; } .answer-app .aa-text { align-self: center; } .answer-app h2 { font-size: 19px; } .answer-app p { font-size: 15px; } .answer-app .aa-get { margin-top: 8px; } }</style>
+    <aside class="answer-app" aria-label="CelebriDay app">
+      <img class="aa-shot" src="../assets/apps/celebriday/shot1.jpg?v=1.9.0.1216" alt="CelebriDay showing today's holiday" width="112" height="243">
+      <div class="aa-text">
+        <h2>Let the day come to you</h2>
+        <p>A page waits until you look. CelebriDay sends a note each morning that names the holiday, with a fun fact and a card to share.</p>
+      </div>
+      <div class="aa-get">
+        <div class="store-badges">
+          <a class="sb sb-apple" href="https://apps.apple.com/us/app/id6760971240?pt=128481288&amp;ct=days-until-valentines-day&amp;mt=8" rel="noopener"><img src="../assets/badges/app-store-badge-black.svg" alt="Download CelebriDay on the App Store" width="120" height="40"></a>
+        <a class="sb sb-google" href="https://play.google.com/store/apps/details?id=com.graysmithlabs.celebriday&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Ddays-until-valentines-day" rel="noopener"><img src="../assets/badges/google-play-badge.png" alt="Get CelebriDay on Google Play" width="155" height="60"></a>
+        </div>
+        <p class="aa-more"><a href="../apps/celebriday.html">About CelebriDay</a></p>
+      </div>
+    </aside>
+    <script>if(!window.glTap&&/(^|\.)graysmithlabs\.com$/.test(location.hostname)&&!/utm_source=gltest/.test(location.search)){window.glTap=1;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var s=a.hostname==="apps.apple.com"?"apple":a.hostname==="play.google.com"?"play":null;if(!s)return;try{fetch("https://us.i.posthog.com/i/v0/e/",{method:"POST",keepalive:true,body:JSON.stringify({api_key:"phc_vMLLD6ip4tqbFEKexKPgbqgaG45ScfsZcBfvfULsNC8L",event:"web_store_click",distinct_id:"web-"+Date.now().toString(36)+Math.random().toString(36).slice(2,10),properties:{store:s,page:location.pathname,in_block:!!a.closest(".answer-app"),$process_person_profile:false}})}).catch(function(){})}catch(x){}},true)}</script>
+
     <section class="guide-sec" id="days">
       <h2>Every national day in February until Valentine's Day</h2>
       <p>Something to celebrate on each day of the run up, from Groundhog Day and National Pizza Day to Galentine's Day, from the same checked list as our <a href="../holidays/february.html">February holidays</a> page. Tap a day to see what each one is about.</p>
@@ -201,28 +218,6 @@
         </table>
       </div>
     </section>
-
-    <aside class="guide-app">
-      <img src="../assets/apps/celebriday/icon.png?v=1.9.0.1216" alt="CelebriDay app icon" width="64" height="64">
-      <div>
-        <h2>Get the countdown on your phone</h2>
-        <p>CelebriDay names the national day each morning, from Groundhog Day to Galentine's Day, with a fun fact and a card to share for every one of its 700 plus holidays, and counts down to the big ones in its Coming up tab. Today and tomorrow are free.</p>
-        <div class="store-get">
-          <div class="store-main">
-            <p class="store-plat">Free on iPhone, iPad and Android</p>
-            <div class="store-badges">
-              <a class="sb sb-apple" href="https://apps.apple.com/us/app/id6760971240?pt=128481288&amp;ct=days-until-valentines-day&amp;mt=8" rel="noopener"><img src="../assets/badges/app-store-badge-black.svg" alt="Download CelebriDay on the App Store" width="120" height="40" loading="lazy"></a>
-              <a class="sb sb-google" href="https://play.google.com/store/apps/details?id=com.graysmithlabs.celebriday&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Ddays-until-valentines-day" rel="noopener"><img src="../assets/badges/google-play-badge.png" alt="Get CelebriDay on Google Play" width="155" height="60" loading="lazy"></a>
-            </div>
-            <p class="store-more"><a href="../apps/celebriday.html">About CelebriDay</a></p>
-          </div>
-          <div class="store-qr">
-            <img src="../assets/qr/celebriday-get.svg" alt="QR code that opens CelebriDay on the App Store or Google Play" width="120" height="120" loading="lazy">
-            <span>Scan with your phone camera</span>
-          </div>
-        </div>
-      </div>
-    </aside>
 
     <section class="guide-sec" id="gifts">
       <h2>A Valentine's gift with a darker heart</h2>

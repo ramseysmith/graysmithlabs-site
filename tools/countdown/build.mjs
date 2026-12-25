@@ -13,6 +13,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { tagHtml } from "../links/tag.mjs";
+import { answerApp } from '../links/answer-app.mjs';
 import { ADS_HEAD } from "../holidays/ads.mjs";
 import { dayRow } from "../holidays/linkable.mjs";
 
@@ -179,6 +180,7 @@ ${header}<main id="main">
       <noscript><p class="guide-note">The live countdown needs JavaScript turned on. Thanksgiving ${YEAR} is Thursday, November ${TG}.</p></noscript>
     </section>
 
+${answerApp({ slug: 'celebriday' })}
     <p class="guide-answer" id="cd-next" hidden><a class="link" href="../days-until-christmas/">Christmas is <span id="cd-xdays">on its way</span>: see the Christmas countdown</a>, with a national day for every day from Black Friday to Christmas Eve.</p>
 
     <section class="guide-sec" id="days">
@@ -203,19 +205,6 @@ ${datesHtml}
     </section>
 
     <p class="guide-note">After Thanksgiving, keep counting with the <a href="../days-until-christmas/">Christmas countdown</a>: days, hours and sleeps until December 25, with a national day for every day from Black Friday to Christmas Eve.</p>
-
-    <aside class="guide-app">
-      <img src="../assets/apps/celebriday/icon.png?v=1.9.0.1216" alt="CelebriDay app icon" width="64" height="64">
-      <div>
-        <h2>Get the countdown on your phone</h2>
-        <p>CelebriDay counts down to Thanksgiving on its Today screen and names the national day each morning, with a fun fact and a card to share for every one of its 700 plus holidays. Today and tomorrow are free.</p>
-        <div class="btn-row">
-          <a class="btn" href="https://apps.apple.com/us/app/id6760971240" rel="noopener">Download on the App Store</a>
-          <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.graysmithlabs.celebriday" rel="noopener">Get it on Google Play</a>
-          <a class="btn ghost" href="../apps/celebriday.html">About CelebriDay</a>
-        </div>
-      </div>
-    </aside>
 
     <section class="guide-sec" id="faq">
       <h2>Questions</h2>

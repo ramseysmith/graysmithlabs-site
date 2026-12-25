@@ -14,6 +14,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { tagHtml } from "../links/tag.mjs";
+import { answerApp } from '../links/answer-app.mjs';
 import { ADS_HEAD } from "../holidays/ads.mjs";
 import { dayRow } from "../holidays/linkable.mjs";
 
@@ -175,6 +176,7 @@ ${header}<main id="main">
       <noscript><p class="guide-note">The live countdown needs JavaScript turned on. Valentine's Day ${YEAR} is ${wdOf(YEAR)}, February 14.</p></noscript>
     </section>
 
+${answerApp({ slug: 'celebriday' })}
     <section class="guide-sec" id="days">
       <h2>Every national day in February until Valentine's Day</h2>
       <p>Something to celebrate on each day of the run up, from Groundhog Day and National Pizza Day to Galentine's Day, from the same checked list as our <a href="../holidays/february.html">February holidays</a> page. Tap a day to see what each one is about.</p>
@@ -195,19 +197,6 @@ ${datesHtml}
         </table>
       </div>
     </section>
-
-    <aside class="guide-app">
-      <img src="../assets/apps/celebriday/icon.png?v=1.9.0.1216" alt="CelebriDay app icon" width="64" height="64">
-      <div>
-        <h2>Get the countdown on your phone</h2>
-        <p>CelebriDay names the national day each morning, from Groundhog Day to Galentine's Day, with a fun fact and a card to share for every one of its 700 plus holidays, and counts down to the big ones in its Coming up tab. Today and tomorrow are free.</p>
-        <div class="btn-row">
-          <a class="btn" href="https://apps.apple.com/us/app/id6760971240" rel="noopener">Download on the App Store</a>
-          <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.graysmithlabs.celebriday" rel="noopener">Get it on Google Play</a>
-          <a class="btn ghost" href="../apps/celebriday.html">About CelebriDay</a>
-        </div>
-      </div>
-    </aside>
 
     <section class="guide-sec" id="gifts">
       <h2>A Valentine's gift with a darker heart</h2>

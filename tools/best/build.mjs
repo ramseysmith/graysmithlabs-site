@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tagHtml } from '../links/tag.mjs';
+import { answerApp } from '../links/answer-app.mjs';
 import { stampFile, stripLastmod } from '../sitemap/lastmod.mjs';
 
 const site = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -148,7 +149,7 @@ ${p.ours ? `        <div class="btn-row">\n          <a class="btn" href="${stor
     <p class="guide-answer">${html(l.answer)}</p>
     <p class="guide-meta">Updated ${dateText(l.updated)} by <a href="../about.html">Graysmith Labs</a></p>
     <p class="bx-note"><strong>We make one of these.</strong> ${esc(app.name)} is our app, listed first so you know which it is. This is a comparison, not a ranking. Details on the others come from their App Store listings and reviews. <a href="../about.html#lists">How we choose apps</a>.</p>
-    ${art(l.slug, 'bx')}
+${answerApp({ slug: app.slug, apple: store, play: app.playPackage ? `https://play.google.com/store/apps/details?id=${app.playPackage}` : '' })}    ${art(l.slug, 'bx')}
     <section class="guide-sec">
       <h2>What we looked for</h2>
       <ul class="guide-list">
@@ -181,20 +182,7 @@ ${l.fits.items.map(([k, v]) => `        <dt>${esc(k)}</dt>\n        <dd>${html(v
       </dl>
     </section>
 
-` : ''}    <aside class="guide-app">
-      <img src="../assets/apps/${app.slug}/icon.png${stamp('icon.png')}" alt="${esc(app.name)} app icon" width="64" height="64">
-      <div>
-        <h2>About ${esc(app.name)}, our app</h2>
-        <p>${esc(app.answer)}</p>
-        <p class="guide-note">${esc(app.pricing)}</p>
-        <div class="btn-row">
-          <a class="btn" href="${store}" rel="noopener">Download on the App Store</a>${play}
-          <a class="btn ghost" href="../apps/${app.slug}.html">About ${esc(app.name)}</a>
-        </div>
-      </div>
-    </aside>
-
-    <section class="guide-sec" id="faq">
+` : ''}    <section class="guide-sec" id="faq">
       <h2>Questions</h2>
       <div class="faq-list">
 ${l.faq.map(([q, a]) => `        <details>\n          <summary>${esc(q)}</summary>\n          <p>${html(a)}</p>\n        </details>`).join('\n')}

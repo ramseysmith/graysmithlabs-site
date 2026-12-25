@@ -158,28 +158,22 @@
       </ul>
       <p class="td-note">The date in the United States, updated every night. If your device shows a different date, the page switches to yours.</p>
     </section>
-    <aside class="hd-app td-app">
-      <img src="../assets/apps/celebriday/icon.png?v=1.9.0.1216" alt="CelebriDay app icon" width="64" height="64">
-      <div>
+    <style>.answer-app { display: grid; grid-template-columns: 112px 1fr; grid-template-areas: "shot text" "shot get"; column-gap: 22px; align-content: center; margin: 28px 0; padding: 22px; text-align: left; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--card); box-shadow: var(--shadow); } .answer-app .aa-shot { grid-area: shot; align-self: center; width: 112px; height: auto; border-radius: 16px; border: 1px solid var(--line); } .answer-app .aa-text { grid-area: text; align-self: end; min-width: 0; } .answer-app h2 { font-size: 22px; line-height: 1.2; margin: 0 0 6px; } .answer-app p { color: var(--body); line-height: 1.5; margin: 0; } .answer-app .aa-get { grid-area: get; min-width: 0; } .answer-app .store-badges { margin-top: 8px; } .answer-app .aa-more { font-size: 14px; margin-top: 4px; } .answer-app .aa-more a { text-decoration: underline; } @media (max-width: 520px) { .answer-app { grid-template-columns: 84px 1fr; grid-template-areas: "shot text" "get get"; column-gap: 14px; padding: 16px; } .answer-app .aa-shot { width: 84px; } .answer-app .aa-text { align-self: center; } .answer-app h2 { font-size: 19px; } .answer-app p { font-size: 15px; } .answer-app .aa-get { margin-top: 8px; } }</style>
+    <aside class="answer-app td-app" aria-label="CelebriDay app">
+      <img class="aa-shot" src="../assets/apps/celebriday/shot1.jpg?v=1.9.0.1216" alt="CelebriDay showing today's holiday" width="112" height="243">
+      <div class="aa-text">
         <h2>Tomorrow is <span id="td-tomorrow">Christmas Day</span>. Your phone can tell you first.</h2>
-        <p>You looked up the date. CelebriDay brings the day to you: each morning a note names the holiday, with a fun fact and a card made for sharing, and its Coming up tab counts down to Christmas. Free to download for iPhone and Android; today and tomorrow are free.</p>
-        <p>Counting down? See <a href="../days-until-christmas/">how many days until Christmas</a> and <a href="../days-until-new-year/">how many days until New Year's</a>.</p>
-        <div class="store-get">
-          <div class="store-main">
-            <p class="store-plat">Free on iPhone, iPad and Android</p>
-            <div class="store-badges">
-              <a class="sb sb-apple" href="https://apps.apple.com/us/app/celebriday/id6760971240?pt=128481288&amp;ct=holiday-home&amp;mt=8" rel="noopener"><img src="../assets/badges/app-store-badge-black.svg" alt="Download CelebriDay on the App Store" width="120" height="40" loading="lazy"></a>
-              <a class="sb sb-google" href="https://play.google.com/store/apps/details?id=com.graysmithlabs.celebriday&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Dholiday-home" rel="noopener"><img src="../assets/badges/google-play-badge.png" alt="Get CelebriDay on Google Play" width="155" height="60" loading="lazy"></a>
-            </div>
-            <p class="store-more"><a href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fgraysmithlabs.com%2Fholidays%2Fcalendar.ics">Add to Google Calendar</a></p>
-          </div>
-          <div class="store-qr">
-            <img src="../assets/qr/celebriday-get.svg" alt="QR code that opens CelebriDay on the App Store or Google Play" width="120" height="120" loading="lazy">
-            <span>Scan with your phone camera</span>
-          </div>
+        <p>You looked up the date. CelebriDay brings the day to you: each morning a note names the holiday, with a fun fact and a card made for sharing, and its Coming up tab counts down to Christmas. Today and tomorrow are free. Counting down? See <a href="../days-until-christmas/">how many days until Christmas</a> and <a href="../days-until-new-year/">how many days until New Year's</a>.</p>
+      </div>
+      <div class="aa-get">
+        <div class="store-badges">
+          <a class="sb sb-apple" href="https://apps.apple.com/us/app/celebriday/id6760971240?pt=128481288&amp;ct=holiday-home&amp;mt=8" rel="noopener"><img src="../assets/badges/app-store-badge-black.svg" alt="Download CelebriDay on the App Store" width="120" height="40"></a>
+        <a class="sb sb-google" href="https://play.google.com/store/apps/details?id=com.graysmithlabs.celebriday&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Dholiday-home" rel="noopener"><img src="../assets/badges/google-play-badge.png" alt="Get CelebriDay on Google Play" width="155" height="60"></a>
         </div>
+        <p class="aa-more"><a href="../apps/celebriday.html">About CelebriDay</a> &middot; <a href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fgraysmithlabs.com%2Fholidays%2Fcalendar.ics" rel="noopener">Add to Google Calendar</a></p>
       </div>
     </aside>
+    <script>if(!window.glTap&&/(^|\.)graysmithlabs\.com$/.test(location.hostname)&&!/utm_source=gltest/.test(location.search)){window.glTap=1;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var s=a.hostname==="apps.apple.com"?"apple":a.hostname==="play.google.com"?"play":null;if(!s)return;try{fetch("https://us.i.posthog.com/i/v0/e/",{method:"POST",keepalive:true,body:JSON.stringify({api_key:"phc_vMLLD6ip4tqbFEKexKPgbqgaG45ScfsZcBfvfULsNC8L",event:"web_store_click",distinct_id:"web-"+Date.now().toString(36)+Math.random().toString(36).slice(2,10),properties:{store:s,page:location.pathname,in_block:!!a.closest(".answer-app"),$process_person_profile:false}})}).catch(function(){})}catch(x){}},true)}</script>
     <h2 class="hd-h2" id="holidays">What national day is it today?</h2>
     <p class="lede">Today is <b id="today-date">Thursday, December 24</b>, and the holidays are <span id="today-names">Christmas Eve and National Eggnog Day</span>.</p>
     <p class="hd-by">Written and illustrated by <a href="../about.html">Graysmith Labs</a>, the makers of CelebriDay.</p>

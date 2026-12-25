@@ -114,6 +114,7 @@
 .td-facts a b { color: var(--accent); }
 .td-note { font-size: 13px; color: var(--muted); margin: 0; }
 .td-app { margin-bottom: 40px; }
+.answer-app.hd-app, .hd .answer-app h2 { max-width: none; }
 @media (max-width: 520px) { .td-now { padding: 20px 16px 16px; } .td-facts { grid-template-columns: 1fr 1fr; } }
 
 /* widget.html: the snippets and the live widget */

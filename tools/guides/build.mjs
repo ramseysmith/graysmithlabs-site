@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tagHtml } from '../links/tag.mjs';
+import { answerApp } from '../links/answer-app.mjs';
 import { stampFile, stripLastmod } from '../sitemap/lastmod.mjs';
 import { dayLinked } from '../holidays/linkable.mjs';
 
@@ -88,7 +89,6 @@ function guidePage(g) {
   const image = `${BASE}/assets/apps/${app.slug}/og.jpg${stamp('og.jpg')}`;
   // g.ppid opens the app's custom product page for the guide's keyword (HQ data/cpp)
   const store = `https://apps.apple.com/us/app/id${app.appStoreId}?ct=guide-${g.slug}${g.ppid ? `&amp;ppid=${g.ppid}` : ''}&amp;mt=8`;
-  const play = app.playPackage ? `\n          <a class="btn ghost" href="https://play.google.com/store/apps/details?id=${app.playPackage}" rel="noopener">Get it on Google Play</a>` : '';
   for (const [k, max] of [['title', 60], ['description', 155]]) {
     if (g[k].length > max) throw new Error(`${g.slug}: ${k} is ${g[k].length} characters, limit ${max}`);
   }
@@ -133,21 +133,8 @@ function guidePage(g) {
     <h1>${esc(g.h1)}</h1>
     <p class="guide-answer">${html(g.answer)}</p>
     <p class="guide-meta">Updated ${new Date(g.updated + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })} by <a href="../about.html">Graysmith Labs</a></p>
-    <div class="guide-art">${spot(g)}</div>
+${g.cta ? `    <p class="guide-note"><a class="btn" href="${g.cta.href}">${esc(g.cta.label)}</a></p>\n` : answerApp({ slug: app.slug, apple: store, play: app.playPackage ? `https://play.google.com/store/apps/details?id=${app.playPackage}` : '' })}    <div class="guide-art">${spot(g)}</div>
 ${g.sections.map(section).join('')}
-    <aside class="guide-app">
-      <img src="../assets/apps/${app.slug}/icon.png${stamp('icon.png')}" alt="${esc(app.name)} app icon" width="64" height="64">
-      <div>
-        <h2>${esc(app.name)}</h2>
-        <p>${esc(app.answer)}</p>
-        <p class="guide-note">${esc(app.pricing)}</p>
-        <div class="btn-row">
-          ${g.cta ? `<a class="btn" href="${g.cta.href}">${esc(g.cta.label)}</a>` : `<a class="btn" href="${store}" rel="noopener">Download on the App Store</a>${play}`}
-          <a class="btn ghost" href="../apps/${app.slug}.html">About ${esc(app.name)}</a>
-        </div>
-      </div>
-    </aside>
-
     <section class="guide-sec" id="faq">
       <h2>Questions</h2>
       <div class="faq-list">

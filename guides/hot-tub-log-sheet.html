@@ -145,6 +145,21 @@
     <h1>Hot tub log sheet (free printable PDF)</h1>
     <p class="guide-answer"><a href="../assets/printables/hot-tub-log-sheet.pdf">Download the hot tub log sheet (PDF)</a>: one page to write down each test with the target ranges at the top, and one page of maintenance jobs to tick off. It prints on US letter paper, uses little ink and needs no email.</p>
     <p class="guide-meta">Updated November 25, 2026 by <a href="../about.html">Graysmith Labs</a></p>
+    <style>.answer-app { display: grid; grid-template-columns: 112px 1fr; grid-template-areas: "shot text" "shot get"; column-gap: 22px; align-content: center; margin: 28px 0; padding: 22px; text-align: left; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--card); box-shadow: var(--shadow); } .answer-app .aa-shot { grid-area: shot; align-self: center; width: 112px; height: auto; border-radius: 16px; border: 1px solid var(--line); } .answer-app .aa-text { grid-area: text; align-self: end; min-width: 0; } .answer-app h2 { font-size: 22px; line-height: 1.2; margin: 0 0 6px; } .answer-app p { color: var(--body); line-height: 1.5; margin: 0; } .answer-app .aa-get { grid-area: get; min-width: 0; } .answer-app .store-badges { margin-top: 8px; } .answer-app .aa-more { font-size: 14px; margin-top: 4px; } .answer-app .aa-more a { text-decoration: underline; } @media (max-width: 520px) { .answer-app { grid-template-columns: 84px 1fr; grid-template-areas: "shot text" "get get"; column-gap: 14px; padding: 16px; } .answer-app .aa-shot { width: 84px; } .answer-app .aa-text { align-self: center; } .answer-app h2 { font-size: 19px; } .answer-app p { font-size: 15px; } .answer-app .aa-get { margin-top: 8px; } }</style>
+    <aside class="answer-app" aria-label="TubTender app">
+      <img class="aa-shot" src="../assets/apps/tubtender/shot2.jpg?v=1.3.2.1216" alt="TubTender showing a dose plan in order" width="112" height="243">
+      <div class="aa-text">
+        <h2>Get the amounts for your tub</h2>
+        <p>A guide gives general ranges. TubTender turns your strip colors into exact amounts for your tub size, in order, and reminds you to test again.</p>
+      </div>
+      <div class="aa-get">
+        <div class="store-badges">
+          <a class="sb sb-apple" href="https://apps.apple.com/us/app/id6820791512?pt=128481288&amp;ct=guide&amp;mt=8" rel="noopener"><img src="../assets/badges/app-store-badge-black.svg" alt="Download TubTender on the App Store" width="120" height="40"></a>
+        </div>
+        <p class="aa-more"><a href="../apps/tubtender.html">About TubTender</a></p>
+      </div>
+    </aside>
+    <script>if(!window.glTap&&/(^|\.)graysmithlabs\.com$/.test(location.hostname)&&!/utm_source=gltest/.test(location.search)){window.glTap=1;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var s=a.hostname==="apps.apple.com"?"apple":a.hostname==="play.google.com"?"play":null;if(!s)return;try{fetch("https://us.i.posthog.com/i/v0/e/",{method:"POST",keepalive:true,body:JSON.stringify({api_key:"phc_vMLLD6ip4tqbFEKexKPgbqgaG45ScfsZcBfvfULsNC8L",event:"web_store_click",distinct_id:"web-"+Date.now().toString(36)+Math.random().toString(36).slice(2,10),properties:{store:s,page:location.pathname,in_block:!!a.closest(".answer-app"),$process_person_profile:false}})}).catch(function(){})}catch(x){}},true)}</script>
     <div class="guide-art"><span class="tc-art" style="--tint:#d5eeec"><img src="../assets/art/spots/testing.svg" alt="" width="320" height="200"></span></div>
     <section class="guide-sec">
       <h2>What is on the log sheet</h2>
@@ -194,19 +209,6 @@
       <p>TubTender for iPhone keeps the same record: match your test strip to the colors on screen and it saves the test, lists what to add for your tub size and reminds you when the next test is due. Your last 5 tests are free to look back on; the full history and trend charts are Premium.</p>
       <p class="guide-note">Paper works just as well for many people, and the PDF is free either way.</p>
     </section>
-
-    <aside class="guide-app">
-      <img src="../assets/apps/tubtender/icon.png?v=1.3.2.1216" alt="TubTender app icon" width="64" height="64">
-      <div>
-        <h2>TubTender</h2>
-        <p>TubTender is a hot tub water care and chemical calculator app for iPhone, for bromine or chlorine tubs: tap the colors on your test strip, scan the labels of the chemicals you own, and it shows how much of each to add for your tub size, in the right order, with a countdown until the water is safe to soak. The test and dose plan is free with no account, and it is on the App Store.</p>
-        <p class="guide-note">Free test, dose plan, test reminders, the refill, cloudy and foamy water guides and your last 5 tests. Premium monthly or yearly adds trend charts, full history, every fix it guide, care reminders and more than one tub, with a free week to try it.</p>
-        <div class="btn-row">
-          <a class="btn" href="https://apps.apple.com/us/app/id6820791512?pt=128481288&amp;ct=guide&amp;mt=8" rel="noopener">Download on the App Store</a>
-          <a class="btn ghost" href="../apps/tubtender.html">About TubTender</a>
-        </div>
-      </div>
-    </aside>
 
     <section class="guide-sec" id="faq">
       <h2>Questions</h2>
