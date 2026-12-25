@@ -1367,11 +1367,11 @@
       "slug": "hot-tub-test-strips-vs-drop-kit",
       "art": "testing",
       "app": "tubtender",
-      "title": "Hot Tub Test Strips vs Drop Kit: Which to Use",
-      "description": "Test strips are quick and fine for routine checks; a drop kit is more accurate when a fix fails. When to use each, how to read them, target levels.",
-      "h1": "Hot tub test strips vs a drop test kit",
-      "answer": "Test strips are fine for the routine checks most owners do two to three times a week; a liquid drop kit is more accurate and worth having when a reading looks wrong, a fix is not working or you have just refilled. CDC says test strips are less accurate than a DPD drop kit. Whichever you use, aim for bromine 4 to 8 ppm or free chlorine 3 to 10 ppm, with pH 7.2 to 7.8.",
-      "updated": "2026-11-26",
+      "title": "Test Strips vs Drops for a Hot Tub: Which Is Accurate?",
+      "description": "Strips are fine for routine checks; drops are more accurate when a reading looks wrong. What to do when the two disagree, and what your drops mean in ppm.",
+      "h1": "Hot tub test strips vs drops: which test to trust",
+      "answer": "Test strips are fine for the routine checks most owners do two to three times a week; a liquid drop kit (often just called drops) is more accurate and worth having when a reading looks wrong, a fix is not working or you have just refilled. CDC says test strips are less accurate than a DPD drop kit. Whichever you use, aim for bromine 4 to 8 ppm or free chlorine 3 to 10 ppm, with pH 7.2 to 7.8.",
+      "updated": "2026-12-24",
       "sections": [
         {
           "h2": "Strips and drop kits side by side",
@@ -1433,6 +1433,18 @@
             "<strong>After a refill.</strong> Setting alkalinity and calcium in fresh water goes better with exact numbers.",
             "<strong>Sanitizer off the top of the scale.</strong> A strip cannot tell 10 ppm from 20. Test a sample mixed half and half with distilled water and double the result, or wait and retest; do not soak until it reads in range."
           ]
+        },
+        {
+          "h2": "When the strip and the drops disagree",
+          "intro": "Small gaps are normal, because a strip only shows steps on a color scale. Work through a big one in this order.",
+          "steps": [
+            "Check both dates. An expired strip or old reagent is the easiest thing to rule out.",
+            "Test the same water again: one sample from elbow depth with the jets off, used for both tests.",
+            "Read the strip at the exact time on its label. Pads keep changing color after that.",
+            "If they still disagree, go by the drops, since CDC rates that test as the more accurate one.",
+            "If the drops show no chlorine but the strip shows a lot, the level may be high enough to bleach the drop test. Stay out, dilute the sample or wait, and test again."
+          ],
+          "note": "Do not add chemicals until you know which reading is right. Two doses for one wrong reading is how a tub swings from too low to too high."
         },
         {
           "h2": "Levels to aim for",
@@ -1502,6 +1514,40 @@
           "note": "Follow the instructions in your own kit. CDC says the same: whatever test you use, follow the maker's directions."
         },
         {
+          "h2": "What your chlorine drops mean in ppm",
+          "intro": "Kits that count drops for chlorine are often worth 0.2 or 0.5 ppm a drop, depending on the sample size you fill to; <a href=\"https://www.taylortechnologies.com/\" rel=\"noopener\">Taylor</a> lists both for its FAS DPD test. Find your kit's value on its card, then read across.",
+          "table": {
+            "head": [
+              "Drops counted",
+              "At 0.2 ppm a drop",
+              "At 0.5 ppm a drop"
+            ],
+            "rows": [
+              [
+                "5",
+                "1 ppm",
+                "2.5 ppm"
+              ],
+              [
+                "10",
+                "2 ppm",
+                "5 ppm"
+              ],
+              [
+                "15",
+                "3 ppm",
+                "7.5 ppm"
+              ],
+              [
+                "20",
+                "4 ppm",
+                "10 ppm"
+              ]
+            ]
+          },
+          "note": "A hot tub on chlorine should land between 3 and 10 ppm. That is 15 to 50 drops at 0.2, or 6 to 20 drops at 0.5."
+        },
+        {
           "h2": "Turn the reading into amounts",
           "intro": "TubTender is an iPhone app from Graysmith Labs for bromine and chlorine tubs. Tap the colors on your strip, or switch to Drop kit and type the exact numbers your kit gives, scan the labels of the chemicals you own, and it lists how much of each to add for your tub size, in order, with a countdown until the water is safe to soak. It works with any brand of strip or kit.",
           "note": "TubTender is on the App Store for iPhone. The free hot tub calculator on this site runs the same engine in your browser and takes exact numbers from any test."
@@ -1524,6 +1570,10 @@
         [
           "Is a drop test kit better than test strips?",
           "It is more precise and gives exact numbers for alkalinity and calcium. Strips are faster. Many owners use strips for routine checks and a drop kit for full tests."
+        ],
+        [
+          "Pool test strips vs drops: is the answer the same?",
+          "Yes. Strips are quicker and drops are more accurate in a pool too. The difference is the target: hot tubs need more sanitizer than pools, so use hot tub levels when you read a hot tub test."
         ],
         [
           "Can you use pool test strips in a hot tub?",

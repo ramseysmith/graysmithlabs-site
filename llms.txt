@@ -127,7 +127,7 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 * [Hot tub log sheet (free printable PDF)](https://graysmithlabs.com/guides/hot-tub-log-sheet.html): Free printable hot tub log sheet with target ranges, plus a maintenance checklist. Two page PDF, no email needed, ready to print.
 * [Pool chemical log sheet (free printable PDF)](https://graysmithlabs.com/guides/pool-chemical-log-sheet.html): Free printable pool chemical log sheet with target ranges for chlorine, pH, alkalinity, calcium and CYA, plus a maintenance checklist. No email.
 * [Bromine vs chlorine for a hot tub](https://graysmithlabs.com/guides/bromine-vs-chlorine-hot-tub.html): Bromine at 4 to 8 ppm holds steady in hot water with less smell; free chlorine at 3 to 10 ppm costs less and works faster. How to switch safely.
-* [Hot tub test strips vs a drop test kit](https://graysmithlabs.com/guides/hot-tub-test-strips-vs-drop-kit.html): Test strips are quick and fine for routine checks; a drop kit is more accurate when a fix fails. When to use each, how to read them, target levels.
+* [Hot tub test strips vs drops: which test to trust](https://graysmithlabs.com/guides/hot-tub-test-strips-vs-drop-kit.html): Strips are fine for routine checks; drops are more accurate when a reading looks wrong. What to do when the two disagree, and what your drops mean in ppm.
 * [Sleep sounds that work offline on a plane](https://graysmithlabs.com/guides/sleep-sounds-offline-on-a-plane.html): Yes, you can play sleep sounds offline on a plane. Use an app whose sounds ship inside it, test in airplane mode before you fly, and set a sleep timer.
 * [Brown noise for sleep: what it is and how to use it](https://graysmithlabs.com/guides/brown-noise-for-sleep.html): Brown noise is a deep rumble with more low tones than white noise. How it differs, who it suits, and how to play it free all night on iPhone or Android.
 * [Rain sounds for sleep: why they work and how to play them all night](https://graysmithlabs.com/guides/rain-sounds-for-sleep.html): Why rain sounds help you fall asleep, rain versus white and brown noise, and how to play rain free all night on iPhone or Android with the screen locked.
@@ -165,6 +165,7 @@ Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label;
 * [Overdue invoice messages, from friendly reminder to final notice](https://graysmithlabs.com/guides/overdue-invoice-messages.html): Five short messages for an unpaid invoice, from a friendly text to a final notice, with when to send each one and simple payment terms for next time.
 * [Hot tub foam: why it happens and how to get rid of it](https://graysmithlabs.com/guides/hot-tub-foam.html): Foam on top of a hot tub is usually soap, lotion or detergent in the water. How to clear it, when to use a defoamer, and when to drain and refill.
 * [How to sign a contract on your phone](https://graysmithlabs.com/guides/sign-a-contract-on-your-phone.html): Sign a contract on your phone whether it came as an email, a link, a Word file or paper, then get the copy signed by both sides. What to check first.
+* [How to invoice for a deposit](https://graysmithlabs.com/guides/deposit-invoice.html): How to write a deposit invoice for a job: what to put on it, wording to copy, a worked example, and how to show the deposit on the final invoice.
 
 ## Comparisons
 
