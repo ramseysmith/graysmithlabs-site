@@ -69,23 +69,23 @@
     <div class="hd-code"><pre id="snip-iframe" tabindex="0"><code>&lt;iframe src=&quot;https://graysmithlabs.com/holidays/embed.html&quot; title=&quot;Today's holiday&quot; width=&quot;320&quot; height=&quot;450&quot; style=&quot;border:0&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;</code></pre><button class="btn sm" type="button" data-copy="snip-iframe">Copy</button></div>
     <h2 class="hd-h2" id="feed">The JSON feed</h2>
     <p>One file per date, from yesterday to 400 days ahead, open to any origin and rebuilt every morning. Ask for the date you want:</p>
-    <div class="hd-code"><pre id="snip-url" tabindex="0"><code>https://graysmithlabs.com/holidays/api/2026-12-24.json</code></pre><button class="btn sm" type="button" data-copy="snip-url">Copy</button></div>
+    <div class="hd-code"><pre id="snip-url" tabindex="0"><code>https://graysmithlabs.com/holidays/api/2026-12-25.json</code></pre><button class="btn sm" type="button" data-copy="snip-url">Copy</button></div>
     <p>There is also <a href="api/today.json">today.json</a>, which follows the date in Denver, Colorado. If your readers are elsewhere, use the dated file. A tool can read the <a href="api/openapi.json">OpenAPI description</a>.</p>
     <div class="hd-code"><pre id="snip-js" tabindex="0"><code>const date = new Date().toLocaleDateString(&quot;en-CA&quot;); // 2027-03-14
 const day = await fetch(`https://graysmithlabs.com/holidays/api/${date}.json`).then((r) =&gt; r.json());
 console.log(day.holidays[0].name);</code></pre><button class="btn sm" type="button" data-copy="snip-js">Copy</button></div>
     <p>A day looks like this. The main holiday comes first.</p>
     <div class="hd-code"><pre tabindex="0"><code>{
-  &quot;date&quot;: &quot;2026-12-24&quot;,
-  &quot;weekday&quot;: &quot;Thursday&quot;,
-  &quot;label&quot;: &quot;December 24&quot;,
-  &quot;url&quot;: &quot;https://graysmithlabs.com/holidays/december-24.html&quot;,
+  &quot;date&quot;: &quot;2026-12-25&quot;,
+  &quot;weekday&quot;: &quot;Friday&quot;,
+  &quot;label&quot;: &quot;December 25&quot;,
+  &quot;url&quot;: &quot;https://graysmithlabs.com/holidays/december-25.html&quot;,
   &quot;holidays&quot;: [
     {
-      &quot;name&quot;: &quot;Christmas Eve&quot;,
-      &quot;description&quot;: &quot;The magical evening before Christmas, filled with anticipation, family gatherings, and last minute preparations.&quot;,
+      &quot;name&quot;: &quot;Christmas Day&quot;,
+      &quot;description&quot;: &quot;The most widely celebrated holiday in the world, commemorating the birth of Jesus Christ and observed with gifts, feasting, and family.&quot;,
       &quot;category&quot;: &quot;cultural&quot;,
-      &quot;emoji&quot;: &quot;🌟&quot;,
+      &quot;emoji&quot;: &quot;🎄&quot;,
       &quot;image&quot;: &quot;https://graysmithlabs.com/assets/holidays/scene-christmas.svg&quot;
     }
   ],
