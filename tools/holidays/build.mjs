@@ -475,6 +475,8 @@ function nextDays(m, d, n) {
   return out;
 }
 
+// Valentine Tide's gift guide, linked from the February 14 and February pages (Dec 24 2026).
+const giftLink = (campaign) => `<p class="hd-guide">Valentine's gift idea from our goth surf apparel label: <a href="https://valentinetide.com/valentines-gifts.html?utm_source=graysmithlabs&amp;utm_medium=referral&amp;utm_campaign=${campaign}" rel="noopener">the Valentine Tide gift guide</a></p>`;
 // A body link from every day and month page in a countdown's season to that countdown, so
 // Google recrawls the countdown pages when their searches peak (Dec 18 2026: the New Year
 // countdown fell out of Google Dec 7 while only the footer linked it).
@@ -532,7 +534,7 @@ ${relatedDays(data, m, d, daysWithContent)}${adSlot("day")}${appPitch("today's d
 ${nextDays(m, d, 3).map(([mm, dd]) => tile(data, mm, dd)).join("\n")}
       </ul>
       <p><a href="${monthSlug(m)}.html">See every ${MONTHS[m - 1]} holiday in the ${MONTHS[m - 1]} guide</a></p>
-      ${weirdLink(m)}${seasonLinks(m, d, "\n      ")}
+      ${weirdLink(m)}${seasonLinks(m, d, "\n      ")}${m === 2 && d === 14 ? `\n      ${giftLink("holidays-february-14")}` : ""}
     </section>
     <nav class="pager" aria-label="Nearby days">
       <a href="${slug(...prev)}.html"><span><span class="label">Previous day</span><b>${label(...prev)}</b></span></a>
@@ -575,7 +577,7 @@ function monthPage(data, m, years, daysWithContent) {
     <ul class="hd-tiles">
 ${tiles.join("\n")}
     </ul>
-    ${weirdLink(m)}${awarenessLink()}${seasonLinks(m, m === 1 ? 2 : 1, "\n    ")}
+    ${weirdLink(m)}${awarenessLink()}${seasonLinks(m, m === 1 ? 2 : 1, "\n    ")}${m === 2 ? `\n    ${giftLink("holidays-february")}` : ""}
 ${adSlot("month")}${appPitch("a new holiday")}
     <nav class="pager" aria-label="Other months">
       <a href="${monthSlug(m === 1 ? 12 : m - 1)}.html"><span><span class="label">Previous month</span><b>${MONTHS[(m + 10) % 12]}</b></span></a>
