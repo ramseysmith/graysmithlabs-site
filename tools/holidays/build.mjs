@@ -489,8 +489,24 @@ function seasonLinks(m, d, lead) {
   return `${lead}<p class="hd-count">Counting down? See ${list}.</p>`;
 }
 
+// Days where a much bigger day sat second or later: it leads the title, description,
+// H1 and card order. Matched by name, so a moving holiday simply drops out in other years.
+const LEAD = {
+  "2-14": "Valentine's Day",
+  "3-14": "Pi Day",
+  "6-8": "Best Friends Day",
+  "9-19": "Talk Like a Pirate Day",
+  "10-4": "World Animal Day",
+  "11-19": "World Toilet Day",
+  "12-7": "National Pearl Harbor Remembrance Day",
+  "12-23": "Festivus",
+  "12-30": "National Bacon Day",
+};
+
 function dayPage(data, m, d, years, prev, next, daysWithContent) {
-  const { all } = dayEntries(data, m, d);
+  const found = dayEntries(data, m, d).all;
+  const lead = found.find((h) => show(h.name) === LEAD[`${m}-${d}`]);
+  const all = lead ? [lead, ...found.filter((h) => h !== lead)] : found;
   const names = all.map((h) => show(h.name));
   const when = label(m, d);
   let title = `${when} Holidays: ${names[0]}`;
@@ -503,7 +519,7 @@ function dayPage(data, m, d, years, prev, next, daysWithContent) {
   const wk = years.map((y) => { const dt = new Date(Date.UTC(y, m - 1, d)); return dt.getUTCMonth() === m - 1 ? `${WEEKDAYS[dt.getUTCDay()]} in ${y}` : null; }).filter(Boolean);
   const body = `  <div class="wrap hd">
     <p class="crumbs"><a href="./">Holidays</a> &nbsp;/&nbsp; <a href="${monthSlug(m)}.html">${MONTHS[m - 1]}</a> &nbsp;/&nbsp; ${d}</p>
-    <h1>What holiday is it on ${when}?</h1>
+    <h1>What holiday is it on ${when}?${lead ? ` ${esc(names[0])}${names.length > 1 ? " and more" : ""}` : ""}</h1>
     <p class="lede">The national days on ${when} are ${esc(listNames(names))}.${wk.length ? ` It falls on a ${wk.join(" and a ")}.` : ""}</p>
     ${BYLINE}
     <div class="hd-grid">
