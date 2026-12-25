@@ -175,10 +175,24 @@ for (const g of data.guides) if (!GROUP_NAMES[g.app]) throw new Error(`guides in
 
 function indexPage() {
   const url = `${BASE}/guides/`;
-  const title = 'Guides: Phone How Tos from Graysmith Labs';
-  const description = 'Short how to guides for everyday tasks on iPhone, from signing a PDF to filling in a lease, by the maker of Penvelo and Drift.';
+  const title = 'How To Guides: Sleep, Hot Tubs, PDFs, Invoices and More';
+  const description = 'Free how to guides on hot tub care, signing PDFs, affirmations, sleep sounds, weird holidays, invoices and reaction time, from Graysmith Labs.';
+  const listed = GROUPS.flatMap(([app]) => data.guides.filter((g) => g.app === app));
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: title,
+    description,
+    url,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: listed.length,
+      itemListElement: listed.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.h1, url: `${url}${g.slug}.html` })),
+    },
+  };
+  const extra = `<script type="application/ld+json">\n${JSON.stringify(ld, null, 2)}\n</script>\n`;
   return (
-    head({ title, description, url, image: `${BASE}/assets/og.jpg` }) +
+    head({ title, description, url, image: `${BASE}/assets/og.jpg`, extra }) +
     `  <div class="wrap guide">
     <h1>Guides</h1>
     <p class="guide-answer">Short how to guides for everyday tasks on your phone. Each one shows the free built in way first, then where one of our apps saves time.</p>
