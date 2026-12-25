@@ -49,10 +49,36 @@ const LINK = /href="(https:\/\/apps\.apple\.com\/(?:us\/)?app\/(?:[a-z0-9-]+\/)?
 // Play reads the install referrer, so the same campaign name shows in Play Console.
 const PLAY = /href="(https:\/\/play\.google\.com\/store\/apps\/details\?id=[\w.]+)((?:&amp;|&)[^"]*)?"/g;
 
+// Apple's smart banner carries the page's campaign too, so an install from it names the page
+// group. Apple's help says a banner takes the campaign and provider tokens
+// (developer.apple.com/help/app-store-connect/view-app-analytics/manage-campaigns); the banner
+// page (developer.apple.com/documentation/webkit/promoting-apps-with-smart-app-banners) shows
+// only app-id and app-argument, so affiliate-data is the long used spelling, to be confirmed by
+// installs showing under these campaigns. app-argument is what the installed app gets on Open:
+// only links the live app handles. CelebriDay 1.9.0 and older open Today on celebriday://today
+// (and count widget_open with family site); SayBright's root is Today. Every other app gets none.
+const BANNER = /(<meta name="apple-itunes-app" content=")([^"]*)(">)/g;
+const APP_ARGUMENT = { 6760971240: "celebriday://today?from=site", 6767243151: "saybright:///" };
+const APP_IDS = new Set(JSON.parse(fs.readFileSync(path.join(SITE, "tools/ai/products.json"), "utf8"))
+  .apps.map((a) => String(a.appStoreId ?? "")).filter(Boolean));
+
+// Throws on a banner for an app we do not sell, or for another app than the page links to.
+function banner(html, rel) {
+  return html.replace(BANNER, (all, open, content, close) => {
+    const id = /(?:^|,)\s*app-id=(\d+)/.exec(content)?.[1];
+    if (!id || !APP_IDS.has(id)) throw new Error(`${rel}: smart banner names no app of ours (${content})`);
+    const linked = [...html.matchAll(/href="https:\/\/apps\.apple\.com\/[^"?]*\/id(\d+)/g)].map((m) => m[1]);
+    if (linked.length && !linked.includes(id)) throw new Error(`${rel}: smart banner is for app ${id} but the page links ${[...new Set(linked)].join(", ")}`);
+    const data = providerToken ? `, affiliate-data=pt=${providerToken}&amp;ct=${campaign(rel)}&amp;mt=8` : "";
+    const argument = APP_ARGUMENT[id] ? `, app-argument=${APP_ARGUMENT[id]}` : "";
+    return `${open}app-id=${id}${data}${argument}${close}`;
+  });
+}
+
 // Tags every App Store and Google Play app link in one page. rel is the page path
 // relative to the site root (it picks the campaign token).
 export function tagHtml(html, rel, count = { links: 0 }) {
-  return badgeHtml(html, rel)
+  return banner(badgeHtml(html, rel), rel)
     .replace(ASSET, (all, attr, up = "", file) => `${attr}="${up}${file}?v=${hashes[file]}"`)
     .replace(LINK, (all, base, query = "") => {
       if (query.includes("action=")) return all;
@@ -83,10 +109,17 @@ export function tagSite({ check = false, root = SITE, quiet = false } = {}) {
       if (e.isDirectory()) walk(rel);
       else if (e.name.endsWith(".html")) {
         const html = fs.readFileSync(path.join(root, rel), "utf8");
-        const tagged = tagHtml(html, rel, count);
+        let tagged;
+        try { tagged = tagHtml(html, rel, count); }
+        catch (e) {
+          if (!check) throw e;
+          wrong.push(rel);
+          console.error(`FAIL ${e.message}`);
+          continue;
+        }
         if (tagged === html) continue;
         wrong.push(rel);
-        if (check) console.error(`FAIL ${rel}: App Store or Google Play link without its campaign token; run node tools/links/tag.mjs`);
+        if (check) console.error(`FAIL ${rel}: App Store or Google Play link or smart banner without its campaign token or app argument; run node tools/links/tag.mjs`);
         else fs.writeFileSync(path.join(root, rel), tagged);
       }
     }

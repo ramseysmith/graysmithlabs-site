@@ -7,6 +7,7 @@
 // Usage: node tools/ai/build.mjs [--site .] [--check]
 import fs from "node:fs";
 import path from "node:path";
+import { tagHtml } from "../links/tag.mjs";
 
 const args = process.argv.slice(2);
 const site = path.resolve(args.includes("--site") ? args[args.indexOf("--site") + 1] : ".");
@@ -202,7 +203,7 @@ for (const app of data.apps) {
   const banner = !app.appStoreId || outsideHead.includes('name="apple-itunes-app"') ? "" : `<meta name="apple-itunes-app" content="app-id=${app.appStoreId}">\n`;
   html = between(html, "head", banner + jsonLd(app, faq), "</head>");
   html = appSocial(html, app);
-  write(file, html);
+  write(file, tagHtml(html, `apps/${app.slug}.html`));
 }
 // Every app page on the site must be tracked, so a new app cannot skip this.
 const known = new Set(data.apps.map((a) => a.slug));

@@ -14,3 +14,19 @@ test("challenge badges keep ct=challenge, every other link gets the page token",
     assert.match(out, /utm_campaign%3Dreaction-time-test"/);
   }
 });
+
+test("the smart banner carries the page's campaign, and an argument only for apps that open it", () => {
+  const meta = (content) => `<meta name="apple-itunes-app" content="${content}">`;
+  const tags = "affiliate-data=pt=128481288&amp;ct=guide&amp;mt=8";
+  for (const [id, argument] of [["6760971240", ", app-argument=celebriday://today?from=site"], ["6767243151", ", app-argument=saybright:///"], ["6758258891", ""]]) {
+    const want = meta(`app-id=${id}, ${tags}${argument}`);
+    assert.equal(tagHtml(meta(`app-id=${id}`), "guides/a.html"), want);
+    assert.equal(tagHtml(want, "guides/a.html"), want);
+    assert.equal(tagHtml(meta(`app-id=${id}, affiliate-data=pt=1&amp;ct=old, app-argument=x://y`), "guides/a.html"), want);
+  }
+});
+
+test("a banner for an unknown app, or another app than the page links to, fails", () => {
+  assert.throws(() => tagHtml('<meta name="apple-itunes-app" content="app-id=1">', "guides/a.html"), /no app of ours/);
+  assert.throws(() => tagHtml('<meta name="apple-itunes-app" content="app-id=6758258891"><a href="https://apps.apple.com/us/app/id6760971240">a</a>', "guides/a.html"), /page links 6760971240/);
+});
