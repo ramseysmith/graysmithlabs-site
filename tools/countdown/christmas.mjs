@@ -80,7 +80,8 @@ const faqHtml = faq.map(([q, a]) => `        <details><summary>${esc(q)}</summar
 // countdown so search results show today's number; the script corrects it live.
 const LEFT = Math.round((Date.UTC(YEAR, 11, 25) - Date.UTC(dy, dm - 1, dd)) / 864e5);
 const title = LEFT > 1 ? `How Many Days Until Christmas ${YEAR}? ${LEFT} Days Left` : `How Many Days Until Christmas ${YEAR}? Countdown`;
-const desc = `${LEFT > 1 ? `${LEFT} days until Christmas. ` : ""}Live countdown to Christmas ${YEAR} (${wdOf(YEAR)}, December 25) in days, hours and minutes, plus the next five years and a national day for every day of December until then.`;
+const desc = `${LEFT > 1 ? `${LEFT} days until Christmas. ` : ""}Countdown to Christmas ${YEAR} (${wdOf(YEAR)}, December 25) in days, hours and minutes, plus the next five years and a national day each day.`;
+if (desc.length > 165) throw new Error(`christmas.mjs: description is ${desc.length} characters, limit 165`);
 const URL = "https://graysmithlabs.com/days-until-christmas/";
 
 const template = fs.readFileSync(path.join(SITE, "reaction-time-test/index.html"), "utf8");
