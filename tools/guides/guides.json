@@ -5451,7 +5451,7 @@
       "description": "What goes on each line of Form W-9 if you are an individual, sole proprietor, single member LLC, S corp, partnership or nonprofit, with filled examples.",
       "h1": "How to fill out a W-9, line by line for who you are",
       "answer": "On a W-9, line 1 is the name on your tax return, line 2 is a business name if you use one, line 3a is one tick for your tax type, and Part I is the tax number that goes with line 1. The usual mistake is a one owner LLC: unless it chose to be taxed as a corporation, your own name goes on line 1, the LLC goes on line 2, and you tick Individual/sole proprietor, not LLC.",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "sections": [
         {
           "h2": "Find your row",
@@ -5588,6 +5588,13 @@
           ],
           "after": "On a phone, follow <a href=\"fill-and-sign-w9-on-iphone.html\">how to fill out and sign a W-9 on your iPhone</a>. On a computer, fill in the fields in your PDF reader, then add the signature with our free <a href=\"../sign-pdf/\">PDF signing page</a>, which works in the browser and uploads nothing.",
           "note": "This is general information from the IRS form, not tax advice. If your LLC has a foreign owner, stop here: the form you need may be a W-8."
+        },
+        {
+          "h2": "Then send the invoice",
+          "paras": [
+            "A client who asks for a W-9 is usually getting ready to pay you. If the invoice has not gone out yet, make it with the <a href=\"../invoice-generator/\">free invoice generator</a>, or ask for part of the money first with a <a href=\"deposit-invoice.html\">deposit invoice</a>. Use the same name on the invoice as on the form, so the two match in their books.",
+            "When the money arrives, the <a href=\"../receipt-generator/\">free receipt generator</a> gives the client proof of payment and gives you a record of the income for your own return."
+          ]
         }
       ],
       "faq": [
