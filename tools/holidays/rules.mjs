@@ -9,6 +9,9 @@ function easterSunday(year) {
   return new Date(Date.UTC(year, month - 1, day));
 }
 
+// Every kind resolveRule understands. build.mjs stops, naming the holidays, on any other.
+export const KINDS = ["nthWeekday", "lastWeekday", "easter", "leapDay", "lastFullWeek", "dayOfYear", "table"];
+
 export function resolveRule(rule, year) {
   switch (rule.kind) {
     case "nthWeekday": {
@@ -30,6 +33,19 @@ export function resolveRule(rule, year) {
       const d = new Date(Date.UTC(year, 1, 29));
       return d.getUTCMonth() === 1 ? d : null;
     }
+    case "lastFullWeek": {
+      // The last Sunday to Saturday week that ends inside the month
+      const last = new Date(Date.UTC(year, rule.month, 0));
+      const saturday = last.getUTCDate() - ((last.getUTCDay() + 1) % 7);
+      return new Date(Date.UTC(year, rule.month - 1, saturday - 6 + rule.weekday));
+    }
+    case "dayOfYear":
+      return new Date(Date.UTC(year, 0, rule.day));
+    case "table": {
+      // year: [month, day]. A year past the end of a table shows nothing, never a guess.
+      const hit = rule.dates[year];
+      return hit ? new Date(Date.UTC(year, hit[0] - 1, hit[1])) : null;
+    }
   }
-  return null;
+  throw new Error(`unknown holiday rule kind "${rule.kind}"`);
 }

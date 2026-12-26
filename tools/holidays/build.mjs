@@ -2,7 +2,9 @@
 // Builds the CelebriDay daily holiday pages for graysmithlabs.com.
 //
 //   node build.mjs --site ../graysmithlabs-site                      rebuild from the site's holidays/data.json
-//   node build.mjs --site S --app ../celebriday --verification V      refresh data.json from the app, then rebuild
+//   node --experimental-strip-types build.mjs --site S --app ../celebriday --verification V
+//                      refresh data.json from the app, then rebuild (stops before writing if a page
+//                      would be lost or a rule kind is unknown)
 //   add --today 2026-10-10 to pin the "today" page (defaults to the date in America/Denver)
 //
 // Writes into the site: holidays/index.html, holidays/<month>.html, holidays/<month>-<day>.html,
@@ -23,6 +25,7 @@ import { stampFile } from "../sitemap/lastmod.mjs";
 import { writeEmbed, WIDGET_PAGE } from "./embed.mjs";
 import { amazonForDate, DISCLOSURE } from "./amazon.mjs";
 import { resolveRule } from "./rules.mjs";
+import { plain, byHoliday, unknownKinds, movedUnverified, goneNames, goneDayPages, undated } from "./guard.mjs";
 
 const args = Object.fromEntries(
   process.argv.slice(2).reduce((acc, a, i, all) => {
@@ -31,7 +34,7 @@ const args = Object.fromEntries(
   }, [])
 );
 if (!args.site) {
-  console.error("usage: node build.mjs --site DIR [--app DIR --verification FILE] [--today YYYY-MM-DD]");
+  console.error("usage: node build.mjs --site DIR [--app DIR --verification FILE] [--today YYYY-MM-DD] [--allow-gone \"name or slug,...\"]");
   process.exit(1);
 }
 const SITE = path.resolve(args.site);
@@ -84,6 +87,12 @@ const CATEGORY_LABEL = {
 
 // ---------- data ----------
 
+const ALLOW_GONE = new Set(String(args["allow-gone"] ?? "").split(",").map((x) => x.trim()).filter(Boolean));
+function stop(what, names) {
+  console.error(`holidays: stopped, nothing written. ${what}: ${names.join("; ")}`);
+  process.exit(1);
+}
+
 async function loadMovingFromApp(appDir) {
   const src = fs.readFileSync(path.join(appDir, "src/data/movingHolidays.ts"), "utf8")
     .replace(/^import .*$/m, "type Holiday = any;");
@@ -100,17 +109,19 @@ function pick(h) {
 async function refreshData() {
   const fixedAll = JSON.parse(fs.readFileSync(path.join(args.app, "src/data/holidays.json"), "utf8"));
   const verification = JSON.parse(fs.readFileSync(args.verification, "utf8"));
-  const status = new Map(verification.map((v) => [`${v.month}/${v.day}/${v.name}`, v.status]));
+  const status = new Map(verification.map((v) => [`${v.month}/${v.day}/${plain(v.name)}`, v.status]));
   let kept = 0, dropped = 0;
   const fixed = fixedAll.map((e) => {
-    const holidays = e.holidays.filter((h) => status.get(`${e.month}/${e.day}/${h.name}`) === "verified").map(pick);
+    const holidays = e.holidays.filter((h) => status.get(`${e.month}/${e.day}/${plain(h.name)}`) === "verified").map(pick);
     kept += holidays.length;
     dropped += e.holidays.length - holidays.length;
     return { month: e.month, day: e.day, holidays };
   });
   const moving = await loadMovingFromApp(args.app);
   const data = { source: "CelebriDay app data, verified dates only", fixed, moving };
-  fs.writeFileSync(path.join(OUT, "data.json"), JSON.stringify(data));
+  // Nothing is written until the checks in the main block pass.
+  const moved = movedUnverified(fixedAll, verification);
+  if (moved.length) stop("observances verified under another date (add a verification.json row for the new date)", moved);
   console.log(`data.json: ${kept} verified fixed observances published, ${dropped} held back, ${moving.length} moving`);
   return data;
 }
@@ -199,14 +210,16 @@ function placeMoving(data, todayIso) {
 const SOURCES = (() => {
   try {
     const list = JSON.parse(fs.readFileSync(path.join(HERE, "verification.json"), "utf8"));
-    return new Map(list.filter((v) => v.status === "verified" && /^https:\/\//.test(v.source ?? "")).map((v) => [`${v.month}/${v.day}/${v.name}`, v.source]));
+    return Object.fromEntries(list.filter((v) => v.status === "verified" && /^https:\/\//.test(v.source ?? "")).map((v) => [`${v.month}-${v.day}|${v.name}`, v.source]));
   } catch {
-    return new Map();
+    return {};
   }
 })();
 
+const sourceOf = byHoliday(SOURCES);
+
 function dayEntries(data, m, d) {
-  const fixed = (data.fixed.find((e) => e.month === m && e.day === d)?.holidays ?? []).map((h) => ({ ...h, source: SOURCES.get(`${m}/${d}/${h.name}`) }));
+  const fixed = (data.fixed.find((e) => e.month === m && e.day === d)?.holidays ?? []).map((h) => ({ ...h, source: sourceOf(h, m, d) ?? undefined }));
   const moving = NEXT_MOVING
     .filter((mh) => mh.at.getUTCMonth() + 1 === m && mh.at.getUTCDate() === d)
     .map((mh) => ({ ...mh, year: mh.at.getUTCFullYear() }));
@@ -362,12 +375,11 @@ ${MONTHS.map((n, i) => `          <li><a href="${monthSlug(i + 1)}.html">${n}</a
 
 // CelebriDay's own drawings and stories (tools/holidays/editorial.mjs).
 const EDITORIAL = JSON.parse(fs.readFileSync(path.join(HERE, "editorial.json"), "utf8"));
-const keyOf = (h, m, d) => (h.rule ? `moving|${h.name}` : `${m}-${d}|${h.name}`);
 // The app's keys have no apostrophes in some names; readers get them spelled right.
 const SPELLED = { "Mothers Day": "Mother's Day", "Fathers Day": "Father's Day", "Presidents Day": "Presidents' Day", "Valentines Day": "Valentine's Day", "Galentines Day": "Galentine's Day", "St. Patricks Day": "St. Patrick's Day", "April Fools Day": "April Fools' Day", "International Womens Day": "International Women's Day", "Business Womens Day": "Business Women's Day", "Universal Childrens Day": "Universal Children's Day", "New Years Eve": "New Year's Eve", "Workers Memorial Day": "Workers' Memorial Day", "World Teachers Day": "World Teachers' Day", "National Boss Day": "National Boss's Day", "All Saints Day": "All Saints' Day", "All Souls Day": "All Souls' Day", "National Smores Day": "National S'mores Day", "Forefathers Day": "Forefathers' Day", "National Doctors Day": "National Doctors' Day", "National Inventors Day": "National Inventors' Day", "Brothers Day": "Brother's Day" };
 const show = (n) => SPELLED[n] ?? n;
-const artOf = (h, m, d) => EDITORIAL.art[keyOf(h, m, d)] ?? null;
-const storyOf = (h, m, d) => EDITORIAL.story[keyOf(h, m, d)] ?? null;
+const artOf = byHoliday(EDITORIAL.art);
+const storyOf = byHoliday(EDITORIAL.story);
 
 function drawing(h, m, d, cls = "") {
   const a = artOf(h, m, d);
@@ -984,17 +996,24 @@ function linkFromAppPage() {
 
 // ---------- main ----------
 
-const data = args.app ? await refreshData() : JSON.parse(fs.readFileSync(path.join(OUT, "data.json"), "utf8"));
+const published = fs.existsSync(path.join(OUT, "data.json")) ? JSON.parse(fs.readFileSync(path.join(OUT, "data.json"), "utf8")) : null;
+const data = args.app ? await refreshData() : published;
+{
+  const unknown = unknownKinds(data);
+  if (unknown.length) stop("unknown rule kind (port it from the app to rules.mjs)", unknown);
+}
 fs.copyFileSync(path.join(HERE, "holidays.css"), path.join(OUT, "holidays.css"));
 const today = todayInNewYork();
 const year = Number(today.slice(0, 4));
 const years = [year, year + 1];
 placeMoving(data, today);
-
-// The today page redraws itself for the visitor's date from data.json, so each
-// observance there carries its drawing.
-for (const e of data.fixed) for (const h of e.holidays) { const a = artOf(h, e.month, e.day); if (a) h.art = a; }
-fs.writeFileSync(path.join(OUT, "data.json"), JSON.stringify(data));
+{
+  const lost = goneNames(published, data).filter((n) => !ALLOW_GONE.has(n));
+  if (lost.length) stop("published observances missing from the new data (--allow-gone to accept)", lost);
+  const none = undated(data, today);
+  if (none.length && args.app) stop("moving holidays with no date from today on (extend the app's tables)", none);
+  if (none.length) console.warn(`holidays: WARNING no date left, extend the app's tables: ${none.join("; ")}`);
+}
 
 // Days with something to publish, in calendar order.
 const days = [];
@@ -1004,12 +1023,28 @@ for (let m = 1; m <= 12; m++) {
   }
 }
 const daysWithContent = new Set(days.map(([m, d]) => `${m}-${d}`));
-
-// Remove day pages that no longer have content, so nothing thin stays live.
-for (const f of fs.readdirSync(OUT)) {
-  const match = f.match(/^([a-z]+)-(\d+)\.html$/);
-  if (match && !daysWithContent.has(`${MONTHS.findIndex((n) => n.toLowerCase() === match[1]) + 1}-${match[2]}`)) fs.unlinkSync(path.join(OUT, f));
+const gonePages = goneDayPages(fs.readdirSync(OUT), daysWithContent, MONTHS);
+{
+  const lost = gonePages.filter((s) => !ALLOW_GONE.has(s));
+  if (lost.length) stop("day pages that exist today would disappear (--allow-gone to accept)", lost);
 }
+
+// A refresh must not push a day page out of the sitemap (lost story, lost drawing).
+if (args.app) {
+  const sitemap = fs.readFileSync(path.join(SITE, "sitemap.xml"), "utf8");
+  const lost = days.map(([m, d]) => [m, d, slug(m, d)])
+    .filter(([m, d, s]) => sitemap.includes(`/holidays/${s}.html<`) && !isIndexed(data, m, d))
+    .map(([, , s]) => s).filter((s) => !ALLOW_GONE.has(s));
+  if (lost.length) stop("day pages indexed today would turn noindex (--allow-gone to accept)", lost);
+}
+
+// The today page redraws itself for the visitor's date from data.json, so each
+// observance there carries its drawing.
+for (const e of data.fixed) for (const h of e.holidays) { const a = artOf(h, e.month, e.day); if (a) h.art = a; }
+fs.writeFileSync(path.join(OUT, "data.json"), JSON.stringify(data));
+
+// Remove day pages accepted as gone (--allow-gone), so nothing thin stays live.
+for (const s of gonePages) fs.unlinkSync(path.join(OUT, `${s}.html`));
 
 // The pager steps to the nearest indexed day on each side (item 109).
 const linked = days.filter(([m, d]) => isIndexed(data, m, d));
