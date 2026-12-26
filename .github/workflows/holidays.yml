@@ -2,7 +2,7 @@
 # in its title, and moving holidays roll forward once they pass.
 # GitHub starts scheduled runs hours late (the 07:10 UTC run started 13:12 to 17:56 UTC in
 # December 2026), so runs start through the afternoon and evening and each one that has less
-# than five and a half hours to go waits for midnight before it builds.
+# than five and three quarter hours to go waits for midnight before it builds.
 name: Holiday pages
 on:
   schedule:
@@ -22,7 +22,7 @@ jobs:
         run: |
           next=$(TZ=America/New_York date -d "$(TZ=America/New_York date -d tomorrow +%F) 00:00:20" +%s)
           wait=$((next - $(date +%s)))
-          if [ "$wait" -le 19800 ]; then echo "waiting ${wait}s"; sleep "$wait"; else echo "midnight is ${wait}s away, building today"; fi
+          if [ "$wait" -le 20700 ]; then echo "waiting ${wait}s"; sleep "$wait"; else echo "midnight is ${wait}s away, building today"; fi
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0 # sitemap lastmod is each page's last commit date, so it needs the history
