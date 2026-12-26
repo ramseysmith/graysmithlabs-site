@@ -125,6 +125,9 @@ const monthSlug = (m) => MONTHS[m - 1].toLowerCase();
 // guide that exists on disk, so a new month's guide gets its links on the next build.
 const weirdGuide = (m) => fs.existsSync(path.join(SITE, "guides", `weird-holidays-${monthSlug(m)}.html`))
   ? `../guides/weird-holidays-${monthSlug(m)}.html` : null;
+// From the 20th a day page also links next month's guide, so Google crawls it before its month
+// starts (Dec 25 2026: the January guide had 1 impression in 23 days, linked from no December day).
+const nextWeird = (m, d) => { const n = (m % 12) + 1; const g = d >= 20 && weirdGuide(n); return g ? `\n      <p class="hd-guide"><a href="${g}">Coming up: weird holidays in ${MONTHS[n - 1]}</a></p>` : ""; };
 const weirdLink = (m) => { const g = weirdGuide(m); return g ? `<p class="hd-guide"><a href="${g}">More weird holidays in ${MONTHS[m - 1]}, the strangest days of the month</a></p>` : ""; };
 // Month pages only: a whole month cause belongs next to a month, and a day page would repeat it 366 times.
 const AWARENESS = "awareness-months-2027.html";
@@ -548,7 +551,7 @@ ${relatedDays(data, m, d, daysWithContent)}${adSlot("day")}
 ${nextDays(m, d, 3).map(([mm, dd]) => tile(data, mm, dd)).join("\n")}
       </ul>
       <p><a href="${monthSlug(m)}.html">See every ${MONTHS[m - 1]} holiday in the ${MONTHS[m - 1]} guide</a></p>
-      ${weirdLink(m)}${seasonLinks(m, d, "\n      ")}${m === 2 && d === 14 ? `\n      ${giftLink("holidays-february-14")}` : ""}
+      ${weirdLink(m)}${nextWeird(m, d)}${seasonLinks(m, d, "\n      ")}${m === 2 && d === 14 ? `\n      ${giftLink("holidays-february-14")}` : ""}
     </section>
     <nav class="pager" aria-label="Nearby days">
       <a href="${slug(...prev)}.html"><span><span class="label">Previous day</span><b>${label(...prev)}</b></span></a>
