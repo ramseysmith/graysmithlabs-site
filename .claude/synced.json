@@ -5,6 +5,6 @@
     ".claude/settings.json#hooks": "templates/app/.claude/settings.json"
   },
   "hashes": {
-    ".claude/hooks/guard.mjs": "6907555cbfc307098e45a1f254dbe8d57ebfc348"
+    ".claude/hooks/guard.mjs": "bda28aee33b663a4e436d4abd850f835d8466e2b"
   }
 }

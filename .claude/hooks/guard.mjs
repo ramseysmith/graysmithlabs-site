@@ -21,7 +21,7 @@
 
 import { execSync, execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { readFileSync, existsSync, statSync, writeFileSync, openSync, readSync, closeSync, mkdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync, statSync, lstatSync, writeFileSync, openSync, readSync, closeSync, mkdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { basename, dirname, join, relative } from 'node:path';
 
@@ -298,16 +298,207 @@ export function commitDir(cmd, cwd) {
 // strings a shell would not run. Three weeks to Nov 24 2026 the update gate stopped 33 commands that
 // only mentioned "eas update" (grep patterns, commit messages, notes) and 4 that ran it. Anything that
 // can execute text (bash -c, eval, xargs, $( ), backticks, a script heredoc that spawns) is kept whole.
-export function commandOnly(cmd) {
+// Heredoc bodies that are only data taken out; one fed to a shell, or whose script spawns, stays.
+function dataHeredocsOut(cmd) {
   let kept = false;
-  let out = String(cmd).replace(/^(.*)<<-?\s*(['"]?)([A-Za-z_]\w*)\2([^\n]*)\n([\s\S]*?)\n[ \t]*\3[ \t]*$/gm, (all, before, q, tag, after, body) => {
+  const out = String(cmd).replace(/^(.*)<<-?\s*(['"]?)([A-Za-z_]\w*)\2([^\n]*)\n([\s\S]*?)\n[ \t]*\3[ \t]*$/gm, (all, before, q, tag, after, body) => {
     const runs = /(^|[\s;&|(])(ba|z|da|k)?sh\b|\b(source|eval|ssh|xargs)\b/.test(before + after) || /subprocess|os\.system|os\.popen|child_process|execSync|spawnSync|\bexec\(/.test(body) || (!q && /\$\(|`/.test(body));
     if (runs) kept = true;
     return runs ? all : before + after;
   });
+  return { out, kept };
+}
+
+export function commandOnly(cmd) {
+  let { out, kept } = dataHeredocsOut(cmd);
   if (kept || /\b(ba|z|da|k)?sh\s+(-\w+\s+)*-\w*c\b|\beval\b|\bxargs\b|\b(node|python3?|perl|ruby)\s+-(e|c|p)\b|\bssh\b|\|\s*(ba|z|da|k)?sh\b/.test(out)) return out;
   out = out.replace(/'[^']*'/g, "''").replace(/"(?:\\[\s\S]|[^"\\])*"/g, (q) => (/\$\(|`/.test(q) ? q : '""'));
   return out;
+}
+
+// An install in a folder whose node_modules is a link writes through it. Dec 26 2026: `npm ci` in a
+// copied BlitzTap tree emptied the packages every BlitzTap worktree shares, under a live session.
+// Words of each simple command, quotes unwrapped, so a quoted "npm ci" stays one word and is data.
+function shellParts(cmd) {
+  const parts = [];
+  let words = [], word = null;
+  const endWord = () => { if (word !== null) words.push(word); word = null; };
+  const end = () => { endWord(); if (words.length) parts.push(words); words = []; };
+  const t = String(cmd).replace(/\\\n/g, ' ');
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (c === "'" || c === '"') {
+      let j = i + 1;
+      while (j < t.length && t[j] !== c) j += c === '"' && t[j] === '\\' ? 2 : 1;
+      word = (word ?? '') + t.slice(i + 1, j);
+      i = j;
+    } else if (c === '\\') word = (word ?? '') + (t[++i] ?? '');
+    else if (c === '#' && word === null) { while (i + 1 < t.length && t[i + 1] !== '\n') i++; }
+    else if (c === ' ' || c === '\t') endWord();
+    else if (c === '(' && word?.endsWith('$')) { word = word.slice(0, -1) || null; end(); parts.push('('); }
+    else if (c === '(' || c === ')') { end(); parts.push(c); }
+    else if (';&|\n`'.includes(c)) end();
+    else if (c === '>' || c === '<') { if (/^\d+$/.test(word ?? '')) word = null; endWord(); words.push('>'); while ('>&'.includes(t[i + 1] || '-')) i++; }
+    else word = (word ?? '') + c;
+  }
+  end();
+  return parts;
+}
+// The words of the install verbs, per tool. yarn with no verb installs.
+const INSTALL_VERBS = {
+  npm: /^(ci|install|i|in|add|clean-install|ic|install-clean|it|cit|install-test|install-ci-test|update|up|uninstall|remove|rm|un|prune|dedupe)$/,
+  pnpm: /^(install|i|add|ci|update|up|remove|rm|prune|dedupe)$/,
+  bun: /^(install|i|add|remove|rm|update)$/,
+  yarn: /^(install|add|remove|upgrade|up|dedupe)$/,
+};
+const FOLDER_FLAG = /^(--prefix|--dir|--cwd|-C)(?:=(.*))?$/;
+
+// The install in this command that would write through a linked node_modules, as
+// { dir, run }, or null. A folder that cannot be worked out (a variable, cd -) is allowed.
+export function linkedInstall(cmd, cwd, depth = 0) {
+  const home = process.env.HOME || '';
+  const abs = (base, d) => {
+    if (d === undefined) return null;
+    d = d.replace(/^~(?=\/|$)/, home).replace(/^\$\{?HOME\}?(?=\/|$)/, home).replace(/^\$\{?PWD\}?(?=\/|$)/, base ?? '$PWD');
+    if (/[$`*?]/.test(d) || d === '-') return null;
+    return d.startsWith('/') ? join(d) : base ? join(base, d) : null;
+  };
+  let dir = cwd || process.cwd();
+  const stack = [];
+  for (const part of shellParts(dataHeredocsOut(cmd).out)) {
+    if (part === '(') { stack.push(dir); continue; }
+    if (part === ')') { if (stack.length) dir = stack.pop(); continue; }
+    const redirect = part.indexOf('>');
+    const w = redirect < 0 ? [...part] : part.slice(0, redirect);
+    // skip what runs the next word: assignments, keywords and wrappers
+    while (w.length && /^([A-Za-z_]\w*=.*|then|do|else|elif|if|while|until|!|\{|time|nohup|nice|env|command|exec|sudo|corepack|timeout|gtimeout|\d+[smh]?|-\S*)$/.test(w[0])) w.shift();
+    if (!w.length) continue;
+    const name = basename(w[0]).replace(/@.*$/, '');
+    const args = w.slice(1);
+    if (name === 'cd' || name === 'pushd') {
+      const to = args.find((a) => a === '-' || !a.startsWith('-'));
+      dir = to === undefined ? home : abs(dir, to);
+      continue;
+    }
+    if (depth < 3 && (/^(ba|z|da|k)?sh$/.test(name) || name === 'eval')) {
+      const c = args.findIndex((a) => /^-\w*c$/.test(a));
+      const inner = name === 'eval' ? args.join(' ') : c >= 0 ? args[c + 1] : null;
+      const hit = inner ? linkedInstall(inner, dir ?? '/nonexistent', depth + 1) : null;
+      if (hit) return hit;
+      continue;
+    }
+    let folder = null, flagged = false;
+    const rest = [];
+    for (let i = 0; i < args.length; i++) {
+      const m = FOLDER_FLAG.exec(args[i]);
+      if (m) { flagged = true; folder = abs(dir, m[2] ?? args[++i]); }
+      else rest.push(args[i]);
+    }
+    const verbs = rest.filter((a) => !a.startsWith('-'));
+    let installs = false;
+    if (name === 'npx' || name === 'bunx') installs = verbs[0] === 'expo' && verbs[1] === 'install';
+    else if (name === 'expo') installs = verbs[0] === 'install';
+    else if (name === 'yarn') installs = !verbs.length || INSTALL_VERBS.yarn.test(verbs[0]);
+    else if (Object.hasOwn(INSTALL_VERBS, name)) installs = INSTALL_VERBS[name].test(verbs[0] || '');
+    if (!installs) continue;
+    if (rest.some((a) => /^(--package-lock-only|--lockfile-only|--dry-run|--help|-h|--version|-v|-g|--global)(=true)?$/.test(a))) continue;
+    let at = flagged ? folder : dir;
+    if (!at) continue;
+    // npm and the rest climb to the nearest folder with a package.json or node_modules
+    const has = (d, f) => { try { lstatSync(join(d, f)); return true; } catch { return false; } };
+    while (!flagged && !has(at, 'package.json') && !has(at, 'node_modules') && dirname(at) !== at) at = dirname(at);
+    try { if (lstatSync(join(at, 'node_modules')).isSymbolicLink()) return { dir: at, run: [name, ...verbs.slice(0, name === 'npx' || name === 'bunx' ? 2 : 1)].join(' ') }; } catch {}
+  }
+  return null;
+}
+
+// node_modules paths a commit would add: staged now, or about to be by a `git add` in the same command.
+// Removing one stays allowed; that is the fix.
+export function committedModules(cmd, dir) {
+  const inModules = (f) => /(^|\/)node_modules(\/|$)/.test(f);
+  const list = (g) => sh(g, dir).split('\n').filter(Boolean);
+  const found = list('git diff --cached --name-only --diff-filter=ACMRT').filter(inModules);
+  for (const w of shellParts(dataHeredocsOut(cmd).out)) {
+    const at = Array.isArray(w) ? w.indexOf('add') : -1;
+    if (at < 1 || !w.slice(0, at).includes('git')) continue;
+    const args = w.slice(at + 1);
+    found.push(...args.filter((a) => inModules(a) && !a.startsWith(':')));
+    if (args.some((a) => /^(-A|--all|\.)$/.test(a))) found.push(...list('git ls-files --others --exclude-standard').filter(inModules));
+  }
+  return [...new Set(found)];
+}
+
+// A commit or push in an app repo another live Claude session has claimed (HQ scripts/claims.mjs).
+// Dec 21 2026: a chat's `claims.mjs take` printed TAKEN for CelebriDay, but the command went on
+// past it (`;` and a pipe to tail hide the exit code) and pushed into the clone another chat was
+// auditing. Ramsey: "Fix this mistake". So the refusal now lives here, where no command shape skips it.
+// Worktrees count as their main repo; HQ is shared and never claimed. Returns the blocking claim or null.
+export function foreignClaim(dir, { claimsDir = process.env.CLAIMS_DIR || join(process.env.HOME || '', '.cache/graysmith/claims'), now = Date.now(), ancestors = myAncestors(), alive = pidAlive } = {}) {
+  const common = sh('git rev-parse --path-format=absolute --git-common-dir', dir);
+  if (!common) return null;
+  const repo = basename(common.endsWith('/.git') ? dirname(common) : common).replace(/\.git$/, '').toLowerCase();
+  if (!repo || repo === 'graysmith_labs_agent') return null;
+  let names = [];
+  try { names = readdirSync(claimsDir).filter((n) => n.endsWith('.json')); } catch { return null; }
+  for (const n of names) {
+    let c; try { c = JSON.parse(readFileSync(join(claimsDir, n), 'utf8')); } catch { continue; }
+    if (!(c.repos || []).includes(repo) || !c.pid || ancestors.has(c.pid) || !alive(c.pid)) continue;
+    if (now - c.at > 24 * 36e5) continue;
+    // A claim scoped to folders (claims.mjs take --paths) holds only those. Another session may
+    // commit and push the rest of the app, from its own worktree, when nothing it changed is inside them.
+    if ((c.paths || []).length) {
+      const linked = sh('git rev-parse --path-format=absolute --git-dir', dir) !== common;
+      const files = ['git diff --name-only HEAD', 'git ls-files --others --exclude-standard', 'git diff --name-only @{upstream}..HEAD'].flatMap((g) => sh(g, dir).split('\n')).filter(Boolean);
+      const inside = files.filter((f) => c.paths.some((p) => f === p || f.startsWith(p.replace(/\/+$/, '') + '/')));
+      if (linked && !inside.length) continue;
+      return { ...c, repo, scoped: linked ? `these files are inside the folders it holds: ${inside.slice(0, 4).join(', ')}` : 'the main clone is its working copy' };
+    }
+    return { ...c, repo };
+  }
+  return null;
+}
+function pidAlive(pid) { try { process.kill(pid, 0); return true; } catch (e) { return e.code === 'EPERM'; } }
+function myAncestors() {
+  const out = new Set();
+  try {
+    const t = new Map(execFileSync('ps', ['-axo', 'pid=,ppid='], { encoding: 'utf8' }).split('\n').map((l) => l.trim().split(/\s+/).map(Number)).filter((r) => r.length === 2));
+    for (let p = process.pid, i = 0; p > 1 && i < 40; i++) { out.add(p); p = t.get(p); if (!p) break; }
+  } catch {}
+  return out;
+}
+
+// Other live Claude sessions on this Mac, read from their claims (HQ scripts/claims.mjs).
+export function otherSessions({ claimsDir = process.env.CLAIMS_DIR || join(process.env.HOME || '', '.cache/graysmith/claims'), now = Date.now(), ancestors = myAncestors(), alive = pidAlive } = {}) {
+  let names = [];
+  try { names = readdirSync(claimsDir).filter((n) => n.endsWith('.json')); } catch { return []; }
+  const out = [];
+  for (const n of names) {
+    let c; try { c = JSON.parse(readFileSync(join(claimsDir, n), 'utf8')); } catch { continue; }
+    if (c.pid && !ancestors.has(c.pid) && alive(c.pid) && now - c.at < 24 * 36e5) out.push(c);
+  }
+  return out;
+}
+// A session that only works in HQ takes no claim, so the claims alone miss it (Dec 24 2026). Every
+// other `claude` process whose folder is this checkout counts too; one with a claim is not listed twice.
+export function otherClaudes(root, { ancestors = myAncestors(), known = [], ps = () => execFileSync('ps', ['-axo', 'pid=,comm='], { encoding: 'utf8' }),
+  cwdOf = (pid) => execFileSync('lsof', ['-a', '-p', String(pid), '-d', 'cwd', '-Fn'], { encoding: 'utf8', timeout: 3000 }).split('\n').find((l) => l[0] === 'n')?.slice(1) } = {}) {
+  let rows = [];
+  try { rows = ps().split('\n').map((l) => l.match(/^\s*(\d+)\s+(?:.*\/)?claude\s*$/)).filter(Boolean).map((m) => Number(m[1])); } catch { return []; }
+  return rows.filter((pid) => !ancestors.has(pid) && !known.includes(pid)).filter((pid) => {
+    try { const d = cwdOf(pid); return d === root || !!d?.startsWith(root + '/'); } catch { return false; }
+  }).map((pid) => ({ pid, item: `a Claude session with no claim, pid ${pid}` }));
+}
+// `git stash` takes every uncommitted file out of the checkout, other sessions' work included, and
+// their tools then read the committed state. Dec 24 2026: a chat stashed in HQ to compare a test
+// against an old commit; for two minutes the ad studio's judge read a creatives.json without that
+// night's 4,000 uncommitted lines, and the pop failed because the judge had written meanwhile.
+// 128 stashes ran in the 14 days before. Reading or restoring a stash stays allowed, and so does
+// `git pull --rebase --autostash`, which puts the work back in the same command.
+export function stashRisk(cmd, others) {
+  if (!others.length) return null;
+  const takes = [...commandOnly(cmd).matchAll(/\bgit\b[^;&|\n]*?\sstash\b[ \t]*([a-z]*)/g)].some((m) => !['list', 'show', 'pop', 'apply', 'drop', 'branch'].includes(m[1]));
+  if (!takes) return null;
+  return `git stash would take other sessions' uncommitted work out of this checkout while they run (${others.length} live: ${others.slice(0, 2).map((c) => c.item).join('; ').slice(0, 120)}). To compare with an old version read it without touching the tree: git show <sha>:<path>, or a copy from node ~/Documents/Github/graysmith_labs_agent/scripts/worktree.mjs add. To pull over your own edits use git pull --rebase --autostash.`;
 }
 
 export function checkCommand(cmd, cwd) {
@@ -319,7 +510,7 @@ export function checkCommand(cmd, cwd) {
   // along (a release build or update with a test_ key makes the app quit on launch).
   const ran = /\beas(-cli)?(@[\w.-]+)?\s+update\b/.test(cmd) ? commandOnly(cmd) : '';
   if (/\beas(-cli)?(@[\w.-]+)?\s+update\b/.test(ran) && !/ota_ready\.sh/.test(cmd) && !/\b--help\b|\bupdate:(list|view|rollback)\b/.test(cmd))
-    return 'Publish over the air updates with: bash ~/Documents/Github/graysmith_labs_agent/scripts/ota_ready.sh <app dir> "<message>" (it gates the smoke sha, the paywall doctor, tsc and RevenueCat test keys, then publishes).';
+    return 'Publish over the air updates with: bash ~/Documents/Github/graysmith_labs_agent/scripts/ota_ready.sh <app dir> "Hotfix: <message>" or "Tiny: <message>", only for a hotfix or a tiny feature; anything bigger ships as a native build (it gates the smoke sha, the paywall doctor, tsc and RevenueCat test keys, then publishes).';
   if (/REVENUECAT_TEST_KEY=/.test(cmd) && /\beas(-cli)?\s+(build|update)\b|\bexpo\s+export\b|build:(testflight|play)/.test(cmd))
     return 'A RevenueCat test key must never reach a store build or update: RevenueCat closes release builds that carry one. Test keys are for Debug builds only (HQ scripts/paywall_preview.sh).';
   // A wait on another job by `pgrep -f <pattern>` matches the waiting shell itself, whose own
@@ -337,6 +528,16 @@ export function checkCommand(cmd, cwd) {
     return `Never erase or delete simulators or emulators by hand: they hold Ramsey's testing state. To free disk run ${dc} (report, then apply); to free memory, bash ~/Documents/Github/graysmith_labs_agent/scripts/local/mem_guard.sh free. Removing a graysmith_* device is Ramsey's call.`;
   if (/\brm\s+(-\w+\s+)*-\w*[rR]/.test(run) && /\brm\s[^;&|\n]*(Library\/Developer|CoreSimulator|\.cache\/huggingface|\.gradle|\.android|\.claude\/plugins|Library\/Caches|\/var\/folders|\$\{?TMPDIR\b)/.test(cmd.replace(/<<-?\s*['"]?(\w+)['"]?[\s\S]*?\n\1\b/g, '')))
     return `Clean caches, temp and build folders only with ${dc} (report shows what goes; apply does the safe steps, apply --deep the slow to rebuild ones). It deletes inside an allowlist, skips anything in use and logs every removal. Deleting your own job's files under your own scratch folder is fine.`;
+  if (/\bstash\b/.test(cmd)) {
+    // HQ is every session's shared checkout; an app clone is at risk only when another session claims it.
+    const dir = commitDir(cmd.replace(/\bstash\b/, 'commit'), cwd);
+    const common = sh('git rev-parse --path-format=absolute --git-common-dir', dir);
+    const sharedHq = /\/graysmith_labs_agent\/\.git$/.test(common) && sh('git rev-parse --path-format=absolute --git-dir', dir) === common;
+    const claim = sharedHq ? null : foreignClaim(dir);
+    const claimed = sharedHq ? otherSessions() : claim ? [claim] : [];
+    const risk = stashRisk(cmd, sharedHq ? [...claimed, ...otherClaudes(dirname(common), { known: claimed.map((c) => c.pid) })] : claimed);
+    if (risk) return risk;
+  }
   // macOS /bin/bash is 3.2: no associative arrays (Dec 13 2026, a render queue died on it).
   if (/\bdeclare\s+-A\b/.test(cmd))
     return 'macOS bash is 3.2 and has no declare -A. Use a case function or a JSON file read with node.';
@@ -344,6 +545,17 @@ export function checkCommand(cmd, cwd) {
     return 'Remove the Co-Authored-By and Claude-Session trailers. Commits are Ramsey\'s alone.';
   if (/\bgh\s+pr\s+(create|edit)\b/.test(cmd) && /Generated with|claude\.com\/claude-code|claude\.ai\/code/i.test(cmd))
     return 'Remove the generated by line and Claude links from the pull request body.';
+  const through = linkedInstall(cmd, cwd);
+  if (through)
+    return `\`${through.run}\` would write through ${through.dir}/node_modules, which is a link: it would change or empty the packages every worktree of that clone shares. Instead: make a worktree with node ~/Documents/Github/graysmith_labs_agent/scripts/worktree.mjs add <repo> <name> <branch>; install in the main clone only when no claim holds it (claims.mjs); or update just the lockfile in a scratch copy without the link (--package-lock-only, bun install --lockfile-only). A tree whose dependencies differ: remove the link first (rm node_modules, no slash and no -r), then install.`;
+  const ranGit = commandOnly(cmd);
+  if (/\bgit\b[^;&|]*\b(commit|push)\b/.test(ranGit)) {
+    const held = foreignClaim(commitDir(cmd.replace(/\bpush\b/, 'commit'), cwd));
+    if (held?.scoped)
+      return `${held.repo}: another live session holds ${held.paths.join(', ')} (${held.item}, pid ${held.pid}), and ${held.scoped}. Commit the rest of the app from your own worktree (node ~/Documents/Github/graysmith_labs_agent/scripts/worktree.mjs add <repo> <name> <branch>) with those folders untouched.`;
+    if (held)
+      return `${held.repo} is claimed by another live session (${held.item}, ${held.who || 'a session'}, pid ${held.pid}). Do not commit or push there: pick other work, or ask that session or Ramsey. A TAKEN from claims.mjs means stop; never chain work after it with ; or a pipe.`;
+  }
   if (isCommit) {
     const author = /--author[= ]["']?([^"']+)/.exec(cmd);
     if (author && !author[1].includes(OWNER_EMAIL)) return `Commits must be authored as ${OWNER_NAME} <${OWNER_EMAIL}>.`;
@@ -359,7 +571,15 @@ export function checkCommand(cmd, cwd) {
     const name = inRepo ? sh('git config user.name', dir) : '';
     if (email && (email !== OWNER_EMAIL || name !== OWNER_NAME))
       return `Git identity is ${name} <${email}>. Run: git config user.name "${OWNER_NAME}" && git config user.email "${OWNER_EMAIL}"`;
+    const modules = inRepo ? committedModules(cmd, dir) : [];
+    if (modules.length)
+      return `node_modules is being committed (${modules.slice(0, 3).join(', ')}). It is installed or linked, never tracked, and a committed link makes the next install write into another clone. Unstage it: git rm --cached -r --quiet ${modules[0]}`;
     const diff = inRepo ? sh('git diff HEAD -U0 --no-color', dir) : '';
+    // A merge commit went to a shared branch with its conflict markers still in the file after a
+    // failed `sed -i` (drift-app a812eee, Dec 19 2026).
+    const marker = diff.split('\n').find((l) => /^\+(<{7}|>{7}) \S/.test(l));
+    if (marker)
+      return `A leftover merge conflict marker is being committed: ${marker.slice(1, 90)}\nFind them with \`git grep -nE "^(<<<<<<<|>>>>>>>) "\`, fix each file, then commit.`;
     const added = addedCodeLines(diff);
     // New files are not in the diff yet when the command is `git add -A && git commit`.
     for (const f of sh('git ls-files --others --exclude-standard', cwd).split('\n').filter(Boolean)) {
@@ -428,9 +648,34 @@ export function shrunkCopy(file, dir = join(tmpdir(), 'guard-look')) {
   } catch { return null; }
 }
 
+// A guessed path to a doc or script costs a failed call and then a search (190 in 14 days, Dec 24
+// 2026). Answer with the real files whose names share the most words with the guess.
+export function closestPaths(file, tracked, n = 3) {
+  const words = (p) => new Set(p.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 1));
+  const name = basename(file).replace(/\.\w+$/, ''); const want = words(name); const dirs = words(dirname(file));
+  return tracked.map((p) => {
+    const b = basename(p).replace(/\.\w+$/, ''); const have = words(b);
+    const hit = [...want].filter((w) => have.has(w)).length;
+    if (!hit) return null;
+    const near = [...words(dirname(p))].filter((w) => dirs.has(w)).length;
+    return { p, s: (b.toLowerCase() === name.toLowerCase() ? 3 : 0) + (2 * hit) / (want.size + have.size) + Math.min(near, 5) / 20 };
+  }).filter((r) => r && r.s >= 0.4).sort((a, b) => b.s - a.s || a.p.length - b.p.length).slice(0, n).map((r) => r.p);
+}
+export function missingPath(file) {
+  if (!file.startsWith('/') || existsSync(file)) return '';
+  let dir = dirname(file);
+  while (dir !== '/' && !existsSync(dir)) dir = dirname(dir);
+  const root = sh('git rev-parse --show-toplevel', dir);
+  if (!root) return '';
+  const near = closestPaths(file, sh('git ls-files', root).split('\n'));
+  return near.length ? `${file} does not exist. Closest real files in ${root}: ${near.join(', ')}` : '';
+}
+
 export function checkTokenWaste(tool, input, cwd, session, shrink = false) {
   const x = input || {};
   if (tool === 'Read' && x.file_path) {
+    const gone = missingPath(String(x.file_path));
+    if (gone) return gone;
     const msg = checkImageRead(String(x.file_path), session, tmpdir(), shrink);
     if (msg) return msg;
   }
