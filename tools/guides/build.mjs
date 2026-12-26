@@ -63,6 +63,40 @@ ${header}
 `;
 }
 
+// Guides of lines (g.copy) get a copy button on each line and a print button
+const COPY = `<style>
+.copy-line { margin-left: 10px; font: inherit; font-size: 13px; color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 8px; padding: 2px 10px; cursor: pointer; vertical-align: 1px; }
+@media print {
+  .site-head, .site-foot, .crumbs, .guide-art, .guide-app, .answer-app, .copy-line, .print-btn, #faq, .guide-more, .skip { display: none !important; }
+  body { background: #fff; color: #000; }
+  .guide-sec { margin-top: 24px; }
+  .guide-sec p, .guide-list, .guide h1, .guide-sec h2, .guide-answer { color: #000 !important; }
+  .guide-list li { break-inside: avoid; }
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.print-btn').forEach(function (b) { b.hidden = false; b.addEventListener('click', function () { window.print(); }); });
+  if (!navigator.clipboard) return;
+  document.querySelectorAll('.guide-sec ul.guide-list:not(.guide-links) li').forEach(function (li) {
+    var text = li.textContent;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'copy-line';
+    b.textContent = 'Copy';
+    b.setAttribute('aria-label', 'Copy: ' + text);
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(text).then(function () {
+        b.textContent = 'Copied';
+        setTimeout(function () { b.textContent = 'Copy'; }, 1800);
+      });
+    });
+    li.appendChild(b);
+  });
+});
+</script>
+`;
+
 function section(s) {
   let out = `    <section class="guide-sec">\n      <h2>${esc(s.h2)}</h2>\n`;
   if (s.intro) out += `      <p>${html(s.intro)}</p>\n`;
@@ -123,7 +157,7 @@ function guidePage(g) {
   };
   // A guide for an app still in App Review sets cta, so it never offers a download that does not exist yet
   const banner = g.cta ? '' : `<meta name="apple-itunes-app" content="app-id=${app.appStoreId}">\n`;
-  const extra = `${banner}<script type="application/ld+json">\n${JSON.stringify(ld, null, 2)}\n</script>\n`;
+  const extra = `${banner}<script type="application/ld+json">\n${JSON.stringify(ld, null, 2)}\n</script>\n${g.copy ? COPY : ''}`;
   // holdLinksFrom: guides with an open experiment row stay as they are until it is read (HQ experiments.md)
   const others = data.guides.filter((o) => o.slug !== g.slug && o.app === g.app && !o.holdLinksFrom?.includes(g.slug));
   return (
@@ -134,14 +168,14 @@ function guidePage(g) {
     <p class="guide-answer">${html(g.answer)}</p>
     <p class="guide-meta">Updated ${new Date(g.updated + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })} by <a href="../about.html">Graysmith Labs</a></p>
 ${g.cta ? `    <p class="guide-note"><a class="btn" href="${g.cta.href}">${esc(g.cta.label)}</a></p>\n` : answerApp({ slug: app.slug, apple: store, play: app.playPackage ? `https://play.google.com/store/apps/details?id=${app.playPackage}` : '' })}    <div class="guide-art">${spot(g)}</div>
-${g.sections.map(section).join('')}
+${g.copy ? '    <p><button type="button" class="btn ghost sm print-btn" hidden>Print this page</button></p>\n' : ''}${g.sections.map(section).join('')}
     <section class="guide-sec" id="faq">
       <h2>Questions</h2>
       <div class="faq-list">
 ${g.faq.map(([q, a]) => `        <details>\n          <summary>${esc(q)}</summary>\n          <p>${html(a)}</p>\n        </details>`).join('\n')}
       </div>
     </section>
-${others.length ? `\n    <section class="guide-sec">\n      <h2>More guides</h2>\n      <ul class="guide-list">\n${others.map((o) => `        <li><a href="${o.slug}.html">${esc(o.h1)}</a></li>`).join('\n')}\n      </ul>\n    </section>\n` : ''}  </article>
+${others.length ? `\n    <section class="guide-sec${g.copy ? ' guide-more' : ''}">\n      <h2>More guides</h2>\n      <ul class="guide-list${g.copy ? ' guide-links' : ''}">\n${others.map((o) => `        <li><a href="${o.slug}.html">${esc(o.h1)}</a></li>`).join('\n')}\n      </ul>\n    </section>\n` : ''}  </article>
 </main>
 ${footer}
 </body>

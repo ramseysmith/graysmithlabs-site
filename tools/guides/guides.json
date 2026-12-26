@@ -4749,7 +4749,8 @@
       "holdLinksFrom": [
         "brown-noise-for-sleep",
         "rain-sounds-for-sleep",
-        "sleep-sounds-offline-on-a-plane"
+        "sleep-sounds-offline-on-a-plane",
+        "self-love-affirmations"
       ],
       "title": "Tinnitus Sounds for Sleep: What to Play at Night",
       "description": "Steady sounds that can mask ringing in the ears at night, how loud to play them, how to keep them on until morning, and when to see a doctor.",
@@ -5441,7 +5442,8 @@
     {
       "slug": "how-to-fill-out-a-w9",
       "holdLinksFrom": [
-        "bill-of-sale-template"
+        "bill-of-sale-template",
+        "self-love-affirmations"
       ],
       "art": "signpdf",
       "app": "penvelo",
@@ -5619,7 +5621,8 @@
       "slug": "new-year-affirmations",
       "holdLinksFrom": [
         "gratitude-affirmations",
-        "affirmations-for-men"
+        "affirmations-for-men",
+        "self-love-affirmations"
       ],
       "app": "saybright",
       "title": "New Year Affirmations 2027: 22 Lines, One a Day to Start",
@@ -5744,7 +5747,8 @@
       "slug": "fireplace-sounds-for-sleep",
       "holdLinksFrom": [
         "rain-sounds-for-sleep",
-        "brown-noise-for-sleep"
+        "brown-noise-for-sleep",
+        "self-love-affirmations"
       ],
       "app": "drift",
       "art": "sleep",
@@ -5850,7 +5854,8 @@
     {
       "slug": "overdue-invoice-messages",
       "holdLinksFrom": [
-        "fill-and-sign-w9-on-iphone"
+        "fill-and-sign-w9-on-iphone",
+        "self-love-affirmations"
       ],
       "app": "tallyhand",
       "art": "audit",
@@ -5979,7 +5984,8 @@
         "bromine-vs-chlorine-hot-tub",
         "hot-tub-log-sheet",
         "pool-chemical-log-sheet",
-        "hot-tub-test-strips-vs-drop-kit"
+        "hot-tub-test-strips-vs-drop-kit",
+        "self-love-affirmations"
       ],
       "app": "tubtender",
       "art": "cloudy",
@@ -6101,7 +6107,8 @@
     {
       "slug": "sign-a-contract-on-your-phone",
       "holdLinksFrom": [
-        "bill-of-sale-template"
+        "bill-of-sale-template",
+        "self-love-affirmations"
       ],
       "art": "signpdf",
       "app": "penvelo",
@@ -6216,7 +6223,8 @@
     {
       "slug": "deposit-invoice",
       "holdLinksFrom": [
-        "overdue-invoice-messages"
+        "overdue-invoice-messages",
+        "self-love-affirmations"
       ],
       "app": "tallyhand",
       "art": "invoice",
@@ -6316,6 +6324,106 @@
         [
           "Is a deposit refundable?",
           "That depends on what you agreed and on local law. Write it on the estimate and the deposit invoice before the client pays, in plain words."
+        ]
+      ]
+    },
+    {
+      "slug": "self-love-affirmations",
+      "app": "saybright",
+      "title": "Self Love Affirmations for Valentine's Day: A List",
+      "description": "37 self love affirmations for Valentine's Day: a night alone, after a breakup, and Galentine lines for friends. Copy or print.",
+      "h1": "Self love affirmations for Valentine's Day",
+      "answer": "Self love affirmations are short lines in the first person, such as \"I am the one place I can always come home to\", that you say to yourself with some kindness. Pick the moment that fits, choose two or three lines that feel true, and say them slowly. They work on Valentine's Day and on any other day.",
+      "updated": "2026-12-25",
+      "copy": true,
+      "sections": [
+        {
+          "h2": "A list of affirmations for self love",
+          "intro": "Say these in the mirror, or read them quietly. None of them asks you to feel perfect first.",
+          "list": [
+            "I am treating myself with the kindness I give my closest friends.",
+            "I look at my face in the mirror without hunting for flaws.",
+            "I do not have to love everything about me to be kind to me.",
+            "I talk to my body like it is on my side, because it is.",
+            "I am proud of who I am now, not only who I am becoming.",
+            "I give my own heart the care I hand out so easily to others.",
+            "I am on my own side today, even when I get it wrong.",
+            "I am not too much, and I am not too little.",
+            "I put my own name on the list of people I take care of."
+          ]
+        },
+        {
+          "h2": "Valentine's Day affirmations for adults spending the night alone",
+          "intro": "For a quiet February 14, when the day feels louder than you do.",
+          "list": [
+            "I am worthy of love, even when I feel alone.",
+            "I can enjoy a quiet evening with just my own company.",
+            "I am the one place I can always come home to.",
+            "I am just as lovable on quiet days when I do nothing at all.",
+            "I am allowed to feel this and still be okay.",
+            "I am enough before the list is done.",
+            "I feel at home in my own skin, even on uneasy days.",
+            "I keep some of the care I give away for myself."
+          ]
+        },
+        {
+          "h2": "Affirmations for after a breakup",
+          "intro": "For the first Valentine's Day without them, or any later one that still stings.",
+          "list": [
+            "I was whole before them, and I am whole without them.",
+            "My value did not leave when they did.",
+            "I am allowed to grieve a love that no longer fits my life.",
+            "I can miss what ended and still be glad for what comes next.",
+            "I am letting go of the version of us that lived in my head.",
+            "I am releasing the future I imagined with them.",
+            "I pick my own peace over the comfort of what was familiar.",
+            "I am finding the songs, foods and plans that were always just mine.",
+            "I am healing even on the days it does not feel like it.",
+            "I can wait for the love I want instead of settling for less."
+          ]
+        },
+        {
+          "h2": "Galentine affirmations and Valentine's Day affirmations for friends",
+          "intro": "Galentine's Day is February 13. Read one out loud at the table, or write one on a card for a friend.",
+          "list": [
+            "I have people who cheer when good things happen to me.",
+            "I can show up for my best friend without an agenda.",
+            "I am building a chosen family one honest conversation at a time.",
+            "I can keep showing up and let friendship grow slowly.",
+            "I am telling someone I appreciate them today.",
+            "I am celebrating other people without shrinking myself.",
+            "I can keep the friends who ask about my life.",
+            "I am a good friend, and I have good friends.",
+            "My friends love being around me.",
+            "I can be loved on my plainest and quietest days."
+          ]
+        },
+        {
+          "h2": "How to use them",
+          "steps": [
+            "Pick the moment above that sounds like today.",
+            "Choose two or three lines. Skip any that feel false.",
+            "Say each one slowly, out loud if you can.",
+            "Copy one into a note or print the page, so you can find it again."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "What are self love affirmations?",
+          "Short lines in the first person, such as \"I am on my own side today, even when I get it wrong\", that you say to yourself to practice being kinder to yourself."
+        ],
+        [
+          "What can I say on Valentine's Day if I am single?",
+          "Try \"I am worthy of love, even when I feel alone\" or \"I can enjoy a quiet evening with just my own company\". Keep the ones that feel true to you."
+        ],
+        [
+          "What are Galentine affirmations?",
+          "Lines about friendship, for Galentine's Day on February 13, such as \"I can show up for my best friend without an agenda\"."
+        ],
+        [
+          "Do affirmations work?",
+          "They can help you pause and speak to yourself more kindly. They are a self care habit, not a treatment. If low mood lasts or feels heavy, talk to a doctor or a counselor."
         ]
       ]
     }
