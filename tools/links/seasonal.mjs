@@ -1,8 +1,14 @@
 #!/usr/bin/env node
 // Seasonal footer links. The Thanksgiving countdown sits in every footer from
 // September 1 to Thanksgiving Day (America/Denver), and is taken out of every
-// footer and the home page's "Also here" line the day after. The Christmas
-// countdown stays all year. The daily holidays workflow runs this, so the
+// footer and the home page's "Also here" line the day after.
+//
+// One countdown sits in every footer and on the home page all year: Christmas
+// until December 24, New Year from December 25 to January 1, Valentine's Day from
+// January 2 to February 14, then Christmas again (Dec 25 2026: the New Year page
+// was out of Google from Dec 7 while about 380 footers pointed at the Christmas
+// page, whose season was over). Holiday pages list all of them and are left alone.
+// The daily holidays workflow runs this, so the
 // footer changes on its own; it is safe to run any number of times.
 //
 //   node tools/links/seasonal.mjs                    apply the rule for today
@@ -18,6 +24,19 @@ const [y, m, d] = today.split("-").map(Number);
 const first = new Date(Date.UTC(y, 10, 1)).getUTCDay();
 const tgDay = 1 + ((4 - first + 7) % 7) + 21;
 export const showThanksgiving = (m >= 9 && m < 11) || (m === 11 && d <= tgDay);
+
+const md = m * 100 + d;
+export const SEASONS = [
+  ["days-until-christmas", "Christmas countdown"],
+  ["days-until-new-year", "New Year countdown"],
+  ["days-until-valentines-day", "Valentine's Day countdown"],
+];
+export const season = md >= 1225 || md === 101 ? SEASONS[1] : md >= 102 && md <= 214 ? SEASONS[2] : SEASONS[0];
+const FOOT = new RegExp(`(<li><a href="(?:\\.\\./)*)(${SEASONS.map((x) => x[0]).join("|")})/">[^<]+</a></li>`, "g");
+const HOME = new RegExp(`(<a class="link" href=")(${SEASONS.map((x) => x[0]).join("|")})/">[^<]+</a>`, "g");
+// Only pages that carry exactly one of the season countdowns in the footer rotate.
+const rotateFoot = (html) => (html.match(FOOT) || []).length === 1 ? html.replace(FOOT, `$1${season[0]}/">${season[1]}</a></li>`) : html;
+const rotateHome = (line) => line.replace(HOME, `$1${season[0]}/">${season[1]}</a>`);
 
 const TG = (pre) => `<li><a href="${pre}days-until-thanksgiving/">Thanksgiving countdown</a></li>`;
 // The home page's "Also here" line: the Thanksgiving link is always its last item,
@@ -41,7 +60,7 @@ function walk(dir, out = []) {
 let changed = 0;
 for (const file of walk(SITE)) {
   const html = fs.readFileSync(file, "utf8");
-  let next = html;
+  let next = moreLinks(rotateFoot(html), rotateHome);
   if (showThanksgiving) {
     // Put the line back just above the Christmas line, with the same indent and prefix.
     next = next.replace(/^( *)<li><a href="((?:\.\.\/)*)days-until-christmas\/">Christmas countdown<\/a><\/li>/gm, (all, ind, pre, at, src) =>
@@ -53,4 +72,4 @@ for (const file of walk(SITE)) {
   }
   if (next !== html) { fs.writeFileSync(file, next); changed++; }
 }
-console.log(`seasonal: Thanksgiving footer link ${showThanksgiving ? "shown" : "hidden"} for ${today}, ${changed} pages changed`);
+console.log(`seasonal: Thanksgiving footer link ${showThanksgiving ? "shown" : "hidden"} for ${today}, season link ${season[1]}, ${changed} pages changed`);

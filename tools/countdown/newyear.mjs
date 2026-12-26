@@ -66,6 +66,7 @@ const datesHtml = dates.join("\n");
 const named = ["National Fruitcake Day", "National Bacon Day", "First Foot Day"].filter((n) => days.some((x) => x.names.includes(n)));
 const faq = [
   ["How many days until New Year's?", `The countdown at the top of this page shows the exact number of days, hours, minutes and seconds until midnight on New Year's Day in your own time zone. New Year's Day ${YEAR} is ${wdOf(YEAR)}, January 1, and New Year's Eve is ${eveOf(YEAR)}, December 31, ${YEAR - 1}.`],
+  ["How many days until New Year's Eve?", (() => { const n = Math.round((Date.UTC(YEAR - 1, 11, 31) - Date.UTC(dy, dm - 1, dd)) / 864e5); return `${n > 1 ? `There are ${n} days until New Year's Eve` : n === 1 ? "New Year's Eve is tomorrow" : n === 0 ? "New Year's Eve is today" : "New Year's Eve was yesterday"}, ${eveOf(YEAR)}, December 31, ${YEAR - 1}. It is always one day before the number on the countdown above, which runs to midnight.`; })()],
   [`What day of the week is New Year's Day ${YEAR}?`, `January 1, ${YEAR} falls on a ${wdOf(YEAR)}, and New Year's Eve is the ${eveOf(YEAR)} before it. New Year's Day is always January 1, so only the weekday changes from year to year.`],
   ["How many weeks until New Year's?", (() => { const n = Math.round((Date.UTC(YEAR, 0, 1) - Date.UTC(dy, dm - 1, dd)) / 864e5); const pl = (x, w) => `${x} ${w}${x === 1 ? '' : 's'}`; return n < 1 ? "It is New Year's Day." : `As of today there ${n === 1 ? 'is' : 'are'} ${pl(n, 'day')}${n < 7 ? '' : `, or ${pl(Math.floor(n / 7), 'week')}${n % 7 ? ` and ${pl(n % 7, 'day')}` : ''}`} until New Year's Day ${YEAR}. Divide the days on the countdown by 7 for the weeks.`; })()],
   ["Does the countdown use my time zone?", "Yes. It counts down to midnight on January 1 on your own device's clock, so it reaches zero at the moment the new year starts where you are, not in New York or London."],
@@ -80,7 +81,7 @@ const faqHtml = faq.map(([q, a]) => `        <details><summary>${esc(q)}</summar
 // countdown so search results show today's number; the script corrects it live.
 const LEFT = Math.round((Date.UTC(YEAR, 0, 1) - Date.UTC(dy, dm - 1, dd)) / 864e5);
 const title = LEFT > 1 ? `How Many Days Until New Year's? ${LEFT} Days (${wdOf(YEAR).slice(0, 3)}, Jan 1)` : `How Many Days Until New Year's ${YEAR}? Countdown`;
-const desc = `${LEFT > 1 ? `${LEFT} days until New Year's Day, ${wdOf(YEAR)}, January 1, ${YEAR}. ` : ""}Live countdown to midnight in your time zone, the next five years and a national day for every day until then.`;
+const desc = `${LEFT > 1 ? `${LEFT} days until New Year's Day, ${wdOf(YEAR)}, January 1, ${YEAR}, and ${LEFT - 1} until New Year's Eve. ` : ""}Live countdown to midnight in your time zone and a national day for every day until then.`;
 const URL = "https://graysmithlabs.com/days-until-new-year/";
 
 const template = fs.readFileSync(path.join(SITE, "reaction-time-test/index.html"), "utf8");
