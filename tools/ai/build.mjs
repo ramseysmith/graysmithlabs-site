@@ -5,6 +5,7 @@
 //      Banner, JSON LD (MobileApplication plus FAQPage) and a visible FAQ section
 // Idempotent: everything it owns sits between <!-- ai:... --> markers.
 // Usage: node tools/ai/build.mjs [--site .] [--check]
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { tagHtml } from "../links/tag.mjs";
@@ -231,6 +232,14 @@ for (const [dir, name] of Object.entries(TOOL_PAGES)) {
   write(file, between(fs.readFileSync(file, "utf8"), "crumbs", `<script type="application/ld+json">\n${JSON.stringify(ld, null, 2)}\n</script>`, "</head>"));
 }
 write(path.join(site, "llms.txt"), llmsTxt());
+
+// The press kit prints the same facts, so it is rebuilt here too (it went stale after a facts change on
+// Dec 26 2026). Offline: the icons and screenshots keep their own nightly refresh.
+if (!check) {
+  const file = path.join(site, "press/index.html"), before = fs.readFileSync(file, "utf8");
+  execFileSync(process.execPath, [path.join(site, "tools/press/build.mjs"), "--offline"]);
+  if (fs.readFileSync(file, "utf8") !== before) changed.push("press/index.html");
+}
 
 for (const p of problems) console.error(`problem: ${p}`);
 console.log(changed.length ? `${check ? "would change" : "changed"}: ${changed.join(", ")}` : "up to date");

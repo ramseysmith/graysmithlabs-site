@@ -64,14 +64,14 @@ test('generator PDFs have no blank or wasted pages', { skip: !chrome && 'no Chro
         rmSync(pdf, { force: true });
         await print([`--user-data-dir=${profile}`, '--no-pdf-header-footer', '--virtual-time-budget=4000', `--print-to-pdf=${pdf}`,
           `http://127.0.0.1:${server.address().port}/${page}/?kind=${kind}&n=${n}`], pdf);
-        rmSync(profile, { recursive: true, force: true, maxRetries: 5 });
+        rmSync(profile, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
         got[name] = (readFileSync(pdf, 'latin1').match(/\/Type\s*\/Page\b/g) || []).length;
         want[name] = pages;
       }
     }
   } finally {
     server.close();
-    if (!process.env.PDF_DIR) rmSync(dir, { recursive: true, force: true });
+    if (!process.env.PDF_DIR) rmSync(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
   }
   console.log(JSON.stringify(got));
   assert.deepEqual(got, want);
