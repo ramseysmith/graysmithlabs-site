@@ -27,7 +27,7 @@
           "intro": "Penvelo is a free iPhone and iPad app from Graysmith Labs made only for signing. It helps most when you were handed paper, when you sign often, or when you want the date next to your signature.",
           "steps": [
             "Open Penvelo and import the PDF from the Files app (save an email attachment to Files first) or Photos, or scan a paper page with the camera. The scanner finds the edges and straightens the page.",
-            "Create your signature once: draw it with your finger, or type your name in a script font. You can save your initials the same way; each signing places one mark plus the date.",
+            "Create your signature once: draw it with your finger, or type your name in a script font. You can save your initials the same way; each signing places one mark plus the date. On a computer, our <a href=\"../signature-maker/\">free online signature maker</a> saves a drawn or typed one as a picture.",
             "Place it on the line and pinch to resize it. Tap Date to stamp today's date beside it.",
             "Share the signed PDF to Mail, Messages, AirDrop or Files."
           ],
@@ -162,7 +162,7 @@
           "h2": "Step 4: Initial and sign",
           "paras": [
             "Many leases ask for initials on every page or beside certain clauses, and a full signature with the date at the end. Count them before you start so none get missed.",
-            "In Markup, save a second signature that is just your initials (plus button, Add Signature), then add it on each page that asks for it, and add your full signature last. Add the date with a text box.",
+            "In Markup, save a second signature that is just your initials (plus button, Add Signature), then add it on each page that asks for it, and add your full signature last. Add the date with a text box. On a computer, make both with our <a href=\"../signature-maker/\">signature maker</a> and place them as pictures.",
             "If you scanned a paper lease or only need the final signature, Penvelo does that part in a few taps: draw or type your signature, place it on the line, pinch to resize, and tap Date to stamp today's date. Penvelo places one signature per signing, so for initials on many pages Markup is quicker."
           ]
         },
@@ -2519,7 +2519,7 @@
         {
           "h2": "Signing a bill of sale on your phone",
           "paras": [
-            "You do not need a printer. Save the PDF to the Files app, tap Markup, add text boxes on the lines and add your signature. It works, but placing every text box by hand is slow.",
+            "You do not need a printer. Save the PDF to the Files app, tap Markup, add text boxes on the lines and add your signature. It works, but placing every text box by hand is slow. Filling it in on a computer? Make your signature with the <a href=\"../signature-maker/\">free signature maker</a> and add it as a picture.",
             "Penvelo for iPhone signs a PDF in a few taps with no account: import the bill of sale from Files, or scan a filled in paper copy with the camera, drag your saved signature onto the line, stamp the date beside it and share the signed PDF by Mail, Messages or AirDrop. The other person then signs their line on their own phone the same way, or you both sign one printed copy."
           ]
         },
@@ -4112,7 +4112,7 @@
         },
         {
           "h2": "Sign the form after you fill it",
-          "intro": "Most forms that need filling in also need a signature and a date. On a computer, the free <a href=\"../sign-pdf/\">sign PDF tool</a> adds a signature in the browser; on a phone, see <a href=\"sign-pdf-on-iphone.html\">how to sign a PDF on iPhone</a>.",
+          "intro": "Most forms that need filling in also need a signature and a date. On a computer, the free <a href=\"../sign-pdf/\">sign PDF tool</a> adds a signature in the browser, and the <a href=\"../signature-maker/\">signature maker</a> saves one as a transparent picture; on a phone, see <a href=\"sign-pdf-on-iphone.html\">how to sign a PDF on iPhone</a>.",
           "steps": [
             "Fill in every blank first, so the signature is the last mark on the page.",
             "On iPhone, Markup in Files can add a drawn signature. Penvelo is a free app from Graysmith Labs made only for signing: draw or type your signature once, place it on the line and tap Date to stamp today's date.",
@@ -6178,7 +6178,7 @@
         {
           "h2": "Sign on Android or a borrowed computer",
           "paras": [
-            "Open our free <a href=\"../sign-pdf/\">PDF signing page</a> in the browser, choose the contract, place your signature and save the signed PDF. The file stays on your device."
+            "Open our free <a href=\"../sign-pdf/\">PDF signing page</a> in the browser, choose the contract, place your signature and save the signed PDF. The file stays on your device. If the contract is a Word file, draw or type your name in the <a href=\"../signature-maker/\">signature maker</a> and insert the picture on your line."
           ]
         },
         {
