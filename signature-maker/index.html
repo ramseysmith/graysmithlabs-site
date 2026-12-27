@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Signature Maker: Draw or Type a Signature</title>
-<meta name="description" content="Make a free electronic signature online: draw it with your finger or mouse, or type your name in a script font, then download a transparent PNG. No upload.">
+<title>Free Online Signature Maker: Draw or Type, Save as PNG</title>
+<meta name="description" content="Free online signature maker: draw your signature with a finger or mouse, or type your name in six script fonts, then copy it or download a transparent PNG.">
 <link rel="canonical" href="https://graysmithlabs.com/signature-maker/">
 <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Graysmith Labs">
-<meta property="og:title" content="Free Signature Maker: Draw or Type a Signature">
-<meta property="og:description" content="Make a free electronic signature online: draw it with your finger or mouse, or type your name in a script font, then download a transparent PNG. No upload.">
+<meta property="og:title" content="Free Online Signature Maker: Draw or Type, Save as PNG">
+<meta property="og:description" content="Free online signature maker: draw your signature with a finger or mouse, or type your name in six script fonts, then copy it or download a transparent PNG.">
 <meta property="og:url" content="https://graysmithlabs.com/signature-maker/">
 <meta property="og:image" content="https://graysmithlabs.com/assets/apps/penvelo/og.jpg?v=1.9.4">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&family=Caveat:wght@500&family=Dancing+Script:wght@500&family=Great+Vibes&family=Homemade+Apple&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&family=Caveat:wght@500&family=Dancing+Script:wght@500&family=Great+Vibes&family=Homemade+Apple&family=Mrs+Saint+Delafield&family=Sacramento&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css?v=631475bb">
 <script src="../main.js?v=43cadaf9" defer></script>
 <meta name="apple-itunes-app" content="app-id=6759199184, affiliate-data=pt=128481288&amp;ct=signature-maker&amp;mt=8">
@@ -43,7 +43,7 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Draw a signature with a finger, mouse or stylus, or type a name in one of four script fonts, and download it as a transparent PNG. Everything runs in the browser and nothing is uploaded.",
+      "description": "Draw a signature with a finger, mouse or stylus, or type a name in one of six script fonts, then copy it or download it as a transparent PNG. Everything runs in the browser and nothing is uploaded.",
       "publisher": {
         "@type": "Organization",
         "name": "Graysmith Labs",
@@ -149,8 +149,8 @@
   <div class="wrap guide sg">
     <img class="tool-art" src="../assets/art/spots/signature.svg" alt="" width="320" height="200" style="background:#e5e5fb">
     <p class="crumbs"><a href="../apps/penvelo.html">Penvelo</a> &nbsp;/&nbsp; Signature maker</p>
-    <h1>Free signature maker</h1>
-    <p class="guide-answer">Draw your signature with a finger, mouse or stylus, or type your name in a script font, then download it as a transparent PNG for any document. It is free, needs no account, and nothing leaves your device.</p>
+    <h1>Free online signature maker</h1>
+    <p class="guide-answer">Draw your signature with a finger, mouse or stylus, or type your name in one of six script fonts, then copy it or download it as a transparent PNG for any document. It is free, needs no account, and nothing leaves your device.</p>
 
     <section class="sg-tool" aria-label="Signature maker">
       <div class="sg-tabs" role="tablist" aria-label="How to sign">
@@ -184,6 +184,8 @@
           <button class="sg-font" type="button" role="radio" aria-checked="false" data-font="Dancing Script" data-size="0.85">Jane Smith</button>
           <button class="sg-font" type="button" role="radio" aria-checked="false" data-font="Homemade Apple" data-size="0.7">Jane Smith</button>
           <button class="sg-font" type="button" role="radio" aria-checked="false" data-font="Caveat" data-size="0.95">Jane Smith</button>
+          <button class="sg-font" type="button" role="radio" aria-checked="false" data-font="Mrs Saint Delafield" data-size="1.1">Jane Smith</button>
+          <button class="sg-font" type="button" role="radio" aria-checked="false" data-font="Sacramento" data-size="1">Jane Smith</button>
         </div>
       </div>
 
@@ -195,6 +197,7 @@
           </span>
         </span>
         <button class="btn" type="button" id="sg-download">Download PNG</button>
+        <button class="btn ghost" type="button" id="sg-copy" hidden>Copy</button>
         <span class="sg-msg" id="sg-msg" aria-live="polite"></span>
       </div>
       <p class="guide-note">Your signature is drawn and saved only in this browser tab. Nothing is uploaded, and it is gone when you close the page.</p>
@@ -222,9 +225,14 @@
       <ol class="guide-steps">
         <li><strong>Draw or type.</strong> On a phone, sign with your finger in the box above. On a computer, use a mouse, trackpad or stylus. If drawing feels awkward, switch to Type and pick the script font that looks most like you.</li>
         <li><strong>Pick the ink.</strong> Black works everywhere. Blue makes it obvious on a printout which copy carries the original signature.</li>
-        <li><strong>Download the PNG.</strong> The file has a transparent background and is trimmed to the ink, so it drops onto a signature line without a white box around it.</li>
+        <li><strong>Copy it or download the PNG.</strong> Copy puts the signature on your clipboard, ready to paste into an email or a document. The file has a transparent background and is trimmed to the ink, so it drops onto a signature line without a white box around it.</li>
         <li><strong>Place it on the document.</strong> In Word or Google Docs, insert it as an image and set it in front of the text. For a PDF, our <a href="../sign-pdf/">free PDF signer</a> puts it on the line in your browser.</li>
       </ol>
+    </section>
+
+    <section class="guide-sec">
+      <h2>Type a signature instead of drawing it</h2>
+      <p>Switch to Type, enter your name, and the six fonts show it at once so you can compare them. Great Vibes and Sacramento read clearly and suit forms. Mrs Saint Delafield and Homemade Apple look the most like real pen strokes. Initials work too: type two or three letters and download them as a separate file for the pages that ask for initials.</p>
     </section>
 
     <section class="guide-sec">
@@ -254,20 +262,44 @@
 <script>
 (() => {
   const $ = (id) => document.getElementById(id), msg = $('sg-msg'), pad = signaturePad();
+  function finished(out, text) {
+    msg.textContent = text;
+    // The PDF signer in this tab can pick the signature up.
+    try { sessionStorage.setItem('gl_sig', out.toDataURL('image/png')); } catch (e) {}
+    $('sg-pdf').hidden = false;
+    // Penvelo is for iPhone and iPad, so an Android phone gets no card.
+    if (!/Android/.test(navigator.userAgent)) $('sg-next').hidden = false;
+  }
   $('sg-download').addEventListener('click', async () => {
     const out = await pad.render();
     if (!out) { msg.textContent = pad.empty(); return; }
     out.toBlob((blob) => {
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'signature.png';
       document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-      msg.textContent = 'Saved signature.png. On iPhone, open it from Downloads and tap Share, then Save Image.';
-      // The PDF signer in this tab can pick the signature up.
-      try { sessionStorage.setItem('gl_sig', out.toDataURL('image/png')); } catch (e) {}
-      $('sg-pdf').hidden = false;
-      // Penvelo is for iPhone and iPad, so an Android phone gets no card.
-      if (!/Android/.test(navigator.userAgent)) $('sg-next').hidden = false;
+      finished(out, 'Saved signature.png. On iPhone, open it from Downloads and tap Share, then Save Image.');
     }, 'image/png');
   });
+  // Copy shows only where the browser can put a picture on the clipboard. Safari wants the
+  // clipboard call inside the tap itself, so the picture is handed over as a promise.
+  if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+    $('sg-copy').hidden = false;
+    $('sg-copy').addEventListener('click', async () => {
+      let out = null;
+      const picture = pad.render().then((c) => {
+        if (!c) throw new Error('empty');
+        out = c;
+        return new Promise((done, fail) => c.toBlob((b) => (b ? done(b) : fail(new Error('no picture'))), 'image/png'));
+      });
+      picture.catch(() => {});
+      try {
+        await navigator.clipboard.write([new ClipboardItem({ 'image/png': picture })]);
+        finished(out, 'Copied. Paste it into Word, Google Docs, Pages or an email.');
+      } catch (e) {
+        await picture.catch(() => {});
+        msg.textContent = out ? 'This browser did not allow the copy. Use Download PNG instead.' : pad.empty();
+      }
+    });
+  }
   // A phone or iPad gets the store button, a computer gets the code to scan.
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
   $('sg-next').classList.add(ios ? 'sg-ios' : 'sg-desk');
