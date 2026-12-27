@@ -241,6 +241,14 @@ if (!check) {
   if (fs.readFileSync(file, "utf8") !== before) changed.push("press/index.html");
 }
 
+// So does the apps index, which lists each app's free features (it failed the Site doctor the same
+// way on Dec 27 2026).
+if (!check) {
+  const file = path.join(site, "apps/index.html"), before = fs.readFileSync(file, "utf8");
+  execFileSync(process.execPath, [path.join(site, "tools/apps-index/build.mjs")]);
+  if (fs.readFileSync(file, "utf8") !== before) changed.push("apps/index.html");
+}
+
 for (const p of problems) console.error(`problem: ${p}`);
 console.log(changed.length ? `${check ? "would change" : "changed"}: ${changed.join(", ")}` : "up to date");
 if (problems.length || (check && changed.length)) process.exit(1);
