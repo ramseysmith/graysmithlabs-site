@@ -125,16 +125,16 @@
       "height": 560
     },
     "picture": {
-      "title": "Four difficulty tiers",
-      "text": "The grid grows, distractors multiply, and the timer shrinks until Tier 4 gives you about a second.",
+      "title": "A 14 day training plan",
+      "text": "One drill of about a minute a day, and a graph of your test days from day 1 to day 14. Miss a day and your place waits. Free, on iPhone and iPad.",
       "shot": 3,
-      "top": 128,
-      "height": 640
+      "top": 0,
+      "height": 880
     },
     "cards": [
       {
-        "title": "Streak multipliers",
-        "text": "Five in a row for 2x, ten for 3x, twenty for 5x. One miss resets it all."
+        "title": "Four difficulty tiers",
+        "text": "The grid grows, distractors multiply, and the timer shrinks until Tier 4 gives you about a second."
       },
       {
         "title": "Fair and free",
@@ -147,8 +147,8 @@
         "text": "A punchy pop and haptic on every hit, a screen shake and a hint on every miss."
       },
       {
-        "title": "Personal bests",
-        "text": "High score, longest streak, top tier reached, and games played, all tracked."
+        "title": "Challenge a friend",
+        "text": "Send your reaction time with a link to beat it, or share your weekly speed card. On iPhone and iPad."
       },
       {
         "title": "Plays your way",
@@ -158,6 +158,7 @@
     "plans": {
       "free": [
         "The Reaction Test and every game",
+        "The 14 day training plan on iPhone and iPad",
         "The Daily Challenge",
         "Coins earned every round to spend in the shop",
         "More than 50 achievements",
