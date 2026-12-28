@@ -3,7 +3,7 @@
 .hd h1 { font-size: clamp(36px, 5.4vw, 60px); margin: 28px 0 18px; max-width: 20ch; }
 .hd .lede { margin-bottom: 36px; }
 .hd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
-.hd-card { border: 1px solid var(--line); border-radius: 20px; padding: 28px; background: var(--card); }
+.hd-card { border: 1px solid var(--line); border-radius: 12px; padding: 28px; background: var(--card); }
 .hd-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
 .hd-emoji { font-size: 34px; line-height: 1; }
 .hd-card h2 { font-size: 24px; max-width: none; margin-bottom: 10px; }
@@ -12,7 +12,7 @@
 .hd-more { margin-top: 20px; }
 .hd-app {
   display: flex; gap: 22px; align-items: flex-start; margin: 56px 0;
-  border: 1px solid var(--accent); border-radius: 22px; padding: 28px; background: var(--card);
+  border: 1px solid var(--accent); border-radius: 12px; padding: 28px; background: var(--card);
 }
 .hd-app > img { width: 64px; height: 64px; border-radius: 15px; box-shadow: var(--shadow); flex: none; }
 .hd-app h2 { font-size: 26px; max-width: none; margin-bottom: 8px; }
@@ -26,7 +26,7 @@
   text-decoration: none; transition: border-color 0.2s;
 }
 .hd-month a:hover { border-color: var(--muted); }
-.hd-month b { font-family: var(--serif); font-weight: 400; font-size: 18px; }
+.hd-month b { font-weight: 600; font-size: 18px; }
 .hd-month span { color: var(--muted); font-size: 13.5px; }
 .hd-months { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
 .hd-months a {
@@ -53,16 +53,8 @@
 .hd-table thead th { color: var(--muted); font-weight: 500; font-size: 13px; }
 
 /* Drawings from CelebriDay, on a stage tinted by kind */
-.hd-stage { display: grid; place-items: center; border-radius: 16px; overflow: hidden; aspect-ratio: 2 / 1; background: radial-gradient(80% 110% at 50% 100%, var(--s1), var(--s2)); --s1: #fff3d6; --s2: #f6dfb2; }
-.hd-stage img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.4s cubic-bezier(0.2, 1.4, 0.4, 1); transform-origin: 50% 84%; }
-.cat-food { --s1: #ffe9d4; --s2: #f7cfa8; }
-.cat-nature { --s1: #e6f3d8; --s2: #bfdcab; }
-.cat-health, .cat-awareness { --s1: #fde6e6; --s2: #f3c5c9; }
-.cat-arts { --s1: #efe4fb; --s2: #d5c1ee; }
-.cat-tech { --s1: #dfeafb; --s2: #b6cdef; }
-.cat-sports { --s1: #dff3ea; --s2: #a9d9c2; }
-.cat-cultural { --s1: #e0eef4; --s2: #b4d3e0; }
-.cat-fun { --s1: #fff1c9; --s2: #f8d98a; }
+.hd-stage { padding: 12px 0; display: grid; place-items: center; border-radius: 8px; overflow: hidden; aspect-ratio: 2 / 1; background: var(--card); }
+.hd-stage img { width: 100%; height: 100%; object-fit: contain; }
 .hd-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
 .hd-card > .hd-stage { border-radius: 0; }
 .hd-body { padding: 26px 28px 28px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
@@ -75,10 +67,9 @@
 .hd-ways li::marker { color: var(--accent); }
 .hd-by { font-size: 13px; color: var(--muted); margin: -18px 0 32px; }
 .hd-tiles { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 16px; margin-bottom: 48px; }
-.hd-tile { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 10px 10px 16px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); text-decoration: none; transition: transform 0.2s ease, box-shadow 0.2s ease; }
-.hd-tile:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
-.hd-tile:hover .hd-stage img { transform: scale(1.1) rotate(-2deg); }
-.hd-tile b { font-family: var(--serif); font-weight: 400; font-size: 18px; line-height: 1.2; margin: 6px 6px 0; }
+.hd-tile { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 10px 10px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); text-decoration: none; transition: border-color 0.15s ease; }
+.hd-tile:hover { border-color: var(--ink); }
+.hd-tile b { font-family: var(--serif); font-weight: 600; font-size: 18px; line-height: 1.2; margin: 6px 6px 0; }
 .hd-tile > span:not(.hd-stage) { color: var(--muted); font-size: 13px; line-height: 1.5; margin: 0 6px; }
 .hd-tile > .hd-off:not(.hd-stage) { color: var(--accent); font-weight: 500; }
 .hd-faq { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 28px 40px; }
@@ -99,7 +90,7 @@
 
 /* Today page: the date answer first ("what day is it"), then the holidays. */
 .td-h1 { margin-bottom: 18px; }
-.td-now { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px 28px 22px; margin-bottom: 28px; box-shadow: var(--shadow); }
+.td-now { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 28px 28px 22px; margin-bottom: 28px; box-shadow: var(--shadow); }
 .td-big { font-family: var(--serif); line-height: 1.05; margin: 0 0 22px; display: flex; flex-direction: column; gap: 4px; }
 .td-big .td-small { font-family: var(--sans); font-size: 15px; color: var(--muted); letter-spacing: .02em; }
 .td-big b { font-size: clamp(44px, 9vw, 76px); font-weight: 600; color: var(--accent); }
@@ -123,3 +114,10 @@
 .hd-code code { font-family: var(--mono); font-size: 13.5px; line-height: 1.55; }
 .hd-code .btn { margin-top: 10px; }
 .hd-widget { margin: 0 0 32px; }
+/* On a phone the answer and the store buttons share the first screen */
+@media (max-width: 520px) {
+  .td-h1 { font-size: 28px; margin-bottom: 10px; }
+  .hd > .td-h1 + .lede { font-size: 16px; line-height: 1.45; margin-bottom: 16px; }
+  .answer-app.td-app { margin: 16px 0 24px; }
+  .answer-app.td-app .aa-text p { display: none; }
+}

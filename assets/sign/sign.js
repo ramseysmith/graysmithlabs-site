@@ -233,7 +233,7 @@
   });
   $('sp-date').addEventListener('click', () => {
     const text = new Date().toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' });
-    const c = document.createElement('canvas'), g = c.getContext('2d'), font = '500 64px "Spline Sans", Helvetica, Arial, sans-serif';
+    const c = document.createElement('canvas'), g = c.getContext('2d'), font = '500 64px "Hanken Grotesk", Helvetica, Arial, sans-serif';
     g.font = font; c.width = Math.ceil(g.measureText(text).width) + 12; c.height = 88;
     g.font = font; g.fillStyle = pad.ink(); g.textBaseline = 'middle'; g.fillText(text, 6, 46);
     add(c.toDataURL('image/png'), c.height / c.width, 0.22, 'Date');

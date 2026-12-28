@@ -51,7 +51,7 @@ const OPENAPI = {
   },
   servers: [{ url: `${ORIGIN}/holidays/api` }],
   paths: {
-    "/today.json": { get: { operationId: "getToday", summary: "Today's holidays, for the date in Denver, Colorado", responses: { 200: { description: "One day", content: { "application/json": { schema: { $ref: "#/components/schemas/Day" } } } } } } },
+    "/today.json": { get: { operationId: "getToday", summary: "Today's holidays, for the date in US Mountain Time", responses: { 200: { description: "One day", content: { "application/json": { schema: { $ref: "#/components/schemas/Day" } } } } } } },
     "/{date}.json": {
       get: {
         operationId: "getDay",
@@ -201,7 +201,7 @@ ${code("snip-iframe", IFRAME_SNIPPET)}
     <h2 class="hd-h2" id="feed">The JSON feed</h2>
     <p>One file per date, from yesterday to ${DAYS_AHEAD} days ahead, open to any origin and rebuilt every morning. Ask for the date you want:</p>
 ${code("snip-url", `${ORIGIN}/holidays/api/${today}.json`)}
-    <p>There is also <a href="api/today.json">today.json</a>, which follows the date in Denver, Colorado. If your readers are elsewhere, use the dated file. A tool can read the <a href="api/openapi.json">OpenAPI description</a>.</p>
+    <p>There is also <a href="api/today.json">today.json</a>, which follows the date in US Mountain Time. If your readers are elsewhere, use the dated file. A tool can read the <a href="api/openapi.json">OpenAPI description</a>.</p>
 ${code("snip-js", `const date = new Date().toLocaleDateString("en-CA"); // 2027-03-14\nconst day = await fetch(\`${ORIGIN}/holidays/api/\${date}.json\`).then((r) => r.json());\nconsole.log(day.holidays[0].name);`)}
     <p>A day looks like this. The main holiday comes first.</p>
     <div class="hd-code"><pre tabindex="0"><code>${esc(JSON.stringify(sample, null, 2))}</code></pre></div>

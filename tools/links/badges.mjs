@@ -8,8 +8,8 @@
 // Any btn-row holding an App Store text button and a Google Play text button becomes the badge pair,
 // so it only touches apps on Play (products.json playPackage). Guides, best lists, tool pages and the
 // app pages (Ramsey, Dec 16 2026: the app pages had only generic text buttons); on an app page an
-// iPhone only app gets the App Store badge alone. The home page keeps its own card design: homeHtml
-// writes its hero badge pair and the Play button on each card from the same list. tagHtml runs it, so every builder and
+// iPhone only app gets the App Store badge alone. On the home page homeHtml
+// fills the badge slots from the same list. tagHtml runs it, so every builder and
 // `node tools/links/tag.mjs` keep it, and `--check` fails a page that still has the text buttons.
 import fs from "node:fs";
 import path from "node:path";
@@ -59,32 +59,27 @@ const appOf = (play) => byPackage[/id=([\w.]+)/.exec(play)?.[1]];
 const playHref = (app, rel) => `https://play.google.com/store/apps/details?id=${app.playPackage}&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3D${rel.startsWith("press") ? "press" : "app-page"}`;
 const appOfApple = (href) => byAppleId[/\/id(\d+)/.exec(href)?.[1]];
 
-// Home page: the official badge pair in the hero (the two developer pages) and a Play button beside
-// the App Store button on the card of every app with a playPackage.
+// Home page: badges are filled between <!-- stores:SLUG --> and <!-- /stores --> from products.json, so
+// an app gains its Google Play badge there the day it has a playPackage. "all" is the pair of
+// developer pages in the opening section.
 const DEV_APPLE = "https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911?ct=home-hero";
 const DEV_PLAY = "https://play.google.com/store/apps/developer?id=Graysmith+Labs+LLC";
-const PLAY_ICON = '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M2.6 1.2c-.2.2-.3.5-.3.9v11.8c0 .4.1.7.3.9l6.5-6.8-6.5-6.8Z"/><path fill="#EA4335" d="m9.8 8.7-6.6 6.9c.3.1.7 0 1.1-.2l7.7-4.4-2.2-2.3Z"/><path fill="#FBBC04" d="m13.2 6.7-2.3-1.3-2.4 2.6 2.4 2.5 2.3-1.3c.9-.5.9-2 0-2.5Z"/><path fill="#34A853" d="M3.2.4l6.6 6.9 2.2-2.3L4.3.6C3.9.4 3.5.3 3.2.4Z"/></svg>';
-const CARD_STORES = /(?:<div class="ac-stores">)?(<a class="ac-store" href="https:\/\/apps\.apple\.com\/[^"]*" [^>]*data-app="([a-z]+)"[^>]*>.*?<\/a>)(?:<a class="ac-store ac-play".*?<\/a><\/div>)?/g;
-const HERO = /(\n([ \t]*))(?:<div class="store-badges hh-stores">[\s\S]*?<\/div>\n[ \t]*)?<a class="hh-proof"/;
+const SLOT = /<!-- stores:([a-z]+) -->[\s\S]*?<!-- \/stores -->/g;
+const badge = (store, href, alt, lazy) => store === "apple"
+  ? `<a class="sb sb-apple" href="${href}" rel="noopener"><img src="assets/badges/app-store-badge-black.svg" alt="${alt}" width="120" height="40"${lazy}></a>`
+  : `<a class="sb sb-google" href="${href}" rel="noopener"><img src="assets/badges/google-play-badge.png" alt="${alt}" width="155" height="60"${lazy}></a>`;
 
 function homeHtml(html) {
-  const onPlay = all.filter((a) => a.playPackage);
-  const names = new Intl.ListFormat("en-US").format(onPlay.map((a) => a.name));
-  return html
-    .replace(CARD_STORES, (m0, apple, slug) => {
-      const app = onPlay.find((a) => a.slug === slug);
-      if (!app) return apple;
-      const href = `https://play.google.com/store/apps/details?id=${app.playPackage}&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Dhome-strip`;
-      return `<div class="ac-stores">${apple}<a class="ac-store ac-play" href="${href}" rel="noopener" data-app="${slug}" aria-label="${app.name} on Google Play">${PLAY_ICON}</a></div>`;
-    })
-    .replace(HERO, (m0, nl, pad) => {
-      if (!onPlay.length) return `${nl}<a class="hh-proof"`;
-      return `${nl}<div class="store-badges hh-stores">
-${pad}  <a class="sb sb-apple" href="${DEV_APPLE}" rel="noopener"><img src="assets/badges/app-store-badge-black.svg" alt="Download Graysmith Labs apps on the App Store" width="120" height="40"></a>
-${pad}  <a class="sb sb-google" href="${DEV_PLAY}" rel="noopener"><img src="assets/badges/google-play-badge.png" alt="Get ${names} on Google Play" width="155" height="60"></a>
-${pad}</div>${nl}<a class="hh-proof"`;
-    })
-    .replace(/(<b>\d+ apps on the App Store<\/b><span>)[^<]*(?=<\/span>)/, (m0, a) => `${a}${names} on Google Play too`);
+  const names = new Intl.ListFormat("en-US").format(all.filter((a) => a.playPackage).map((a) => a.name));
+  return html.replace(SLOT, (m0, slug) => {
+    const app = all.find((a) => a.slug === slug);
+    if (slug !== "all" && !app) throw new Error(`index.html: no app ${slug} in products.json`);
+    const links = !app
+      ? badge("apple", DEV_APPLE, "Graysmith Labs apps on the App Store", "") + badge("google", DEV_PLAY, `${names} on Google Play`, "")
+      : badge("apple", `https://apps.apple.com/us/app/id${app.appStoreId}?pt=128481288&amp;ct=home-strip&amp;mt=8`, `Download ${app.name} on the App Store`, ' loading="lazy"')
+        + (app.playPackage ? badge("google", `https://play.google.com/store/apps/details?id=${app.playPackage}&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Dhome-strip`, `Get ${app.name} on Google Play`, ' loading="lazy"') : "");
+    return `<!-- stores:${slug} --><div class="store-badges">${links}</div><!-- /stores -->`;
+  });
 }
 
 // the trademark lines, once, at the foot of every page that shows the badges

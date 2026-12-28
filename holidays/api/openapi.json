@@ -18,7 +18,7 @@
     "/today.json": {
       "get": {
         "operationId": "getToday",
-        "summary": "Today's holidays, for the date in Denver, Colorado",
+        "summary": "Today's holidays, for the date in US Mountain Time",
         "responses": {
           "200": {
             "description": "One day",

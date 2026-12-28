@@ -60,28 +60,29 @@ function assistantSource(referrer, search) {
   document.addEventListener("auxclick", tap, true);
 })();
 
+// Store taps by everyone else: the page, which store and a new random number for that tap, no cookie
+// (privacy.html says so). Pages with an app answer block carry the same counter inline
+// (tools/links/answer-app.mjs) and set glTap first, so a tap is never counted twice.
 (function () {
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var head = document.querySelector(".site-head");
+  if (window.glTap || !/(^|\.)graysmithlabs\.com$/.test(location.hostname) || /utm_source=gltest/.test(location.search)) return;
+  window.glTap = 1;
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var store = a.hostname === "apps.apple.com" ? "apple" : a.hostname === "play.google.com" ? "play" : null;
+    if (!store) return;
+    try {
+      fetch("https://us.i.posthog.com/i/v0/e/", { method: "POST", keepalive: true, body: JSON.stringify({
+        api_key: "phc_vMLLD6ip4tqbFEKexKPgbqgaG45ScfsZcBfvfULsNC8L", event: "web_store_click",
+        distinct_id: "web-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 10),
+        properties: { store: store, page: location.pathname, in_block: !!a.closest(".answer-app"), $process_person_profile: false }
+      }) }).catch(function () {});
+    } catch (x) {}
+  }, true);
+})();
 
-  // Header: shadow once scrolled, plus a thin reading progress bar
-  if (head) {
-    var bar = document.createElement("div");
-    bar.className = "progress";
-    bar.setAttribute("aria-hidden", "true");
-    head.appendChild(bar);
-    var ticking = false;
-    var onScroll = function () {
-      ticking = false;
-      var max = document.documentElement.scrollHeight - innerHeight;
-      head.classList.toggle("scrolled", scrollY > 8);
-      bar.style.setProperty("--p", max > 0 ? Math.min(scrollY / max, 1) : 0);
-    };
-    addEventListener("scroll", function () {
-      if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
-    }, { passive: true });
-    onScroll();
-  }
+(function () {
+  var head = document.querySelector(".site-head");
 
   // Android visitors: Google Play first wherever the app is on it
   if (/Android/i.test(navigator.userAgent)) {
@@ -94,10 +95,6 @@ function assistantSource(referrer, search) {
     });
     document.querySelectorAll(".store-badges").forEach(function (row) {
       var play = row.querySelector(".sb-google");
-      if (play) row.insertBefore(play, row.firstChild);
-    });
-    document.querySelectorAll(".ac-stores").forEach(function (row) {
-      var play = row.querySelector(".ac-play");
       if (play) row.insertBefore(play, row.firstChild);
     });
   }
@@ -116,73 +113,6 @@ function assistantSource(referrer, search) {
     });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
   }
-
-  // Scroll reveal, staggered among siblings. Anything already on screen is left alone.
-  var targets = document.querySelectorAll(
-    ".sec-head, .service, .app-card, .step, .feature, .engage, .audit, .about > div, .faq > div, " +
-    ".contact-card, .checks li, .gallery figure, .pager, .ai-note > *, .facts-bar > div, .split > div"
-  );
-  if ("IntersectionObserver" in window && !reduced) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-      });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    targets.forEach(function (el) {
-      if (el.closest(".reveal") || el.getBoundingClientRect().top < innerHeight) return;
-      var sibs = Array.prototype.filter.call(el.parentNode.children, function (c) { return c.matches(el.tagName); });
-      el.style.setProperty("--delay", Math.min(sibs.indexOf(el), 5) * 0.08 + "s");
-      el.classList.add("reveal");
-      io.observe(el);
-    });
-  }
-
-  // Count up stats when they come into view
-  var counters = document.querySelectorAll("[data-count]");
-  if (counters.length && "IntersectionObserver" in window && !reduced) {
-    var co = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        co.unobserve(e.target);
-        var el = e.target, raw = el.getAttribute("data-count");
-        var end = parseFloat(raw), dec = (raw.split(".")[1] || "").length, t0 = null;
-        var step = function (t) {
-          if (!t0) t0 = t;
-          var k = Math.min((t - t0) / 1200, 1), eased = 1 - Math.pow(1 - k, 3);
-          el.textContent = (end * eased).toFixed(dec);
-          if (k < 1) requestAnimationFrame(step);
-        };
-        requestAnimationFrame(step);
-      });
-    }, { threshold: 0.6 });
-    counters.forEach(function (c) { co.observe(c); });
-  }
-
-  // Hero art: gentle pointer parallax
-  var art = document.querySelector(".hero-art");
-  if (art && !reduced && matchMedia("(pointer: fine)").matches) {
-    addEventListener("pointermove", function (e) {
-      var x = (e.clientX / innerWidth - 0.5) * 18, y = (e.clientY / innerHeight - 0.5) * 14;
-      art.style.setProperty("--tx", x.toFixed(1) + "px");
-      art.style.setProperty("--ty", y.toFixed(1) + "px");
-    }, { passive: true });
-  }
-
-  // Copy email button next to the address in every contact card
-  document.querySelectorAll(".contact-card .email").forEach(function (a) {
-    if (!navigator.clipboard) return;
-    var b = document.createElement("button");
-    b.type = "button";
-    b.className = "copy-btn";
-    b.textContent = "Copy";
-    b.addEventListener("click", function () {
-      navigator.clipboard.writeText("ramsey@graysmithlabs.com").then(function () {
-        b.textContent = "Copied";
-        setTimeout(function () { b.textContent = "Copy"; }, 1800);
-      });
-    });
-    a.insertAdjacentElement("afterend", b);
-  });
 
   // Keep the copyright year current
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });

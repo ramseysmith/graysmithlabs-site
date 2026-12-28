@@ -257,8 +257,8 @@ function shell({ title, description, canonical, body, extraHead = "" }) {
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
 <meta name="apple-itunes-app" content="app-id=${APP_ID}">
-<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1110" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Graysmith Labs">
 <meta property="og:title" content="${esc(title)}">
@@ -274,7 +274,7 @@ function shell({ title, description, canonical, body, extraHead = "" }) {
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="holidays.css">
 <script src="../main.js" defer></script>
@@ -283,14 +283,13 @@ ${/noindex/.test(extraHead) ? "" : ADS_HEAD}${extraHead}</head>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap">
-    <a class="mark" href="../"><span class="glyph">G</span> Graysmith Labs</a>
+    <a class="mark" href="../">Graysmith Labs</a>
     <nav class="nav" aria-label="Main">
       <div class="nav-links" id="nav-links">
         <a href="../#apps">Apps</a>
         <a href="../#tools">Free tools</a>
         <a href="../holidays/">Holidays</a>
         <a href="../guides/">Guides</a>
-        <a href="https://valentinetide.com/?utm_source=graysmithlabs.com&amp;utm_medium=web&amp;utm_campaign=nav" rel="noopener">Valentine Tide</a>
         <a href="../about.html">About</a>
         <a class="menu-cta" href="../#apps">Get the apps &rarr;</a>
       </div>
@@ -306,8 +305,8 @@ ${body}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="mark" href="../"><span class="glyph">G</span> Graysmith Labs</a>
-        <p class="blurb">An independent app maker in Colorado. Seven apps for iPhone, four also on Android, plus free tools and Valentine Tide, our goth surf label.</p>
+        <a class="mark" href="../">Graysmith Labs</a>
+        <p class="blurb">An independent app maker. Seven apps for iPhone, four also on Android, plus free web tools.</p>
       </div>
       <div>
         <span class="label">Holidays</span>
@@ -358,13 +357,14 @@ ${MONTHS.map((n, i) => `          <li><a href="${monthSlug(i + 1)}.html">${n}</a
           <li><a href="https://apps.apple.com/us/developer/graysmith-labs-llc/id1871756911">Our App Store page</a></li>
           <li><a href="https://play.google.com/store/apps/developer?id=Graysmith+Labs+LLC">Our Google Play page</a></li>
           <li><a href="../about.html">About and contact</a></li>
+          <li><a href="https://valentinetide.com/?utm_source=graysmithlabs.com&amp;utm_medium=web&amp;utm_campaign=footer" rel="noopener">Valentine Tide</a></li>
           <li><a href="../privacy.html">Privacy policy</a></li>
         </ul>
       </div>
     </div>
     <div class="foot-base">
-      <span>&copy; <span data-year>2026</span> Graysmith Labs LLC &middot; A Colorado limited liability company</span>
-      <span>Made in Colorado, United States</span>
+      <span>&copy; <span data-year>2026</span> Graysmith Labs LLC</span>
+      <span>United States</span>
     </div>
   </div>
 </footer>
@@ -816,7 +816,8 @@ function indexPage(data, today, years, daysWithContent) {
   const body = `  <div class="wrap hd">
     <p class="eyebrow">What is today? What day is it?</p>
     <h1 class="td-h1">${names.length ? `Today's national day: <span id="td-h1-name">${esc(h1Names(names))}</span>` : "What day is it today?"}</h1>
-${all.length ? `    <p class="lede">Today, <span id="fun-date">${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}</span>, is <span id="fun-names">${esc(listNames(names))}</span>. Each is on our checked list of national days, with what it celebrates and ways to join in below. Our CelebriDay app names the day each morning, and today and tomorrow are free.</p>\n` : ""}    <section class="td-now" aria-label="Today's date">
+${all.length ? `    <p class="lede">Today, <span id="fun-date">${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}</span>, is <span id="fun-names">${esc(listNames(names))}</span>. Each is on our checked list of national days, with what it celebrates and ways to join in below. Our CelebriDay app names the day each morning, and today and tomorrow are free.</p>\n` : ""}${todayAppCard(nb, tomorrowName)}
+    <section class="td-now" aria-label="Today's date">
       <p class="td-big"><span class="td-small">Today is</span> <b id="td-weekday">${WEEKDAYS[date.getUTCDay()]}</b><span id="td-date">${label(m, d)}, ${y}</span></p>
       <ul class="td-facts">
         <li><b>Day <span id="td-doy">${f.doy}</span></b><span>of <span id="td-len">${f.len}</span></span></li>
@@ -825,7 +826,6 @@ ${all.length ? `    <p class="lede">Today, <span id="fun-date">${WEEKDAYS[date.g
 ${nb ? `        <li>${linkOr(nb.href, "", `<b><span class="hd-off" data-at="${nb.at}">${nb.off === 0 ? "Today" : nb.off === 1 ? "Tomorrow" : `In ${nb.off} days`}</span></b><span>${esc(nb.name)}${nb.href ? " &rarr;" : ""}</span>`)}</li>\n` : ""}      </ul>
       <p class="td-note">The date in the United States, updated every night. If your device shows a different date, the page switches to yours.</p>
     </section>
-${todayAppCard(nb, tomorrowName)}
     <h2 class="hd-h2" id="holidays">What national day is it today?</h2>
     <p class="lede">Today is <b id="today-date">${WEEKDAYS[date.getUTCDay()]}, ${label(m, d)}</b>${all.length ? `, and the holidays are <span id="today-names">${esc(listNames(names))}</span>` : ""}.</p>
     ${BYLINE}
@@ -1080,12 +1080,12 @@ writeEmbed({ data, resolveRule, isIndexed, artOf, storyOf, show, slug, monthSlug
   const s = h && storyOf(h, m, d);
   const lead = s ? s.story.split(/\n\n+/)[0] : h?.description ?? "";
   const block = h ? `      <article class="td">
-        <div class="td-art"><img src="assets/holidays/${artOf(h, m, d)}.svg" alt="Drawing for ${esc(show(h.name))}" width="400" height="200"></div>
-        <div class="td-body">
-          <p class="eyebrow">${label(m, d)}</p>
+        <img src="assets/holidays/${artOf(h, m, d)}.svg" alt="Drawing for ${esc(show(h.name))}" width="400" height="200" loading="lazy">
+        <div>
+          <p class="eyebrow">Today, ${label(m, d)}</p>
           <h2>${esc(show(h.name))}</h2>
           <p>${esc(lead)}</p>
-          <a class="btn chunky" href="holidays/">What else is today? <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          <p><a class="link" href="holidays/">Everything observed today</a></p>
         </div>
       </article>
 ` : "";

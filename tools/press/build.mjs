@@ -96,7 +96,7 @@ ${v.shots.map((u, i) => `        <img src="${esc(u.replace(/1320x2868|2868x1320/
       </div>
       <h3>Facts</h3>
       <dl>
-        <dt>Developer</dt><dd>Graysmith Labs LLC, Colorado, United States</dd>
+        <dt>Developer</dt><dd>Graysmith Labs LLC, United States</dd>
         <dt>Platforms</dt><dd>${esc(a.platforms)}</dd>
         <dt>Category</dt><dd>${esc(a.storeCategory)}</dd>
         <dt>Price</dt><dd>${esc(a.pricing)} <span class="muted">US prices as of ${day(date)}.</span></dd>
@@ -119,8 +119,8 @@ ${a.features.map((f) => `        <li>${esc(f)}</li>`).join("\n")}
 <title>${title}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
-<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#131513" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1110" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Graysmith Labs">
 <meta property="og:title" content="${title}">
@@ -159,7 +159,7 @@ ${chrome(about, "header")}
     <article class="press">
       <h1>Graysmith Labs press kit</h1>
       <p class="lede">For writers and list makers. Text, icons and screenshots on this page may be used to write about these apps.</p>
-      <p>Graysmith Labs is a small independent app maker in Colorado, United States. Contact: <a href="mailto:${EMAIL}?subject=Press">${EMAIL}</a></p>
+      <p>Graysmith Labs is an independent app maker in the United States. Contact: <a href="mailto:${EMAIL}?subject=Press">${EMAIL}</a></p>
       <p>${apps.map((a) => `<a href="#${a.slug}">${esc(a.name)}</a>`).join(" &middot; ")}</p>
 ${apps.map(section).join("\n")}
     </article>
