@@ -317,7 +317,7 @@
   async function share(avg, best) {
     let url = 'https://graysmithlabs.com/reaction-time-test/';
     let text = `My reaction time: ${avg} ms average, best ${best} ms (${rate(avg)}). Can you beat it?`;
-    if (beat !== null && valid(avg)) { url += `?beat=${avg}`; text = `My reaction time is ${avg} ms on average. Can you beat it?`; }
+    if (valid(avg)) { url += `?beat=${avg}`; if (beat !== null) text = `My reaction time is ${avg} ms on average. Can you beat it?`; }
     const msg = document.getElementById('rt-msg');
     if (navigator.share) { try { await navigator.share({ text, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
     try { await navigator.clipboard.writeText(`${text} ${url}`); msg.textContent = 'Copied. Paste it anywhere.'; } catch (e) { msg.textContent = `${text} ${url}`; }
@@ -326,7 +326,7 @@
   function finish() {
     const avg = Math.round(times.reduce((a, b) => a + b, 0) / times.length), best = Math.min(...times);
     set('done', `${avg} ms average`, 'Tap to try again');
-    out.innerHTML = `<p class="rt-score"><b>${avg} ms</b> average, best <b>${best} ms</b>. That is ${rate(avg)} for a tap or click test.</p>${scale(avg)}<p class="rt-share-row"><button type="button" class="btn ghost rt-share" id="rt-share">Share my score</button> <span class="rt-msg" id="rt-msg" aria-live="polite"></span></p><p class="rt-cta">Want to see it get faster? <a href="https://apps.apple.com/us/app/id6759490849?pt=128481288&amp;ct=reaction-time-test&amp;mt=8" rel="noopener">BlitzTap</a> for iPhone and <a href="https://play.google.com/store/apps/details?id=com.graysmithlabs.blitztap&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Dreaction-time-test" rel="noopener">Android</a> has a Reaction Test and tracks your reaction time across every game you play, with your best today and a 7 day trend. On iPhone it also has a free 14 day training plan, one short drill a day.</p>`;
+    out.innerHTML = `<p class="rt-score"><b>${avg} ms</b> average, best <b>${best} ms</b>. That is ${rate(avg)} for a tap or click test.</p>${scale(avg)}<p class="rt-share-row"><button type="button" class="btn ghost rt-share" id="rt-share">Challenge a friend</button> <span class="rt-msg" id="rt-msg" aria-live="polite"></span></p><p class="rt-cta">Want to see it get faster? <a href="https://apps.apple.com/us/app/id6759490849?pt=128481288&amp;ct=reaction-time-test&amp;mt=8" rel="noopener">BlitzTap</a> for iPhone and <a href="https://play.google.com/store/apps/details?id=com.graysmithlabs.blitztap&amp;referrer=utm_source%3Dgraysmithlabs.com%26utm_medium%3Dweb%26utm_campaign%3Dreaction-time-test" rel="noopener">Android</a> has a Reaction Test and tracks your reaction time across every game you play, with your best today and a 7 day trend. On iPhone it also has a free 14 day training plan, one short drill a day.</p>`;
     const btn = document.getElementById('rt-share');
     btn.addEventListener('click', () => share(avg, best));
     if (beat !== null) { if (valid(avg)) btn.textContent = 'Share your time back'; verdict(avg); }
