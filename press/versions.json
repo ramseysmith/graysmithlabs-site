@@ -13,18 +13,18 @@
     "bytes": 2187592
   },
   "celebriday": {
-    "version": "1.9.0",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/57/f8/4157f8d6-4f5d-28d8-6e3a-ca348df669fd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "version": "1.9.1",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/74/2c/bd742c45-1e66-ea7a-b3ed-b4c2e8847c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
     "shots": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/08/70/870870e5-b68d-3bb4-77c9-8ff5c230b326/1-today.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/80/b6/fd80b696-e4e8-6b79-2488-028d06de42d6/2-story.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/ab/aa/12abaae7-488f-9d67-b2f6-671df539ed0b/3-quiz.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/c6/ca/bfc6cabb-1ec8-f57d-1018-0136951f0ada/4-stamps.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/a7/9c/4ba79ccf-f22c-52df-5fc0-35f57bf804b5/5-share.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/36/43/f13643ed-9c02-fedd-d7aa-cd64f2f3d8d6/6-birthday.png/1320x2868bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/ad/7a/5aad7a94-0610-34ac-9e42-ae12ddb96ce6/7-calendar.png/1320x2868bb.jpg"
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/78/5c/b9785cc3-38c7-e728-fd9b-5cb44ddb7074/1-today.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/54/d4/e454d4f2-1913-e969-d6d2-541e2d46857e/2-quiz.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/2b/f7/232bf7a7-0ad0-64bd-3b80-8ed116471e95/3-stamps.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/9f/43/1c9f432c-c5b3-1d9d-43b4-fc2c824300e8/4-people.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/92/38/5a9238d4-90f5-c92b-a9b0-5a648ffe5580/5-story.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/39/fd/2339fd8a-8821-6bc1-385b-4454cae40f0f/6-avatar.png/1320x2868bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/84/3f/c2843f20-d304-0df0-5c3a-48739e755c10/7-calendar.png/1320x2868bb.jpg"
     ],
-    "bytes": 2935614
+    "bytes": 2694930
   },
   "blitztap": {
     "version": "1.11.0",
