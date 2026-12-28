@@ -509,15 +509,18 @@ const giftLink = (campaign) => `<p class="hd-guide">Valentine's gift idea from o
 // A body link from every day and month page in a countdown's season to that countdown, so
 // Google recrawls the countdown pages when their searches peak (Dec 18 2026: the New Year
 // countdown fell out of Google Dec 7 while only the footer linked it).
+const NEW_YEAR_LINES = `Read our <a href="../guides/new-year-affirmations.html">New Year affirmations</a>, one a day for January 1 to 7`;
 function seasonLinks(m, d, lead) {
   const links = [];
   if (m === 11) links.push(`<a href="../days-until-thanksgiving/">how many days until Thanksgiving</a>`, `<a href="../days-until-christmas/">how many days until Christmas</a>`);
   if (m === 12 && d <= 25) links.push(`<a href="../days-until-christmas/">how many days until Christmas</a>`);
   if (m === 12) links.push(`<a href="../days-until-new-year/">how many days until New Year's</a>`);
   if ((m === 1 && d >= 2) || (m === 2 && d <= 14)) links.push(`<a href="../days-until-valentines-day/">how many days until Valentine's Day</a>`);
-  if (!links.length) return "";
+  // The week either side of January 1 also points at the affirmations written for it.
+  const fresh = (m === 12 && d >= 26) || (m === 1 && d <= 7) ? `${lead}<p class="hd-count">Starting fresh? ${NEW_YEAR_LINES}.</p>` : "";
+  if (!links.length) return fresh;
   const list = links.length === 1 ? links[0] : `${links.slice(0, -1).join(", ")} and ${links[links.length - 1]}`;
-  return `${lead}<p class="hd-count">Counting down? See ${list}.</p>`;
+  return `${fresh}${lead}<p class="hd-count">Counting down? See ${list}.</p>`;
 }
 
 // Days where a much bigger day sat second or later: it leads the title, description,
@@ -649,7 +652,10 @@ function todayAppCard(nb, tomorrow) {
   const heading = tomorrow
     ? `Tomorrow is <span id="td-tomorrow">${esc(tomorrow)}</span>. Your phone can tell you first.`
     : `Get today's holiday on your phone every morning`;
-  const cdLinks = nb && (nb.name === "Christmas Day" || nb.name === "New Year's Day") ? ` Counting down? See <a href="../days-until-christmas/">how many days until Christmas</a> and <a href="../days-until-new-year/">how many days until New Year's</a>.` : "";
+  // Once Christmas has passed, a link that counts down to the next one helps nobody.
+  const nyLink = `<a href="../days-until-new-year/">how many days until New Year's</a>`;
+  const cdLinks = xmas ? ` Counting down? See <a href="../days-until-christmas/">how many days until Christmas</a> and ${nyLink}.`
+    : nb && nb.name === "New Year's Day" ? ` Counting down? See ${nyLink}. ${NEW_YEAR_LINES}.` : "";
   const lead = `You looked up the date. CelebriDay brings the day to you: each morning a note names the holiday, with a fun fact and a card made for sharing${xmas ? `, and its Coming up tab counts down to Christmas` : ""}.`;
   return answerApp({
     slug: "celebriday", apple: APP_URL, play: PLAY_URL, cls: "td-app", title: heading,
