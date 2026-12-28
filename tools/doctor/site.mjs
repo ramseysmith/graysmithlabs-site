@@ -119,6 +119,7 @@ const RULES = {
   "img-size": ["WARN", "every img has width and height (no layout shift)"],
   "folder-index": ["FAIL", "a folder holding three or more indexable pages has an index page (graysmithlabs.com/apps/ was a 404 until Dec 24 2026)"],
   depth: ["FAIL", "every app page, tool page, guide hub and comparison hub is within two clicks of the home page"],
+  place: ["FAIL", "no page says the company is in Colorado (Ramsey, Dec 28 2026: independent app maker, United States at most); terms.html names the state for governing law"],
   dashes: ["WARN", "no en or em dashes in page text (house writing rule)"],
 };
 
@@ -178,6 +179,8 @@ for (const p of pages) {
   if (!inbound.get(p.file) && p.url !== "/") add("orphan", p.url);
   const dash = p.text.match(/[^\s]{0,20}\s?[\u2013\u2014]\s?[^\s]{0,20}/);
   if (dash) add("dashes", `${p.url} "${dash[0].trim()}"`);
+  const place = p.url === "/terms.html" ? null : p.text.match(/[^.]{0,40}(?:in|A) Colorado(?: limited|,|\.|\s+by Graysmith)[^.]{0,30}/);
+  if (place && /made|built|maker|company|based|studio|Graysmith/i.test(place[0])) add("place", `${p.url} "${place[0].trim()}"`);
 }
 for (const u of sitemap) {
   const p = byUrl.get(u);
