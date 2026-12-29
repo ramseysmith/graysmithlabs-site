@@ -849,6 +849,7 @@ ${bigTiles.join("\n")}
 ${adSlot("today")}${appPitch("a new holiday")}
     <p class="hd-more"><a class="link" href="calendar.html">Add every national day to your iPhone or Google Calendar &rarr;</a></p>
     <p class="hd-more"><a class="link" href="widget.html">Put today's holiday on your own website, free &rarr;</a></p>
+    <p class="hd-more"><a class="link" href="../best/holiday-apps.html">Compare apps that tell you what holiday it is today &rarr;</a></p>
     <h2 class="hd-h2">Browse by month</h2>
     <ul class="hd-months">
 ${MONTHS.map((n, i) => `      <li><a href="${monthSlug(i + 1)}.html">${n}</a></li>`).join("\n")}
@@ -970,6 +971,7 @@ ${upcoming.map(({ h, at }) => `      <li><a href="${dayHref(data, at.getUTCMonth
       <div><h3>Outlook</h3><p>In Outlook on the web, open Add calendar, Subscribe from web, paste the feed address and name it National Days.</p></div>
     </div>
 ${appPitch("one national day")}
+    <p class="hd-more"><a class="link" href="../best/holiday-apps.html">Rather have an app? Compare apps that tell you what holiday it is today &rarr;</a></p>
     <h2 class="hd-h2">Questions</h2>
     <div class="hd-faq">
 ${CAL_FAQ.map(([q, a]) => `      <div><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join("\n")}
