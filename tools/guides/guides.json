@@ -516,6 +516,7 @@
       "slug": "how-much-chlorine-to-add-to-hot-tub",
       "art": "chlorine",
       "app": "tubtender",
+      "ppid": "57cb716d-d668-4efd-8a62-cf366c0e6d6a",
       "title": "How Much Chlorine to Add to a Hot Tub (by Tub Size)",
       "description": "How much chlorine to add to a hot tub: about 1¾ tsp of dichlor or 2½ fl oz of 6% bleach raises a 400 gallon tub by 3 ppm. Keep it at 3 to 10 ppm.",
       "h1": "How much chlorine to add to a hot tub",
@@ -1367,6 +1368,7 @@
       "slug": "hot-tub-test-strips-vs-drop-kit",
       "art": "testing",
       "app": "tubtender",
+      "ppid": "10e4a933-6537-4f99-94fd-45a4831809a4",
       "title": "Test Strips vs Drops for a Hot Tub: Which Is Accurate?",
       "description": "Strips are fine for routine checks; drops are more accurate when a reading looks wrong. What to do when the two disagree, and what your drops mean in ppm.",
       "h1": "Hot tub test strips vs drops: which test to trust",
@@ -4860,6 +4862,7 @@
     {
       "slug": "hot-tub-chemical-calculator-app-gallons",
       "app": "tubtender",
+      "ppid": "57cb716d-d668-4efd-8a62-cf366c0e6d6a",
       "title": "Is There a Hot Tub App That Doses for My Gallons?",
       "description": "TubTender asks for your gallons once, saves them and sizes every dose to your tub. Free test and dose plan on iPhone, no account. What is paid.",
       "h1": "Is there a hot tub chemical calculator app that takes my gallons?",
