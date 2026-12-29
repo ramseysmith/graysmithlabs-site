@@ -72,7 +72,7 @@ const faq = [
   ["Does the countdown use my time zone?", "Yes. It counts down to midnight on January 1 on your own device's clock, so it reaches zero at the moment the new year starts where you are, not in New York or London."],
   [`When is New Year's Day ${YEAR + 1}?`, `New Year's Day ${YEAR + 1} is ${wdOf(YEAR + 1)}, January 1, ${YEAR + 1}.`],
   ["Is New Year's Day a federal holiday?", "Yes. New Year's Day is a federal holiday in the United States. When January 1 falls on a Saturday, federal workers get the Friday before off, and when it falls on a Sunday, the Monday after. New Year's Eve is not a federal holiday."],
-  ["What national days are between Christmas and New Year's?", `The list on this page shows every verified observance from December 26 to January 1${named.length ? `, such as ${named.join(", ")}` : ""}. The CelebriDay app names each one in a morning notification.`],
+  ["What national days are between Christmas and New Year's?", `The list on this page shows every verified observance from December 26 to January 1${named.length ? `, such as ${named.join(", ")}` : ""}. The CelebriDay app names each one in a daily notification.`],
 ];
 const faqLd = faq.map(([q, a]) => `        {\n          "@type": "Question",\n          "name": ${JSON.stringify(q)},\n          "acceptedAnswer": {\n            "@type": "Answer",\n            "text": ${JSON.stringify(a)}\n          }\n        }`).join(",\n");
 const faqHtml = faq.map(([q, a]) => `        <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n");

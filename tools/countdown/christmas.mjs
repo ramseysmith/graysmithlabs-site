@@ -71,7 +71,7 @@ const faq = [
   ["How many sleeps until Christmas?", "The number of sleeps is the same as the number of days shown in the countdown: each night between now and Christmas Eve counts as one sleep, and the last one is the night of December 24."],
   [`When is Christmas ${YEAR + 1}?`, `Christmas ${YEAR + 1} is ${wdOf(YEAR + 1)}, December 25.`],
   ["Is Christmas a federal holiday?", "Yes. Christmas Day has been a federal holiday in the United States since 1870. When December 25 falls on a Saturday, federal workers get the Friday before off, and when it falls on a Sunday, the Monday after."],
-  ["What national days are in December before Christmas?", `The list on this page shows every verified observance from Black Friday to Christmas, such as ${["National Ugly Sweater Day", "Festivus", "National Eggnog Day"].filter((n) => days.some((x) => x.names.includes(n))).join(", ")}. The CelebriDay app names each one in a morning notification.`],
+  ["What national days are in December before Christmas?", `The list on this page shows every verified observance from Black Friday to Christmas, such as ${["National Ugly Sweater Day", "Festivus", "National Eggnog Day"].filter((n) => days.some((x) => x.names.includes(n))).join(", ")}. The CelebriDay app names each one in a daily notification.`],
 ];
 const faqLd = faq.map(([q, a]) => `        {\n          "@type": "Question",\n          "name": ${JSON.stringify(q)},\n          "acceptedAnswer": {\n            "@type": "Answer",\n            "text": ${JSON.stringify(a)}\n          }\n        }`).join(",\n");
 const faqHtml = faq.map(([q, a]) => `        <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n");

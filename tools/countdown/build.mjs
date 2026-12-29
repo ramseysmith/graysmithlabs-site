@@ -69,7 +69,7 @@ const faq = [
   ["Why is Thanksgiving always on a Thursday?", "Presidents set Thanksgiving on a Thursday by proclamation from the 1860s on, and a 1941 law fixed it as the fourth Thursday of November, which is the rule the United States still follows."],
   [`When is Thanksgiving ${YEAR + 1}?`, `Thanksgiving ${YEAR + 1} is Thursday, November ${thanksgiving(YEAR + 1)}.`],
   ["When is Canadian Thanksgiving?", "Canada celebrates Thanksgiving on the second Monday of October, so it comes about six weeks before Thanksgiving in the United States."],
-  ["What national days are in Thanksgiving week?", `The list on this page shows every verified observance from November 1 to Thanksgiving, such as ${days.filter((x) => x.d >= TG - 7 && x.d < TG).flatMap((x) => x.names).slice(0, 3).join(", ")}. The CelebriDay app names each one in a morning notification.`],
+  ["What national days are in Thanksgiving week?", `The list on this page shows every verified observance from November 1 to Thanksgiving, such as ${days.filter((x) => x.d >= TG - 7 && x.d < TG).flatMap((x) => x.names).slice(0, 3).join(", ")}. The CelebriDay app names each one in a daily notification.`],
 ];
 const faqLd = faq.map(([q, a]) => `        {\n          "@type": "Question",\n          "name": ${JSON.stringify(q)},\n          "acceptedAnswer": {\n            "@type": "Answer",\n            "text": ${JSON.stringify(a)}\n          }\n        }`).join(",\n");
 const faqHtml = faq.map(([q, a]) => `        <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n");

@@ -72,8 +72,8 @@
     },
     "cards": [
       {
-        "title": "Morning notifications",
-        "text": "A cheerful alert with today's holiday before you are out of bed, and its fun fact one tap away."
+        "title": "A daily note",
+        "text": "A cheerful alert with today's holiday, and its fun fact one tap away."
       },
       {
         "title": "The whole year",
@@ -97,7 +97,7 @@
     "plans": {
       "free": [
         "Today and tomorrow, each with its own drawing and fun fact",
-        "The morning note",
+        "The daily note",
         "Share pictures for every holiday",
         "Your own birthday holiday and one person in People",
         "Up to three saved holidays"
