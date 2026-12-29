@@ -179,8 +179,8 @@
       "description": "Is there an app that tells you what holiday it is every day? Yes: CelebriDay, Checkiday, National Holiday Today and more, compared.",
       "h1": "Is there an app that tells you what holiday it is every day?",
       "topic": "Holidays",
-      "answer": "Yes. CelebriDay, Checkiday, National Holiday Today and National Day: Calendar 2026 each tell you what holiday it is every day on iPhone, CelebriDay is on Android too, and a free calendar feed can put every national day in the calendar you already use. Pick CelebriDay for drawings and cards to share, Checkiday for sourced write ups, National Holiday Today for a widget and the largest following, and Apple Calendar if you only need public holidays.",
-      "updated": "2026-12-02",
+      "answer": "Yes. CelebriDay, Checkiday, National Holiday Today and National Day: Calendar 2026 each tell you what holiday it is every day on iPhone, CelebriDay is on Android too, and a free calendar feed can put every national day in the calendar you already use. Pick CelebriDay for drawings and cards to share, Checkiday for week and month observances, National Holiday Today for a widget and the largest following, and Apple Calendar if you only need public holidays.",
+      "updated": "2026-12-29",
       "how": [
         "<strong>Every day covered.</strong> Hundreds of real observances, from National Pizza Day to World Emoji Day, with dates you can trust.",
         "<strong>Something to share.</strong> Most people look up the day to post it, tell a coworker or plan a theme.",
@@ -203,11 +203,11 @@
         },
         {
           "name": "Checkiday",
-          "best": "Best for sourced detail",
-          "body": "Checkiday writes detailed pages for each observance with where it came from, and ships updates several times a month. It has a widget and a well known website.",
+          "best": "Best for week and month observances",
+          "body": "Checkiday lists what is celebrated on any day, including week, month and year long observances. Tap a holiday to read more about it and share it, or add its home screen widget. An optional Checkiday+ plan is $9.99 a year.",
           "pros": [
-            "Detailed origins for each day",
-            "Widget and frequent updates"
+            "Week, month and year observances",
+            "Home screen widget"
           ],
           "cons": "Text first, with less to share as a picture."
         },
@@ -219,17 +219,17 @@
             "Years of ratings and polish",
             "Home screen widget"
           ],
-          "cons": "Stock style imagery rather than art made for each day."
+          "cons": "Its store listing shows one time unlocks from $2.99."
         },
         {
           "name": "National Day: Calendar 2026",
           "best": "Best for the biggest list",
-          "body": "This app leads with more than 1,000 holidays and fun days and pitches them as conversation starters.",
+          "body": "This app leads with more than 1,000 days to celebrate, with religious and international calendars too.",
           "pros": [
             "Very large list",
-            "Photo led design"
+            "Filters in a calendar view"
           ],
-          "cons": "A smaller, newer app with few ratings so far."
+          "cons": "Its listing says the calendar, event details and countdowns need a premium subscription."
         },
         {
           "name": "Apple Calendar",
@@ -255,16 +255,16 @@
         "Checkiday": [
           "Yes",
           "Text",
-          "Sourced detail"
+          "Week and month days"
         ],
         "National Holiday Today": [
           "Yes",
-          "Yes",
+          "Shares facts",
           "Widget, big following"
         ],
         "National Day: Calendar 2026": [
           "Yes",
-          "Yes",
+          "Not stated",
           "1,000 plus days"
         ],
         "Apple Calendar": [
@@ -292,23 +292,30 @@
         ],
         [
           "What is a free alternative to Checkiday?",
-          "Checkiday is free itself. If you want a picture of the day to share rather than a write up, CelebriDay is free for today and tomorrow, art, fun facts and share pictures included, and our <a href=\"../holidays/\">national day calendar</a> lists every day by month at no cost."
+          "Checkiday is free to download, with an optional paid plan. If you want a picture of the day to share rather than a write up, CelebriDay is free for today and tomorrow, art, fun facts and share pictures included, and our <a href=\"../holidays/\">national day calendar</a> lists every day by month at no cost."
         ],
         [
           "Does the iPhone Calendar show national days?",
           "No. Apple Calendar shows public holidays like Thanksgiving, not fun observances like National Donut Day. You need an app such as CelebriDay for those."
         ]
+      ],
+      "checked": "2026-12-29",
+      "sources": [
+        "CelebriDay: <a href=\"https://apps.apple.com/us/app/id6760971240\" rel=\"noopener\">App Store listing</a>",
+        "Checkiday: <a href=\"https://apps.apple.com/us/app/id1392571763\" rel=\"noopener\">App Store listing</a>",
+        "National Holiday Today: <a href=\"https://apps.apple.com/us/app/id445281146\" rel=\"noopener\">App Store listing</a>",
+        "National Day: Calendar 2026: <a href=\"https://apps.apple.com/us/app/id6740716819\" rel=\"noopener\">App Store listing</a>"
       ]
     },
     {
       "slug": "document-signing-apps",
       "app": "penvelo",
       "title": "Apps to Sign Documents on iPhone Compared (2026)",
-      "description": "Apps to sign a PDF or paper form on iPhone in 2026: Penvelo, Markup, Adobe Fill & Sign, DocuSign and Signeasy, with what each costs and needs.",
+      "description": "Apps to sign a PDF or paper form on iPhone in 2026: Penvelo, Markup, Acrobat Reader, DocuSign and Signeasy, with what each costs and needs.",
       "h1": "Apps to sign documents on iPhone, compared",
       "topic": "Signing",
-      "answer": "For a PDF already on your phone, the built in Markup tool is free and enough. If someone sent you a DocuSign request, sign it there for free. Penvelo is for paper forms and repeat signing, Adobe Fill & Sign for form fields, and Signeasy for sending a few requests.",
-      "updated": "2026-11-25",
+      "answer": "For a PDF already on your phone, the built in Markup tool is free and enough. If someone sent you a DocuSign request, sign it there for free. Penvelo is for paper forms and repeat signing, Adobe Acrobat Reader for form fields, and Signeasy for sending a few requests.",
+      "updated": "2026-12-29",
       "how": [
         "<strong>Paper and PDF.</strong> Leases and permission slips often arrive on paper, not as a file.",
         "<strong>No account.</strong> Signing one document should not mean a new login.",
@@ -338,33 +345,33 @@
           "cons": "No date stamp, and paper needs a separate scan first."
         },
         {
-          "name": "Adobe Fill & Sign",
+          "name": "Adobe Acrobat Reader",
           "best": "Best for filling in form fields",
-          "body": "Adobe's free app is good at typing into form fields and signing. It works best when you are happy to use an Adobe account.",
+          "body": "Adobe's Fill & Sign tools now live in its free Acrobat Reader app: open a PDF, type into the form and sign it with your finger. Adobe says you need no subscription to fill in or sign, and no account to read PDFs.",
           "pros": [
             "Strong form filling",
-            "Free to use"
+            "Signing is free"
           ],
-          "cons": "Saving a plain local copy is less direct than in simpler apps."
+          "cons": "A large PDF app with paid tools you may not need."
         },
         {
           "name": "DocuSign",
           "best": "Best when someone sends you a DocuSign request",
-          "body": "Signing documents other people send you through DocuSign is free. Sending documents for others to sign is where the paid plans start.",
+          "body": "Docusign says its app includes unlimited free signing with no monthly limit. Sending documents for others to sign is where its paid plans come in.",
           "pros": [
             "Legally robust audit trail",
             "Free to sign what you are sent"
           ],
-          "cons": "Overkill, and an account, for signing your own PDF."
+          "cons": "Overkill for signing your own PDF."
         },
         {
           "name": "Signeasy",
           "best": "Best for occasional sending",
-          "body": "Signeasy lets you sign and send documents, with the first few documents free before a paid plan.",
+          "body": "Signeasy lets you sign documents yourself, send them for signature or collect signatures in person. Its pricing page offers a free trial, and the App Store lists paid plans and a pack of 10 documents for $9.99.",
           "pros": [
             "Sign and request signatures in one app"
           ],
-          "cons": "Account required and a limited free tier."
+          "cons": "Ongoing use needs a paid plan or a document pack."
         }
       ],
       "table": [
@@ -383,19 +390,19 @@
           "Yes",
           "Already installed"
         ],
-        "Adobe Fill & Sign": [
+        "Adobe Acrobat Reader": [
           "Free",
           "Optional",
           "Form fields"
         ],
         "DocuSign": [
           "Free to sign",
-          "No",
+          "Not stated",
           "Requests from others"
         ],
         "Signeasy": [
-          "A few documents",
-          "No",
+          "Free trial",
+          "Not stated",
           "Send for signature"
         ]
       },
@@ -416,6 +423,14 @@
           "Do I need DocuSign to sign a PDF?",
           "No. You only need DocuSign when someone sends you a DocuSign request. To sign your own PDF, use Markup or Penvelo. Our free <a href=\"../signature-maker/\">signature maker</a> also makes a signature image in the browser."
         ]
+      ],
+      "checked": "2026-12-29",
+      "sources": [
+        "Penvelo: <a href=\"https://apps.apple.com/us/app/id6759199184\" rel=\"noopener\">App Store listing</a>",
+        "Markup: <a href=\"https://support.apple.com/guide/iphone/fill-out-forms-and-sign-documents-iph0d99d4ac3/ios\" rel=\"noopener\">Apple's iPhone User Guide</a>",
+        "Adobe Acrobat Reader: <a href=\"https://apps.apple.com/us/app/id469337564\" rel=\"noopener\">App Store listing</a>",
+        "DocuSign: <a href=\"https://apps.apple.com/us/app/id474990205\" rel=\"noopener\">App Store listing</a>",
+        "Signeasy: <a href=\"https://apps.apple.com/us/app/id381786507\" rel=\"noopener\">App Store listing</a> and <a href=\"https://signeasy.com/pricing\" rel=\"noopener\">Signeasy's pricing page</a>"
       ]
     },
     {
@@ -426,7 +441,7 @@
       "h1": "Reaction time apps and reflex games, compared",
       "topic": "Reflexes",
       "answer": "To measure one reaction time in a browser, use Human Benchmark or our free reaction time test. To test and then train it as a game on iPhone or Android, try BlitzTap, which has a Reaction Test and tracks your time across its games. Reaction Time: Test and Training has the most variety, and Reflex suits racing fans.",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "how": [
         "<strong>Training, not just testing.</strong> A test tells you a number; a game you come back to moves it.",
         "<strong>Fair to play.</strong> No energy systems, wait timers or pay to win.",
@@ -449,9 +464,9 @@
         {
           "name": "Human Benchmark",
           "best": "Best quick reaction time test",
-          "body": "The classic browser test: wait for the screen to turn green, then tap. It gives you a millisecond average and a chart of where you sit.",
+          "body": "The well known browser test: wait for the screen to turn green, then tap. Nothing to install.",
           "pros": [
-            "Free, in any browser",
+            "Runs in any browser",
             "Well known benchmark"
           ],
           "cons": "A test, not a game you will keep playing."
@@ -459,22 +474,22 @@
         {
           "name": "Reaction Time: Test & Training",
           "best": "Best for variety",
-          "body": "This app bundles dozens of reaction tests and training activities, free with ads, with a one time Pro unlock for all of them and Game Center leaderboards.",
+          "body": "This app bundles 35 reaction tests and training activities plus arcade games. Visual and choice reaction tests are included. Many others, and Game Center leaderboards, open for 24 hours after a rewarded ad or for good with Pro, which the App Store lists at $0.99.",
           "pros": [
             "Many test types",
             "One time Pro unlock"
           ],
-          "cons": "Feels more like a toolbox than a game."
+          "cons": "Feels more like a toolbox than a game, with very few ratings so far."
         },
         {
           "name": "Reflex: Reaction Time Trainer",
           "best": "Best for racing fans",
-          "body": "A set of eight small games, including a start lights test inspired by Formula 1, that measure reaction time to the millisecond.",
+          "body": "A $1.99 app with eight small games, including a start lights test inspired by Formula 1, that measure reaction time to the millisecond.",
           "pros": [
             "F1 style start lights",
             "Several game types"
           ],
-          "cons": "A newer app with few ratings so far."
+          "cons": "Paid up front, with very few ratings so far."
         }
       ],
       "table": [
@@ -491,15 +506,15 @@
         "Human Benchmark": [
           "Yes",
           "Test",
-          "Millisecond average"
+          "Nothing to install"
         ],
         "Reaction Time: Test & Training": [
           "Yes, ads",
           "Tests",
-          "Many activities"
+          "35 activities"
         ],
         "Reflex: Reaction Time Trainer": [
-          "Yes",
+          "$1.99 to buy",
           "Mini games",
           "F1 start lights"
         ]
@@ -521,6 +536,13 @@
           "Is BlitzTap free?",
           "Yes. BlitzTap is free with ads on iPhone, iPad and Android, with no energy timers. A one time purchase removes ads; there is no subscription."
         ]
+      ],
+      "checked": "2026-12-29",
+      "sources": [
+        "BlitzTap: <a href=\"https://apps.apple.com/us/app/id6759490849\" rel=\"noopener\">App Store listing</a>",
+        "Human Benchmark: <a href=\"https://humanbenchmark.com/tests/reactiontime\" rel=\"noopener\">reaction time test</a>",
+        "Reaction Time: Test &amp; Training: <a href=\"https://apps.apple.com/us/app/id6544800564\" rel=\"noopener\">App Store listing</a>",
+        "Reflex: <a href=\"https://apps.apple.com/us/app/id6758613371\" rel=\"noopener\">App Store listing</a>"
       ]
     },
     {
@@ -531,7 +553,7 @@
       "h1": "Affirmation apps for iPhone, compared",
       "topic": "Affirmations",
       "answer": "Yes, there is a free affirmation app: SayBright, which we make, gives five affirmations a day from your topics, streaks and reminders on iPhone and Android, plus free widgets and a Lock Screen sunrise on iPhone, with ads and no subscription needed. I am, Motivation, Mantra and ThinkUp are compared below, since each keeps different things free.",
-      "updated": "2026-12-21",
+      "updated": "2026-12-29",
       "how": [
         "<strong>Habit first.</strong> Reminders and streaks that bring you back each day.",
         "<strong>Your topics.</strong> Confidence, gratitude, self love: affirmations that fit you.",
@@ -553,13 +575,13 @@
         },
         {
           "name": "I am",
-          "best": "Most popular, with free widgets",
-          "body": "The most popular affirmation app, with hundreds of thousands of ratings, leads with Lock Screen and Home Screen widgets and updates almost every week.",
+          "best": "Most popular, with widgets",
+          "body": "The most popular affirmation app, with hundreds of thousands of ratings, puts affirmations in widgets on your phone.",
           "pros": [
-            "Free widgets",
-            "Huge library"
+            "Widgets",
+            "Huge following"
           ],
-          "cons": "A pricier subscription for the full library."
+          "cons": "The App Store lists Premium prices up to $89.99 for Lifetime."
         },
         {
           "name": "Motivation",
@@ -580,16 +602,16 @@
             "Press and hold to say each line",
             "Home Screen and Lock Screen widgets"
           ],
-          "cons": "Some 2026 reviews say its reminders stopped after a few days."
+          "cons": "Premium is a paid upgrade, listed from $4.99 a month."
         },
         {
           "name": "ThinkUp",
           "best": "Best for recording your own voice",
-          "body": "ThinkUp built its name on recording affirmations in your own voice over music, backed by expert endorsements.",
+          "body": "ThinkUp built its name on recording affirmations in your own voice over music, with an expert approved list to start from.",
           "pros": [
             "Voice recording with music"
           ],
-          "cons": "The free version is limited."
+          "cons": "The free version records up to three affirmations with one music track."
         }
       ],
       "table": [
@@ -605,12 +627,12 @@
         ],
         "I am": [
           "Yes",
-          "Free",
+          "Yes",
           "Biggest following"
         ],
         "Motivation": [
           "Yes",
-          "Free",
+          "Yes",
           "Quotes"
         ],
         "Mantra": [
@@ -627,7 +649,7 @@
       "faq": [
         [
           "What is the best free affirmation app?",
-          "SayBright gives five free affirmations a day, the whole Confidence category, widgets, streaks and reminders. I am, which has the biggest following, also has free widgets."
+          "SayBright gives five free affirmations a day, the whole Confidence category, widgets, streaks and reminders. I am, which has the biggest following, also has widgets."
         ],
         [
           "How do I put affirmations on my iPhone Lock Screen?",
@@ -637,6 +659,14 @@
           "Do affirmation apps work?",
           "Affirmations work best as a short daily habit, which is why reminders and streaks matter more than the size of the library. Try today's <a href=\"../affirmations/\">affirmation of the day</a>."
         ]
+      ],
+      "checked": "2026-12-29",
+      "sources": [
+        "SayBright: <a href=\"https://apps.apple.com/us/app/id6767243151\" rel=\"noopener\">App Store listing</a>",
+        "I am: <a href=\"https://apps.apple.com/us/app/id874656917\" rel=\"noopener\">App Store listing</a>",
+        "Motivation: <a href=\"https://apps.apple.com/us/app/id876080126\" rel=\"noopener\">App Store listing</a>",
+        "Mantra: <a href=\"https://apps.apple.com/us/app/id1202851636\" rel=\"noopener\">App Store listing</a>",
+        "ThinkUp: <a href=\"https://apps.apple.com/us/app/id906660772\" rel=\"noopener\">App Store listing</a>"
       ]
     },
     {
@@ -647,7 +677,7 @@
       "h1": "Hot tub water care apps, compared",
       "topic": "Hot tubs",
       "answer": "Pick TubTender if you have one hot tub and want doses from your own bottles, Pool Pilot if you also have a pool, and TubTest to learn testing. The label on the bottle and a dosage chart still work with no app at all.",
-      "updated": "2026-11-25",
+      "updated": "2026-12-29",
       "how": [
         "<strong>Doses for your products.</strong> Amounts in your own bottles, not a generic chemical.",
         "<strong>Built for spas.</strong> Bromine and chlorine hot tubs, not pool sized math.",
@@ -670,22 +700,22 @@
         {
           "name": "Pool Pilot",
           "best": "Best if you have a pool and a spa",
-          "body": "Pool Pilot covers pools and spas, with free manual testing and paid photo scanning of test strips.",
+          "body": "Pool Pilot covers pools and hot tubs. You take a photo of your test strip and its AI gives dosing amounts. An AI chat assistant is part of the Standard and Pro tiers, and the App Store lists monthly plans from $1.99.",
           "pros": [
-            "Pools and spas in one app",
-            "Free manual entry"
+            "Pools and hot tubs in one app",
+            "Reads a photo of the strip"
           ],
-          "cons": "Strip scanning is a paid unlock."
+          "cons": "Sells monthly and annual plans, and its listing does not say what is free."
         },
         {
           "name": "TubTest",
           "best": "Best for learning to test",
-          "body": "TubTest walks you through testing your water step by step and keeps the data on your device.",
+          "body": "TubTest walks you through testing your water step by step, gives dosing amounts for your tub size, and keeps the data on your device with no account or subscription.",
           "pros": [
             "Clear testing walkthrough",
-            "Data stays local"
+            "No account or subscription"
           ],
-          "cons": "Less help working out exact doses."
+          "cons": "Its listing does not say it reads your own chemical labels."
         },
         {
           "name": "The label and a dosage chart",
@@ -709,13 +739,13 @@
           "Safe to soak countdown"
         ],
         "Pool Pilot": [
-          "Manual testing",
-          "Partly",
-          "Pool and spa"
+          "Not stated",
+          "Not stated",
+          "Photo strip scan"
         ],
         "TubTest": [
           "Yes",
-          "No",
+          "Not stated",
           "Testing walkthrough"
         ],
         "The label and a dosage chart": [
@@ -731,12 +761,18 @@
         ],
         [
           "Can an app read hot tub test strips?",
-          "TubTender has you tap the matching color for each pad, which avoids lighting errors from photos. Pool Pilot offers paid photo scanning."
+          "TubTender has you tap the matching color for each pad, which avoids lighting errors from photos. Pool Pilot reads a photo of the strip and sells paid plans."
         ],
         [
           "Why is my hot tub cloudy?",
           "Usually low sanitizer, high pH or alkalinity, or a dirty filter. Our guide to <a href=\"../guides/cloudy-hot-tub-water.html\">cloudy hot tub water</a> goes through the fixes in order."
         ]
+      ],
+      "checked": "2026-12-29",
+      "sources": [
+        "TubTender: <a href=\"https://apps.apple.com/us/app/id6820791512\" rel=\"noopener\">App Store listing</a>",
+        "Pool Pilot: <a href=\"https://apps.apple.com/us/app/id6757681414\" rel=\"noopener\">App Store listing</a>",
+        "TubTest: <a href=\"https://apps.apple.com/us/app/id6749869752\" rel=\"noopener\">App Store listing</a> and <a href=\"https://tubtest.com\" rel=\"noopener\">TubTest's site</a>"
       ]
     },
     {
@@ -746,8 +782,8 @@
       "description": "Which invoice generator fits a shop, a food business, a mobile service or a rental, plus six invoice apps compared for payments, reminders and speed.",
       "h1": "Invoice apps for small service businesses, compared",
       "topic": "Invoices",
-      "answer": "Pick Invoice Maker by Tofu for card payments, Invoice Simple for read receipts, Joist for contractors with crews, Easy Invoice Maker to start simply, and Tallyhand if you work alone and want to describe the job in a sentence.",
-      "updated": "2026-12-24",
+      "answer": "Pick Invoice Maker by Tofu for card payments, Invoice Simple for read receipts, Joist for contractors who schedule jobs, Easy Invoice Maker to start simply, and Tallyhand if you work alone and want to describe the job in a sentence.",
+      "updated": "2026-12-29",
       "how": [
         "<strong>Speed on the job.</strong> An invoice sent from the driveway, not at night at the kitchen table.",
         "<strong>Getting paid.</strong> Due date reminders and a clear way to pay.",
@@ -771,51 +807,51 @@
         {
           "name": "Invoice Simple",
           "best": "Best for read receipts",
-          "body": "The category leader by ratings, with a release about every two weeks, job photos on invoices and a notice when your client opens the invoice.",
+          "body": "The leader by ratings, with photos on invoices and an alert when your client opens one.",
           "pros": [
             "Knows when the client viewed it",
             "Photo attachments"
           ],
-          "cons": "Recent reviews complain about price rises and plan caps."
+          "cons": "Ongoing use needs a paid plan after the free trial."
         },
         {
           "name": "Invoice Fly",
-          "best": "Fastest growing all rounder",
-          "body": "Weekly releases, receipt scanning and generators for every document type.",
+          "best": "Best all rounder with receipt scanning",
+          "body": "Creates, sends and tracks invoices, and its website also offers a receipt scanner.",
           "pros": [
-            "Feature rich",
-            "Very active development"
+            "Invoice tracking",
+            "Receipt scanner"
           ],
-          "cons": "Weekly billing options that some reviewers dislike."
+          "cons": "The App Store lists weekly as well as monthly billing."
         },
         {
           "name": "Invoice Maker by Tofu",
           "best": "Best for card payments",
-          "body": "Card payments by link or QR code, pay in 4, automatic overdue reminders and viewed status.",
+          "body": "Online payments by link or QR code and automatic overdue reminders.",
           "pros": [
-            "Payments on every invoice",
+            "Payment link and QR code",
             "Automatic reminders"
           ],
-          "cons": "Paid plans needed for the payment features."
+          "cons": "Sells weekly, monthly and yearly plans."
         },
         {
           "name": "Joist",
-          "best": "Best for contractors with crews",
-          "body": "Joist owns the contractor niche with estimates, payments and financing for bigger jobs.",
+          "best": "Best for contractors who schedule jobs",
+          "body": "Built for contractors, with estimates, invoices, job notes and photos, and a calendar to schedule visits.",
           "pros": [
             "Built for contractors",
-            "Customer financing"
+            "Job scheduling"
           ],
-          "cons": "Recent reviews complain about features moving to higher tiers."
+          "cons": "Several paid tiers, listed from $9.99 a month."
         },
         {
           "name": "Easy Invoice Maker",
           "best": "Easiest for beginners",
-          "body": "Starts you straight in a document with no pressure paywall and a small free allowance each year.",
+          "body": "A simple invoice maker with a small free allowance of 5 documents a year.",
           "pros": [
             "Very simple start"
           ],
-          "cons": "The free plan is only a handful of documents a year."
+          "cons": "The free plan is only 5 documents a year."
         }
       ],
       "table": [
@@ -831,27 +867,27 @@
         ],
         "Invoice Simple": [
           "Trial",
-          "No",
+          "Not stated",
           "Read receipts"
         ],
         "Invoice Fly": [
-          "Trial",
-          "No",
+          "Not stated",
+          "Not stated",
           "Receipt scanning"
         ],
         "Invoice Maker by Tofu": [
-          "Limited",
-          "No",
-          "Card payments"
+          "Not stated",
+          "Not stated",
+          "QR code payments"
         ],
         "Joist": [
-          "Limited",
-          "No",
-          "Contractor financing"
+          "Free to try",
+          "Not stated",
+          "Job scheduling"
         ],
         "Easy Invoice Maker": [
-          "A few a year",
-          "No",
+          "5 a year",
+          "Not stated",
           "Simple start"
         ]
       },
@@ -877,14 +913,14 @@
           ],
           [
             "Custom work: sign company, family workshop, contractors",
-            "Quote first, take a deposit, invoice the balance when the job is done. Joist suits contractors with crews. If you work alone, Tallyhand turns the estimate into the invoice in one tap."
+            "Quote first, take a deposit, invoice the balance when the job is done. Joist suits contractors who schedule jobs. If you work alone, Tallyhand turns the estimate into the invoice in one tap."
           ]
         ]
       },
       "faq": [
         [
           "What is the best invoice app for a small business?",
-          "It depends on how you work. Invoice Maker by Tofu is best for taking card payments, Invoice Simple for knowing when a client opened the invoice, Joist for contractors with crews, and Tallyhand, our app, for one person businesses that want to describe the job in a sentence and send the invoice before leaving."
+          "It depends on how you work. Invoice Maker by Tofu is best for taking card payments, Invoice Simple for knowing when a client opened the invoice, Joist for contractors who schedule jobs, and Tallyhand, our app, for one person businesses that want to describe the job in a sentence and send the invoice before leaving."
         ],
         [
           "What is the best invoice generator for a shop or a food business?",
@@ -906,6 +942,15 @@
           "Which invoice app works for handyman, pet sitting, detailing or tutoring work?",
           "Any of the six works for a one person service business. Tallyhand was made for that kind of work: line items come from one sentence, and a job you repeat can be reused. To start with a free template in the browser, see our invoice templates for <a href=\"../invoice-generator/handyman/\">handyman work</a>, <a href=\"../invoice-generator/pet-sitting/\">pet sitting</a>, <a href=\"../invoice-generator/detailing/\">car detailing</a> and <a href=\"../invoice-generator/tutoring/\">tutoring</a>."
         ]
+      ],
+      "checked": "2026-12-29",
+      "sources": [
+        "Tallyhand: <a href=\"https://apps.apple.com/us/app/id6827360818\" rel=\"noopener\">App Store listing</a>",
+        "Invoice Simple: <a href=\"https://apps.apple.com/us/app/id694831622\" rel=\"noopener\">App Store listing</a>",
+        "Invoice Fly: <a href=\"https://apps.apple.com/us/app/id1606911248\" rel=\"noopener\">App Store listing</a> and <a href=\"https://invoicefly.com\" rel=\"noopener\">Invoice Fly's site</a>",
+        "Invoice Maker by Tofu: <a href=\"https://apps.apple.com/us/app/id1314873764\" rel=\"noopener\">App Store listing</a>",
+        "Joist: <a href=\"https://apps.apple.com/us/app/id592163563\" rel=\"noopener\">App Store listing</a>",
+        "Easy Invoice Maker: <a href=\"https://apps.apple.com/us/app/id1568511681\" rel=\"noopener\">App Store listing</a>"
       ]
     }
   ]
