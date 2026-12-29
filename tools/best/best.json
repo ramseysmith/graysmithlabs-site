@@ -8,8 +8,8 @@
       "description": "Drift for free sounds that play all night offline; White Noise Lite or Rain Rain for the biggest free catalogs. Six apps compared on free tier and price.",
       "h1": "The best white noise apps for iPhone, compared",
       "topic": "White noise",
-      "answer": "Pick Drift for free sounds that play all night offline, White Noise Lite or Rain Rain for the biggest free catalogs and mixing, Dark Noise for design, and Calm only if you also want guided sleep stories. The free tiers differ far more than the sounds do, so check what stops at night.",
-      "updated": "2026-12-12",
+      "answer": "The best white noise app depends on your night. Pick Drift for free sounds that play until morning offline, White Noise Lite for every noise color, Rain Rain for free mixing, Dark Noise for design, and Calm if you also want sleep stories.",
+      "updated": "2026-12-29",
       "how": [
         "<strong>Free tier that works all night.</strong> No two hour caps and no pop ups once the lights are off.",
         "<strong>Offline and locked screen playback.</strong> A sleep app that stops on a plane or when the phone locks fails at its one job.",
@@ -33,20 +33,20 @@
         {
           "name": "White Noise Lite",
           "best": "Best for every noise color and a bedside clock",
-          "body": "TMSOFT's app has been around for about fifteen years and carries hundreds of thousands of ratings. The free version has more than 50 sounds, including white, pink, brown, blue and violet noise, plus a mix pad, alarms and a clock face.",
+          "body": "TMSOFT has made White Noise since 2008. The free Lite version includes 50 sounds, among them white, pink, brown, blue and violet noise, plus a mix pad, alarms and a clock face, and it works offline.",
           "pros": [
             "Very large free catalog",
             "Mixing and fading alarms"
           ],
-          "cons": "Free with ads; removing them means buying a separate paid app."
+          "cons": "Free with ads. The version without ads is a one time $0.99 purchase."
         },
         {
           "name": "Rain Rain Sleep Sounds",
           "best": "Best free catalog for mixing",
-          "body": "Rain Rain gives away more than 50 sounds with no time limit and only a small banner, and lets you blend them with a mixer and a fade timer. People with tinnitus like its oscillator and soften filter.",
+          "body": "Rain Rain gives away more than 50 sounds with every fade out timer option and only a small banner ad, and lets you blend them with a mixer. Premium adds more than 60 sounds and removes the ad.",
           "pros": [
             "Generous free tier with no time limit",
-            "Mixer, timer and a Lock Screen widget"
+            "Mixer with individual volume and a fade out timer"
           ],
           "cons": "The interface is busy next to simpler apps."
         },
@@ -63,7 +63,7 @@
         {
           "name": "Dark Noise",
           "best": "Best design and iPhone integration",
-          "body": "A small team app focused on noise colors, with widgets, Live Activities, a Control Center control and a fade timer. Pro comes as monthly, yearly or lifetime.",
+          "body": "A small team app with more than 50 sounds, custom mixes, widgets, Siri and a fade timer. Pro comes as monthly, yearly or lifetime.",
           "pros": [
             "Beautiful, ad free design",
             "Lifetime option"
@@ -82,46 +82,64 @@
         }
       ],
       "table": [
-        "Free to start",
+        "Price",
+        "Free tier",
+        "All night",
         "Offline",
-        "Standout"
+        "Ads"
       ],
       "rows": {
         "Drift": [
-          "Seven sounds, no cap",
+          "$1.99 a month, $14.99 a year or $39.99 once",
+          "Seven sounds",
+          "Yes, no time cap",
           "Yes",
-          "$1.99 a month Premium"
+          "On free, none with Premium"
         ],
         "White Noise Lite": [
-          "50 plus sounds, ads",
+          "Free; $0.99 once removes ads",
+          "50 sounds",
           "Yes",
-          "Every noise color"
+          "Yes",
+          "Yes, on Lite"
         ],
         "Rain Rain Sleep Sounds": [
+          "Premium $29.99 or $35.99 a year; other plans listed",
           "50 plus sounds",
-          "Yes",
-          "Free mixer"
+          "Plays in background",
+          "Not stated",
+          "Small banner on free"
         ],
         "BetterSleep": [
-          "Limited",
-          "Partly",
-          "300 plus sound mixer"
+          "In app plans listed from $11.99 to $99.99",
+          "Limited selection",
+          "Not stated",
+          "Sounds yes, music no",
+          "Not stated"
         ],
         "Dark Noise": [
-          "Limited",
-          "Yes",
-          "Widgets, lifetime plan"
+          "$2.99 a month, $19.99 a year or $49.99 once",
+          "Eight sounds (2023 report)",
+          "Not stated",
+          "Not stated",
+          "Not stated"
         ],
         "Calm": [
-          "Trial",
+          "In app plans listed from $14.99 to $79.99",
+          "Some content",
+          "Not stated",
           "Downloads",
-          "Sleep stories"
+          "Never"
         ]
       },
       "faq": [
         [
           "What is the best white noise app?",
-          "It depends on what you need at night. Drift plays white noise, rain, ocean, stream, fan and a 432 Hz tone free with no time cap, offline and with the screen locked. White Noise Lite has every noise color, Rain Rain mixes 50 plus sounds for free, BetterSleep has the biggest mixer, Dark Noise the best design, and Calm adds sleep stories."
+          "It depends on what you need at night. Drift plays white noise, rain, ocean, stream, fan and a 432 Hz tone free with no time cap, offline and with the screen locked. White Noise Lite has every noise color, Rain Rain mixes 50 plus sounds for free, BetterSleep has more than 300 sounds, Dark Noise is the design pick, and Calm adds sleep stories."
+        ],
+        [
+          "What is the top white noise app?",
+          "No single app is top for everyone. White Noise Lite is the long running pick with every noise color free, Rain Rain is the pick for free mixing, and Drift is the pick for a simple free sound that plays all night offline. Drift is our app."
         ],
         [
           "What is the best free white noise app for iPhone?",
@@ -129,20 +147,29 @@
         ],
         [
           "Do white noise apps work in airplane mode?",
-          "Drift, White Noise Lite and Rain Rain keep their sounds on the phone, so they play in airplane mode. Streaming apps like Calm need each sound downloaded first. Test in airplane mode at home before a trip."
+          "Drift and White Noise Lite keep their sounds on the phone, so they play in airplane mode. BetterSleep says its sounds play offline while its music section streams, and Calm lets you download tracks first. Rain Rain and Dark Noise do not state it in the sources below, so test at home before a trip."
         ],
         [
           "Is white noise or pink noise better for sleep?",
-          "Both mask sounds such as traffic and snoring. Pink noise is softer and deeper, which many people find easier to sleep with. Try each for a few nights; Drift has white noise free and pink noise in Premium."
+          "Neither is better for everyone. Both cover sounds such as traffic and snoring, and pink noise is softer and deeper. Try each for a few nights; Drift has white noise free and pink noise in Premium."
         ],
         [
           "Is there a white noise app with no subscription?",
-          "White Noise Lite is free with ads and sells a one time upgrade as a separate app. Drift's free sounds need no subscription at all; Premium is optional."
+          "Yes. White Noise Lite is free with ads and a one time $0.99 purchase removes them. Drift's free sounds need no subscription, and Drift Premium can also be bought once for $39.99."
         ],
         [
           "Can I try white noise without an app?",
           "Yes. Our free <a href=\"../white-noise/\">white noise generator</a> plays white, pink and brown noise in the browser."
         ]
+      ],
+      "checked": "2026-12-29",
+      "sources": [
+        "Drift: <a href=\"https://apps.apple.com/us/app/id6758258891\" rel=\"noopener\">App Store listing</a>",
+        "White Noise Lite: <a href=\"https://apps.apple.com/us/app/id292987597\" rel=\"noopener\">App Store listing</a> and <a href=\"https://www.tmsoft.com/white-noise/\" rel=\"noopener\">TMSOFT's White Noise page</a>",
+        "Rain Rain Sleep Sounds: <a href=\"https://apps.apple.com/us/app/id478687481\" rel=\"noopener\">App Store listing</a>",
+        "BetterSleep: <a href=\"https://apps.apple.com/us/app/id314498713\" rel=\"noopener\">App Store listing</a>, its <a href=\"https://www.bettersleep.com/\" rel=\"noopener\">website</a> and its <a href=\"https://www.bettersleep.com/support/en/articles/5373830-can-i-use-bettersleep-in-offline-mode\" rel=\"noopener\">offline help article</a>",
+        "Dark Noise: <a href=\"https://apps.apple.com/us/app/id1465439395\" rel=\"noopener\">App Store listing</a> and <a href=\"https://www.macstories.net/news/dark-noise-3-0-has-a-new-business-model-and-a-few-other-updates/\" rel=\"noopener\">MacStories on the free tier (2023)</a>",
+        "Calm: <a href=\"https://apps.apple.com/us/app/id571800810\" rel=\"noopener\">App Store listing</a> and <a href=\"https://support.calm.com/hc/en-us/articles/115002474187\" rel=\"noopener\">Calm's offline help article</a>"
       ]
     },
     {

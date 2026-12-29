@@ -148,7 +148,7 @@ ${p.ours ? `        <div class="btn-row">\n          <a class="btn" href="${stor
     <h1>${esc(l.h1)}</h1>
     <p class="guide-answer">${html(l.answer)}</p>
     <p class="guide-meta">Updated ${dateText(l.updated)} by <a href="../about.html">Graysmith Labs</a></p>
-    <p class="bx-note"><strong>We make one of these.</strong> ${esc(app.name)} is our app, listed first so you know which it is. This is a comparison, not a ranking. Details on the others come from their App Store listings and reviews. <a href="../about.html#lists">How we choose apps</a>.</p>
+    <p class="bx-note"><strong>We make one of these.</strong> ${esc(app.name)} is our app, listed first so you know which it is. This is a comparison, not a ranking. Details on the others come from ${l.sources ? 'the <a href="#sources">sources below</a>' : 'their App Store listings and reviews'}. <a href="../about.html#lists">How we choose apps</a>.</p>
 ${answerApp({ slug: app.slug, apple: store, play: app.playPackage ? `https://play.google.com/store/apps/details?id=${app.playPackage}` : '' })}    ${art(l.slug, 'bx')}
     <section class="guide-sec">
       <h2>What we looked for</h2>
@@ -189,7 +189,15 @@ ${l.faq.map(([q, a]) => `        <details>\n          <summary>${esc(q)}</summar
       </div>
     </section>
 
-    <section class="guide-sec">
+${l.sources ? `    <section class="guide-sec" id="sources">
+      <h2>Sources</h2>
+      <p>Checked ${dateText(l.checked)}. Prices are US App Store prices and can change. Not stated means we found no statement in these sources.</p>
+      <ul class="guide-list">
+${l.sources.map((x) => `        <li>${html(x)}</li>`).join('\n')}
+      </ul>
+    </section>
+
+` : ''}    <section class="guide-sec">
       <h2>More comparisons</h2>
       <ul class="guide-list">
 ${others.map((o) => `        <li><a href="${o.slug}.html">${esc(o.h1)}</a></li>`).join('\n')}
