@@ -215,7 +215,7 @@ ${footer}
 function indexPage() {
   const url = `${BASE}/best/`;
   const title = 'iPhone App Comparisons by Graysmith Labs';
-  const description = 'Comparisons of iPhone apps for white noise, national days, signing PDFs, reflexes, affirmations, hot tub care and invoices, updated for 2026.';
+  const description = 'Comparisons of iPhone apps for white noise, national days, signing PDFs, reflexes, affirmations, hot tub care and invoices, updated for 2027.';
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
