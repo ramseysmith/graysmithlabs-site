@@ -23,7 +23,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=Caveat:wght@500&family=Dancing+Script:wght@500&family=Great+Vibes&family=Homemade+Apple&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=ef60dc49">
+<link rel="stylesheet" href="../styles.css?v=fff02443">
+<style>
+/* Words at 12 points are a few pixels tall on a phone, so the part a finger can grab is larger. */
+.sp-item::before { content: ""; position: absolute; inset: -12px; }
+.sp-word .sp-del { left: -34px; top: -34px; }
+.sp-word .sp-grip { right: -34px; bottom: -34px; }
+/* On a full form the buttons of one answer would cover the next blank: only the picked one shows them. */
+.sp-word:not(:focus-within) .sp-del, .sp-word:not(:focus-within) .sp-grip { display: none; }
+.sp-words label { flex-basis: 100%; margin-bottom: -6px; font-size: 14px; color: var(--muted); }
+.sp-words input { flex: 1 1 200px; min-width: 0; font: inherit; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+</style>
 <script src="../main.js?v=599e13e3" defer></script>
 <meta name="apple-itunes-app" content="app-id=6759199184, affiliate-data=pt=128481288&amp;ct=sign-pdf&amp;mt=8">
 <script type="application/ld+json">

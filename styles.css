@@ -478,14 +478,6 @@ section.first { border-top: 0; }
 .sp-page canvas { display: block; width: 100%; height: 100%; }
 .sp-item { position: absolute; scroll-margin: 100px 0; touch-action: none; cursor: move; outline: 1.5px dashed #4a4fe0; outline-offset: 2px; user-select: none; -webkit-user-select: none; }
 .sp-item:focus { outline-style: solid; }
-/* Words at 12 points are a few pixels tall on a phone, so the part a finger can grab is larger. */
-.sp-item::before { content: ""; position: absolute; inset: -12px; }
-.sp-word .sp-del { left: -34px; top: -34px; }
-.sp-word .sp-grip { right: -34px; bottom: -34px; }
-/* On a full form the buttons of one answer would cover the next blank: only the picked one shows them. */
-.sp-word:not(:focus-within) .sp-del, .sp-word:not(:focus-within) .sp-grip { display: none; }
-.sp-words label { flex-basis: 100%; margin-bottom: -6px; font-size: 14px; color: var(--muted); }
-.sp-words input { flex: 1 1 200px; min-width: 0; font: inherit; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
 .sp-item img { display: block; width: 100%; height: 100%; pointer-events: none; }
 .sp-del, .sp-grip { position: absolute; width: 32px; height: 32px; padding: 0; border: 0; background: transparent; }
 .sp-del { left: -24px; top: -24px; cursor: pointer; }
