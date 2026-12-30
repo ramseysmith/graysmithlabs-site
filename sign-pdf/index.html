@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sign PDF Online Free: No Upload, No Account</title>
-<meta name="description" content="Sign a PDF online for free: open it, draw or type your signature, drag it onto the line and download. The file never leaves your device. No account.">
+<title>Fill and Sign PDF Online Free: No Upload, No Account</title>
+<meta name="description" content="Fill and sign a PDF online for free: type in the blanks, check boxes, add your signature and download. The file never leaves your device. No account.">
 <link rel="canonical" href="https://graysmithlabs.com/sign-pdf/">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1110" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Graysmith Labs">
-<meta property="og:title" content="Sign PDF Online Free: No Upload, No Account">
-<meta property="og:description" content="Sign a PDF online for free: open it, draw or type your signature, drag it onto the line and download. The file never leaves your device. No account.">
+<meta property="og:title" content="Fill and Sign PDF Online Free: No Upload, No Account">
+<meta property="og:description" content="Fill and sign a PDF online for free: type in the blanks, check boxes, add your signature and download. The file never leaves your device. No account.">
 <meta property="og:url" content="https://graysmithlabs.com/sign-pdf/">
 <meta property="og:image" content="https://graysmithlabs.com/assets/apps/penvelo/og.jpg?v=1.9.4">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=Caveat:wght@500&family=Dancing+Script:wght@500&family=Great+Vibes&family=Homemade+Apple&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=fff02443">
+<link rel="stylesheet" href="../styles.css?v=ef60dc49">
 <script src="../main.js?v=599e13e3" defer></script>
 <meta name="apple-itunes-app" content="app-id=6759199184, affiliate-data=pt=128481288&amp;ct=sign-pdf&amp;mt=8">
 <script type="application/ld+json">
@@ -33,7 +33,7 @@
     {
       "@type": "WebApplication",
       "@id": "https://graysmithlabs.com/sign-pdf/#tool",
-      "name": "Free PDF signer",
+      "name": "Free PDF filler and signer",
       "url": "https://graysmithlabs.com/sign-pdf/",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Any (web browser)",
@@ -43,7 +43,7 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Open a PDF, draw or type a signature, place it on any page and download the signed file. Everything runs in the browser and nothing is uploaded.",
+      "description": "Open a PDF, type in the blanks, add check marks, a date and a signature on any page, and download the new file. Everything runs in the browser and nothing is uploaded.",
       "publisher": {
         "@type": "Organization",
         "name": "Graysmith Labs",
@@ -67,6 +67,14 @@
         },
         {
           "@type": "Question",
+          "name": "Can I fill out a PDF form here too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tap Add text, type an answer and drag it onto the blank. Check mark ticks a box, and the date button adds today's date. It works on scanned forms too, because the words are placed on top of the page. It does not fill a form's own clickable fields."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is my PDF uploaded anywhere?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -78,7 +86,7 @@
           "name": "How do I sign a PDF on my iPhone without an app?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Open this page in Safari, tap Choose a PDF and pick the file from the Files app. Tap Add signature, sign with your finger, drag the signature onto the line and tap Download signed PDF. The signed copy lands in Downloads in the Files app."
+            "text": "Open this page in Safari, tap Choose a PDF and pick the file from the Files app. Tap Add signature, sign with your finger, drag the signature onto the line and tap Download PDF. The signed copy lands in Downloads in the Files app."
           }
         },
         {
@@ -86,7 +94,7 @@
           "name": "Can I sign more than one page?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Move to any page and add a signature or a date there. You can place as many as the document needs, and every page of the original stays in the signed copy."
+            "text": "Yes. Move to any page and add text, a signature or a date there. You can place as many as the document needs, and every page of the original stays in the signed copy."
           }
         },
         {
@@ -156,8 +164,8 @@
   <div class="wrap guide sg">
     <img class="tool-art sp-art" src="../assets/art/spots/signpdf.svg" alt="" width="320" height="200" style="background:#e5e5fb">
     <p class="crumbs"><a href="../apps/penvelo.html">Penvelo</a> &nbsp;/&nbsp; Sign a PDF</p>
-    <h1>Sign a PDF online, free</h1>
-    <p class="guide-answer">Open your PDF, draw or type your signature, drag it onto the line and download the signed copy. It is free, needs no account, and the file never leaves your device.</p>
+    <h1>Fill and sign a PDF online, free</h1>
+    <p class="guide-answer">Open your PDF, type in the blanks, draw or type your signature, drag each one into place and download the finished copy. It is free, needs no account, and the file never leaves your device.</p>
 
     <section class="sg-tool sp" id="sp" aria-label="PDF signer">
       <div class="sp-open" id="sp-open">
@@ -179,12 +187,19 @@
         <div class="sp-view" id="sp-view"><div class="sp-page" id="sp-page"><canvas id="sp-canvas" role="img" aria-label="Page preview"></canvas></div></div>
         <div class="sg-row sp-acts">
           <button class="btn" type="button" id="sp-add">Add signature</button>
-          <button class="btn ghost" type="button" id="sp-date">Add today's date</button>
+          <button class="btn ghost" type="button" id="sp-text" aria-expanded="false" aria-controls="sp-words">Add text</button>
+          <button class="btn ghost" type="button" id="sp-check">Check mark</button>
+          <button class="btn ghost" type="button" id="sp-date">Today's date</button>
         </div>
+        <form class="sg-row sp-words" id="sp-words" hidden>
+          <label for="sp-entry">Text to place</label>
+          <input type="text" id="sp-entry" maxlength="90" autocomplete="off" enterkeyhint="done" placeholder="Name, address, amount">
+          <button class="btn sm" type="submit">Place it</button>
+        </form>
         <div class="sg-row sg-out">
-          <button class="btn" type="button" id="sp-save" disabled>Download signed PDF</button>
+          <button class="btn" type="button" id="sp-save" disabled>Download PDF</button>
           <button class="btn ghost" type="button" id="sp-share" hidden>Share it</button>
-          <span class="sg-msg" id="sp-msg" aria-live="polite">Add your signature, then drag it onto the line.</span>
+          <span class="sg-msg" id="sp-msg" aria-live="polite">Add text or your signature, then drag it into place.</span>
         </div>
       </div>
       <noscript><p class="guide-note">The PDF signer needs JavaScript turned on.</p></noscript>
@@ -255,12 +270,13 @@
     </aside>
 
     <section class="guide-sec">
-      <h2>How to sign a PDF in your browser</h2>
+      <h2>How to fill and sign a PDF in your browser</h2>
       <ol class="guide-steps">
         <li><strong>Open the PDF.</strong> Choose it from your phone or computer. If it came by email, save the attachment first.</li>
+        <li><strong>Fill in the blanks.</strong> Tap Add text, type an answer and drag it onto the blank. Check mark ticks a box. Pull a corner to change the size, and the next words match it.</li>
         <li><strong>Make your signature.</strong> Tap Add signature, then draw with a finger, mouse or stylus, or type your name in a script font.</li>
-        <li><strong>Put it on the line.</strong> Drag the signature into place and pull its corner to resize it. Zoom in when the line is small. Add today's date beside it if the form asks for one.</li>
-        <li><strong>Download the signed copy.</strong> It saves as a new PDF with every page of the original. Your original file is not changed.</li>
+        <li><strong>Put it on the line.</strong> Drag the signature into place and pull its corner to resize it. Zoom in when the line is small. Today's date adds the date beside it if the form asks for one.</li>
+        <li><strong>Download your copy.</strong> It saves as a new PDF with every page of the original. Your original file is not changed.</li>
       </ol>
     </section>
 
@@ -275,9 +291,10 @@
       <h2>Questions</h2>
       <div class="faq-list">
         <details><summary>Is this PDF signer free?</summary><p>Yes. There is no account, no watermark, no limit on documents and no charge when you download.</p></details>
+        <details><summary>Can I fill out a PDF form here too?</summary><p>Yes. Tap Add text, type an answer and drag it onto the blank. Check mark ticks a box, and the date button adds today's date. It works on scanned forms too, because the words are placed on top of the page. It does not fill a form's own clickable fields.</p></details>
         <details><summary>Is my PDF uploaded anywhere?</summary><p>No. The page opens, signs and saves the PDF inside your browser, on your own device. The file and your signature are never sent to a server, and both are gone when you close the page.</p></details>
-        <details><summary>How do I sign a PDF on my iPhone without an app?</summary><p>Open this page in Safari, tap Choose a PDF and pick the file from the Files app. Tap Add signature, sign with your finger, drag the signature onto the line and tap Download signed PDF. The signed copy lands in Downloads in the Files app.</p></details>
-        <details><summary>Can I sign more than one page?</summary><p>Yes. Move to any page and add a signature or a date there. You can place as many as the document needs, and every page of the original stays in the signed copy.</p></details>
+        <details><summary>How do I sign a PDF on my iPhone without an app?</summary><p>Open this page in Safari, tap Choose a PDF and pick the file from the Files app. Tap Add signature, sign with your finger, drag the signature onto the line and tap Download PDF. The signed copy lands in Downloads in the Files app.</p></details>
+        <details><summary>Can I sign more than one page?</summary><p>Yes. Move to any page and add text, a signature or a date there. You can place as many as the document needs, and every page of the original stays in the signed copy.</p></details>
         <details><summary>Why will my PDF not open or sign?</summary><p>A PDF that needs a password, or one its sender locked against changes, cannot be signed here. Ask the sender for an unlocked copy. If the file is damaged, download it again. The size limit is 100 MB.</p></details>
         <details><summary>Is a signature added this way legally valid?</summary><p>In the United States the ESIGN Act and UETA treat an electronic signature as valid for most contracts when the signer means to sign, and the European Union has similar rules under eIDAS. This tool places a picture of your signature. It does not add a certificate or an audit trail, and some papers, such as wills and notarized forms, need more. If a document is important, check what the other party accepts.</p></details>
       </div>
@@ -285,7 +302,7 @@
     </section>
   </div>
 <script src="../assets/sign/pad.js?v=1" defer></script>
-<script src="../assets/sign/sign.js?v=1" defer></script>
+<script src="../assets/sign/sign.js?v=2" defer></script>
 </main>
 <footer class="site-foot">
   <div class="wrap">

@@ -28,10 +28,10 @@ kit = f'{out}/pdfkit'
 subprocess.run(['swiftc', '-O', f'{HERE}/pdfkit.swift', '-o', kit], check=True)
 subprocess.run([kit, 'lock', f'{out}/three.pdf', out], check=True)
 
-def ink(png):
-    """The box of the blue ink, as fractions of the page."""
+def ink(png, near):
+    """The box of the blue ink in and just around `near`, as fractions of the page."""
     im = Image.open(png).convert('RGB'); w, h = im.size; px = im.load()
-    hit = [(x, y) for y in range(h) for x in range(w) if px[x, y][2] > px[x, y][0] + 50 and px[x, y][2] > px[x, y][1] + 40]
+    hit = [(x, y) for y in range(int(max(0, near[1] - 0.05) * h), int(min(1, near[3] + 0.05) * h)) for x in range(int(max(0, near[0] - 0.05) * w), int(min(1, near[2] + 0.05) * w)) if px[x, y][2] > px[x, y][0] + 50 and px[x, y][2] > px[x, y][1] + 40]
     if not hit: return None
     xs, ys = [p[0] for p in hit], [p[1] for p in hit]
     return min(xs) / w, min(ys) / h, max(xs) / w, max(ys) / h
@@ -89,6 +89,15 @@ with sync_playwright() as pw:
         page.click('#sp-add'); page.click('#tab-type'); page.fill('#sg-text', 'Jane Smith'); page.click('#sp-place')
         page.wait_for_selector('.sp-item:not([hidden])'); want[3] = drag_to(page, 0.6, 0.25)
         page.click('#sp-date'); page.locator('.sp-item:not([hidden])').last.press('Delete')
+        # Filling in: words and a check mark on page 1, at 12 points, clear of the signature there.
+        page.click('#sp-prev'); at_page(page, 2); page.click('#sp-prev'); at_page(page, 1)
+        page.click('#sp-text'); page.click('#sp-words button')
+        ok(page.locator('#sp-msg', has_text='Type the words').is_visible(), f'{name}: empty text asks for words')
+        page.fill('#sp-entry', '12 Harbor Street'); page.press('#sp-entry', 'Enter'); typed = drag_to(page, 0.6, 0.2)
+        ok(page.input_value('#sp-entry') == '' and 0.1 < typed[2] - typed[0] < 0.25, f'{name}: text is placed at form size, {typed[2] - typed[0]:.3f} of the page wide')
+        page.click('#sp-check'); tick = drag_to(page, 0.3, 0.3)
+        ok(0.01 < tick[2] - tick[0] < 0.03, f'{name}: check mark fits a box, {tick[2] - tick[0]:.3f} of the page wide')
+        page.locator('#sp-page').scroll_into_view_if_needed(); page.screenshot(path=f'{out}/{name}-fill.png')
         page.click('#sp-zoom'); page.wait_for_timeout(400)
         wide = page.evaluate('document.documentElement.scrollWidth')
         ok(wide <= 375, f'{name}: fits 375 wide, zoomed in too ({wide})')
@@ -101,10 +110,17 @@ with sync_playwright() as pw:
         n = subprocess.run([kit, 'draw', made, f'{out}/{name}'], capture_output=True, text=True).stdout.strip()
         ok(n == '3', f'{name}: signed file reopens in PDFKit with {n} pages')
         for p, w in want.items():
-            got = ink(f'{out}/{name}-{p}.png')
+            got = ink(f'{out}/{name}-{p}.png', w)
             # The picture has a small clear margin, so the ink sits just inside the box it was given.
             good = got and all(abs(g - x) < 0.035 for g, x in zip(got, w))
             ok(good, f'{name}: page {p} ink {got and [round(v, 3) for v in got]} in box {[round(v, 3) for v in w]}')
+        dark = Image.open(f'{out}/{name}-1.png').convert('L'); dw, dh = dark.size
+        for what, w in (('text', typed), ('check mark', tick)):
+            part = dark.crop((int(w[0] * dw), int(w[1] * dh), int(w[2] * dw) + 1, int(w[3] * dh) + 1))
+            ok(part.getextrema()[0] < 150, f'{name}: the {what} is in the file where it was put')
+        page.set_input_files('#sp-file', f'{out}/three.pdf'); at_page(page, 1); page.click('#sp-check')
+        with page.expect_download(timeout=30000) as d: page.click('#sp-save')
+        ok(d.value.suggested_filename == 'three-filled.pdf', f'{name}: no signature downloads {d.value.suggested_filename}')
         ok(not sent, f'{name}: nothing sent {sent}'); ok(not errors, f'{name}: no errors {errors[:4]}')
         # The signature maker shares the pad and hands its signature over in the same tab.
         page.goto(f'{base}/signature-maker/'); page.click('#tab-type'); page.fill('#sg-text', 'Jane Smith')

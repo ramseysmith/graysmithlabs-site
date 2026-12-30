@@ -1,4 +1,4 @@
-// /sign-pdf/: open a PDF, place signatures and dates, download the signed file. All of it runs in
+// /sign-pdf/: open a PDF, place text, check marks, dates and signatures, download the new file. All of it runs in
 // this browser: the only requests are for our own copies of PDF.js (shows the pages) and pdf-lib
 // (writes the signature), loaded when a file is picked. Bump ?v= in the page when this changes.
 (() => {
@@ -7,7 +7,7 @@
   const MAX_MB = 100;
   const work = $('sp-work'), page = $('sp-page'), view = $('sp-view'), canvas = $('sp-canvas'), msg = $('sp-msg'), dialog = $('sp-dialog');
   const pad = signaturePad();
-  let file = null, task = null, doc = null, num = 1, zoom = 1, items = [], drawing = null, turn = 0, ready = null;
+  let file = null, task = null, doc = null, num = 1, zoom = 1, items = [], drawing = null, turn = 0, ready = null, points = 612, size = 12;
 
   const TEXT = {
     kind: 'That file is not a PDF. Save it as a PDF first, then choose it again.',
@@ -17,7 +17,7 @@
     broken: 'This PDF looks damaged and could not be opened. Download it again from where you got it, then try once more.',
     read: 'The browser could not read that file. If it is in iCloud or another cloud folder, download it to this device first.',
     lib: 'The PDF tools did not load. Check your connection, then choose the file again.',
-    save: 'The signed copy could not be made from this PDF. Nothing was changed in your file. Printing it to a new PDF and signing that copy often works.',
+    save: 'The new copy could not be made from this PDF. Nothing was changed in your file. Printing it to a new PDF and using that copy often works.',
   };
   const IDLE = matchMedia('(pointer: coarse)').matches ? 'Nothing is uploaded.' : 'Or drop the file here. Nothing is uploaded.';
   $('sp-drop').textContent = IDLE;
@@ -33,7 +33,8 @@
   function alertText(text) { $('sp-alert').textContent = text || ''; $('sp-alert').hidden = !text; }
   function close() {
     if (task) task.destroy();
-    task = doc = file = ready = null; items.forEach((i) => i.el.remove()); items = []; num = 1; zoom = 1;
+    task = doc = file = ready = null; items.forEach((i) => i.el.remove()); items = []; num = 1; zoom = 1; size = 12;
+    $('sp-words').hidden = true; $('sp-text').setAttribute('aria-expanded', 'false');
     work.hidden = true; $('sg-next').hidden = true; $('sp-share').hidden = true;
     $('sp-open').classList.remove('has'); $('sp-pick').textContent = 'Choose a PDF'; $('sp-drop').textContent = IDLE;
   }
@@ -58,7 +59,7 @@
       if (info?.info?.EncryptFilterName) throw fail('locked');
       $('sp-open').classList.add('has'); $('sp-pick').textContent = 'Change file'; $('sp-drop').textContent = f.name;
       work.hidden = false;
-      say('Add your signature, then drag it onto the line.');
+      say('Add text or your signature, then drag it into place.');
       $('sp').scrollIntoView({ block: 'start' });
       await show(1);
       // Find out now, not after the work is done, whether this file can be written.
@@ -85,6 +86,7 @@
     const want = num, p = await d.getPage(want);
     if (doc !== d || num !== want) return;
     const base = p.getViewport({ scale: 1 });
+    points = base.width;
     // A tall page fits the screen height at first; zoom doubles it and the frame scrolls.
     const room = view.clientWidth, fit = Math.min(room, Math.max(280, innerHeight * 0.8 * base.width / base.height));
     const width = Math.floor(fit * zoom), height = Math.round(width * base.height / base.width);
@@ -101,7 +103,7 @@
     if (drawing === run) drawing = null;
     page.dataset.shown = want;
   }
-  const turnTo = (n) => show(n).catch(() => alertText('That page could not be shown, but it stays in the signed copy.'));
+  const turnTo = (n) => show(n).catch(() => alertText('That page could not be shown, but it stays in the copy you download.'));
 
   function say(text) { msg.textContent = text; }
   function changed() {
@@ -109,15 +111,15 @@
   }
   // Positions are fractions of the page as it is seen, so zoom and resize never move a signature.
   function put(item) {
-    item.w = Math.min(Math.max(item.w, 0.04), 1);
+    item.w = Math.min(Math.max(item.w, item.em ? 5 * item.em / points : 0.04), 1);
     item.h = item.w * item.ratio * page.clientWidth / page.clientHeight;
     if (item.h > 1) { item.w /= item.h; item.h = 1; }
     item.x = Math.min(Math.max(item.x, 0), 1 - item.w); item.y = Math.min(Math.max(item.y, 0), 1 - item.h);
     Object.assign(item.el.style, { left: `${item.x * 100}%`, top: `${item.y * 100}%`, width: `${item.w * 100}%`, height: `${item.h * 100}%` });
   }
-  function add(src, ratio, w, name) {
+  function add(src, ratio, w, name, em) {
     const el = document.createElement('div');
-    el.className = 'sp-item'; el.tabIndex = 0; el.setAttribute('role', 'group');
+    el.className = em ? 'sp-item sp-word' : 'sp-item'; el.tabIndex = 0; el.setAttribute('role', 'group');
     el.setAttribute('aria-label', `${name}. Arrow keys move it, plus and minus resize it, Delete removes it.`);
     el.innerHTML = `<img alt="" draggable="false"><button class="sp-del" type="button" aria-label="Remove ${name.toLowerCase()}"></button><span class="sp-grip" aria-hidden="true"></span>`;
     el.querySelector('img').src = src;
@@ -126,15 +128,15 @@
     const top = Math.max(v.top, 0, r.top), bottom = Math.min(v.bottom, innerHeight, r.bottom);
     const seenY = bottom > top ? ((top + bottom) / 2 - r.top) / r.height : 0.5;
     const seenX = ((Math.max(v.left, r.left) + Math.min(v.right, r.right)) / 2 - r.left) / r.width;
-    const item = { el, src, ratio, page: num, w: w / zoom, x: 0, y: 0 };
+    const item = { el, src, ratio, em, page: num, w: em ? w : w / zoom, x: 0, y: 0 };
     item.x = seenX - item.w / 2; item.y = seenY + 0.05 * (items.filter((i) => i.page === num).length % 6);
     page.appendChild(el); items.push(item); put(item); changed(); drag(item);
     el.focus({ preventScroll: true }); el.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
-    say('Drag it onto the line. Pull the corner to resize it.');
+    say(`Drag it into place. Pull the corner to resize it.${em && zoom === 1 ? ' Zoom in for small boxes.' : ''}`);
   }
   function drag(item) {
     const { el } = item;
-    const remove = () => { el.remove(); items = items.filter((i) => i !== item); changed(); say(items.length ? 'Removed.' : 'Removed. Add your signature again when you are ready.'); };
+    const remove = () => { el.remove(); items = items.filter((i) => i !== item); changed(); say('Removed.'); };
     el.querySelector('.sp-del').addEventListener('click', remove);
     let from = null;
     el.addEventListener('pointerdown', (e) => {
@@ -149,14 +151,16 @@
       else { item.x = from.x + dx; item.y = from.y + dy; }
       put(item); changed();
     });
-    const stop = () => { from = null; };
+    // The next words come out at the size these were pulled to.
+    const keep = () => { if (item.em) size = item.w * points / item.em; };
+    const stop = () => { if (from?.grip) keep(); from = null; };
     el.addEventListener('pointerup', stop); el.addEventListener('pointercancel', stop);
     el.addEventListener('keydown', (e) => {
       if (e.target !== el) return;
       const s = e.shiftKey ? 0.03 : 0.005;
       const act = { ArrowLeft: () => { item.x -= s; }, ArrowRight: () => { item.x += s; }, ArrowUp: () => { item.y -= s; }, ArrowDown: () => { item.y += s; }, '+': () => { item.w *= 1.06; }, '=': () => { item.w *= 1.06; }, '-': () => { item.w /= 1.06; }, Delete: remove, Backspace: remove }[e.key];
       if (!act) return;
-      e.preventDefault(); act(); if (act !== remove) { put(item); changed(); }
+      e.preventDefault(); act(); if (act !== remove) { put(item); changed(); if ('+=-'.includes(e.key)) keep(); }
     });
   }
 
@@ -176,11 +180,11 @@
         rotate: degrees(Math.atan2(by - ay, bx - ax) * 180 / Math.PI),
       });
     }
-    return new File([await out.save()], `${file.name.replace(/\.pdf$/i, '')}-signed.pdf`, { type: 'application/pdf' });
+    return new File([await out.save()], `${file.name.replace(/\.pdf$/i, '')}-${items.some((i) => !i.em) ? 'signed' : 'filled'}.pdf`, { type: 'application/pdf' });
   }
   $('sp-save').addEventListener('click', async () => {
     const button = $('sp-save'), me = turn;
-    button.disabled = true; say('Making the signed copy…');
+    button.disabled = true; say('Making your copy…');
     try {
       const made = ready || await sign();
       if (me !== turn) return;
@@ -231,12 +235,33 @@
     if (!c) { $('sg-msg').textContent = pad.empty(); return; }
     dialog.close(); add(c.toDataURL('image/png'), c.height / c.width, 0.36, 'Signature');
   });
-  $('sp-date').addEventListener('click', () => {
-    const text = new Date().toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' });
+  // Words go in as a picture at a true type size: `em` is the picture's width in letter heights, so
+  // the width on the page is em times the size in points.
+  function words(text, name) {
     const c = document.createElement('canvas'), g = c.getContext('2d'), font = '500 64px "Hanken Grotesk", Helvetica, Arial, sans-serif';
     g.font = font; c.width = Math.ceil(g.measureText(text).width) + 12; c.height = 88;
     g.font = font; g.fillStyle = pad.ink(); g.textBaseline = 'middle'; g.fillText(text, 6, 46);
-    add(c.toDataURL('image/png'), c.height / c.width, 0.22, 'Date');
+    place(c, name);
+  }
+  const place = (c, name) => add(c.toDataURL('image/png'), c.height / c.width, c.width / 64 * size / points, name, c.width / 64);
+  $('sp-date').addEventListener('click', () => words(new Date().toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' }), 'Date'));
+  $('sp-check').addEventListener('click', () => {
+    const c = document.createElement('canvas'), g = c.getContext('2d');
+    c.width = c.height = 64; g.strokeStyle = pad.ink(); g.lineWidth = 9; g.lineCap = g.lineJoin = 'round';
+    g.beginPath(); g.moveTo(9, 35); g.lineTo(25, 52); g.lineTo(55, 12); g.stroke();
+    place(c, 'Check mark');
+  });
+  const entry = $('sp-entry');
+  $('sp-text').addEventListener('click', () => {
+    const open = $('sp-words').hidden;
+    $('sp-words').hidden = !open; $('sp-text').setAttribute('aria-expanded', String(open));
+    if (open) entry.focus();
+  });
+  $('sp-words').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const text = entry.value.trim();
+    if (!text) { say('Type the words first.'); entry.focus(); return; }
+    entry.value = ''; words(text, 'Text');
   });
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
   $('sg-next').classList.add(ios ? 'sg-ios' : 'sg-desk');
