@@ -3,8 +3,8 @@
     "bg": "#0b1030",
     "fg": "#eceefc",
     "lead": {
-      "title": "Twenty sleep sounds",
-      "text": "White noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone for everyone, plus pink noise, green noise, thunder, forest, night, fire, wind, cafe, 174 Hz, 528 Hz and Alpha, Theta and Delta binaural beats with Premium.",
+      "title": "22 sleep sounds",
+      "text": "White noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone for everyone, plus pink noise, green noise, hair dryer, vacuum, thunder, forest, night, fire, wind, cafe, 174 Hz, 528 Hz and Alpha, Theta and Delta binaural beats with Premium. Android has 20, without the hair dryer and vacuum.",
       "shot": 1,
       "top": 250,
       "height": 930
@@ -33,7 +33,7 @@
       },
       {
         "title": "Premium",
-        "text": "Unlocks all twenty sounds and removes ads. New subscribers get a free week, and any locked sound can be previewed first."
+        "text": "Unlocks every sound and removes ads. New subscribers get a free week, and any locked sound can be previewed first."
       }
     ],
     "plans": {
@@ -41,12 +41,12 @@
         "Seven sounds: white noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone",
         "A sleep timer with an optional fade",
         "Offline playback, and sound that keeps going with the screen locked",
-        "30 seconds a day of previews of the Premium sounds",
+        "15 seconds a day of each Premium sound on iPhone and iPad, 30 seconds in all on Android",
         "Your first Sleep insight"
       ],
       "paidName": "Premium",
       "paid": [
-        "All twenty sounds",
+        "Every sound: 22 on iPhone and iPad, 20 on Android",
         "No ads",
         "Every Sleep insight from your own nights"
       ],

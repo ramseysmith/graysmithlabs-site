@@ -1669,7 +1669,7 @@
             "Set the sleep timer: 15 minutes, 30 minutes, 1 hour or 2 hours. Turn on wind down if you want it to fade out at the end.",
             "Lock your phone. Sleep mode keeps the screen dark if you leave it open."
           ],
-          "note": "Premium is $1.99 a month for thirteen more sounds and no ads, and eligible new subscribers get a free week."
+          "note": "Premium is $1.99 a month for every sound and no ads, and eligible new subscribers get a free week."
         }
       ],
       "faq": [
@@ -1773,7 +1773,7 @@
             "Leave the timer off to play all night, or pick 15 minutes, 30 minutes, 1 hour or 2 hours and turn on wind down to fade it out.",
             "Lock your phone, or leave Sleep mode open to keep the screen dark."
           ],
-          "note": "Premium is $1.99 a month for pink and green noise, thirteen more sounds and no ads, and eligible new subscribers get a free week."
+          "note": "Premium is $1.99 a month for pink and green noise, the rest of the sounds and no ads, and eligible new subscribers get a free week."
         }
       ],
       "faq": [
@@ -4744,7 +4744,7 @@
         ],
         [
           "Which sounds in Drift are free?",
-          "White noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone. Pink noise, green noise and the rest of the twenty sounds come with Premium."
+          "White noise, brown noise, rain, ocean, stream, fan and a 432 Hz tone. Pink noise, green noise and the rest of the sounds come with Premium."
         ],
         [
           "Does the free white noise keep playing with the screen locked?",
@@ -4845,7 +4845,7 @@
             "If it feels sharp, tap Stream or Rain. Switching keeps the sound playing.",
             "Leave the timer off to play all night, then lock your phone."
           ],
-          "note": "Pink Noise is a Premium sound with a 30 second preview each day. Premium is $1.99 a month. Drift plays sounds for sleep. It does not test hearing or match the pitch of your ringing."
+          "note": "Pink Noise is a Premium sound with a short preview each day. Premium is $1.99 a month. Drift plays sounds for sleep. It does not test hearing or match the pitch of your ringing."
         }
       ],
       "faq": [
@@ -5843,7 +5843,7 @@
           "h2": "Fire in Drift, on iPhone and Android",
           "intro": "Drift is a sleep sounds app from Graysmith Labs. Its Fire sound is crackling wood, ships inside the app so it works offline, and keeps playing with the screen locked.",
           "steps": [
-            "Open Drift and tap Fire to hear it. It is a Premium sound, and you can preview Premium sounds for 30 seconds a day first.",
+            "Open Drift and tap Fire to hear it. It is a Premium sound, and you can hear a short preview each day first.",
             "Pick a timer of 15 minutes, 30 minutes, 1 hour or 2 hours, and turn on wind down to fade the fire out as it ends.",
             "Lock the phone and let it play."
           ],
