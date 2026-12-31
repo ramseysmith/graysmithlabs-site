@@ -55,7 +55,7 @@ const template = replaceBetween(main, "<!-- INVOICE TRADES -->", "<!-- /INVOICE 
 for (const t of trades) {
   for (const [k, v] of Object.entries(t)) {
     const text = JSON.stringify(v);
-    if (k !== "slug" && DASH.test(text)) throw new Error(`${t.slug}.${k} has a dash in prose: ${text}`);
+    if (k !== "slug" && k !== "ppid" && DASH.test(text)) throw new Error(`${t.slug}.${k} has a dash in prose: ${text}`);
   }
   if (t.items.length !== 3 || t.faq.length !== 3) throw new Error(`${t.slug}: needs 3 items and 3 FAQ entries`);
 
@@ -156,6 +156,8 @@ for (const t of trades) {
     `<div class="faq-list">\n` + t.faq.map(([q, a]) => `        <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n") + `\n      </div>`;
   html = replaceBetween(html, '<div class="faq-list">', "</div>", faq, "faq list");
 
+  // t.ppid opens the trade's own App Store page (HQ data/cpp); tagHtml keeps it.
+  if (t.ppid) html = html.replaceAll(`href="${APP}?`, `href="${APP}?ppid=${t.ppid}&amp;`);
   const dir = path.join(SITE, "invoice-generator", t.slug);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "index.html"), tagHtml(html, path.join("invoice-generator", t.slug, "index.html")));

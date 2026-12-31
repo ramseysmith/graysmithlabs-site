@@ -1,6 +1,7 @@
 [
   {
     "slug": "lawn-care",
+    "ppid": "83e0da91-6d3c-4bd1-8c16-4cb6579ff74f",
     "blank": ["Mowing, trimming and edging", "Leaf or yard cleanup", "Yard waste haul away", "Mulch, seed or fertilizer"],
     "trade": "lawn care",
     "title": "Free Lawn Care Invoice Template: Make a PDF Invoice",
@@ -30,6 +31,7 @@
   },
   {
     "slug": "cleaning",
+    "ppid": "a5c58d91-cd5a-4e57-bce0-063f817265ed",
     "blank": ["Standard or deep clean", "Inside oven and fridge", "Windows, baseboards or blinds", "Supplies"],
     "trade": "house cleaning",
     "title": "Free House Cleaning Invoice Template: Make a PDF Invoice",
@@ -59,6 +61,7 @@
   },
   {
     "slug": "handyman",
+    "ppid": "d830b8c1-55ef-4840-b18f-d92e65966202",
     "blank": ["Labor (hours)", "Trip charge", "Materials"],
     "trade": "handyman",
     "title": "Free Handyman Invoice Template: Make a PDF Invoice",
@@ -175,6 +178,7 @@
   },
   {
     "slug": "painting",
+    "ppid": "7596e233-4179-406d-926d-82986375c3fa",
     "blank": [
       "Wall painting (square feet)",
       "Trim, doors and baseboards",
