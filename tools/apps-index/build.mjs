@@ -29,7 +29,9 @@ const header = shell.slice(shell.indexOf('<header class="site-head">'), shell.in
 const footer = shell.slice(shell.indexOf('<footer class="site-foot">'), shell.indexOf("</footer>") + 9);
 const fonts = need(shell.match(/<link href="https:\/\/fonts\.googleapis\.com[^>]+>/), "font link")[0];
 
-const apps = products.apps.map((a) => {
+// An app without a store listing yet has no buttons to show: it gets one line under the list.
+const soon = products.apps.filter((a) => a.prelaunch);
+const apps = products.apps.filter((a) => !a.prelaunch).map((a) => {
   const html = page(a.slug);
   const hero = html.slice(html.indexOf('<div class="app-hero">'), html.indexOf('<div class="facts-bar">'));
   return {
@@ -115,7 +117,7 @@ ${header}
     <div class="ax-list">
 ${apps.map(row).join("\n")}
     </div>
-    <p class="ax-foot">Looking for something you can use right now in the browser? Try the <a href="../#tools">free tools</a>, read the <a href="../guides/">guides</a> or see how the apps <a href="../best/">compare with the alternatives</a>.</p>
+${soon.map((a) => `    <p class="ax-foot">Coming next: <a href="${a.slug}.html">${esc(a.name)}</a>. ${esc(a.description)}</p>\n`).join("")}    <p class="ax-foot">Looking for something you can use right now in the browser? Try the <a href="../#tools">free tools</a>, read the <a href="../guides/">guides</a> or see how the apps <a href="../best/">compare with the alternatives</a>.</p>
   </div>
 </main>
 ${footer}

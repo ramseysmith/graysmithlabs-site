@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://graysmithlabs.com/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://graysmithlabs.com/apps/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://graysmithlabs.com/apps/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://graysmithlabs.com/apps/drift.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://graysmithlabs.com/apps/penvelo.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://graysmithlabs.com/apps/blitztap.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -11,6 +11,8 @@
   <url><loc>https://graysmithlabs.com/apps/tubtender-privacy.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://graysmithlabs.com/apps/tallyhand.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://graysmithlabs.com/apps/tallyhand-privacy.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://graysmithlabs.com/apps/hintopotamus.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://graysmithlabs.com/apps/hintopotamus-privacy.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://graysmithlabs.com/invoice-generator/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://graysmithlabs.com/invoice-generator/lawn-care/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://graysmithlabs.com/invoice-generator/cleaning/</loc><lastmod>2026-12-26</lastmod></url>

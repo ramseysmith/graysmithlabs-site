@@ -47,5 +47,11 @@
     "cta": "Free to start on iPhone",
     "frame": "#e8e4dc",
     "background": "radial-gradient(120% 140% at 85% 100%, #2c6a50 0%, #12301f 60%)"
+  },
+  "hintopotamus": {
+    "name": "Hintopotamus",
+    "tagline": "Hold the word to your forehead and let the room shout hints.",
+    "cta": "Coming to the App Store",
+    "frame": "#3a3f45"
   }
 }

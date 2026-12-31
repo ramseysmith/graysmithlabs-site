@@ -538,6 +538,63 @@
         "instagram": "https://www.instagram.com/tallyhand.app/",
         "youtube": "https://www.youtube.com/@Tallyhand"
       }
+    },
+    {
+      "slug": "hintopotamus",
+      "name": "Hintopotamus",
+      "prelaunch": true,
+      "category": "GameApplication",
+      "storeCategory": "Games",
+      "platforms": "iPhone and iPad",
+      "title": "Hintopotamus: Guess the Word and Imposter Party Game",
+      "description": "A party guessing game for one phone. Hold the word to your forehead while friends give hints, or find the imposter. Free with ads, coming to the App Store.",
+      "answer": "Hintopotamus is a party guessing game for iPhone and iPad for two or more people sharing one phone. In Forehead you hold the phone to your forehead, everyone else sees the word and gives hints without saying it, and you tilt down when you get it or up to skip. In Imposter you pass the phone around, everyone sees the secret word except one player, and the group talks and votes on who is bluffing. It works with no internet connection and needs no account. It is free with ads that never play during a round, and one optional purchase, The Whole Herd, removes every ad and opens all 42 decks and all five games, with no subscription. Some words are cheeky by default, and one Family friendly switch hides them all. Version 1.0 is coming to the App Store.",
+      "pricing": "Free with ads, with 13 decks and two games, Forehead and Imposter. One optional purchase, The Whole Herd, removes every ad and opens 29 more decks and three more games. No subscription.",
+      "bestFor": [
+        "Game night with friends and one phone",
+        "Road trips and places with no signal",
+        "Parties that want an imposter word game with no setup",
+        "Charades with the words already picked"
+      ],
+      "features": [
+        "Forehead: hold the phone up, friends give hints, tilt down when you get it and up to skip, or tap the sides of the screen instead",
+        "Imposter: pass the phone, everyone sees the word but one player, then talk and vote",
+        "Team Battle: teams take turns and the most words wins",
+        "Act It Out: charades with no talking",
+        "Hush Words: get friends to guess the card without three words you cannot say",
+        "42 decks, 13 of them free, and one more deck opens free every week",
+        "Choose your own words: nouns, verbs, animals, food and more, mixed any way you like",
+        "A Family friendly switch that hides every cheeky word and deck",
+        "Rounds of 60, 90 or 120 seconds, with every word you got and missed listed at the end",
+        "Works with no internet connection and no account",
+        "Ads never play during a round"
+      ],
+      "faq": [
+        [
+          "Can I download Hintopotamus now?",
+          "Not yet. Version 1.0 is being finished for the App Store, for iPhone and iPad. This page gets the download button on the day it is live."
+        ],
+        [
+          "Is Hintopotamus free?",
+          "Yes, with ads. Forehead, Imposter and 13 decks are free to play as often as you like, and one more deck opens free every week. One optional purchase, The Whole Herd, removes every ad and opens all 42 decks and all five games. It is not a subscription."
+        ],
+        [
+          "How do you play a forehead guessing game?",
+          "Pick a deck and hold the phone to your forehead with the screen facing your friends. They describe the word without saying it, and you guess. Tilt the phone down when you are right and up to skip. When the clock runs out you see every word you got and missed."
+        ],
+        [
+          "How does the imposter word game work?",
+          "Pass one phone around the group. Everyone privately sees the same secret word except one player, the imposter. Each player says something about the word, the imposter bluffs, and then the group votes. Three or more players work best."
+        ],
+        [
+          "Does it work without internet?",
+          "Yes. Every deck is on the phone, so it works in a car, on a plane or at a campsite. Ads and the purchase need a connection; the games do not."
+        ],
+        [
+          "Are the words fine for children?",
+          "Turn on Family friendly first. By default some words are cheeky, because that is what makes a party laugh. The switch is on the Home screen and in Settings, and it hides every cheeky word and deck. The app is made for friends and families playing together, not for a child alone."
+        ]
+      ]
     }
   ],
   "brands": [

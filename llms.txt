@@ -89,6 +89,16 @@ Tallyhand is an iPhone and iPad invoice, estimate and receipt maker for one pers
 * Page: https://graysmithlabs.com/apps/tallyhand.html
 * App Store: https://apps.apple.com/app/id6827360818
 
+### Hintopotamus
+
+Hintopotamus is a party guessing game for iPhone and iPad for two or more people sharing one phone. In Forehead you hold the phone to your forehead, everyone else sees the word and gives hints without saying it, and you tilt down when you get it or up to skip. In Imposter you pass the phone around, everyone sees the secret word except one player, and the group talks and votes on who is bluffing. It works with no internet connection and needs no account. It is free with ads that never play during a round, and one optional purchase, The Whole Herd, removes every ad and opens all 42 decks and all five games, with no subscription. Some words are cheeky by default, and one Family friendly switch hides them all. Version 1.0 is coming to the App Store.
+
+* Pricing: Free with ads, with 13 decks and two games, Forehead and Imposter. One optional purchase, The Whole Herd, removes every ad and opens 29 more decks and three more games. No subscription.
+* Platforms: iPhone and iPad
+* Best for: Game night with friends and one phone; Road trips and places with no signal; Parties that want an imposter word game with no setup; Charades with the words already picked
+* Page: https://graysmithlabs.com/apps/hintopotamus.html
+* App Store: coming soon
+
 ## Valentine Tide
 
 Graysmith Labs also runs Valentine Tide, an independent goth surf apparel label; see Brands below. Graysmith Labs does not take client projects or sell services.

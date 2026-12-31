@@ -408,5 +408,68 @@
       ],
       "price": "$5.99 a month or $29.99 a year in the US, with a free week to try it. Subscribers keep the price they signed up at."
     }
+  },
+  "hintopotamus": {
+    "bg": "#0b2b38",
+    "fg": "#eafaf8",
+    "lead": {
+      "title": "Everyone can see the word except you",
+      "text": "Hold the phone to your forehead while your friends shout hints. Tilt down when you get it, tilt up to skip, or tap the sides of the screen if you would rather not tilt.",
+      "shot": 1,
+      "top": 170,
+      "height": 960
+    },
+    "picture": {
+      "title": "One of you is bluffing",
+      "text": "Imposter: pass the phone around. Everyone sees the secret word except one player. Talk it over, then vote.",
+      "shot": 3,
+      "top": 330,
+      "height": 520
+    },
+    "cards": [
+      {
+        "title": "Forty two decks",
+        "text": "Nouns, verbs, animals, food, jobs and more, mixed any way you like. Thirteen are free, and one more opens free every week."
+      },
+      {
+        "title": "No ad during a round",
+        "text": "Ads only appear between rounds, never while someone is guessing and never between two turns of one match."
+      }
+    ],
+    "rows": [
+      {
+        "title": "Cheeky or family friendly",
+        "text": "Some words are cheeky, because that is what gets a room laughing. One switch hides them all."
+      },
+      {
+        "title": "Team Battle",
+        "text": "Teams take turns, the app keeps score and the most words wins."
+      },
+      {
+        "title": "Act It Out and Hush Words",
+        "text": "Charades with no talking at all, and a card with three words you are not allowed to say."
+      },
+      {
+        "title": "Works with no signal",
+        "text": "Every deck is on the phone. No account, no setup, one phone for the whole room."
+      }
+    ],
+    "plans": {
+      "free": [
+        "Forehead and Imposter, as many rounds as you like",
+        "13 decks",
+        "One more deck free every week",
+        "One full game each of Team Battle, Act It Out and Hush Words"
+      ],
+      "paidName": "One purchase",
+      "paidTitle": "The Whole Herd",
+      "paid": [
+        "Removes every ad",
+        "All 42 decks",
+        "All five games",
+        "No subscription"
+      ],
+      "price": "Pay once and keep it. The price shows in the app."
+    }
   }
 }
