@@ -13,8 +13,8 @@
     "bytes": 2569238
   },
   "celebriday": {
-    "version": "1.9.1",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/74/2c/bd742c45-1e66-ea7a-b3ed-b4c2e8847c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "version": "1.10.0",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/53/d4/ad53d4da-eb45-0adb-9311-b0bf3a28510c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
     "shots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/78/5c/b9785cc3-38c7-e728-fd9b-5cb44ddb7074/1-today.png/1320x2868bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/54/d4/e454d4f2-1913-e969-d6d2-541e2d46857e/2-quiz.png/1320x2868bb.jpg",
@@ -24,7 +24,7 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/39/fd/2339fd8a-8821-6bc1-385b-4454cae40f0f/6-avatar.png/1320x2868bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/84/3f/c2843f20-d304-0df0-5c3a-48739e755c10/7-calendar.png/1320x2868bb.jpg"
     ],
-    "bytes": 2694921
+    "bytes": 2694931
   },
   "blitztap": {
     "version": "1.11.0",
