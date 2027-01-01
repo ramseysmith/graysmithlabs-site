@@ -3,6 +3,7 @@
 //
 //   node tools/holidays/story_add.mjs stories.json [--index]
 //   node tools/holidays/story_add.mjs --thin    (the queue: indexed pages still under 300 story words)
+//   node tools/holidays/story_add.mjs --moving  (days that change date, under 300 words)
 //
 // stories.json: { "1-31|Backwards Day": { "story": "...", "ways": ["..."], "src": "https://..." } }
 // The key is "month-day|name", the name exactly as in verification.json, or
@@ -49,7 +50,32 @@ if (file === "--thin") {
   for (const r of rows) console.log("  " + r.line);
   process.exit(0);
 }
-if (!file) { console.error("usage: node tools/holidays/story_add.mjs stories.json [--index]"); process.exit(1); }
+// --moving: days that change date, whose own story is under 300 words, next date first.
+// "hidden" means no other story opens their page, so the page is out of Google until then.
+if (file === "--moving") {
+  const SITE = path.join(HERE, "../..");
+  const E = JSON.parse(fs.readFileSync(path.join(HERE, "editorial.json"), "utf8")).story;
+  const names = new Set(JSON.parse(fs.readFileSync(path.join(SITE, "holidays/data.json"), "utf8")).moving.map((h) => h.name));
+  const api = path.join(SITE, "holidays/api");
+  const now = new Date().toISOString().slice(0, 10), seen = new Set(), rows = [];
+  for (const f of fs.readdirSync(api).filter((x) => /^\d{4}-\d\d-\d\d\.json$/.test(x)).sort()) {
+    const date = f.slice(0, 10); if (date < now) continue;
+    const raw = fs.readFileSync(path.join(api, f), "utf8");
+    for (const n of names) {
+      if (seen.has(n) || !raw.includes(JSON.stringify(n))) continue;
+      seen.add(n);
+      const w = String(E[`moving|${n}`]?.story ?? "").split(/\s+/).filter(Boolean).length;
+      if (w >= 300) continue;
+      const page = `${["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"][Number(date.slice(5, 7)) - 1]}-${Number(date.slice(8))}`;
+      const html = path.join(SITE, "holidays", `${page}.html`);
+      rows.push(`  ${date} moving|${n} (${w} words)${fs.existsSync(html) && /noindex/.test(fs.readFileSync(html, "utf8")) ? " hidden" : ""}`);
+    }
+  }
+  console.log(`${rows.length} moving days under 300 story words, next date first:`);
+  console.log(rows.join("\n"));
+  process.exit(0);
+}
+if (!file) { console.error("usage: node tools/holidays/story_add.mjs stories.json [--index] | --thin | --moving"); process.exit(1); }
 const index = process.argv.includes("--index");
 const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
 const DASH = /[\u2013\u2014]|\w - \w|\w-\w+ \w/;

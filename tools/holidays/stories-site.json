@@ -227,12 +227,14 @@
   ]
  },
  "moving|Mothers Day": {
-  "story": "Anna Jarvis held the first official Mother's Day service in Grafton, West Virginia, in 1908, in memory of her own mother, and handed out white carnations. President Wilson made it a national day in 1914, on the second Sunday in May.\n\nJarvis insisted on the singular, Mother's Day, one mother honored by one family. She later spent years fighting the greeting card and flower trade over what the day had become.",
+  "story": "Mother's Day in the United States is the second Sunday in May. It is May 9 in 2027 and May 14 in 2028. It began with one daughter. Anna Jarvis wanted to honor her own mother, Ann, who had died in May 1905. Ann Jarvis had spent years helping others, and in 1868 she worked to bring together families that the Civil War had split apart.\n\nThe first official service was held on May 10, 1908, at a Methodist church in Grafton, West Virginia, with a larger one in Philadelphia the same day. Anna sent hundreds of white carnations to the church, because they were her mother's favorite flower. The carnation has been part of the day ever since.\n\nShe wrote letter after letter to ask for a holiday. West Virginia declared one in 1910 and other states soon followed. Congress passed a law on May 8, 1914, and President Woodrow Wilson issued the proclamation the next day.\n\nThen the story turns. Jarvis meant the day for a visit or a handwritten letter. As cards, candy and flowers became big business, she came to hate what it had turned into, and she spent the rest of her life fighting it. She died in 1948.\n\nOther countries keep other dates. In Mexico it is always May 10. In Britain, Mothering Sunday is the fourth Sunday of Lent, three weeks before Easter. It has older roots: in the Middle Ages people who had moved away went back that day to the church where they were baptized.\n\nThe nicest way to mark the day may be the one Jarvis had in mind. Skip the long message from the store and write a few lines yourself. Name one thing she did that you still think about. For many people the day is also hard, because of a loss or a distance, and a kind word to them is part of it too.",
   "ways": [
-   "Write the letter yourself instead of buying the words.",
-   "Ask her for a story from before you were born.",
-   "Cook, and also do the dishes."
-  ]
+   "Write her a letter by hand and name one thing she taught you.",
+   "Cook the meal and do the dishes too.",
+   "Record her telling a story from before you were born.",
+   "Check in on a friend who finds the day hard."
+  ],
+  "src": "https://en.wikipedia.org/wiki/Mother%27s_Day_(United_States)"
  },
  "moving|Memorial Day": {
   "story": "Memorial Day grew out of Decoration Day after the Civil War, when towns laid flowers on soldiers' graves. General John A. Logan called for a national observance on May 30, 1868, and about 5,000 people decorated graves at Arlington that day.\n\nIt moved to the last Monday in May in 1971. The flag flies at half staff until noon and is then raised to the top: grief in the morning, resolve in the afternoon.",
@@ -1302,5 +1304,85 @@
    "Ask what the classroom is short of before you buy a gift."
   ],
   "src": "https://mnea.org/TeacherDay"
+ },
+ "moving|Martin Luther King Jr. Day": {
+  "story": "Martin Luther King Jr. Day is the third Monday in January, close to his birthday, January 15. It is January 18 in 2027 and January 17 in 2028. It is a federal holiday, so post offices, banks and most schools are closed.\n\nKing was a Baptist minister who led the movement for civil rights by peaceful protest. He helped lead the Montgomery bus boycott, spoke at the March on Washington in 1963 and received the Nobel Peace Prize in 1964. He was killed in Memphis on April 4, 1968, at the age of 39.\n\nThe holiday took far longer than many people think. The campaign for it began soon after his death, and the first bills in Congress went nowhere. His widow, Coretta Scott King, kept asking, and supporters marched and gathered signatures for years. It took fifteen years. President Ronald Reagan signed the holiday into law in November 1983 with Coretta Scott King beside him.\n\nThe first federal observance came on January 20, 1986. Even then only 27 states and Washington, D.C. marked it. The rest joined one by one, some after long arguments, and in 2000 South Carolina became the last state to make it a paid holiday for state workers.\n\nIn 1994 Congress gave the day a second purpose. The King Holiday and Service Act made it a national day of service, and people often call it a day on, not a day off. Across the country volunteers paint schools, sort food, clean parks and visit neighbors who live alone.\n\nIf you have children at home, it is a good day for a simple talk. Ask what fair means to them, and what they would do if they saw someone treated unfairly. Then pick one small thing to do together. It does not have to be large. King's best known work was done by thousands of ordinary people who each did a little.",
+  "ways": [
+   "Sign up for a local service project, even for an hour.",
+   "Read or listen to one of his speeches from start to end.",
+   "Ask an older relative what they remember of the 1960s.",
+   "Visit a museum or a march near you."
+  ],
+  "src": "https://kinginstitute.stanford.edu/king-national-holiday"
+ },
+ "moving|Mardi Gras": {
+  "story": "Mardi Gras is French for Fat Tuesday. It is the last day before Ash Wednesday, when the forty days of Lent begin, so it was the last chance to eat rich food before the fast. The date follows Easter, which is why it jumps around. It is February 9 in 2027 and February 29 in 2028.\n\nIn the United States the day belongs above all to New Orleans, though Mobile, Alabama has a claim to the country's oldest celebration. In New Orleans the parades are put on by private clubs called krewes. They plan their floats for months, and riders throw beads, cups and small toys to the crowds along the way.\n\nOne krewe shaped much of what people picture today. Rex was founded by New Orleans businessmen in 1872, partly to put on a show for a visiting Russian grand duke, Alexei. Its leader is known as the King of Carnival. Rex also gave Mardi Gras its colors: purple for justice, green for faith and gold for power.\n\nThen there is king cake, a ring of sweet dough with icing and colored sugar. It grew out of a French cake, the galette des rois, tied to the visit of the three kings. In New Orleans a small plastic baby is hidden inside. Whoever finds it in their slice has to buy the next cake, which is how one cake can turn into a cake a week until the season ends.\n\nCarnival is longer than a single day. The season opens on January 6, the feast of the Epiphany, and builds until Tuesday night. Other countries keep the same day in their own way. In Britain it is Shrove Tuesday, or Pancake Day, when families use up eggs, milk and butter.\n\nYou do not need a parade to join in. Put on some brass band music, share something sweet and go to bed happy before Wednesday comes.",
+  "ways": [
+   "Share a king cake and see who finds the baby.",
+   "Wear purple, green and gold.",
+   "Put on some New Orleans brass band music while you cook.",
+   "Make pancakes, the older way to mark the day."
+  ],
+  "src": "https://www.history.com/articles/from-king-cake-to-zulu-coconuts-the-history-of-6-mardi-gras-traditions"
+ },
+ "moving|Daylight Saving Time Begins": {
+  "story": "Clocks in most of the United States jump forward one hour at 2 in the morning on the second Sunday in March, so 2 o'clock becomes 3. That is March 14 in 2027 and March 12 in 2028. You lose an hour of the night and gain an hour of light in the evening. The hour comes back on the first Sunday in November.\n\nThe country first tried daylight saving time in 1918, during the First World War. The dates have moved several times since. The schedule in use now comes from the Energy Policy Act of 2005, which took effect in 2007 and made the season longer. It runs for about 238 days, close to two thirds of the year. A clock made before 2007 that changes by itself may still follow the old dates, and be wrong for weeks.\n\nNot everyone takes part. Hawaii does not change its clocks, and neither do Puerto Rico, Guam, American Samoa and the U.S. Virgin Islands. Most of Arizona stays put too, but the Navajo Nation, which covers the northeast corner of the state, does change. Drive across that part of Arizona in summer and your phone may switch more than once.\n\nThe rules are kept by the Department of Transportation, which also looks after time zones. That surprises people, but trains were the reason time zones were needed in the first place.\n\nThe name is daylight saving, not savings, though almost everyone says it the other way.\n\nPhones and computers change by themselves. Ovens, cars and wall clocks usually do not. The lost hour is easier if you spread it out, so go to bed a little earlier for a few nights before, and get outside in the morning light on Sunday. Be extra careful on the road on Monday, when many people are short of sleep and the morning is darker than it was last week.",
+  "ways": [
+   "Set the oven and the car clock before you go to bed on Saturday.",
+   "Go to bed 15 minutes earlier on the three nights before.",
+   "Test the smoke alarms while you are up on the chair.",
+   "Take a walk in the extra evening light."
+  ],
+  "src": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+ },
+ "moving|First Day of Spring": {
+  "story": "The first day of spring north of the equator is the March equinox, the moment when the sun crosses the equator on its way north. It falls on March 20 in 2027 and, in American time zones, on March 19 in 2028. The date shifts a little because a year is not a whole number of days, and leap years pull the calendar back into line. South of the equator the same moment marks the first day of autumn.\n\nEquinox comes from Latin words for equal and night. The idea is that day and night last the same time, and it is nearly true. In fact the day is already a little longer. Sunrise is counted from the moment the top edge of the sun appears, and the air bends its light, so we see the sun a few minutes before it has really cleared the horizon. The day when light and dark are closest to equal usually comes a few days earlier.\n\nThe seasons come from the tilt of the Earth. As we go around the sun, each half of the planet leans toward it for part of the year and away for the rest. On the equinox neither half leans toward the sun, so both get about the same light. From here to June the northern days keep growing.\n\nSome people say you can stand an egg on its end only on the equinox. You can try it on any day of the year. What it takes is a steady hand and an egg with a slightly rough shell.\n\nWeather does not read the calendar, so the day can bring snow in one town and blossom in the next. People who work with weather records often count spring from March 1, because whole months are easier to compare.\n\nMany cultures mark the turn. Nowruz, the Persian New Year, begins at the equinox and has been kept for more than 3,000 years.",
+  "ways": [
+   "Take a short walk and look for the first three signs of spring.",
+   "Plant a pot of herbs on a sunny sill.",
+   "Watch where the sun sets and check again in June.",
+   "Try to stand an egg on its end, today and next week."
+  ],
+  "src": "https://www.timeanddate.com/calendar/ten-things-march-equinox.html"
+ },
+ "moving|Easter Sunday": {
+  "story": "Easter Sunday is the day Christians celebrate the resurrection of Jesus. It is March 28 in 2027 and April 16 in 2028. Western churches keep it on the Sunday after the first full moon of spring, which can land anywhere from March 22 to April 25. Many Orthodox churches use an older calendar, so their Easter is often on a different Sunday.\n\nIt is the end of Holy Week and of Lent, the forty days of fasting and reflection before it. Many churches hold a service at sunrise, and white lilies often stand near the altar.\n\nEggs have been part of the day for centuries. They were one of the foods people gave up for Lent, so by Easter there were plenty to use. They also became a sign of the empty tomb. In parts of Britain children still roll painted eggs down a hill in a game called pace egging, and the one that goes farthest wins.\n\nThe most famous egg roll in the United States is at the White House. Children used to roll eggs on the lawn of the Capitol. In 1876, after the grass had been badly worn, Congress passed a law to stop it. Two years later some children asked President Rutherford B. Hayes if they could use his lawn, and he and his wife Lucy said yes. It has been held on Easter Monday in most years since 1878, with breaks for war, food shortages, building work and illness. The children push a hard boiled egg across the grass with a long spoon.\n\nEaster is also a day for a big family meal, often with lamb or ham, and for chocolate. It is not a federal holiday, because it always falls on a Sunday, but many shops close or keep short hours. If you need something for the table, buy it on Saturday.",
+  "ways": [
+   "Hide eggs, and count them first so none are left behind.",
+   "Hold an egg rolling race with long spoons on the grass.",
+   "Dye eggs with onion skins or red cabbage.",
+   "Save a seat at lunch for someone who would be alone."
+  ],
+  "src": "https://en.wikipedia.org/wiki/Egg_rolling"
+ },
+ "moving|Tax Day": {
+  "story": "Tax Day is the last day to file a federal income tax return in the United States without asking for more time. It is usually April 15. When that is a weekend or a holiday the deadline moves to the next working day, so it is April 15 in 2027 and April 18 in 2028.\n\nIt was not always in April. The Sixteenth Amendment, approved in 1913, gave Congress the power to tax incomes, and the first returns were due on March 1, 1914. The end of the First World War brought a new tax law and a new date, March 15. The next move came with the tax code of 1954. From 1955 the deadline was April 15, which gave people more time and let the tax office spread out its work.\n\nThere is one more quirk. Washington, D.C. keeps Emancipation Day on April 16, in memory of the 1862 law that freed enslaved people in the city. Because the tax deadline is a federal one, that local holiday can push the date back for the whole country. That is why Tax Day sometimes lands on April 17 or 18.\n\nIf you are not ready, you can ask the IRS for an extension, which usually gives you until October to send the return. It is more time to file, not more time to pay, so estimate what you owe and send it by the deadline. People hit by a disaster, and those serving or living abroad, may have different dates. Most states with an income tax use the same day, but not all do, so check yours.\n\nA few habits make next year easier. Keep every form in one place as it arrives in January and February. Save receipts as you go rather than in one long evening. Check that names and numbers match your Social Security card, since small slips slow a refund. Then close the folder. Nobody loves the day, but it feels very good when it is over.",
+  "ways": [
+   "File online and keep the confirmation.",
+   "Ask for an extension if you need one, and still pay what you think you owe.",
+   "Put this year's papers in one folder while it is fresh.",
+   "Do something free and pleasant afterward."
+  ],
+  "src": "https://taxfoundation.org/blog/april-15-brief-history/"
+ },
+ "moving|National Taco Day": {
+  "story": "National Taco Day is the first Tuesday in October: October 5 in 2027 and October 3 in 2028. For years it sat on October 4, whatever day of the week that was. In 2024 National Day Calendar moved it, after Taco Bell asked for the change, so now it always lands on a Taco Tuesday. Older calendars may still print October 4.\n\nNo one knows exactly how the taco got its name. One popular idea goes back to the silver mines of Mexico, where a taco was a small charge of gunpowder wrapped in paper and pushed into the rock. Another points to a Nahuatl word, tlahco, which means half or in the middle. The food is surely older than the word. A Mexican cookbook from 1836 already tells the cook to make a taco de tortilla.\n\nTacos al pastor show how the dish keeps changing. Lebanese immigrants brought meat roasted on an upright spit to Mexico. In Puebla that became tacos arabes. Cooks swapped lamb for pork, added chilies, achiote and pineapple, and served it on corn tortillas. Mexico City has loved it since at least the 1960s.\n\nIn the United States the crunchy folded shell became famous. Glen Bell sold a simple version in the 1950s, modeled on the fried tacos at the Mitla Cafe in San Bernardino, a Mexican restaurant across the road from his stand. He opened the first Taco Bell in Downey, California in 1962.\n\nThe taco has reached the top table as well. In 2024 El Califa de Leon, a tiny stand in Mexico City, became the first taco stand to win a Michelin star.\n\nAt home the idea is simple: a warm tortilla, a filling and something bright on top, like salsa, lime or fresh cilantro. Put out a few bowls and dinner makes itself.",
+  "ways": [
+   "Set out fillings and let everyone build their own.",
+   "Try a taco you have never ordered, such as al pastor or fish.",
+   "Warm corn tortillas in a dry pan until they puff.",
+   "Check for a deal before you order, since many places have one."
+  ],
+  "src": "https://en.wikipedia.org/wiki/Taco"
+ },
+ "moving|Hanukkah": {
+  "story": "Hanukkah begins at sunset on December 24 in 2027 and at sunset on December 12 in 2028. It lasts eight days. In the Hebrew calendar it always starts on the 25th of Kislev, but that calendar follows the moon, so the date seems to wander across late November and December.\n\nThe name means dedication. In the second century BCE Judea was ruled by the Seleucid Empire, and the Temple in Jerusalem had been taken over for the worship of other gods. A family of priests known as the Maccabees led a revolt. They won back the Temple and rededicated it in 164 BCE, and the holiday remembers that day.\n\nThe best known part of the story comes from the Talmud. When the Temple lamp was to be lit again, there was only enough pure oil for one day. It burned for eight, long enough to prepare more.\n\nThat is why the heart of the holiday is light. Families use a menorah with nine branches, eight for the nights and one for the shamash, the helper candle that lights the others. One candle is added each night until all are burning on the last. Two ancient teachers disagreed about this. Shammai wanted to start with eight and count down, while Hillel wanted to start with one and add. Hillel's way won.\n\nFood remembers the oil too. Latkes, which are potato pancakes, and sufganiyot, which are jelly doughnuts, are both fried. Children play with a dreidel, a spinning top with four Hebrew letters, and may get coins, real or chocolate, called gelt.\n\nHanukkah is not one of the major holy days in Jewish law, so most people work and go to school as usual. In the United States it has become one of the most widely kept Jewish holidays all the same. Many towns light a large menorah in a public square, and neighbors of every background are often welcome to come and watch.",
+  "ways": [
+   "Light the menorah by a window, adding one candle each night.",
+   "Fry latkes and serve them with applesauce or sour cream.",
+   "Play dreidel for chocolate coins.",
+   "Wish a neighbor a happy Hanukkah."
+  ],
+  "src": "https://en.wikipedia.org/wiki/Hanukkah"
  }
 }
