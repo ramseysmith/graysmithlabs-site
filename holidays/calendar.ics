@@ -105,6 +105,20 @@ CATEGORIES:Food
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261204-hanukkah@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:🕎 Hanukkah
+DESCRIPTION:The Jewish Festival of Lights begins at sundown this evening an
+ d continues for eight nights\, with candles lit on each one.\n\nThe story 
+ and more for December 4: https://graysmithlabs.com/holidays/december-4.htm
+ l
+URL;VALUE=URI:https://graysmithlabs.com/holidays/december-4.html
+CATEGORIES:Culture
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261204-national-cookie-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261204
@@ -1167,6 +1181,19 @@ CATEGORIES:Fun
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270115-national-bagel-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🥯 National Bagel Day
+DESCRIPTION:A day for the chewy ring of bread that is boiled first and bake
+ d second\, with any topping you like.\n\nThe story and more for January 15
+ : https://graysmithlabs.com/holidays/january-15.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/january-15.html
+CATEGORIES:Food
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270115-strawberry-ice-cream-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -1734,6 +1761,20 @@ CATEGORIES:Fun
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270206-lunar-new-year@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🧧 Lunar New Year
+DESCRIPTION:The first day of the new year on the lunisolar calendar\, welco
+ med with family meals\, red envelopes and fireworks in China\, Korea\, Vie
+ tnam and around the world.\n\nThe story and more for February 6: https://g
+ raysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Culture
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270206-national-frozen-yogurt-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270206
@@ -2007,9 +2048,9 @@ DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:🕶️ Singles Awareness Day
-DESCRIPTION:A fun counterpart to Valentines Day where single people celebra
- te their independence and the joy of being unattached.\n\nThe story and mo
- re for February 15: https://graysmithlabs.com/holidays/february-15.html
+DESCRIPTION:A fun counterpart to Valentine's Day where single people celebr
+ ate their independence and the joy of being unattached.\n\nThe story and m
+ ore for February 15: https://graysmithlabs.com/holidays/february-15.html
 URL;VALUE=URI:https://graysmithlabs.com/holidays/february-15.html
 CATEGORIES:Fun
 TRANSP:TRANSPARENT
@@ -2717,9 +2758,9 @@ DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🥩 National Corned Beef and Cabbage Day
-DESCRIPTION:A traditional St. Patricks Day feast featuring salt cured beef 
- brisket slow cooked with cabbage and hearty vegetables.\n\nThe story and m
- ore for March 17: https://graysmithlabs.com/holidays/march-17.html
+DESCRIPTION:A traditional St. Patrick's Day feast featuring salt cured beef
+  brisket slow cooked with cabbage and hearty vegetables.\n\nThe story and 
+ more for March 17: https://graysmithlabs.com/holidays/march-17.html
 URL;VALUE=URI:https://graysmithlabs.com/holidays/march-17.html
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -2948,6 +2989,19 @@ CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270326-good-friday@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:✝️ Good Friday
+DESCRIPTION:A solemn day when Christians remember the crucifixion and death
+  of Jesus\, two days before Easter Sunday.\n\nThe story and more for March
+  26: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Culture
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270326-make-up-your-own-holiday-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270326
@@ -3124,8 +3178,8 @@ DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:💾 World Backup Day
 DESCRIPTION:An annual reminder to back up your important data and protect y
- ourself from data loss before April Fools Day.\n\nThe story and more for M
- arch 31: https://graysmithlabs.com/holidays/
+ ourself from data loss before April Fools' Day.\n\nThe story and more for 
+ March 31: https://graysmithlabs.com/holidays/
 URL;VALUE=URI:https://graysmithlabs.com/holidays/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -3443,11 +3497,11 @@ CATEGORIES:Fun
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20270413-thomas-jeffersons-birthday@graysmithlabs.com
+UID:20270413-thomas-jefferson-s-birthday@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
-SUMMARY:🇺🇸 Thomas Jeffersons Birthday
+SUMMARY:🇺🇸 Thomas Jefferson's Birthday
 DESCRIPTION:A day honoring the birthday of Thomas Jefferson\, the third Pre
  sident of the United States and primary author of the Declaration of Indep
  endence.\n\nThe story and more for April 13: https://graysmithlabs.com/hol
@@ -3638,6 +3692,19 @@ DESCRIPTION:A cheesy\, indulgent celebration of crispy fries smothered in w
  raysmithlabs.com/holidays/
 URL;VALUE=URI:https://graysmithlabs.com/holidays/
 CATEGORIES:Food
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270421-administrative-professionals-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:💼 Administrative Professionals Day
+DESCRIPTION:A day to recognize and appreciate the hard working administrati
+ ve professionals who keep offices running smoothly.\n\nThe story and more 
+ for April 21: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Awareness
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3979,6 +4046,19 @@ CATEGORIES:Food
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270504-national-teacher-appreciation-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:🍎 National Teacher Appreciation Day
+DESCRIPTION:A day to thank the teachers who explain it one more time\, held
+  on the Tuesday of the first full week of May.\n\nThe story and more for M
+ ay 4: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Awareness
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270504-star-wars-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270504
@@ -4041,6 +4121,19 @@ DESCRIPTION:The first day of National Nurses Week\, honoring the compassion
  ps://graysmithlabs.com/holidays/
 URL;VALUE=URI:https://graysmithlabs.com/holidays/
 CATEGORIES:Health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270507-international-tuba-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:🎺 International Tuba Day
+DESCRIPTION:A day celebrating the tuba\, the largest and lowest pitched bra
+ ss instrument in the orchestra.\n\nThe story and more for May 7: https://g
+ raysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4393,6 +4486,19 @@ DESCRIPTION:A United Nations observance highlighting the vital role bees an
  .\n\nThe story and more for May 20: https://graysmithlabs.com/holidays/
 URL;VALUE=URI:https://graysmithlabs.com/holidays/
 CATEGORIES:Nature
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270521-bike-to-work-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:🚲 Bike to Work Day
+DESCRIPTION:A national event encouraging commuters to swap their cars for b
+ icycles and experience the benefits of cycling to work.\n\nThe story and m
+ ore for May 21: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Sports
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5219,6 +5325,19 @@ CATEGORIES:Awareness
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270621-first-day-of-summer@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:☀️ First Day of Summer
+DESCRIPTION:The summer solstice marks the longest day of the year and the o
+ fficial start of the summer season.\n\nThe story and more for June 21: htt
+ ps://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270621-world-music-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270621
@@ -5811,6 +5930,19 @@ CATEGORIES:Food
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270714-national-mac-and-cheese-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:🧀 National Mac and Cheese Day
+DESCRIPTION:A day for the bowl of pasta and melted cheese that tastes like 
+ home.\n\nThe story and more for July 14: https://graysmithlabs.com/holiday
+ s/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Food
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270715-give-something-away-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270715
@@ -5903,6 +6035,19 @@ CATEGORIES:Food
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270718-national-ice-cream-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:🍦 National Ice Cream Day
+DESCRIPTION:The third Sunday in July\, when shops\, trucks and home freezer
+ s all have the same answer to the summer heat.\n\nThe story and more for J
+ uly 18: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Food
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270718-nelson-mandela-international-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270718
@@ -5965,6 +6110,20 @@ SUMMARY:🍮 National Creme Brulee Day
 DESCRIPTION:National Creme Brulee Day celebrates the elegant French dessert
   of rich custard topped with a layer of hardened caramelized sugar.\n\nThe
   story and more for July 21: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Food
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270721-national-hot-dog-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:🌭 National Hot Dog Day
+DESCRIPTION:National Hot Dog Day celebrates the iconic American food that i
+ s a staple of ballparks\, backyard cookouts\, and street vendors across th
+ e country.\n\nThe story and more for July 21: https://graysmithlabs.com/ho
+ lidays/
 URL;VALUE=URI:https://graysmithlabs.com/holidays/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -6208,6 +6367,19 @@ SUMMARY:🍰 National Cheesecake Day
 DESCRIPTION:National Cheesecake Day celebrates the rich\, creamy dessert wi
  th a crumbly crust that has been enjoyed since ancient Greece.\n\nThe stor
  y and more for July 30: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Food
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270731-national-avocado-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:🥑 National Avocado Day
+DESCRIPTION:A day for the creamy green fruit behind guacamole and avocado t
+ oast.\n\nThe story and more for July 31: https://graysmithlabs.com/holiday
+ s/
 URL;VALUE=URI:https://graysmithlabs.com/holidays/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -7360,6 +7532,19 @@ CATEGORIES:Fun
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270913-international-programmers-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:💻 International Programmers Day
+DESCRIPTION:A day celebrated on the 256th day of the year honoring software
+  developers and the code that powers our modern world.\n\nThe story and mo
+ re for September 13: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270913-national-peanut-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270913
@@ -7610,6 +7795,20 @@ CATEGORIES:Food
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270923-first-day-of-autumn@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:🍂 First Day of Autumn
+DESCRIPTION:The autumnal equinox marks the official start of fall in the No
+ rthern Hemisphere\, bringing cooler days\, colorful leaves\, and cozy vibe
+ s.\n\nThe story and more for September 23: https://graysmithlabs.com/holid
+ ays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270923-national-great-american-pot-pie-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270923
@@ -7648,6 +7847,19 @@ DESCRIPTION:A day celebrating the importance of proper punctuation and its
  tember-24.html
 URL;VALUE=URI:https://graysmithlabs.com/holidays/september-24.html
 CATEGORIES:Arts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270925-national-daughters-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:💛 National Daughters Day
+DESCRIPTION:A day to tell a daughter of any age that you are proud of her.\
+ n\nThe story and more for September 25: https://graysmithlabs.com/holidays
+ /
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Culture
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7848,6 +8060,19 @@ CATEGORIES:Food
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20271003-national-boyfriend-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:💙 National Boyfriend Day
+DESCRIPTION:A day to do something kind for your boyfriend\, or at least pos
+ t the good photo.\n\nThe story and more for October 3: https://graysmithla
+ bs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Fun
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20271003-national-caramel-custard-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20271003
@@ -7921,6 +8146,19 @@ SUMMARY:🍎 National Apple Betty Day
 DESCRIPTION:A day to enjoy Apple Betty\, a classic American baked dessert m
  ade with apples and a spiced breadcrumb topping.\n\nThe story and more for
   October 5: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Food
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271005-national-taco-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:🌮 National Taco Day
+DESCRIPTION:A day for tacos of every kind\, held on the first Tuesday in Oc
+ tober so it always lands on a Taco Tuesday.\n\nThe story and more for Octo
+ ber 5: https://graysmithlabs.com/holidays/
 URL;VALUE=URI:https://graysmithlabs.com/holidays/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -8053,6 +8291,33 @@ DESCRIPTION:A global awareness day to educate\, raise awareness\, and advoc
  re for October 10: https://graysmithlabs.com/holidays/
 URL;VALUE=URI:https://graysmithlabs.com/holidays/
 CATEGORIES:Health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-columbus-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:🧭 Columbus Day
+DESCRIPTION:A United States federal holiday marking the arrival of Christop
+ her Columbus in the Americas in 1492. Many places observe Indigenous Peopl
+ es Day on the same date.\n\nThe story and more for October 11: https://gra
+ ysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Culture
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-indigenous-peoples-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:🪶 Indigenous Peoples Day
+DESCRIPTION:A day honoring the history\, culture\, and contributions of Ind
+ igenous peoples across the Americas and beyond.\n\nThe story and more for 
+ October 11: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Culture
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -8494,6 +8759,33 @@ SUMMARY:🧸 Plush Animal Lovers Day
 DESCRIPTION:A cozy day celebrating the beloved stuffed animals and plush to
  ys that bring comfort and joy to people of all ages.\n\nThe story and more
   for October 28: https://graysmithlabs.com/holidays/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Fun
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-diwali@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🪔 Diwali
+DESCRIPTION:The festival of lights celebrated by Hindus\, Sikhs\, Jains and
+  others\, marking light over darkness with lamps\, sweets and time with fa
+ mily.\n\nThe story and more for October 29: https://graysmithlabs.com/holi
+ days/
+URL;VALUE=URI:https://graysmithlabs.com/holidays/
+CATEGORIES:Culture
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-national-cat-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🐱 National Cat Day
+DESCRIPTION:A day for the cat on your keyboard\, and for the ones still wai
+ ting in shelters.\n\nThe story and more for October 29: https://graysmithl
+ abs.com/holidays/
 URL;VALUE=URI:https://graysmithlabs.com/holidays/
 CATEGORIES:Fun
 TRANSP:TRANSPARENT
@@ -9268,6 +9560,19 @@ CATEGORIES:Nature
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20271129-cyber-monday@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:💻 Cyber Monday
+DESCRIPTION:The Monday after Thanksgiving\, when online stores roll out som
+ e of their biggest deals of the holiday season.\n\nThe story and more for 
+ November 29: https://graysmithlabs.com/holidays/november-29.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/november-29.html
+CATEGORIES:Fun
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20271129-national-chocolates-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20271129
@@ -9917,6 +10222,20 @@ SUMMARY:🌟 Christmas Eve
 DESCRIPTION:The magical evening before Christmas\, filled with anticipation
  \, family gatherings\, and last minute preparations.\n\nThe story and more
   for December 24: https://graysmithlabs.com/holidays/december-24.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/december-24.html
+CATEGORIES:Culture
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271224-hanukkah@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:🕎 Hanukkah
+DESCRIPTION:The Jewish Festival of Lights begins at sundown this evening an
+ d continues for eight nights\, with candles lit on each one.\n\nThe story 
+ and more for December 24: https://graysmithlabs.com/holidays/december-24.h
+ tml
 URL;VALUE=URI:https://graysmithlabs.com/holidays/december-24.html
 CATEGORIES:Culture
 TRANSP:TRANSPARENT

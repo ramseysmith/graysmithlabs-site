@@ -711,7 +711,40 @@
   "moving|World Habitat Day": "scene-nature",
   "moving|World Smile Day": "scene-fun",
   "moving|National Fossil Day": "scene-nature",
-  "moving|National Ugly Sweater Day": "scene-fun"
+  "moving|National Ugly Sweater Day": "scene-fun",
+  "2-13|Galentine's Day": "scene-fun",
+  "2-14|Valentine's Day": "scene-valentines",
+  "3-17|St. Patrick's Day": "scene-stpatricks",
+  "4-1|April Fools' Day": "scene-fun",
+  "4-13|Thomas Jefferson's Birthday": "scene-cultural",
+  "11-20|Universal Children's Day": "scene-awareness",
+  "12-31|New Year's Eve": "scene-newyear",
+  "moving|Indigenous Peoples Day": "threesisters",
+  "moving|Administrative Professionals Day": "deskplanner",
+  "moving|Bike to Work Day": "bicycle",
+  "moving|National Hot Dog Day": "hotdog",
+  "moving|International Tuba Day": "tuba",
+  "moving|International Programmers Day": "robot",
+  "moving|Tax Day": "taxform",
+  "moving|First Day of Spring": "flower",
+  "moving|First Day of Summer": "sunhat",
+  "moving|First Day of Autumn": "leaf",
+  "moving|Winter Solstice": "solstice",
+  "moving|Good Friday": "candle",
+  "moving|Lunar New Year": "envelope",
+  "moving|Hanukkah": "candle",
+  "moving|Diwali": "candle",
+  "moving|Columbus Day": "foldmap",
+  "moving|Cyber Monday": "laptop",
+  "1-15|National Bagel Day": "plate",
+  "7-14|National Mac and Cheese Day": "cheese",
+  "7-31|National Avocado Day": "plate",
+  "9-25|National Daughters Day": "heart",
+  "10-3|National Boyfriend Day": "heart",
+  "10-29|National Cat Day": "cat",
+  "moving|National Ice Cream Day": "icecream",
+  "moving|National Taco Day": "taco",
+  "moving|National Teacher Appreciation Day": "pencil"
  },
  "story": {
   "1-1|New Year's Day": {
@@ -2470,6 +2503,290 @@
     "Serve a warm blondie with vanilla ice cream and caramel sauce.",
     "Take a batch to a coworker, teacher or neighbor.",
     "Try browning the butter first for an even deeper butterscotch flavor."
+   ]
+  },
+  "2-14|Valentine's Day": {
+   "story": "Valentine's Day on February 14 is named for Saint Valentine, a Christian martyr of the third century in the Roman Empire, though very little is truly known about him. Early records mention at least two men named Valentine who were executed around that time, a priest in Rome and a bishop of Terni, and over the centuries their stories blended together. Later legends say Valentine secretly married young couples against the emperor's orders or sent a note signed from your Valentine before his death, but these tales come from long after his lifetime.\n\nThe link between the day and romance appears much later, and it seems to begin with poets. In the late 1300s the English poet Geoffrey Chaucer wrote The Parliament of Fowls, a poem in which birds gather on Saint Valentine's Day to choose their mates. It is the oldest known writing to connect the saint's day with love, and other poets of the time soon picked up the idea. By the 1400s people were sending love letters called valentines, and one of the oldest that survives was written by Charles, Duke of Orleans, to his wife while he was a prisoner in the Tower of London.\n\nBy the 1700s friends and sweethearts in England traded handwritten notes and small tokens on the day, and cheaper postage in the 1800s turned the custom into a flood of printed cards. In the United States, Esther Howland of Worcester, Massachusetts, began making elaborate valentines with lace, ribbons and colored paper in the 1840s and built a business selling them, earning her the name Mother of the American Valentine. Hearts, roses, Cupid with his bow and boxes of chocolate all became part of the day.\n\nToday Valentine's Day is about love in every form: partners, friends, family and even the kids who trade cards with a whole classroom. A handwritten note, a shared meal or a small kindness says as much as any gift.",
+   "ways": [
+    "Write a handwritten valentine to someone you love and say one specific thing you admire.",
+    "Make cards for friends or classmates, not only a partner.",
+    "Cook a favorite meal together at home instead of fighting the restaurant crowds.",
+    "Read Chaucer's Parliament of Fowls in a modern translation."
+   ]
+  },
+  "3-17|St. Patrick's Day": {
+   "story": "Saint Patrick's Day on March 17 honors the patron saint of Ireland, and the date is traditionally given as the day he died in the fifth century. Patrick was not Irish by birth. He grew up in Roman Britain, and as a teenager he was captured by raiders and taken to Ireland as a slave, where he worked as a shepherd for about six years. In his own writings he says he escaped, returned home, became a priest and later went back to Ireland as a missionary. Legends grew around him over the centuries, including the story that he used the three leaved shamrock to explain the Christian Trinity and that he drove the snakes out of Ireland, though the island had no snakes after the last ice age.\n\nFor centuries the day was a religious feast in Ireland, marked by church services and a family meal, with Lenten rules on meat lifted for the day. The big parades began elsewhere. The first documented Saint Patrick's Day procession took place in 1601 in St. Augustine, Florida, then a Spanish colony, organized by an Irish priest there. Irish soldiers serving in the British army marched in New York in 1762, and as millions of Irish emigrants arrived in America in the 1800s, especially after the Great Famine of the 1840s, the parade became a proud show of Irish identity in cities like New York, Boston and Chicago.\n\nMany American traditions came from that immigrant experience. Corned beef and cabbage, now the classic meal of the day in the United States, was a cheaper substitute for the bacon that families ate in Ireland. Since 1962, Chicago has dyed its river bright green each year. Ireland itself made March 17 a public holiday in 1903 and now hosts a festival in Dublin that draws visitors from around the world.\n\nToday the day is shared by people of every background. Wear something green, cook a pot of soda bread or colcannon, or learn a few words of Irish.",
+   "ways": [
+    "Bake Irish soda bread or cook colcannon with potatoes and cabbage.",
+    "Watch a local parade or the Chicago River turn green on a live stream.",
+    "Learn a few words of Irish, such as Lá Fhéile Pádraig sona duit, Happy Saint Patrick's Day.",
+    "Read Patrick's own Confession, one of the oldest documents from Irish history."
+   ]
+  },
+  "11-20|Universal Children's Day": {
+   "story": "Universal Children's Day on November 20, now called World Children's Day by UNICEF, is the United Nations day for children's rights and wellbeing. The UN first called on countries to set aside a children's day in 1954, and November 20 became the date because of two landmark agreements adopted on that day thirty years apart.\n\nOn November 20, 1959, the UN General Assembly adopted the Declaration of the Rights of the Child, which said that children need special care and protection, including the right to a name, a nationality, health care, education and play. On November 20, 1989, the General Assembly went further and adopted the Convention on the Rights of the Child, a binding treaty. It recognizes that children have their own rights, including the right to be protected from violence and exploitation, to be heard in decisions that affect them, and to grow up with dignity. It became the most widely ratified human rights treaty in history, accepted by almost every country in the world.\n\nThe convention has changed laws in many countries. Governments have raised the age for marriage and military service, banned harsh punishments, expanded schooling and created offices that speak for children. Since 1990, the number of children who die before their fifth birthday each year has fallen by more than half, thanks to vaccines, clean water, better nutrition and care for mothers and newborns.\n\nThere is still a long way to go. Millions of children are out of school, live in poverty, work instead of learning or have been forced from their homes by conflict and disasters.\n\nUNICEF now marks the day by inviting children to take over roles for a day, as presenters, lawmakers and leaders, and by lighting landmarks in blue. The message is simple: children are not only future citizens but people with voices and rights today.",
+   "ways": [
+    "Ask the children in your life what would make their school or neighborhood better, and listen.",
+    "Read the Convention on the Rights of the Child in its child friendly version together.",
+    "Donate to a group that supports children's health or education.",
+    "Wear blue to show support for children's rights."
+   ]
+  },
+  "12-31|New Year's Eve": {
+   "story": "New Year's Eve is the last night of the year, and for most of the world it ends with a countdown. The best known one happens in New York. The New York Times moved into its new tower on Longacre Square in 1904, the city renamed the square Times Square after the paper, and owner Adolph Ochs threw a rooftop party with fireworks to welcome 1905. When the city banned those fireworks a few years later, Ochs needed another show. At midnight on December 31, 1907, a 700 pound ball of iron and wood lit with light bulbs was lowered down the flagpole on top of One Times Square, and the crowd below has watched one come down ever since.\n\nThe drop has stopped only twice. In 1942 and 1943 New York was under a wartime dimout, so the lights stayed off and the crowd in the square marked midnight with a minute of silence followed by chimes from sound trucks. The ball itself has been rebuilt several times; the one used today is covered in thousands of crystal triangles and lit by LEDs that can make millions of colors.\n\nTime zones turn the night into a relay. The Line Islands of Kiribati reach midnight first, about fourteen hours ahead of London, and the last places to reach the new year are the uninhabited Baker and Howland islands in the Pacific, a full day later. In between, Spain eats twelve grapes at midnight, one on each stroke of the clock, for twelve lucky months. Scotland's Hogmanay sends crowds through Edinburgh, and much of the English speaking world sings Auld Lang Syne, a song Robert Burns wrote down in 1788 whose title means roughly old long since, for days gone by.\n\nWhatever the time zone, the habit is the same: look back at the year, decide what to keep, and count down together.",
+   "ways": [
+    "Write down three good things from this year before midnight.",
+    "Try the twelve grapes, one on each chime.",
+    "Count down with a time zone that hits midnight before yours."
+   ]
+  },
+  "moving|World Migratory Bird Day": {
+   "story": "Billions of birds travel between their breeding and wintering grounds every year, some across whole oceans. World Migratory Bird Day draws attention to these journeys and the places birds need along the way.\n\nTwo international wildlife agreements under the United Nations started the campaign in 2006. Since 2018 partners in the Americas have joined, and it is now marked on the second Saturday of May and of October.",
+   "ways": [
+    "Join a local bird walk or count.",
+    "Turn off bright outdoor lights at night during migration.",
+    "Make windows safer with decals or screens."
+   ]
+  },
+  "moving|National Honey Bee Day": {
+   "story": "Honey bees do far more than make honey. As they gather nectar and pollen they pollinate many of the fruits, nuts and vegetables people eat, and beekeepers move hives to farms to help.\n\nA small group of beekeepers asked the US Department of Agriculture for a day to recognize bees and beekeeping, and it was first proclaimed in 2009. It is now marked on the third Saturday in August.",
+   "ways": [
+    "Buy honey from a local beekeeper.",
+    "Plant bee friendly flowers and skip the pesticides.",
+    "Set out a shallow dish of water with stones for bees to land on."
+   ]
+  },
+  "moving|World Architecture Day": {
+   "story": "World Architecture Day celebrates the buildings and spaces that shape daily life, from homes and schools to parks and streets. The International Union of Architects created it in 1985.\n\nIt is now marked on the first Monday of October, the same day as World Habitat Day, as a reminder that design affects how everyone lives. Each year brings a theme for architects and the public to discuss.",
+   "ways": [
+    "Take a walk and look up at the buildings around you.",
+    "Visit a landmark or a local architecture tour.",
+    "Sketch a room or a house you would love to live in."
+   ]
+  },
+  "moving|World Habitat Day": {
+   "story": "World Habitat Day looks at the state of towns and cities and at the basic right to decent shelter. It falls on the first Monday of October.\n\nThe UN General Assembly created it in 1985. The first observance came in 1986, hosted by Nairobi under the theme Shelter Is My Right. Each year a theme turns attention to a problem such as housing costs, clean water or safer neighborhoods.",
+   "ways": [
+    "Volunteer with a local home building or repair group.",
+    "Donate blankets or household goods to a shelter.",
+    "Learn about housing plans in your own town."
+   ]
+  },
+  "moving|National Fossil Day": {
+   "story": "National Fossil Day celebrates what fossils reveal about life long ago, from tiny shells to giant dinosaur bones. The National Park Service works to protect the fossils found in its parks.\n\nThe first one was held on October 13, 2010, by the National Park Service and the American Geosciences Institute. It falls on the Wednesday of Earth Science Week in October, with events at parks and museums.",
+   "ways": [
+    "Visit a natural history museum.",
+    "Join a park ranger program about fossils.",
+    "Leave any fossil you find on public land and report it to a ranger."
+   ]
+  },
+  "moving|Indigenous Peoples Day": {
+   "story": "Indigenous Peoples Day honors the history, cultures and lasting contributions of Native peoples in the Americas. Many states and cities in the United States now observe it on the second Monday of October, either instead of or alongside Columbus Day. Berkeley, California, was among the first cities to adopt it, in 1992.\n\nIndigenous nations have their own languages, laws, foods, arts and ways of caring for the land, and they continue to thrive today. The day invites everyone to learn whose land they live on, to listen to Native voices and to support Native artists and businesses. Visiting a tribal museum or reading books by Native authors are good ways to start.",
+   "ways": [
+    "Look up whose traditional land you live on.",
+    "Read a book by a Native author.",
+    "Buy from a Native owned business."
+   ]
+  },
+  "moving|Administrative Professionals Day": {
+   "story": "Administrative Professionals Day started in 1952 as National Secretaries Week, created to recognize office workers and encourage more people to join the profession. It is held on the Wednesday of the last full week of April.\n\nThe name changed in 2000 to reflect how much the work has grown, from managing schedules and budgets to running office technology. A thank you that names something specific they did means more than a generic card.",
+   "ways": [
+    "Write a thank you note naming something specific.",
+    "Treat your office team to lunch.",
+    "Ask what would make their work easier."
+   ]
+  },
+  "moving|Bike to Work Day": {
+   "story": "Bike to Work Day is a community event that encourages people to try cycling to their job, usually on a Friday in May in the United States. The League of American Bicyclists has helped promote the month as National Bike Month for many years, and cities often set up energizer stations with snacks and information.\n\nBiking is a way to get exercise while commuting, and it avoids traffic and parking trouble. If a full commute feels like too much, try riding part of the way or just to a nearby errand. A helmet, lights and a quick check of the tires make the ride safer.",
+   "ways": [
+    "Ride your bike to work or to a nearby errand.",
+    "Check your tires and brakes first.",
+    "Wear a helmet and use lights."
+   ]
+  },
+  "moving|National Hot Dog Day": {
+   "story": "The origin of this day is unclear, but the hot dog is a ballpark and backyard classic. Sausages in a bun were sold in the United States in the 19th century, with German immigrants bringing the frankfurter tradition. The hot dog became associated with baseball and summer fairs.\n\nToppings differ by place: Chicago style has mustard, onion, relish, pickle, tomato and peppers, while New York often goes with mustard and sauerkraut. Grilling over a flame gives a snap and a smoky edge. Check the label for what is inside, and make sure it is cooked until hot all the way through. Toppings are personal, so build your favorite.",
+   "ways": [
+    "Grill hot dogs and set up a toppings bar.",
+    "Try a regional style, like Chicago.",
+    "Take hot dogs to a picnic."
+   ]
+  },
+  "moving|International Tuba Day": {
+   "story": "International Tuba Day is often marked in early May. The tuba is the largest and lowest sounding of the common brass instruments, and it is a quiet hero of bands and orchestras. It gives the music a deep foundation that other players build on.\n\nThe modern tuba was patented in Germany in 1835. Its tubing is very long, but it is coiled so a player can carry it. Tuba players need strong breath control to fill all that brass with air. The sound can be gentle and warm, funny or thunderous.",
+   "ways": [
+    "Listen to a tuba solo online.",
+    "Thank a band member who plays low brass.",
+    "Hum along to a bass line from your favorite song."
+   ]
+  },
+  "moving|International Programmers Day": {
+   "story": "International Programmers Day is held on the 256th day of the year, which falls on September 13, or September 12 in a leap year. The number 256 is special in computing because it is two to the eighth power, the number of values that fit in a single byte of eight bits.\n\nProgramming has a long history. In 1843, Ada Lovelace published notes on Charles Babbage's proposed Analytical Engine that included what many consider the first computer program. Today programmers build the apps, websites and systems people use every day, often solving puzzles that no one else sees. The day is a chance to thank them and to try a bit of coding yourself.",
+   "ways": [
+    "Thank a developer you know.",
+    "Try a beginner coding lesson online.",
+    "Read about Ada Lovelace."
+   ]
+  },
+  "moving|Tax Day": {
+   "story": "April 15 is the usual deadline for Americans to file federal income tax returns. The income tax became permanent after the 16th Amendment was ratified in 1913, and the deadline moved to April 15 in 1955.\n\nWhen the date falls on a weekend or holiday, it shifts to the next business day. Filing early, keeping receipts in one place and checking for free filing help can make the day much less stressful.",
+   "ways": [
+    "File early, or set a reminder to file.",
+    "Look for free tax filing help.",
+    "Set up a folder for next year's receipts."
+   ]
+  },
+  "moving|First Day of Spring": {
+   "story": "The spring equinox comes around March 20 in the Northern Hemisphere, when the sun crosses the celestial equator heading north. Day and night are close to equal everywhere, and from here the days grow longer until the summer solstice.\n\nCultures have marked the moment for thousands of years. Nowruz, the Persian new year, begins at the equinox, and at Chichen Itza in Mexico the afternoon sun casts a shadow like a serpent sliding down the pyramid's steps.",
+   "ways": [
+    "Take a walk and look for the first buds and blossoms.",
+    "Spring clean one room or one drawer.",
+    "Plant seeds for a spring garden."
+   ]
+  },
+  "moving|First Day of Summer": {
+   "story": "The first day of summer in the Northern Hemisphere is the summer solstice, which falls on June 20 or 21, depending on the year. On this day the sun reaches its highest point in the sky at noon, and it is the longest day of the year in daylight hours. In the Southern Hemisphere the same date is the winter solstice.\n\nPeople have marked the solstice for thousands of years. Stonehenge in England is famous for gatherings at sunrise. Far north, the sun may hardly set at all. It is a lovely excuse to spend the long evening outside and watch the sunset.",
+   "ways": [
+    "Spend the long evening outdoors.",
+    "Watch the sunrise or sunset today.",
+    "Plan one summer adventure for this season."
+   ]
+  },
+  "moving|First Day of Autumn": {
+   "story": "The autumnal equinox marks the astronomical start of fall in the Northern Hemisphere, usually on September 22 or 23. On this day the Sun sits directly above the equator, so daylight and night are nearly equal everywhere on Earth. The word equinox comes from Latin for equal night.\n\nAfter the equinox, days grow shorter in the north, and temperatures cool. Leaves of many trees change as chlorophyll, the green pigment, breaks down and reveals the yellows and oranges beneath, while red comes from new pigments made in the leaf. Meteorologists count fall from September 1, but the equinox is the traditional moment. It is a good time to head outside for a walk.",
+   "ways": [
+    "Take a walk and look for changing leaves.",
+    "Bake something with apples or pumpkin.",
+    "Watch the sunset and notice the shorter day."
+   ]
+  },
+  "moving|Winter Solstice": {
+   "story": "The winter solstice is the moment the Northern Hemisphere is tipped farthest from the sun. Earth spins on an axis tilted about 23.4 degrees, and as the planet travels around the sun that tilt slowly turns each half of the globe toward the light and then away from it. On the December solstice the sun stands directly over the Tropic of Capricorn, its lowest noon height of the year for everyone north of the equator. That makes it the shortest day and the longest night of the year in places like New York, London and Tokyo, while Sydney, Cape Town and Buenos Aires have their longest day and the start of summer.\n\nThe solstice is an instant, not a whole day, and its timing moves a little each year because the calendar year and the orbit do not line up exactly. In most years it falls on December 21 or 22, and the clock time depends on where you live. The word comes from the Latin for the sun standing still, because for a few days around the solstice the sun's rising and setting points on the horizon seem to pause before they turn back.\n\nPeople have marked this turning point for thousands of years. At Newgrange in Ireland, a passage tomb built more than five thousand years ago, a beam of the rising sun shines down a long stone corridor and lights the inner chamber for a few minutes on the mornings around the solstice. Stonehenge in England is aligned with the midwinter sunset. The Roman festival of Saturnalia, the Persian celebration of Yalda Night, the Chinese Dongzhi festival and many Scandinavian Yule customs all gather around the darkest days, often with fire, candles, feasts and evergreens that promise the light will return.\n\nAfter the solstice, days begin to lengthen, at first by only seconds and then by minutes. It is a good day to watch the sunrise or sunset on purpose, to light a candle through the long evening, and to notice that from here, every day gets a little brighter.",
+   "ways": [
+    "Watch the sunrise or sunset and note the time, then check it again in two weeks.",
+    "Light candles or a fire through the longest night with family or friends.",
+    "Eat a Dongzhi or Yalda style meal, such as dumplings, pomegranates or soup.",
+    "Look up the live solstice sunrise stream from Newgrange or Stonehenge."
+   ]
+  },
+  "moving|Good Friday": {
+   "story": "Good Friday is the Friday before Easter Sunday. Christians remember the crucifixion of Jesus, which the Gospels describe, and many set the day aside for prayer and reflection.\n\nCustoms differ between churches. Some hold services in the afternoon, some read the account of the Passion aloud, and many people fast or keep a simpler meal. The date follows Easter, so it changes every year.",
+   "ways": [
+    "Take some quiet time to reflect.",
+    "Attend a service if that is part of your tradition.",
+    "Check in on someone who may be grieving."
+   ]
+  },
+  "moving|Lunar New Year": {
+   "story": "Lunar New Year begins with a new moon between late January and late February. It is known as the Spring Festival in China, Seollal in Korea and Tet in Vietnam, and families in many other places mark it too.\n\nPeople clean their homes, gather for a big meal and give red envelopes with money to wish others well. In China the festivities run for about two weeks and close with the Lantern Festival.",
+   "ways": [
+    "Share a meal with family or friends.",
+    "Wish a neighbor a happy new year.",
+    "Look for a local Lunar New Year celebration."
+   ]
+  },
+  "moving|Hanukkah": {
+   "story": "Hanukkah begins at sundown and lasts eight nights. It remembers the rededication of the Second Temple in Jerusalem in the second century BCE, and the tradition that a small supply of oil kept the lamp burning for eight days.\n\nFamilies light one more candle each night, play with a spinning top called a dreidel and enjoy foods fried in oil, such as latkes and jelly doughnuts. The date follows the Hebrew calendar, so it moves each year.",
+   "ways": [
+    "Wish friends who celebrate a happy Hanukkah.",
+    "Try making latkes.",
+    "Learn how the dreidel game is played."
+   ]
+  },
+  "moving|Diwali": {
+   "story": "Diwali is a festival of lights observed over about five days, and this is its main night. Many Hindus connect it with the return of Rama to Ayodhya and with Lakshmi, the goddess of prosperity. Sikhs and Jains mark their own events at this time.\n\nPeople clean and decorate their homes, light small oil lamps called diyas, make rangoli patterns on the floor and share sweets. The date follows the Hindu lunar calendar and can differ by a day from place to place.",
+   "ways": [
+    "Wish friends who celebrate a happy Diwali.",
+    "Light a lamp or candle safely.",
+    "Share some sweets with a neighbor."
+   ]
+  },
+  "moving|Columbus Day": {
+   "story": "Columbus Day falls on the second Monday of October. It marks the landing of Christopher Columbus in the Americas in 1492, and for many Italian Americans it is also a day to celebrate their heritage.\n\nThe holiday is debated, because the voyages began a period of great harm to the peoples already living in the Americas. Many states and cities now observe Indigenous Peoples Day on the same date, either instead of or alongside it.",
+   "ways": [
+    "Read about 1492 from more than one point of view.",
+    "Learn whose land you live on.",
+    "Check which offices and banks are closed."
+   ]
+  },
+  "moving|Cyber Monday": {
+   "story": "Cyber Monday is the Monday after Thanksgiving in the United States. The name appeared in 2005, when retailers noticed that many people shopped online after returning to work from the holiday weekend.\n\nToday most of that shopping happens on phones as much as at desks. A list made ahead of time, a budget and a quick look at return rules help you get what you meant to buy.",
+   "ways": [
+    "Make a list before you browse.",
+    "Set a budget and keep to it.",
+    "Check return rules before you buy."
+   ]
+  },
+  "1-15|National Bagel Day": {
+   "story": "The earliest known written mention of the bagel comes from Krakow, Poland, in 1610, in the rules of the city's Jewish community. Jewish bakers later carried it to other countries, and it became a breakfast staple in New York and far beyond.\n\nWhat makes a bagel a bagel is the water. The ring of dough is boiled for a short time before it goes into the oven, which sets the crust and keeps the inside chewy.\n\nNational Bagel Day used to fall on February 9, the same date as National Pizza Day. The bagel maker Thomas' moved it to January 15 so the bagel could have a day to itself.",
+   "ways": [
+    "Try a bagel shop you have not been to.",
+    "Invite friends for a bagel and topping spread.",
+    "Bake a batch at home and boil them first."
+   ]
+  },
+  "7-14|National Mac and Cheese Day": {
+   "story": "In 1802 a guest at President Thomas Jefferson's dinner table wrote in his diary about a pie called macaroni. He found it strong and did not enjoy it. Jefferson did not invent the dish, but historians at Monticello say he probably helped make it popular by serving it to guests.\n\nA version closer to the one we know was printed in 1824, in Mary Randolph's cookbook The Virginia Housewife.\n\nToday it can be a quick pot on the stove or a deep dish baked until the top is crisp. Both count on July 14.",
+   "ways": [
+    "Bake a dish with a crunchy crumb topping.",
+    "Mix two cheeses you have never put together.",
+    "Share a pan with a neighbor."
+   ]
+  },
+  "7-31|National Avocado Day": {
+   "story": "To a botanist the avocado is a berry, one with a single very large seed. To everyone else it is guacamole, toast and a short window between too hard and too soft.\n\nThe Hass avocado, with its dark pebbled skin, began with one seed bought in 1926 by Rudolph Hass, a mail carrier in California. He patented the tree in 1935. Hass trees sold today are grown from grafts that trace back to that single tree.\n\nTo test one, press gently in your palm. If it gives a little, it is ready today.",
+   "ways": [
+    "Make guacamole with lime and salt.",
+    "Try avocado on toast with an egg.",
+    "Start a seed in water and watch it root."
+   ]
+  },
+  "9-25|National Daughters Day": {
+   "story": "There are two daughters days in September, which is why your feed seems to celebrate twice. In the United States National Daughters Day is on September 25 every year. International Daughters Day is on the fourth Sunday of September, which is September 26 in 2027.\n\nEither one is a good reason to say something you might not say on a busy weekday. A daughter does not have to be small, or live at home, or be related by birth, to want to hear it.\n\nSkip the long speech. Name one thing she did this year that made you proud.",
+   "ways": [
+    "Tell her one thing she did this year that made you proud.",
+    "Look through old photos together.",
+    "Let her pick dinner tonight."
+   ]
+  },
+  "10-3|National Boyfriend Day": {
+   "story": "National Boyfriend Day is on October 3 every year, and nobody can say who started it. It has no founder on record and no official status. It grew on social media, where people post a photo and a few kind words.\n\nIt is often seen as the partner of National Girlfriends Day on August 1.\n\nIt does not need a gift. Plan the thing he always suggests, thank him for something small he does every week, or write a few lines that only he would understand.",
+   "ways": [
+    "Plan the thing he always suggests.",
+    "Thank him for one small thing he does every week.",
+    "Post the photo he likes, not only the one you like."
+   ]
+  },
+  "10-29|National Cat Day": {
+   "story": "Colleen Paige, a pet lifestyle expert and animal welfare advocate, started National Cat Day in 2005. Her aim was to draw attention to the number of cats that need rescuing each year and to encourage people to adopt.\n\nSo the day has two halves. One is for the cat you have: a new box, a longer play session, a quiet lap. The other is for the cats in shelters, who need homes, food and visitors.\n\nIf you cannot adopt, a shelter will usually have a list of things it needs. Call first and ask.",
+   "ways": [
+    "Give your cat an empty box and ten minutes of play.",
+    "Ask a local shelter what it needs this week.",
+    "Share a cat that is up for adoption nearby."
+   ]
+  },
+  "moving|National Ice Cream Day": {
+   "story": "In the summer of 1984 President Ronald Reagan signed a proclamation that named July National Ice Cream Month and July 15 National Ice Cream Day. That July 15 was a Sunday, the third of the month, and the habit stuck: people now celebrate on the third Sunday of July each year.\n\nThe proclamation followed a joint resolution of Congress. It is one of the few food days with a real government paper behind it.\n\nThe date moves, so it is worth checking. It falls on July 18 in 2027 and July 16 in 2028. Many ice cream shops run a deal for the day, so look at your favorite shop's page that morning.",
+   "ways": [
+    "Try a flavor you have never ordered before.",
+    "Set up a sundae bar at home with three toppings.",
+    "Check whether your local shop has a deal today."
+   ]
+  },
+  "moving|National Taco Day": {
+   "story": "For years National Taco Day sat on October 4, whatever day of the week that was. In 2024 National Day Calendar moved it to the first Tuesday in October, after Taco Bell asked for the change. Now it always lands on a Taco Tuesday.\n\nThat means the date changes. It is October 5 in 2027 and October 3 in 2028, and older calendars may still print October 4.\n\nA taco is a simple idea with endless answers: a tortilla, a filling and something bright on top, like salsa, lime or fresh cilantro. Many restaurants offer a deal on the day, so check before you order.",
+   "ways": [
+    "Put out tortillas and fillings and let everyone build their own.",
+    "Visit a taco shop you have not tried.",
+    "Make a fresh salsa from tomato, onion, lime and cilantro."
+   ]
+  },
+  "moving|National Teacher Appreciation Day": {
+   "story": "Teachers in the United States have a whole week in May, and the Tuesday of it is their day. The National PTA set aside the first full week of May as Teacher Appreciation Week in 1984. A year later the National Education Association voted to hold its teacher day on the Tuesday of that week.\n\nBefore that the day moved around. Congress declared March 7, 1980 National Teacher Day, for that year only.\n\nThe day falls on May 4 in 2027. A short note that names one thing a teacher did is a fine gift, whether you are in class now or left school long ago. World Teachers Day is a separate day, on October 5.",
+   "ways": [
+    "Write a note that names one thing a teacher did for you.",
+    "Ask a teacher what the classroom needs.",
+    "Help your child make a card."
    ]
   }
  }

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+<ellipse cx="200" cy="168" rx="88" ry="5" fill="#FCE7D9" opacity="0.2"/>
+<rect x="116" y="152" width="172" height="14" rx="4" fill="#B06A2A"/>
+<path d="M122 156 H200" stroke="#C2743A" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M134 102 L130 74 M142 100 L148 70 M150 102 L160 80" stroke-width="5" stroke-linecap="round" stroke="#E5384F"/>
+<path d="M142 100 L148 70" stroke="#5BB8E8" stroke-width="5" stroke-linecap="round"/>
+<path d="M150 102 L160 80" stroke="#FFC93C" stroke-width="5" stroke-linecap="round"/>
+<path d="M126 98 H160 L156 152 H130 Z" fill="#2FB3A8"/>
+<path d="M132 104 V146" stroke="#FEFAF7" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+<path d="M210 150 C194 144 178 144 168 146 L168 82 C180 78 196 80 210 86 C224 80 240 78 252 82 L252 146 C240 144 226 144 210 150 Z" fill="#6B3F25"/>
+<path d="M208 144 C196 138 184 138 172 140 L172 80 C184 76 198 78 208 84 Z" fill="#FEFAF7"/>
+<path d="M212 144 C224 138 236 138 248 140 L248 80 C236 76 222 78 212 84 Z" fill="#FEFAF7"/>
+<g fill="#C9CED6"><circle cx="210" cy="92" r="3"/><circle cx="210" cy="106" r="3"/><circle cx="210" cy="120" r="3"/><circle cx="210" cy="134" r="3"/></g>
+<path d="M178 92 H202 M178 102 H200 M178 112 H202 M218 96 H242 M218 106 H240" stroke="#C9A57A" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="230" cy="122" r="8" fill="none" stroke="#E5384F" stroke-width="2.5"/>
+<rect x="176" y="118" width="20" height="18" rx="2" fill="#FFC93C" transform="rotate(-6 186 127)"/>
+<path d="M180 124 H192 M180 129 H189" stroke="#E0A04A" stroke-width="2" stroke-linecap="round" transform="rotate(-6 186 127)"/>
+<rect x="228" y="72" width="18" height="14" rx="2" fill="#FF7BC0" transform="rotate(8 237 79)"/>
+<path d="M266 118 C258 106 260 94 268 88 C274 98 274 110 266 118 Z" fill="#3FB874"/>
+<path d="M270 118 C276 104 286 98 294 100 C292 110 282 118 270 118 Z" fill="#68DB8C"/>
+<path d="M266 120 C256 114 250 104 252 98 C262 100 266 108 266 120 Z" fill="#68DB8C"/>
+<path d="M256 118 H284 L280 152 H260 Z" fill="#FF9152"/>
+<rect x="254" y="116" width="32" height="7" rx="2" fill="#C2743A"/>
+<g id="move"><rect x="276" y="56" width="18" height="16" rx="2" fill="#FFC93C" transform="rotate(16 285 64)"/><path d="M280 62 H290" stroke="#E0A04A" stroke-width="2" stroke-linecap="round" transform="rotate(16 285 64)"/></g>
+</svg>

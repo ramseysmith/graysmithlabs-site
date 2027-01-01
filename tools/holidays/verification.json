@@ -6006,5 +6006,59 @@
   "status": "verified",
   "note": "Dec 31 listing",
   "source": "https://nationaldaycalendar.com/december/days?week=5"
+ },
+ {
+  "month": 1,
+  "day": 15,
+  "name": "National Bagel Day",
+  "status": "verified",
+  "note": "date checked Dec 31 2026",
+  "source": "https://www.nationaldaycalendar.com/national-day/national-bagel-day-january-15",
+  "storySource": "https://www.smithsonianmag.com/legacy_blog/a-brief-history-of-the-bagel/"
+ },
+ {
+  "month": 7,
+  "day": 14,
+  "name": "National Mac and Cheese Day",
+  "status": "verified",
+  "note": "date checked Dec 31 2026",
+  "source": "https://nationaldaycalendar.com/celebrations/national-mac-and-cheese-day-july-14",
+  "storySource": "https://www.monticello.org/encyclopedia/macaroni"
+ },
+ {
+  "month": 7,
+  "day": 31,
+  "name": "National Avocado Day",
+  "status": "verified",
+  "note": "date checked Dec 31 2026",
+  "source": "https://www.attentive.com/blog/food-holidays-calendar",
+  "storySource": "https://avocado.ucr.edu/what-kind-fruit-avocado"
+ },
+ {
+  "month": 9,
+  "day": 25,
+  "name": "National Daughters Day",
+  "status": "verified",
+  "note": "date checked Dec 31 2026",
+  "source": "https://www.nationaldaycalendar.com/national-day/national-daughters-day-september-25",
+  "storySource": "https://nationaldaycalendar.com/international-daughters-day-fourth-sunday-in-september/"
+ },
+ {
+  "month": 10,
+  "day": 3,
+  "name": "National Boyfriend Day",
+  "status": "verified",
+  "note": "date checked Dec 31 2026",
+  "source": "https://www.nationaldaycalendar.com/national-day/national-boyfriend-day-october-3",
+  "storySource": "https://en.wikipedia.org/wiki/National_Boyfriend_Day"
+ },
+ {
+  "month": 10,
+  "day": 29,
+  "name": "National Cat Day",
+  "status": "verified",
+  "note": "date checked Dec 31 2026",
+  "source": "https://www.nationaldaycalendar.com/national-day/national-cat-day-october-29",
+  "storySource": "https://www.punchbowl.com/holidays/national-cat-day"
  }
 ]

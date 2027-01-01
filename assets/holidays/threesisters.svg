@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><linearGradient id="sq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFA662"/><stop offset="1" stop-color="#C9542A"/></linearGradient><linearGradient id="cn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFE38A"/><stop offset="1" stop-color="#E0A82E"/></linearGradient></defs>
+<ellipse cx="200" cy="168" rx="112" ry="7" fill="#000" opacity="0.3"/>
+<path d="M120 168 C130 158 270 158 284 168 Z" fill="#5A3A26"/>
+<path d="M204 166 C202 120 204 70 206 32" stroke="#3E8A44" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M204 120 C180 104 160 106 146 118 C166 112 184 116 204 128 Z M205 92 C230 74 252 74 266 84 C246 80 228 86 206 100 Z M206 62 C190 48 178 46 168 50 C182 52 194 60 205 70 Z" fill="#3DB86A"/>
+<path d="M206 112 C222 96 230 86 228 70 C236 80 236 100 222 116 Z" fill="#A8D88A"/><path d="M210 112 C222 98 228 88 230 80 C236 92 234 106 220 118 Z" fill="url(#cn)"/><path d="M216 108 L226 96 M220 112 L230 100 M214 102 L224 90" stroke="#E0A82E" stroke-width="2" stroke-linecap="round"/><path d="M228 70 C232 64 236 64 238 60" stroke="#C08A58" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M204 160 C214 150 196 140 204 130 C214 118 198 108 205 96 C212 86 200 74 206 62" stroke="#2A8A4E" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M196 134 C190 140 188 150 192 156 M212 104 C218 110 220 120 216 126" stroke="#3DB86A" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M188 120 C184 116 184 112 188 110 C190 114 190 118 188 120 Z" fill="#3DB86A"/>
+<path d="M238 140 C246 128 268 126 280 134 C266 132 252 136 244 146 Z" fill="#2A8A4E"/>
+<path d="M126 144 C126 126 148 120 166 124 C184 120 204 126 204 144 C204 160 184 166 166 164 C148 166 126 160 126 144 Z" fill="url(#sq)"/>
+<path d="M150 126 C144 136 144 154 150 162 M166 124 V164 M182 126 C188 136 188 154 182 162" stroke="#B04A22" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M134 136 C136 130 142 126 148 126" stroke="#FFD0A0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M164 124 C164 118 166 114 170 112" stroke="#5A3A26" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g id="move"><path d="M206 34 C212 28 218 30 216 36 C214 40 210 38 211 35" stroke="#2A8A4E" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+</svg>
