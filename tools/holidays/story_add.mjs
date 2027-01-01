@@ -5,7 +5,8 @@
 //   node tools/holidays/story_add.mjs --thin    (the queue: indexed pages still under 300 story words)
 //
 // stories.json: { "1-31|Backwards Day": { "story": "...", "ways": ["..."], "src": "https://..." } }
-// The key is "month-day|name", the name exactly as in verification.json.
+// The key is "month-day|name", the name exactly as in verification.json, or
+// "moving|name" for a day that changes date each year, named as in holidays/data.json.
 //
 // Why: editorial.mjs rereads the whole CelebriDay clone, so whenever the app's art
 // or data moved it rewrites hundreds of SVGs and day pages that have nothing to do
@@ -59,12 +60,18 @@ const write = (f, r) => fs.writeFileSync(path.join(HERE, f), JSON.stringify(r.js
 
 const add = JSON.parse(fs.readFileSync(file, "utf8"));
 const S = read("stories-site.json"), E = read("editorial.json"), V = read("verification.json"), I = read("indexed.json");
+const MOVING = JSON.parse(fs.readFileSync(path.join(HERE, "../../holidays/data.json"), "utf8")).moving;
 let bad = 0;
 for (const [key, x] of Object.entries(add)) {
+  // "moving|Name" is a day whose date changes each year (Dec 31 2026). It has no fixed
+  // slug to index: build.mjs indexes its page as soon as the story reaches 300 words.
+  const mv = key.match(/^moving\|(.+)$/);
   const m = key.match(/^(\d{1,2})-(\d{1,2})\|(.+)$/);
-  if (!m) { console.error(`FAIL ${key}: key must be month-day|name`); bad++; continue; }
-  const [month, day, name] = [Number(m[1]), Number(m[2]), m[3]];
-  const row = V.json.find((r) => r.month === month && r.day === day && r.name === name);
+  if (!m && !mv) { console.error(`FAIL ${key}: key must be month-day|name or moving|name`); bad++; continue; }
+  const [month, day, name] = mv ? [0, 0, mv[1]] : [Number(m[1]), Number(m[2]), m[3]];
+  const row = mv
+    ? (MOVING.some((h) => h.name === name) ? { status: "verified" } : null)
+    : V.json.find((r) => r.month === month && r.day === day && r.name === name);
   const words = (x.story || "").split(/\s+/).filter(Boolean).length;
   const why = [];
   if (!row) why.push("no verification.json row with that name");
@@ -75,8 +82,9 @@ for (const [key, x] of Object.entries(add)) {
   const dash = [x.story, ...(x.ways || [])].find((t) => DASH.test(t || ""));
   if (dash) why.push("dash in prose: " + (dash.match(DASH) || [""])[0]);
   if (why.length) { console.error(`FAIL ${key}: ${why.join("; ")}`); bad++; continue; }
-  S.json[key] = { story: x.story, ways: x.ways };
+  S.json[key] = { story: x.story, ways: x.ways, ...(mv ? { src: x.src } : {}) };
   E.json.story[key] = { story: x.story, ways: x.ways };
+  if (mv) { console.log(`ok ${key}: ${words} words, indexed by its length`); continue; }
   row.storySource = x.src;
   const slug = `${MONTHS[month - 1]}-${day}`;
   if (index && !I.json.keep.includes(slug) && !I.json.seen.includes(slug)) I.json.keep.push(slug);
