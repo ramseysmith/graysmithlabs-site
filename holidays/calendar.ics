@@ -6956,8 +6956,8 @@ DTEND;VALUE=DATE:20270822
 SUMMARY:🐝 National Honey Bee Day
 DESCRIPTION:A day to celebrate and raise awareness about the essential role
   honey bees play in our ecosystem.\n\nThe story and more for August 21: ht
- tps://graysmithlabs.com/holidays/
-URL;VALUE=URI:https://graysmithlabs.com/holidays/
+ tps://graysmithlabs.com/holidays/august-21.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/august-21.html
 CATEGORIES:Nature
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -6969,8 +6969,8 @@ DTEND;VALUE=DATE:20270822
 SUMMARY:👴 National Senior Citizens Day
 DESCRIPTION:A day to honor\, respect\, and celebrate the wisdom and contrib
  utions of senior citizens.\n\nThe story and more for August 21: https://gr
- aysmithlabs.com/holidays/
-URL;VALUE=URI:https://graysmithlabs.com/holidays/
+ aysmithlabs.com/holidays/august-21.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/august-21.html
 CATEGORIES:Awareness
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -6982,8 +6982,8 @@ DTEND;VALUE=DATE:20270822
 SUMMARY:🍨 National Spumoni Day
 DESCRIPTION:A colorful celebration of the Italian layered ice cream dessert
   traditionally made with fruit and nuts.\n\nThe story and more for August 
- 21: https://graysmithlabs.com/holidays/
-URL;VALUE=URI:https://graysmithlabs.com/holidays/
+ 21: https://graysmithlabs.com/holidays/august-21.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/august-21.html
 CATEGORIES:Food
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -7571,8 +7571,8 @@ DTEND;VALUE=DATE:20270914
 SUMMARY:💻 International Programmers Day
 DESCRIPTION:A day celebrated on the 256th day of the year honoring software
   developers and the code that powers our modern world.\n\nThe story and mo
- re for September 13: https://graysmithlabs.com/holidays/
-URL;VALUE=URI:https://graysmithlabs.com/holidays/
+ re for September 13: https://graysmithlabs.com/holidays/september-13.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/september-13.html
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -7585,7 +7585,8 @@ SUMMARY:🥜 National Peanut Day
 DESCRIPTION:A day to celebrate the humble peanut\, technically a legume and
   the star ingredient in countless foods from peanut butter to trail mix.\n
  \nThe story and more for September 13: https://graysmithlabs.com/holidays/
-URL;VALUE=URI:https://graysmithlabs.com/holidays/
+ september-13.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/september-13.html
 CATEGORIES:Food
 TRANSP:TRANSPARENT
 END:VEVENT
