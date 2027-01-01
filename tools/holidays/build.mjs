@@ -25,6 +25,8 @@ import { stampFile } from "../sitemap/lastmod.mjs";
 import { writeEmbed, WIDGET_PAGE } from "./embed.mjs";
 import { amazonForDate, DISCLOSURE } from "./amazon.mjs";
 import { resolveRule } from "./rules.mjs";
+import { SPELLED, FEDERAL } from "./names.mjs";
+import { writePrintable, printYear, PRINT_PAGE } from "./printable.mjs";
 import { plain, byHoliday, unknownKinds, movedUnverified, goneNames, goneDayPages, undated } from "./guard.mjs";
 
 const args = Object.fromEntries(
@@ -376,7 +378,6 @@ ${MONTHS.map((n, i) => `          <li><a href="${monthSlug(i + 1)}.html">${n}</a
 // CelebriDay's own drawings and stories (tools/holidays/editorial.mjs).
 const EDITORIAL = JSON.parse(fs.readFileSync(path.join(HERE, "editorial.json"), "utf8"));
 // The app's keys have no apostrophes in some names; readers get them spelled right.
-const SPELLED = { "Mothers Day": "Mother's Day", "Fathers Day": "Father's Day", "Presidents Day": "Presidents' Day", "Valentines Day": "Valentine's Day", "Galentines Day": "Galentine's Day", "St. Patricks Day": "St. Patrick's Day", "April Fools Day": "April Fools' Day", "International Womens Day": "International Women's Day", "Business Womens Day": "Business Women's Day", "Universal Childrens Day": "Universal Children's Day", "New Years Eve": "New Year's Eve", "Workers Memorial Day": "Workers' Memorial Day", "World Teachers Day": "World Teachers' Day", "National Boss Day": "National Boss's Day", "All Saints Day": "All Saints' Day", "All Souls Day": "All Souls' Day", "National Smores Day": "National S'mores Day", "Forefathers Day": "Forefathers' Day", "National Doctors Day": "National Doctors' Day", "National Inventors Day": "National Inventors' Day", "Brothers Day": "Brother's Day" };
 const show = (n) => SPELLED[n] ?? n;
 const artOf = byHoliday(EDITORIAL.art);
 const storyOf = byHoliday(EDITORIAL.story);
@@ -598,9 +599,11 @@ const MONTH_NOTES = [
 // What people type is "national days in january", "... 2027" and "... for kids" (autocomplete,
 // tools seo_demand, Dec 31 2026), so the month page answers those three in words.
 const PICKS = JSON.parse(fs.readFileSync(path.join(HERE, "month_picks.json"), "utf8")).kids;
-const FEDERAL = ["New Year's Day", "Martin Luther King Jr. Day", "Presidents' Day", "Memorial Day", "Juneteenth", "Independence Day", "Labor Day", "Columbus Day", "Indigenous Peoples' Day", "Veterans Day", "Thanksgiving", "Thanksgiving Day", "Christmas Day"];
 // The next time this month comes round: the year the page is about.
 const yearOfMonth = (m, [y, now]) => (m >= now ? y : y + 1);
+
+// The month's printable sheet, while the PDFs are for the year the page is about.
+const printLink = (m, y) => (printYear() === y ? `\n    <p class="hd-more"><a class="link" href="printable-calendar.html">Print ${MONTHS[m - 1]} ${y} as a free calendar page &rarr;</a></p>` : "");
 
 function monthPage(data, m, today, daysWithContent) {
   const name = MONTHS[m - 1];
@@ -644,7 +647,7 @@ ${picks.map((p) => `      <li>${dayHref(data, m, p.d) ? `<a href="${dayHref(data
     ${BYLINE}
     <ul class="hd-tiles">
 ${tiles.join("\n")}
-    </ul>${kids}
+    </ul>${printLink(m, y)}${kids}
     ${weirdLink(m)}${awarenessLink()}${seasonLinks(m, m === 1 ? 2 : 1, "\n    ")}${m === 2 ? `\n    ${giftLink("holidays-february")}` : ""}
 ${adSlot("month")}${appPitch("a new holiday")}
     <h2>Questions</h2>
@@ -888,7 +891,7 @@ ${week.join("\n")}
 ${bigTiles.join("\n")}
     </ul>
 ${adSlot("today")}${appPitch("a new holiday")}
-    <p class="hd-more"><a class="link" href="calendar.html">Add every national day to your iPhone or Google Calendar &rarr;</a></p>
+    <p class="hd-more"><a class="link" href="calendar.html">Add every national day to your iPhone or Google Calendar &rarr;</a></p>${printYear() ? `\n    <p class="hd-more"><a class="link" href="printable-calendar.html">Print the ${printYear()} national day calendar, free PDF &rarr;</a></p>` : ""}
     <p class="hd-more"><a class="link" href="widget.html">Put today's holiday on your own website, free &rarr;</a></p>
     <h2 class="hd-h2">Browse by month</h2>
     <ul class="hd-months">
@@ -999,7 +1002,7 @@ function calendarPage(data, todayIso) {
       <a class="btn ghost" href="calendar.ics" download>Download the .ics file</a>
     </p>
     <p class="hd-cal-url">Feed address for any calendar app: <code>${CAL_URL}</code></p>
-    <h2 class="hd-h2">Coming up in the feed</h2>
+${printYear() ? `    <p class="hd-more"><a class="link" href="printable-calendar.html">Prefer paper? Print the ${printYear()} calendar, one page a month &rarr;</a></p>\n` : ""}    <h2 class="hd-h2">Coming up in the feed</h2>
     <ul class="hd-cal-list">
 ${upcoming.map(({ h, at }) => `      <li><a href="${dayHref(data, at.getUTCMonth() + 1, at.getUTCDate()) ?? "./"}"><b>${WEEKDAYS[at.getUTCDay()]}, ${label(at.getUTCMonth() + 1, at.getUTCDate())}</b> <span>${esc(show(h.name))}</span></a></li>`).join("\n")}
     </ul>
@@ -1106,6 +1109,7 @@ for (let m = 1; m <= 12; m++) fs.writeFileSync(path.join(OUT, `${monthSlug(m)}.h
 fs.writeFileSync(path.join(OUT, "index.html"), indexPage(data, today, years, daysWithContent));
 fs.writeFileSync(path.join(OUT, "calendar.ics"), calendarFeed(data, today));
 fs.writeFileSync(path.join(OUT, "calendar.html"), calendarPage(data, today));
+writePrintable({ data, shell, esc, byline: BYLINE, pitch: appPitch("one national day"), origin: ORIGIN }, OUT, today);
 writeEmbed({ data, resolveRule, isIndexed, artOf, storyOf, show, slug, monthSlug, label, esc, shell, byline: BYLINE, pitch: appPitch("one national day") }, OUT, today);
 
 // Check (item 109): no built holiday page links a noindexed day page.
@@ -1148,6 +1152,7 @@ else if (fs.existsSync(adsTxt) && /^google\.com, pub-/.test(fs.readFileSync(adsT
 updateSitemap([
   `${ORIGIN}/holidays/`,
   CAL_PAGE,
+  ...(printYear() ? [`${ORIGIN}/${PRINT_PAGE}`] : []),
   WIDGET_PAGE,
   ...MONTHS.map((n) => `${ORIGIN}/holidays/${n.toLowerCase()}.html`),
   ...days.filter(([m, d]) => isIndexed(data, m, d)).map(([m, d]) => `${ORIGIN}/holidays/${slug(m, d)}.html`),
