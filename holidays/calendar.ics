@@ -3762,6 +3762,19 @@ CATEGORIES:Food
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270422-take-our-daughters-and-sons-to-work-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:🧑‍💼 Take Our Daughters and Sons to Work Day
+DESCRIPTION:The fourth Thursday in April\, when children get to see what th
+ e grownups do all day.\n\nThe story and more for April 22: https://graysmi
+ thlabs.com/holidays/april-22.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/april-22.html
+CATEGORIES:Awareness
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270423-national-picnic-day@graysmithlabs.com
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270423
@@ -5243,9 +5256,22 @@ DTEND;VALUE=DATE:20270619
 SUMMARY:🌈 Autistic Pride Day
 DESCRIPTION:A day celebrating the diversity of the autism spectrum and prom
  oting acceptance and inclusion.\n\nThe story and more for June 18: https:/
- /graysmithlabs.com/holidays/
-URL;VALUE=URI:https://graysmithlabs.com/holidays/
+ /graysmithlabs.com/holidays/june-18.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/june-18.html
 CATEGORIES:Awareness
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270618-international-sushi-day@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:🍣 International Sushi Day
+DESCRIPTION:A day for rice\, seaweed and whatever you like to put with them
+ .\n\nThe story and more for June 18: https://graysmithlabs.com/holidays/ju
+ ne-18.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/june-18.html
+CATEGORIES:Food
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9550,6 +9576,19 @@ DESCRIPTION:A savory celebration of artisan and small batch dried meat snac
  ays/november-27.html
 URL;VALUE=URI:https://graysmithlabs.com/holidays/november-27.html
 CATEGORIES:Food
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271127-small-business-saturday@graysmithlabs.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:🏪 Small Business Saturday
+DESCRIPTION:The Saturday after Thanksgiving\, a day to spend a little close
+ r to home.\n\nThe story and more for November 27: https://graysmithlabs.co
+ m/holidays/november-27.html
+URL;VALUE=URI:https://graysmithlabs.com/holidays/november-27.html
+CATEGORIES:Fun
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
