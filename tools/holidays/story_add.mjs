@@ -14,7 +14,7 @@
 // with the new stories (Dec 20 2026: 380 pages and 37 new SVGs, all reverted).
 // This writes only the new keys into stories-site.json and editorial.json, records
 // storySource in verification.json and, with --index, adds the day to indexed.json
-// keep. Then rebuild as holidays.yml does: build.mjs --site ., ics-check.mjs,
+// keep. One call does all of it: node tools/holidays/chain.mjs story.json. By hand, rebuild as holidays.yml does: build.mjs --site ., ics-check.mjs,
 // tools/links/seasonal.mjs, tools/links/tag.mjs. git status must list only the
 // edited day pages, sitemap.xml and these four files.
 import fs from "node:fs";
