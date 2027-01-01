@@ -26,3 +26,4 @@ jobs:
       - run: node tools/links/tag.mjs --check
       - run: node --test tools/holidays/month_picks.test.mjs
       - run: node --test tools/holidays/printable.test.mjs
+      - run: node --test tools/guides/roll.test.mjs
