@@ -1,4 +1,7 @@
 {
+ "holdUntil": {
+  "february-6": "2027-01-08"
+ },
  "_readme": "Day pages search engines may index. Every other day page carries noindex, follow and stays out of sitemap.xml; it is still linked from its month page. seen: at least one Search Console impression Oct 11 to Nov 22 2026. keep: the season ahead and major holidays, kept whatever the data says. To undo it all set enabled false and rebuild. Add a day to keep once its page has been improved. Moving holidays are never noindexed on their next date.",
  "enabled": true,
  "seen": [

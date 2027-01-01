@@ -74,6 +74,9 @@ const STORY_MIN = 300;
 const storyWords = (s) => String(s?.story ?? s ?? "").split(/\s+/).filter(Boolean).length;
 const isIndexed = (data, m, d) => {
   if (!INDEXED.enabled) return true;
+  // A page can wait for a read (PLAN.md day pages hold); the daily build opens it on the date.
+  const hold = INDEXED.holdUntil?.[slug(m, d)];
+  if (hold && new Date().toISOString().slice(0, 10) < hold) return false;
   const { all, moving } = dayEntries(data, m, d);
   return (INDEXED_DAYS.has(slug(m, d)) || moving.length > 0) && all.some((h) => storyWords(storyOf(h, m, d)) >= STORY_MIN);
 };
