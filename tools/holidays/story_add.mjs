@@ -38,6 +38,18 @@ if (file === "--thin") {
     const s = `${MON[m[1] - 1]}-${m[2]}`; best[s] = Math.max(best[s] || 0, w);
   }
   const now = new Date(), today = now.getMonth() * 31 + now.getDate();
+  // A day that changes date gives its story to the page it lands on next, so that page is
+  // not thin this year (Jan 1 2027: three May and April pages were listed wrongly).
+  const api = path.join(SITE, "holidays/api"), iso = now.toLocaleDateString("en-CA"), lands = new Set();
+  const moving = Object.entries(E).filter(([k]) => k.startsWith("moving|"))
+    .map(([k, v]) => [JSON.stringify(k.slice(7)), String(v?.story ?? v ?? "").split(/\s+/).filter(Boolean).length]);
+  for (const f of fs.readdirSync(api).filter((x) => /^\d{4}-\d\d-\d\d\.json$/.test(x)).sort()) {
+    const s = `${MON[Number(f.slice(5, 7)) - 1]}-${Number(f.slice(8, 10))}`;
+    if (f.slice(0, 10) < iso || lands.has(s)) continue;
+    lands.add(s);
+    const raw = fs.readFileSync(path.join(api, f), "utf8");
+    for (const [n, w] of moving) if (raw.includes(n)) best[s] = Math.max(best[s] || 0, w);
+  }
   const rows = [];
   for (let mo = 0; mo < 12; mo++) for (let d = 1; d <= 31; d++) {
     const s = `${MON[mo]}-${d}`, f = path.join(SITE, "holidays", `${s}.html`);
