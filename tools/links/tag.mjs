@@ -32,6 +32,7 @@ export function campaign(file) {
   if (/^holidays\/(index\.html)$/.test(p)) return "holiday-home";
   if (p === "holidays/calendar.html") return "holiday-calendar";
   if (p === "holidays/printable-calendar.html") return "holiday-printable";
+  if (p === "holidays/food.html") return "holiday-food";
   if (p === "holidays/widget.html") return "holiday-widget";
   if (/^holidays\/[a-z]+-\d+\.html$/.test(p)) return "site_day";
   if (p.startsWith("holidays/")) return "holiday-day";

@@ -29,5 +29,5 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
             im.resize((1400, round(im.height * 1400 / im.width)), Image.LANCZOS).save(out / f"national-day-calendar-{year}.webp", quality=82)
             print("preview", 1400, round(im.height * 1400 / im.width))
     b.close()
-for f in sorted(out.glob(f"national-day-calendar*{year}.*")):
+for f in sorted(out.glob(f"national-*{year}.*")):
     print(f.name, f"{f.stat().st_size // 1024} KB")

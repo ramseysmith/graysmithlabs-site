@@ -26,7 +26,7 @@ import { writeEmbed, WIDGET_PAGE } from "./embed.mjs";
 import { amazonForDate, DISCLOSURE } from "./amazon.mjs";
 import { resolveRule } from "./rules.mjs";
 import { SPELLED, FEDERAL } from "./names.mjs";
-import { writePrintable, printYear, PRINT_PAGE } from "./printable.mjs";
+import { writePrintable, printYear, PRINT_PAGE, FOOD_PAGE } from "./printable.mjs";
 import { plain, byHoliday, unknownKinds, movedUnverified, goneNames, goneDayPages, undated } from "./guard.mjs";
 
 const args = Object.fromEntries(
@@ -603,7 +603,7 @@ const PICKS = JSON.parse(fs.readFileSync(path.join(HERE, "month_picks.json"), "u
 const yearOfMonth = (m, [y, now]) => (m >= now ? y : y + 1);
 
 // The month's printable sheet, while the PDFs are for the year the page is about.
-const printLink = (m, y) => (printYear() === y ? `\n    <p class="hd-more"><a class="link" href="printable-calendar.html">Print ${MONTHS[m - 1]} ${y} as a free calendar page &rarr;</a></p>` : "");
+const printLink = (m, y) => (printYear() === y ? `\n    <p class="hd-more"><a class="link" href="printable-calendar.html">Print ${MONTHS[m - 1]} ${y} as a free calendar page &rarr;</a></p>\n    <p class="hd-more"><a class="link" href="food.html#${MONTHS[m - 1].toLowerCase()}">Only the food days in ${MONTHS[m - 1]} &rarr;</a></p>` : "");
 
 function monthPage(data, m, today, daysWithContent) {
   const name = MONTHS[m - 1];
@@ -891,7 +891,7 @@ ${week.join("\n")}
 ${bigTiles.join("\n")}
     </ul>
 ${adSlot("today")}${appPitch("a new holiday")}
-    <p class="hd-more"><a class="link" href="calendar.html">Add every national day to your iPhone or Google Calendar &rarr;</a></p>${printYear() ? `\n    <p class="hd-more"><a class="link" href="printable-calendar.html">Print the ${printYear()} national day calendar, free PDF &rarr;</a></p>` : ""}
+    <p class="hd-more"><a class="link" href="calendar.html">Add every national day to your iPhone or Google Calendar &rarr;</a></p>${printYear() ? `\n    <p class="hd-more"><a class="link" href="printable-calendar.html">Print the ${printYear()} national day calendar, free PDF &rarr;</a></p>\n    <p class="hd-more"><a class="link" href="food.html">See every national food day in ${printYear()} &rarr;</a></p>` : ""}
     <p class="hd-more"><a class="link" href="widget.html">Put today's holiday on your own website, free &rarr;</a></p>
     <h2 class="hd-h2">Browse by month</h2>
     <ul class="hd-months">
@@ -1109,7 +1109,7 @@ for (let m = 1; m <= 12; m++) fs.writeFileSync(path.join(OUT, `${monthSlug(m)}.h
 fs.writeFileSync(path.join(OUT, "index.html"), indexPage(data, today, years, daysWithContent));
 fs.writeFileSync(path.join(OUT, "calendar.ics"), calendarFeed(data, today));
 fs.writeFileSync(path.join(OUT, "calendar.html"), calendarPage(data, today));
-writePrintable({ data, shell, esc, byline: BYLINE, pitch: appPitch("one national day"), origin: ORIGIN }, OUT, today);
+writePrintable({ data, shell, esc, byline: BYLINE, pitch: appPitch("one national day"), origin: ORIGIN, dayHref }, OUT, today);
 writeEmbed({ data, resolveRule, isIndexed, artOf, storyOf, show, slug, monthSlug, label, esc, shell, byline: BYLINE, pitch: appPitch("one national day") }, OUT, today);
 
 // Check (item 109): no built holiday page links a noindexed day page.
@@ -1152,7 +1152,7 @@ else if (fs.existsSync(adsTxt) && /^google\.com, pub-/.test(fs.readFileSync(adsT
 updateSitemap([
   `${ORIGIN}/holidays/`,
   CAL_PAGE,
-  ...(printYear() ? [`${ORIGIN}/${PRINT_PAGE}`] : []),
+  ...(printYear() ? [`${ORIGIN}/${PRINT_PAGE}`, `${ORIGIN}/${FOOD_PAGE}`] : []),
   WIDGET_PAGE,
   ...MONTHS.map((n) => `${ORIGIN}/holidays/${n.toLowerCase()}.html`),
   ...days.filter(([m, d]) => isIndexed(data, m, d)).map(([m, d]) => `${ORIGIN}/holidays/${slug(m, d)}.html`),

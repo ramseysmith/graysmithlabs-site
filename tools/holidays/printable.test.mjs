@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { yearDays, sheets, printYear } from "./printable.mjs";
+import { yearDays, foodDays, kidsDays, sheets, printYear } from "./printable.mjs";
 
 const data = JSON.parse(fs.readFileSync(new URL("../../holidays/data.json", import.meta.url), "utf8"));
 const has = (days, key, name) => (days[key] ?? []).some((h) => h.name === name);
@@ -28,4 +28,13 @@ test("the year on the page has its 13 PDFs, its preview and its record", () => {
   assert.equal(files.filter((f) => f.startsWith("national-day-calendar-") && f.endsWith(`${y}.pdf`)).length, 13);
   assert.ok(files.includes(`national-day-calendar-${y}.webp`));
   assert.ok(fs.existsSync(new URL(`./printable-${y}.json`, import.meta.url)));
+});
+
+test("the food and kids versions have days in every month, their PDFs, and no drinks for kids", () => {
+  const y = printYear(), d = yearDays(data, y), files = fs.readdirSync(new URL("../../assets/printables/", import.meta.url));
+  for (const [set, file] of [[foodDays(d), "national-food-days"], [kidsDays(d), "national-days-for-kids"]]) {
+    for (let m = 1; m <= 12; m++) assert.ok(Object.keys(set).some((k) => k.startsWith(`${m}-`)), `${file} month ${m}`);
+    assert.ok(files.includes(`${file}-${y}.pdf`));
+  }
+  assert.ok(!Object.values(kidsDays(d)).flat().some((h) => /Beer|Wine|Rum|Tequila|Martini|Whiskey|Cocktail|Margarita/.test(h.name)));
 });
