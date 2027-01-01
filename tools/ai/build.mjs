@@ -22,7 +22,8 @@ const problems = [];
 
 function lint(app) {
   const prose = [app.title, app.description, app.answer, app.pricing, ...app.bestFor, ...app.features, ...app.faq.flat()];
-  for (const t of prose) if (DASH.test(t)) problems.push(`${app.slug}: dash in "${t.slice(0, 60)}"`);
+  // A page address may carry a hyphen; the prose around it may not.
+  for (const t of prose) if (DASH.test(t.replace(/graysmithlabs\.com\/[\w./-]*/g, ""))) problems.push(`${app.slug}: dash in "${t.slice(0, 60)}"`);
   if (app.title.length > 60) problems.push(`${app.slug}: title is ${app.title.length} characters (max 60)`);
   if (app.description.length > 155) problems.push(`${app.slug}: description is ${app.description.length} characters (max 155)`);
 }
