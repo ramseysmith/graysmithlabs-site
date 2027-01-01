@@ -1,5 +1,5 @@
 {
-  "_readme": "National days worth marking with children, per month, shown on holidays/<month>.html. Each row is [day, name exactly as the page shows it, what to do]. build.mjs stops when a name is not on that day. Months without rows simply have no section; write them about six weeks before the month starts.",
+  "_readme": "National days worth marking with children, per month, shown on holidays/<month>.html. Each row is [day, name exactly as the page shows it, what to do]. build.mjs stops when a name is not on that day. Use fixed dates only: a day that moves with the year would drop out of the list.",
   "kids": {
     "1": [
       [4, "Trivia Day", "Each child writes three questions about the family, then everyone plays."],
@@ -36,6 +36,78 @@
       [22, "Earth Day", "Fill one bag with litter from your street, with gloves on."],
       [25, "World Penguin Day", "Look up three kinds of penguin and line them up by height."],
       [28, "National Superhero Day", "Invent a hero whose power is something you are already good at."]
+    ],
+    "5": [
+      [4, "Star Wars Day", "Have a duel with rolled up newspaper, sound effects required."],
+      [10, "National Clean Up Your Room Day", "Set a ten minute timer and play loud music. Whatever is done is done."],
+      [14, "Dance Like a Chicken Day", "One song, everyone joins in, adults too."],
+      [16, "National Love a Tree Day", "Rub a crayon over paper held against the bark and compare two trees."],
+      [20, "World Bee Day", "Sit by a flowering bush for five minutes and count the bees."],
+      [21, "Talk Like Yoda Day", "Order dinner with the words in the wrong order, you must."],
+      [23, "World Turtle Day", "Race on hands and knees with a pillow for a shell. Slowest one wins."]
+    ],
+    "6": [
+      [3, "World Bicycle Day", "Chalk a winding road on the driveway and ride it without touching the lines."],
+      [8, "World Oceans Day", "Fill a tub, gather ten small things and guess which ones float."],
+      [9, "Donald Duck Day", "Try to say a whole sentence in the voice."],
+      [15, "Nature Photography Day", "Give each child a phone for ten minutes and one rule: get close."],
+      [17, "National Eat Your Vegetables Day", "Put out five raw vegetables and vote for the crunchiest."],
+      [24, "International Fairy Day", "Build a fairy house from sticks, bark and leaves at the foot of a tree."],
+      [27, "National Sunglasses Day", "Wear them to breakfast and take a family portrait."]
+    ],
+    "7": [
+      [2, "World UFO Day", "Throw paper plates as flying saucers and land one in a laundry basket."],
+      [8, "Video Games Day", "Let the children teach a grown up their favorite game."],
+      [15, "Give Something Away Day", "Each person picks one toy or book and chooses who gets it."],
+      [17, "World Emoji Day", "Write a message in emoji only and have someone read it aloud."],
+      [20, "National Moon Day", "Find the moon tonight, or press a marble into flour to make craters."],
+      [28, "National Milk Chocolate Day", "Put a square in the sun and time how long it takes to melt."],
+      [30, "International Friendship Day", "Make two matching bracelets, one to keep and one to give."]
+    ],
+    "8": [
+      [2, "National Coloring Book Day", "Everyone colors the same page, then hang the results side by side."],
+      [4, "National Chocolate Chip Cookie Day", "Bake a batch and guess the number of chips in one cookie before eating it."],
+      [6, "Wiggle Your Toes Day", "Pick up a pencil with your toes and try to write your name."],
+      [9, "National Book Lovers Day", "Build a blanket fort and read in it by flashlight."],
+      [13, "International Left Handers Day", "Draw a house with the hand you never use."],
+      [16, "National Tell a Joke Day", "One joke each at dinner. Groans count as laughs."],
+      [26, "National Dog Day", "Hide treats around a room and let a dog you know sniff them out."]
+    ],
+    "9": [
+      [1, "World Letter Writing Day", "Write to a grandparent or a cousin and walk to the mailbox together."],
+      [6, "Read a Book Day", "Swap favorites: you read theirs and they hear yours."],
+      [9, "National Teddy Bear Day", "Hold a picnic on the floor with every stuffed animal invited."],
+      [16, "Collect Rocks Day", "Find five on a walk, wash them and give each one a name."],
+      [19, "Talk Like a Pirate Day", "Hide some coins and draw a map with an X on it."],
+      [24, "National Punctuation Day", "Read one page aloud and clap at every period."],
+      [28, "Ask a Stupid Question Day", "Save up the strangest questions and look up three answers."]
+    ],
+    "10": [
+      [4, "World Animal Day", "Act out an animal without a sound until someone guesses it."],
+      [6, "Mad Hatter Day", "Make hats from newspaper and serve tea or juice in them."],
+      [8, "World Octopus Day", "Cut a paper tube into eight arms and draw a face on top."],
+      [9, "World Post Day", "Draw a postcard of your own street and mail it to someone far away."],
+      [21, "Count Your Buttons Day", "Count every button you are wearing. The most buttons wins."],
+      [26, "Pumpkin Day", "Guess how many seeds are in one pumpkin, then scoop and count."],
+      [31, "Halloween", "Tell a story in a circle, one spooky sentence each."]
+    ],
+    "11": [
+      [3, "National Sandwich Day", "Each person invents one and gives it a name."],
+      [4, "King Tut Day", "Wrap a brother, sister or doll in toilet paper as a mummy."],
+      [6, "Saxophone Day", "Listen to one saxophone song and draw what it sounds like."],
+      [21, "World Hello Day", "Say hello to ten people today, one of them in a new language."],
+      [24, "Celebrate Your Unique Talent Day", "Put on a talent show after dinner, silly talents first."],
+      [28, "Red Planet Day", "Mix red paint with a little flour and paint the rough ground of Mars."],
+      [29, "Square Dance Day", "Clear the living room and take turns calling the moves."]
+    ],
+    "12": [
+      [4, "National Cookie Day", "Cut out cookies and decorate one for each person in the house."],
+      [6, "St. Nicholas Day", "Leave shoes by the door the night before and find a small treat in them."],
+      [8, "Pretend to Be a Time Traveler Day", "Arrive at breakfast from the year 1900 and ask what everything is."],
+      [13, "National Violin Day", "Stretch rubber bands over an open box and play a tune."],
+      [19, "Look for an Evergreen Day", "Walk until you find one and bring home a fallen cone."],
+      [21, "National Flashlight Day", "Make shadow animals on the wall on the longest night of the year."],
+      [27, "Make a Cut Out Snowflake Day", "Fold paper, snip, open it and tape it to a window."]
     ]
   }
 }

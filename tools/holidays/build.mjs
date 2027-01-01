@@ -613,8 +613,9 @@ function monthPage(data, m, today, daysWithContent) {
     tiles.push(tile(data, m, d, real ? `${wd}, ${name} ${d}` : `${name} ${d}, leap years`));
     if (real) for (const h of dayEntries(data, m, d).all) names.push([d, show(h.name)]);
   }
-  const picks = (PICKS[m] ?? []).map(([d, n, text]) => {
-    if (!names.some(([nd, nn]) => nd === d && nn === n)) throw new Error(`month_picks.json: ${name} ${d} has no "${n}"`);
+  const picks = (PICKS[m] ?? []).flatMap(([d, n, text]) => {
+    // A renamed day drops its row and says so; month_picks.test.mjs fails on it. The daily publish goes on.
+    if (!names.some(([nd, nn]) => nd === d && nn === n)) { console.warn(`month_picks.json: ${name} ${d} has no "${n}", row left out`); return []; }
     return { d, n, text, wd: WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()] };
   });
   const federal = [...new Map(names.filter(([, n]) => FEDERAL.includes(n)).map(([d, n]) => [d, `${n} on ${name} ${d}`])).values()];
