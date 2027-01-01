@@ -595,28 +595,68 @@ const MONTH_NOTES = [
   "December stacks up celebrations from many traditions: Saint Nicholas, Saint Lucia, the solstice, Christmas, Kwanzaa and New Year's Eve, with a cookie day nearly every week.",
 ];
 
-function monthPage(data, m, years, daysWithContent) {
+// What people type is "national days in january", "... 2027" and "... for kids" (autocomplete,
+// tools seo_demand, Dec 31 2026), so the month page answers those three in words.
+const PICKS = JSON.parse(fs.readFileSync(path.join(HERE, "month_picks.json"), "utf8")).kids;
+const FEDERAL = ["New Year's Day", "Martin Luther King Jr. Day", "Presidents' Day", "Memorial Day", "Juneteenth", "Independence Day", "Labor Day", "Columbus Day", "Indigenous Peoples' Day", "Veterans Day", "Thanksgiving", "Thanksgiving Day", "Christmas Day"];
+// The next time this month comes round: the year the page is about.
+const yearOfMonth = (m, [y, now]) => (m >= now ? y : y + 1);
+
+function monthPage(data, m, today, daysWithContent) {
   const name = MONTHS[m - 1];
-  const tiles = [];
-  for (let d = 1; d <= DAYS_IN[m - 1]; d++) if (daysWithContent.has(`${m}-${d}`)) tiles.push(tile(data, m, d, `${name} ${d}`));
-  const title = `${name} Holidays and Observances, Day by Day`;
-  const description = clip(`Every holiday and national day in ${name}, drawn and listed day by day, from food days to awareness days. Dates checked against named sources.`, 155);
+  const y = yearOfMonth(m, today);
+  const tiles = [], names = [];
+  for (let d = 1; d <= DAYS_IN[m - 1]; d++) {
+    if (!daysWithContent.has(`${m}-${d}`)) continue;
+    const real = d < 29 || m !== 2 || isLeap(y);
+    const wd = WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()].slice(0, 3);
+    tiles.push(tile(data, m, d, real ? `${wd}, ${name} ${d}` : `${name} ${d}, leap years`));
+    if (real) for (const h of dayEntries(data, m, d).all) names.push([d, show(h.name)]);
+  }
+  const picks = (PICKS[m] ?? []).map(([d, n, text]) => {
+    if (!names.some(([nd, nn]) => nd === d && nn === n)) throw new Error(`month_picks.json: ${name} ${d} has no "${n}"`);
+    return { d, n, text, wd: WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()] };
+  });
+  const federal = [...new Map(names.filter(([, n]) => FEDERAL.includes(n)).map(([d, n]) => [d, `${n} on ${name} ${d}`])).values()];
+  const title = `National Days in ${name} ${y}, Day by Day`;
+  const lead = names.filter(([, n]) => /^National /.test(n)).slice(0, 3).map(([d, n]) => `${n} (${d})`);
+  const description = fitSentences([
+    `Every national day in ${name} ${y} with its weekday${picks.length ? ", and the best ones for kids" : ""}.`,
+    [`${listNames(lead)} and more.`, lead.length > 1 ? `${listNames(lead.slice(0, 2))} and more.` : ""],
+    "Dates checked against named sources.",
+  ], 155);
+  const faq = [
+    [`How many national days are in ${name} ${y}?`, `This page lists ${names.length} national days, holidays and observances for ${name} ${y}. Other lists carry more. We leave a day off when we cannot find its date at a source we can name.`],
+    [`Which national days in ${name} are federal holidays?`, federal.length ? `${listNames(federal)} in ${y}. The rest of the days here are observances, so offices and banks stay open.` : `None. The United States has no federal holiday in ${name}, so offices and banks keep normal hours on every day listed here.`],
+    ...(picks.length ? [[`What are good national days in ${name} for kids?`, `${listNames(picks.slice(0, 5).map((p) => `${p.n} (${name} ${p.d})`))} are easy ones to mark at home or in a classroom.`]] : []),
+  ];
+  const kids = picks.length ? `
+    <h2>National days in ${name} for kids</h2>
+    <p>${["","One","Two","Three","Four","Five","Six","Seven","Eight"][picks.length]} that need almost nothing to celebrate, at home or in a classroom.</p>
+    <ul class="hd-picks">
+${picks.map((p) => `      <li>${dayHref(data, m, p.d) ? `<a href="${dayHref(data, m, p.d)}"><b>${esc(p.n)}</b></a>` : `<b>${esc(p.n)}</b>`}, ${p.wd}, ${name} ${p.d}. ${esc(p.text)}</li>`).join("\n")}
+    </ul>` : "";
   const body = `  <div class="wrap hd">
     <p class="crumbs"><a href="./">Holidays</a> &nbsp;/&nbsp; ${name}</p>
-    <h1>${name} holidays and observances</h1>
+    <h1>National days in ${name} ${y}</h1>
     <p class="lede">${MONTH_NOTES[m - 1]}</p>
     ${BYLINE}
     <ul class="hd-tiles">
 ${tiles.join("\n")}
-    </ul>
+    </ul>${kids}
     ${weirdLink(m)}${awarenessLink()}${seasonLinks(m, m === 1 ? 2 : 1, "\n    ")}${m === 2 ? `\n    ${giftLink("holidays-february")}` : ""}
 ${adSlot("month")}${appPitch("a new holiday")}
+    <h2>Questions</h2>
+    <div class="hd-faq">
+${faq.map(([q, a]) => `      <div><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join("\n")}
+    </div>
     <nav class="pager" aria-label="Other months">
       <a href="${monthSlug(m === 1 ? 12 : m - 1)}.html"><span><span class="label">Previous month</span><b>${MONTHS[(m + 10) % 12]}</b></span></a>
       <a class="next" href="${monthSlug(m === 12 ? 1 : m + 1)}.html"><span><span class="label">Next month</span><b>${MONTHS[m % 12]}</b></span></a>
     </nav>
   </div>`;
-  return shell({ title, description, canonical: `${ORIGIN}/holidays/${monthSlug(m)}.html`, body });
+  const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) })}</script>\n`;
+  return shell({ title, description, canonical: `${ORIGIN}/holidays/${monthSlug(m)}.html`, body, extraHead: ld });
 }
 
 const FAQ = [
@@ -1061,7 +1101,7 @@ days.forEach(([m, d]) => {
   const next = pool.find(([a, b]) => ord(a, b) > ord(m, d)) ?? pool[0];
   fs.writeFileSync(path.join(OUT, `${slug(m, d)}.html`), dayPage(data, m, d, years, prev, next, daysWithContent));
 });
-for (let m = 1; m <= 12; m++) fs.writeFileSync(path.join(OUT, `${monthSlug(m)}.html`), monthPage(data, m, years, daysWithContent));
+for (let m = 1; m <= 12; m++) fs.writeFileSync(path.join(OUT, `${monthSlug(m)}.html`), monthPage(data, m, today.split("-").map(Number), daysWithContent));
 fs.writeFileSync(path.join(OUT, "index.html"), indexPage(data, today, years, daysWithContent));
 fs.writeFileSync(path.join(OUT, "calendar.ics"), calendarFeed(data, today));
 fs.writeFileSync(path.join(OUT, "calendar.html"), calendarPage(data, today));

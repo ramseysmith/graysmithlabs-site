@@ -1,0 +1,41 @@
+{
+  "_readme": "National days worth marking with children, per month, shown on holidays/<month>.html. Each row is [day, name exactly as the page shows it, what to do]. build.mjs stops when a name is not on that day. Months without rows simply have no section; write them about six weeks before the month starts.",
+  "kids": {
+    "1": [
+      [4, "Trivia Day", "Each child writes three questions about the family, then everyone plays."],
+      [5, "National Bird Day", "Put seed outside a window and keep a tally of every visitor."],
+      [13, "National Rubber Ducky Day", "Build a foil boat and count how many coins it holds before the duck goes under."],
+      [18, "Winnie the Pooh Day", "Read one Pooh story aloud, with bread and honey."],
+      [20, "Penguin Awareness Day", "Walk the hall with a soft ball on your feet, the way emperor penguins carry an egg."],
+      [29, "National Puzzle Day", "Set out one big puzzle in the morning and let people add pieces all day."],
+      [31, "Backwards Day", "Wear a shirt back to front and eat dessert before dinner."]
+    ],
+    "2": [
+      [2, "Groundhog Day", "Guess shadow or no shadow the night before, then check the news at breakfast."],
+      [7, "National Send a Card to a Friend Day", "Draw a card and post it, stamp and all."],
+      [8, "Kite Flying Day", "Make one from a paper bag and string if there is no kite in the house."],
+      [10, "Umbrella Day", "Turn an umbrella upside down and toss rolled socks into it from across the room."],
+      [17, "National Random Acts of Kindness Day", "Each person does one kind thing in secret and tells the story at dinner."],
+      [20, "Love Your Pet Day", "Let the children plan the pet's whole day, walks and brushing included."],
+      [26, "Tell a Fairy Tale Day", "Retell a famous one from the villain's side."]
+    ],
+    "3": [
+      [2, "Dr. Seuss Day", "Write a four line rhyme about breakfast."],
+      [10, "National Pack Your Lunch Day", "Children choose and pack their own, with one fruit and one surprise."],
+      [12, "National Plant a Flower Day", "Start a sunflower in a paper cup on a bright windowsill."],
+      [14, "Pi Day", "Measure around a plate and across it, then divide. The answer is always a little over three."],
+      [20, "World Frog Day", "See who can leap the farthest from a crouch, and mark it with tape."],
+      [26, "Make Up Your Own Holiday Day", "Invent a holiday, give it a name and a rule, and celebrate it at once."],
+      [30, "Take a Walk in the Park Day", "Bring a list of ten things to find, such as a feather and a round stone."]
+    ],
+    "4": [
+      [1, "April Fools' Day", "Keep it gentle: put the cereal in the wrong box."],
+      [2, "National Peanut Butter and Jelly Day", "Cut the sandwiches with cookie cutters. Skip the peanuts if a guest has an allergy."],
+      [8, "Draw a Picture of a Bird Day", "Draw the first bird you see out of the window."],
+      [10, "National Siblings Day", "Find a photo of you together when you were small and take it again."],
+      [22, "Earth Day", "Fill one bag with litter from your street, with gloves on."],
+      [25, "World Penguin Day", "Look up three kinds of penguin and line them up by height."],
+      [28, "National Superhero Day", "Invent a hero whose power is something you are already good at."]
+    ]
+  }
+}
