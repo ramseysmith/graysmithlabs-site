@@ -849,7 +849,7 @@
       "description": "Hot tub pH too high: check alkalinity first, then add pH decreaser with the pump on. About 2¾ tsp takes a 400 gallon tub from pH 8.0 to 7.5.",
       "h1": "Hot tub pH too high? How to lower it",
       "answer": "When hot tub pH reads above 7.8, check total alkalinity first: if it is above 120 ppm, lower alkalinity instead, or pH will climb straight back. If alkalinity is in range, add pH decreaser (dry acid) with the pump running and the air jets off. For a 400 gallon tub at pH 8.0 with alkalinity at 90 ppm, about 2¾ teaspoons (0.5 oz) brings it to about 7.5; add half, wait 20 minutes, retest, then add the rest if needed.",
-      "updated": "2026-11-19",
+      "updated": "2027-01-01",
       "sections": [
         {
           "h2": "How much pH decreaser to add",
@@ -927,7 +927,7 @@
         {
           "h2": "Common mistakes",
           "list": [
-            "Dumping in the whole label dose at once. Big doses overshoot pH below 7.2, which stings eyes and wears on the heater.",
+            "Dumping in the whole label dose at once. Big doses overshoot pH below 7.2, which stings eyes and wears on the heater. If that already happened, see <a href=\"hot-tub-ph-too-low.html\">hot tub pH too low</a>.",
             "Running the air jets while the acid goes in. That raises pH again before the acid has done its work.",
             "Using vinegar or lemon juice. They barely move pH in a hot tub and add organics the sanitizer has to burn off.",
             "Retesting right away. Give it 20 minutes of circulation or the reading will not be settled."
@@ -973,6 +973,158 @@
         [
           "Can I use vinegar to lower hot tub pH?",
           "No. It barely moves pH in a hot tub and adds organics the sanitizer has to burn off. Use a spa pH decreaser."
+        ]
+      ]
+    },
+    {
+      "slug": "hot-tub-ph-too-low",
+      "art": "ph",
+      "app": "tubtender",
+      "title": "Hot Tub pH Too Low? How to Raise It, With Amounts",
+      "description": "Hot tub pH too low: check alkalinity first, then add soda ash or run the jets. About 2 tbsp takes a 400 gallon tub from pH 7.0 to 7.5.",
+      "h1": "Hot tub pH too low? How to raise it",
+      "answer": "When hot tub pH reads below 7.2, stay out and check total alkalinity. If alkalinity is under 80 ppm, raise it with baking soda first, which lifts pH a little too. If it is in range, add pH increaser (soda ash): about 2 tablespoons (1.1 oz) takes a 400 gallon tub from pH 7.0 to about 7.5. Add half, wait 20 minutes, retest, then add the rest if needed. If alkalinity is already high, skip the powder and run the jets with the cover off.",
+      "updated": "2027-01-01",
+      "sections": [
+        {
+          "h2": "Pick the fix from your alkalinity reading",
+          "table": {
+            "head": [
+              "pH is low and alkalinity is",
+              "Do this",
+              "Why"
+            ],
+            "rows": [
+              [
+                "Under 80 ppm",
+                "Baking soda first, then retest pH",
+                "Low alkalinity lets pH swing, and baking soda nudges pH up"
+              ],
+              [
+                "80 to 120 ppm",
+                "Soda ash in halves, or air if you can wait",
+                "Soda ash works in minutes but adds alkalinity too"
+              ],
+              [
+                "Over 120 ppm",
+                "Air only: jets on, cover off",
+                "Air raises pH and adds no alkalinity"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How much soda ash to add",
+          "intro": "Amounts to bring pH up to about 7.5 with total alkalinity at 90 ppm. They come from the same chemistry engine as the free <a href=\"../hot-tub-calculator/\">hot tub calculator</a> and the TubTender app, for pH increaser that is 99 percent soda ash (sodium carbonate).",
+          "table": {
+            "head": [
+              "Tub size",
+              "From pH 7.0",
+              "From pH 6.8"
+            ],
+            "rows": [
+              [
+                "250 gallons",
+                "0.7 oz, about 1½ tbsp",
+                "1.3 oz, about 2½ tbsp"
+              ],
+              [
+                "300 gallons",
+                "0.85 oz, about 1½ tbsp",
+                "1.5 oz, about 3 tbsp"
+              ],
+              [
+                "400 gallons",
+                "1.1 oz, about 2 tbsp",
+                "2 oz, about 4 tbsp"
+              ],
+              [
+                "500 gallons",
+                "1.4 oz, about 2½ tbsp",
+                "2.6 oz, about 5 tbsp"
+              ]
+            ]
+          },
+          "note": "Soda ash raises alkalinity as well: by about 20 ppm for the pH 7.0 doses and about 35 ppm for the pH 6.8 doses. That is one more reason to add half, retest, and let the jets do the last bit."
+        },
+        {
+          "h2": "Step by step",
+          "steps": [
+            "Test pH and total alkalinity, and test twice if the result surprises you. Very high chlorine or bromine can throw off a pH reading.",
+            "Alkalinity under 80 ppm? Follow <a href=\"raise-hot-tub-alkalinity-with-baking-soda.html\">how to raise alkalinity with baking soda</a> first. In a 400 gallon tub, going from 40 to 90 ppm takes about 4.5 oz and lifts pH from 7.0 to about 7.3, so you may need nothing else.",
+            "Work out the soda ash dose with the table above or the free <a href=\"../hot-tub-calculator/\">hot tub calculator</a>, using the strength on your label.",
+            "Turn the pump on. Stir half the dose into a bucket of tub water, then pour it in slowly around the tub.",
+            "Wait 20 minutes and retest. Still under 7.2? Add the second half and retest again.",
+            "Once pH reads 7.2 to 7.8, check sanitizer and top it up if it is low. Then it is ready to soak."
+          ]
+        },
+        {
+          "h2": "Low pH with high alkalinity",
+          "paras": [
+            "This pair looks odd but is common, often right after a dose of acid. Do not add soda ash or baking soda here, since both push alkalinity higher.",
+            "Run the jets and air blower with the cover off for 30 to 60 minutes. Air lets carbon dioxide leave the water, and pH rises while alkalinity stays where it is. Retest the next day and repeat until pH is at least 7.2.",
+            "If alkalinity is still over 120 ppm once pH is back up, work it down in rounds with <a href=\"lower-hot-tub-alkalinity.html\">how to lower hot tub alkalinity</a>."
+          ]
+        },
+        {
+          "h2": "Why pH drops",
+          "list": [
+            "Too much pH decreaser. A full label dose in a small tub overshoots easily.",
+            "Chlorine tablets (trichlor), which are strongly acidic. They are made for pools, not hot tubs.",
+            "Chlorine free shock (potassium monopersulfate), which is acidic and pulls pH down a little each time.",
+            "Low alkalinity. With little to hold it steady, pH moves with every product you add.",
+            "Soft or low pH fill water. Test after each refill."
+          ]
+        },
+        {
+          "h2": "What low pH does",
+          "intro": "Target pH is 7.2 to 7.8, the range in CDC hot tub guidance. Below it:",
+          "list": [
+            "Water stings eyes and irritates skin.",
+            "It eats at metal, so the heater, pump seals and fittings wear sooner. Green or blue tinted water can be dissolved copper.",
+            "Alkalinity gets used up, so pH becomes harder to hold."
+          ]
+        },
+        {
+          "h2": "A faster way next time",
+          "intro": "TubTender is an iPhone app from Graysmith Labs that turns a test strip into a plan: tap the colors on your strip, scan the labels of the chemicals you own, and it lists how much of each to add for your tub size, in the right order, with a countdown until the water is safe to soak. When pH is low it gives the pH increaser dose, and when alkalinity is high it tells you to run the jets instead.",
+          "note": "TubTender is on the App Store for iPhone. The free hot tub calculator on this site runs the same engine in your browser."
+        },
+        {
+          "h2": "What to keep on hand",
+          "intro": "Any brand works; what matters is the strength printed on the label, which the calculator asks for.",
+          "steps": [
+            "Test strips or a drop kit that read pH and alkalinity: <a href=\"https://www.amazon.com/s?k=hot+tub+test+strips&amp;tag=graysmithlabs-20\" target=\"_blank\" rel=\"sponsored nofollow noopener\">hot tub test strips on Amazon</a>.",
+            "A pH increaser (soda ash, also called sodium carbonate): <a href=\"https://www.amazon.com/s?k=spa+ph+increaser&amp;tag=graysmithlabs-20\" target=\"_blank\" rel=\"sponsored nofollow noopener\">spa pH increaser</a>.",
+            "An alkalinity increaser (baking soda): <a href=\"https://www.amazon.com/s?k=spa+alkalinity+increaser&amp;tag=graysmithlabs-20\" target=\"_blank\" rel=\"sponsored nofollow noopener\">spa alkalinity increaser</a>."
+          ],
+          "note": "As an Amazon Associate, Graysmith Labs earns from qualifying purchases. The links search Amazon for each product type; none of them changes how much to add."
+        }
+      ],
+      "faq": [
+        [
+          "How do I raise the pH in my hot tub?",
+          "If alkalinity is 80 to 120 ppm, add pH increaser (soda ash) with the pump running. Add half the dose, wait 20 minutes, retest, then add the rest if pH is still under 7.2. If alkalinity is low, start with baking soda."
+        ],
+        [
+          "Can I go in a hot tub with low pH?",
+          "It is better to wait. Water under pH 7.2 can sting eyes and irritate skin. Most low readings can be fixed the same day."
+        ],
+        [
+          "Will baking soda raise hot tub pH?",
+          "A little. Baking soda mainly raises alkalinity. In a 400 gallon tub, the dose that takes alkalinity from 40 to 90 ppm moves pH from about 7.0 to 7.3."
+        ],
+        [
+          "How can I raise pH without raising alkalinity?",
+          "Use air. Run the jets and blower with the cover off for 30 to 60 minutes, then retest the next day. It is slower than soda ash but adds nothing to the water."
+        ],
+        [
+          "Should I fix pH or alkalinity first?",
+          "Alkalinity first when it is under 80 ppm, since raising it lifts pH too. Then finish pH with a small dose of soda ash if it still reads low."
+        ],
+        [
+          "Does shocking a hot tub lower pH?",
+          "It depends on the product. Chlorine free shock is acidic and lowers pH a little. Liquid chlorine nudges it up."
         ]
       ]
     },
