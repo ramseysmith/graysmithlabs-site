@@ -521,7 +521,7 @@
       "description": "How much chlorine to add to a hot tub: about 1¾ tsp of dichlor or 2½ fl oz of 6% bleach raises a 400 gallon tub by 3 ppm. Keep it at 3 to 10 ppm.",
       "h1": "How much chlorine to add to a hot tub",
       "answer": "For a typical 400 gallon hot tub, about 1¾ teaspoons (0.3 oz) of 56 percent dichlor granules, or about 2½ fl oz of 6 percent unscented bleach, raises free chlorine by 3 ppm, enough to take a reading of 1 ppm up to the 4 ppm target. As a rule of thumb, half a teaspoon of dichlor per 100 gallons adds about 3.5 ppm. Keep free chlorine between 3 and 10 ppm, the range CDC guidance gives for hot tubs, and retest 20 minutes after each dose.",
-      "updated": "2026-11-25",
+      "updated": "2027-01-01",
       "sections": [
         {
           "h2": "How much to add, by tub size",
@@ -536,31 +536,31 @@
             "rows": [
               [
                 "250 gallons",
-                "0.2 oz, about 1 tsp",
+                "0.2 oz (5 g), about 1 tsp",
                 "1.6 fl oz, about 3 tbsp",
                 "1.1 fl oz, about 2 tbsp"
               ],
               [
                 "300 gallons",
-                "0.2 oz, about 1¼ tsp",
+                "0.2 oz (6 g), about 1¼ tsp",
                 "1.9 fl oz, about 3½ tbsp",
                 "1.3 fl oz, about 2½ tbsp"
               ],
               [
                 "400 gallons",
-                "0.3 oz, about 1¾ tsp",
+                "0.3 oz (8 g), about 1¾ tsp",
                 "2.5 fl oz, about 5 tbsp",
                 "1.8 fl oz, about 3½ tbsp"
               ],
               [
                 "500 gallons",
-                "0.35 oz, about 2¼ tsp",
+                "0.35 oz (10 g), about 2¼ tsp",
                 "3.1 fl oz, about 6 tbsp",
                 "2.2 fl oz, about 4½ tbsp"
               ],
               [
                 "600 gallons",
-                "0.45 oz, about 2½ tsp",
+                "0.45 oz (12 g), about 2½ tsp",
                 "3.7 fl oz, about 7½ tbsp",
                 "2.6 fl oz, about 5½ tbsp"
               ]
@@ -568,6 +568,41 @@
           },
           "note": "Need a different rise? Scale it: 1 ppm is a third of the amount shown. Products vary, so check the strength on your label or enter it in the calculator for an exact dose.",
           "after": "A typical label shock dose is about 1 teaspoon of dichlor per 100 gallons, which adds roughly 7 ppm. Use it after a busy soak, then wait until a retest shows 10 ppm or less before anyone gets in."
+        },
+        {
+          "h2": "Inflatable hot tubs: smaller water, smaller dose",
+          "intro": "Inflatable tubs hold less than most hard sided ones. Store listings we checked in January 2027 for Coleman SaluSpa and Intex PureSpa models run from about 190 to 290 gallons, so a dose meant for a 400 gallon tub can be double what you need. These amounts raise free chlorine by 3 ppm.",
+          "table": {
+            "head": [
+              "Water in the tub",
+              "Dichlor granules (56%)",
+              "Bleach (6%)"
+            ],
+            "rows": [
+              [
+                "190 gallons (720 liters)",
+                "4 g, a heaped ¾ tsp",
+                "1.2 fl oz, about 2½ tbsp"
+              ],
+              [
+                "220 gallons (830 liters)",
+                "4.5 g, about 1 tsp",
+                "1.4 fl oz, about 2¾ tbsp"
+              ],
+              [
+                "240 gallons (910 liters)",
+                "5 g, about 1 tsp",
+                "1.5 fl oz, about 3 tbsp"
+              ],
+              [
+                "290 gallons (1,100 liters)",
+                "6 g, about 1¼ tsp",
+                "1.8 fl oz, about 3½ tbsp"
+              ]
+            ]
+          },
+          "note": "Use the gallons at the fill line, which is less than the full volume some listings show. The number is in the manual.",
+          "after": "Small water changes fast: a few people can use up a whole dose in one soak, so test before every use. Run the jets or the filter pump while you sprinkle, so granules dissolve instead of resting on the vinyl, and check the manual for any product its maker rules out. Not sure of the volume? The <a href=\"../hot-tub-calculator/\">hot tub calculator</a> works it out from the size of the tub."
         },
         {
           "h2": "Step by step",
@@ -633,6 +668,14 @@
         [
           "How much chlorine per 100 gallons in a hot tub?",
           "Half a teaspoon of 56 percent dichlor granules per 100 gallons raises free chlorine by about 3.5 ppm. A full teaspoon per 100 gallons, the usual shock dose, adds about 7 ppm."
+        ],
+        [
+          "How much chlorine for an inflatable hot tub?",
+          "For a 220 gallon inflatable tub, about 1 teaspoon (4.5 g) of 56 percent dichlor granules or about 1.4 fl oz of 6 percent bleach raises free chlorine by 3 ppm. Keep it between 3 and 10 ppm and test before every soak."
+        ],
+        [
+          "How many grams of chlorine do I add to a 1,000 liter hot tub?",
+          "About 5.4 grams of 56 percent dichlor granules raises free chlorine by 3 ppm in 1,000 liters. Each 1 ppm takes about 1.8 grams."
         ],
         [
           "What should the chlorine level be in a hot tub?",
