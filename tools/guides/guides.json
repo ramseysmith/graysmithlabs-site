@@ -640,7 +640,7 @@
             "Reading total chlorine instead of free chlorine. Free chlorine is the part that sanitizes; dose from that number.",
             "Adding chlorine to water with pH above 7.8. At pH 8 only about a quarter of free chlorine is in its strong form, against about half at 7.5.",
             "Closing the cover right after a dose. Leave it open with the jets on for 20 minutes so gases escape.",
-            "Getting in above 10 ppm. High chlorine irritates skin, eyes and lungs; wait for it to come down.",
+            "Getting in above 10 ppm. High chlorine irritates skin, eyes and lungs; wait for it to come down. See <a href=\"hot-tub-chlorine-too-high.html\">hot tub chlorine too high</a>.",
             "Guessing the dose from a pool chart. Hot tubs are small, so pool amounts overshoot badly."
           ]
         },
@@ -692,6 +692,152 @@
         [
           "Why does my hot tub chlorine keep dropping?",
           "Heat, jets and bathers use it up quickly. High pH, too much stabilizer or old water also make it fade faster. Test before each soak and dose after use."
+        ]
+      ]
+    },
+    {
+      "slug": "hot-tub-chlorine-too-high",
+      "art": "chlorine",
+      "app": "tubtender",
+      "title": "Hot Tub Chlorine Too High? How to Lower It Fast",
+      "description": "Hot tub chlorine above 10 ppm? Stay out, open the cover, run the jets and retest. In a hurry, swap some water or use a measured neutralizer dose.",
+      "h1": "Hot tub chlorine too high? How to lower it",
+      "answer": "If free chlorine reads above 10 ppm, stay out of the tub. Stop adding chlorine, take off the cover, run the jets and retest every few hours; most small overdoses come down with time. To fix it now, drain part of the water and refill: in a 400 gallon tub at 15 ppm, swapping about 270 gallons brings it to about 5 ppm. A chlorine neutralizer (sodium thiosulfate) is the fastest way, but use half the dose first, because too much leaves no chlorine at all. Soak again at 3 to 10 ppm, with pH at 7.2 to 7.8.",
+      "updated": "2027-01-01",
+      "sections": [
+        {
+          "h2": "Step by step",
+          "steps": [
+            "Keep everyone out and stop adding chlorine. Take out any floater or tablet feeder, and turn a salt system down or off.",
+            "Test free chlorine again with a fresh strip or a drop kit, away from the spot where you last added a dose.",
+            "Take the cover all the way off and run the jets. Do this outdoors or with good airflow, and do not lean over the water.",
+            "Retest every few hours. If the number is only a little above 10 ppm, waiting is usually all it takes.",
+            "Still high, or need the tub today? Swap part of the water or use a neutralizer, with the amounts below.",
+            "Before you soak, check that free chlorine is 3 to 10 ppm and pH is 7.2 to 7.8."
+          ]
+        },
+        {
+          "h2": "How much water to swap",
+          "intro": "Water to drain and refill to bring free chlorine down to about 5 ppm. It assumes the fill water has no chlorine in it; tap water often has a little, so you may land slightly higher.",
+          "table": {
+            "head": [
+              "Free chlorine now",
+              "300 gallon tub",
+              "400 gallon tub",
+              "500 gallon tub"
+            ],
+            "rows": [
+              [
+                "12 ppm",
+                "about 170 gallons",
+                "about 230 gallons",
+                "about 290 gallons"
+              ],
+              [
+                "15 ppm",
+                "about 200 gallons",
+                "about 270 gallons",
+                "about 330 gallons"
+              ],
+              [
+                "20 ppm",
+                "about 230 gallons",
+                "about 300 gallons",
+                "about 380 gallons"
+              ]
+            ]
+          },
+          "note": "Turn the power off at the breaker before you drain, and keep it off until the water is back above the skimmer. New water changes pH and alkalinity too, so test both after the refill.",
+          "after": "Water this strong should not go onto plants or into a storm drain. Let the chlorine fade first, and check your local rules on where to drain."
+        },
+        {
+          "h2": "How much neutralizer to add",
+          "intro": "Sodium thiosulfate, sold as chlorine neutralizer, works within minutes. The <a href=\"https://idph.illinois.gov/envhealth/factsheets/Hyperchlorination.htm\" rel=\"noopener\">Illinois Department of Public Health</a> uses 2.6 oz per 10,000 gallons for each 1 ppm. Scaled down to a hot tub, by weight:",
+          "table": {
+            "head": [
+              "Tub size",
+              "To drop 5 ppm",
+              "To drop 10 ppm"
+            ],
+            "rows": [
+              [
+                "300 gallons",
+                "11 g (0.4 oz)",
+                "22 g (0.8 oz)"
+              ],
+              [
+                "400 gallons",
+                "15 g (0.5 oz)",
+                "29 g (1.0 oz)"
+              ],
+              [
+                "500 gallons",
+                "18 g (0.7 oz)",
+                "37 g (1.3 oz)"
+              ]
+            ]
+          },
+          "note": "If your product label gives a different amount, follow the label. Add half, run the jets for 20 minutes, retest, then decide on the rest.",
+          "after": "Too much is the usual mistake: what is left over keeps using up the chlorine you add next, and water with no chlorine is not safe to soak in either. If you overshoot, dose chlorine back up in small steps with <a href=\"how-much-chlorine-to-add-to-hot-tub.html\">how much chlorine to add to a hot tub</a>."
+        },
+        {
+          "h2": "When the test itself is wrong",
+          "intro": "Very high chlorine can bleach the color out of a test, so a tub that is far too strong can read low or zero. The <a href=\"https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html\" rel=\"noopener\">CDC home hot tub page</a> recommends a DPD test kit for the most accurate reading. Watch for:",
+          "list": [
+            "A flash of pink that fades to clear in a drop or tablet test. That points to too much chlorine, not none.",
+            "A zero reading right after a large dose. Do not add more until you have checked it.",
+            "A purple pH color that matches nothing on the chart. High chlorine can cause it, so read pH again once chlorine is down."
+          ],
+          "after": "To check, mix equal parts tub water and distilled water, test the mix, and double the chlorine number. Still not sure which kit to use? See <a href=\"hot-tub-test-strips-vs-drop-kit.html\">test strips vs a drop kit</a>."
+        },
+        {
+          "h2": "Why chlorine ends up too high",
+          "list": [
+            "A pool dose in a small tub. A 400 gallon tub needs a few grams, not a scoop.",
+            "A shock dose the same day. A full teaspoon of dichlor per 100 gallons adds about 7 ppm on top of what was there.",
+            "Dosing after a false low reading, often from old or damp strips.",
+            "A floater or salt system left on while nobody uses the tub, so nothing is using the chlorine up."
+          ]
+        },
+        {
+          "h2": "Common mistakes",
+          "list": [
+            "Getting in anyway. High chlorine irritates skin, eyes and lungs.",
+            "Keeping the cover on while you wait. It traps the gas and slows the drop.",
+            "Adding acid or other products to bring chlorine down. Acid does not remove it, and acid mixed with chlorine products gives off a dangerous gas.",
+            "Judging by the smell. A strong chlorine smell usually comes from used up chlorine, so test before you decide it is too high."
+          ]
+        },
+        {
+          "h2": "A faster way next time",
+          "intro": "TubTender is an iPhone app from Graysmith Labs that turns a test strip into a plan: tap the colors on your strip, scan the labels of the chemicals you own, and it lists how much of each to add for your tub size, in the right order. Measured doses are the easiest way to stop overshooting.",
+          "note": "TubTender is on the App Store for iPhone. The free hot tub calculator on this site runs the same engine in your browser."
+        }
+      ],
+      "faq": [
+        [
+          "How do I lower chlorine in my hot tub fast?",
+          "Swap part of the water or add a measured dose of sodium thiosulfate, a chlorine neutralizer. Use half the dose, run the jets for 20 minutes and retest before adding more."
+        ],
+        [
+          "Is 10 ppm chlorine too high for a hot tub?",
+          "It is the top of the range. CDC guidance for managing hot tubs lists 3 to 10 ppm of free chlorine. Above 10 ppm, stay out until it drops."
+        ],
+        [
+          "How long does it take for high chlorine to go down?",
+          "It depends on the heat, the sun, the jets and how high it is, so go by the test and not the clock. With the cover off and the jets on, retest every few hours."
+        ],
+        [
+          "What happens if you get in a hot tub with too much chlorine?",
+          "It can irritate skin, eyes and lungs. Get out, rinse with fresh water and get medical help for trouble breathing or eye pain that does not ease."
+        ],
+        [
+          "Can high chlorine make a test read zero?",
+          "Yes. Very high chlorine can bleach the test color. Mix equal parts tub water and distilled water, test again and double the result."
+        ],
+        [
+          "Will draining some water lower chlorine?",
+          "Yes. Swapping half the water cuts the chlorine roughly in half. Test pH and alkalinity afterward, because the new water changes them too."
         ]
       ]
     },
